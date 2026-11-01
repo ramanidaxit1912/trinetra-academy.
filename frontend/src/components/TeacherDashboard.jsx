@@ -11949,7 +11949,6 @@ function StudentAnswers({ showToast }) {
         const testOverrides = (leaderboardOverrides || [])
           .filter(o => {
             if (!o.isActive) return false;
-            if (o.testCode === 'ALL') return true;
             if (currentTestKey && (o.testCode === currentTestKey || o.testCode === `NAME_${currentTestName}`)) return true;
             if (currentTestName && o.testCode === currentTestName) return true;
             return false;
@@ -16687,9 +16686,9 @@ function TeacherLeaderboardSection({ testGroups = [], displayedSubs = [], showTo
       return a.submittedAt - b.submittedAt;
     });
 
-    // 👑 Apply teacher rank overrides for this test
+    // 👑 Apply teacher rank overrides strictly for this specific test only
     const testOverrides = overrides
-      .filter(o => (o.testCode === selectedGroupKey || o.testCode === 'ALL') && o.isActive)
+      .filter(o => o.isActive && o.testCode && (o.testCode === selectedGroupKey || o.testCode === activeGroup?.testCode || (activeGroup?.testName && (o.testCode === activeGroup.testName || o.testCode === `NAME_${activeGroup.testName}`))))
       .sort((a, b) => (b.rank || 1) - (a.rank || 1)); // reverse order so higher rank numbers inserted first, lower ranks (1, 2) on top
 
     testOverrides.forEach(ov => {
@@ -16702,29 +16701,22 @@ function TeacherLeaderboardSection({ testGroups = [], displayedSubs = [], showTo
         return false;
       });
       if (matchIdx >= 0) {
-        const item = { ...enriched[matchIdx], isTeacherOverride: true, overrideRank: ov.rank, score: ov.score ?? enriched[matchIdx].score };
+        // PRESERVE ACTUAL TEST SCORE: Rank override changes position, NEVER inflates real marks!
+        const realScore = enriched[matchIdx].score;
+        const realTotal = enriched[matchIdx].totalMarks;
+        const realPct = realTotal > 0 ? Math.round((realScore / realTotal) * 100) : 0;
+        const item = { 
+          ...enriched[matchIdx], 
+          isTeacherOverride: true, 
+          overrideRank: ov.rank, 
+          score: realScore,
+          pct: realPct
+        };
         enriched.splice(matchIdx, 1);
         const targetPos = Math.min(enriched.length, Math.max(0, (ov.rank || 1) - 1));
         enriched.splice(targetPos, 0, item);
-      } else {
-        const customItem = {
-          id: ov.submissionId || Math.floor(Math.random() * 100000),
-          student: { name: ov.studentName, mobile: ov.mobile },
-          score: ov.score,
-          totalMarks: ov.totalMarks || (activeGroup?.totalMarks || 100),
-          pct: Math.round((ov.score / (ov.totalMarks || 100)) * 100),
-          accuracy: 100,
-          correct: Math.round(ov.score),
-          wrong: 0,
-          skipped: 0,
-          duration: 0,
-          submittedAt: new Date(ov.updatedAt || ov.createdAt).getTime(),
-          isTeacherOverride: true,
-          overrideRank: ov.rank
-        };
-        const targetPos = Math.min(enriched.length, Math.max(0, (ov.rank || 1) - 1));
-        enriched.splice(targetPos, 0, customItem);
       }
+      // Never insert phantom students who did not take this test
     });
 
     // Assign rank with tie detection (tied ONLY if score and duration are both identical)
@@ -16909,10 +16901,10 @@ ${topperList}
               setChangingLeader(true);
               setCandidateSubId('');
               setCustomLeaderForm({
-                studentName: top1?.student?.name || '',
-                mobile: top1?.student?.mobile || '',
-                score: top1 ? top1.score : '',
-                totalMarks: top1?.totalMarks || (activeGroup?.totalMarks || 100),
+                studentName: '',
+                mobile: '',
+                score: '',
+                totalMarks: activeGroup?.totalMarks || 100,
                 rank: 1
               });
             }}
@@ -17986,12 +17978,12 @@ function TestHistory({ showToast, teacherProfile }) {
         const cleanMobA = a.student?.mobile ? String(a.student.mobile).replace(/\D/g, '').slice(-10) : '';
         const cleanMobB = b.student?.mobile ? String(b.student.mobile).replace(/\D/g, '').slice(-10) : '';
         
-        const ovA = overrides.find(o => o.isActive && (o.testCode === group.key || o.testCode === group.testCode || o.testCode === 'ALL') && (
+        const ovA = overrides.find(o => o.isActive && (o.testCode === group.key || o.testCode === group.testCode || (group.testName && o.testCode === group.testName)) && (
           (o.submissionId && o.submissionId === a.id) ||
           (cleanMobA && o.mobile && String(o.mobile).replace(/\D/g, '').slice(-10) === cleanMobA) ||
           (!o.mobile && a.student?.name && o.studentName && a.student.name.trim().toLowerCase() === o.studentName.trim().toLowerCase())
         ));
-        const ovB = overrides.find(o => o.isActive && (o.testCode === group.key || o.testCode === group.testCode || o.testCode === 'ALL') && (
+        const ovB = overrides.find(o => o.isActive && (o.testCode === group.key || o.testCode === group.testCode || (group.testName && o.testCode === group.testName)) && (
           (o.submissionId && o.submissionId === b.id) ||
           (cleanMobB && o.mobile && String(o.mobile).replace(/\D/g, '').slice(-10) === cleanMobB) ||
           (!o.mobile && b.student?.name && o.studentName && b.student.name.trim().toLowerCase() === o.studentName.trim().toLowerCase())

@@ -1805,24 +1805,13 @@ router.get('/leaderboard', async (req, res) => {
           (ov.submissionId && l.submissionId === ov.submissionId) ||
           (l.studentName && l.studentName.trim().toLowerCase() === ov.studentName.trim().toLowerCase())
         );
-        let leaderItem;
         if (existingIdx >= 0) {
-          leaderItem = { ...leaderboard[existingIdx], mcqScore: ov.score ?? leaderboard[existingIdx].mcqScore, isTeacherOverride: true };
+          // Preserve actual earned test score
+          const leaderItem = { ...leaderboard[existingIdx], mcqScore: leaderboard[existingIdx].mcqScore, isTeacherOverride: true };
           leaderboard.splice(existingIdx, 1);
-        } else {
-          leaderItem = {
-            submissionId: ov.submissionId,
-            studentName: ov.studentName,
-            mobile: ov.mobile ? (ov.mobile.slice(0, 5) + '*****') : '******',
-            mcqScore: ov.score,
-            totalMCQ: ov.totalMarks || 100,
-            percentage: (ov.totalMarks && ov.totalMarks > 0) ? Math.round((ov.score / ov.totalMarks) * 100) : 100,
-            submittedAt: ov.updatedAt || ov.createdAt,
-            isTeacherOverride: true
-          };
+          const targetPos = Math.min(leaderboard.length, Math.max(0, (ov.rank || 1) - 1));
+          leaderboard.splice(targetPos, 0, leaderItem);
         }
-        const targetPos = Math.min(leaderboard.length, Math.max(0, (ov.rank || 1) - 1));
-        leaderboard.splice(targetPos, 0, leaderItem);
       });
     }
 
@@ -1969,12 +1958,11 @@ router.get('/leaderboard/by-test', async (req, res) => {
         testMap[key].isLocked = false;
         testMap[key].resultsPublishAt = pubAt || null;
 
-        // Apply any leaderboard overrides for this testCode
+        // Apply any leaderboard overrides strictly for this specific testCode only (no cross-test leakage)
         const testOverrides = overrides.filter(o => 
           o.testCode === key || 
-          o.testCode === 'ALL' || 
           o.testCode === testMap[key].testCode ||
-          (testMap[key].testName && o.testCode === `NAME_${testMap[key].testName}`)
+          (testMap[key].testName && (o.testCode === testMap[key].testName || o.testCode === `NAME_${testMap[key].testName}`))
         );
 
         if (testOverrides.length > 0) {
@@ -1985,39 +1973,26 @@ router.get('/leaderboard/by-test', async (req, res) => {
               (l.studentName && l.studentName.trim().toLowerCase() === ov.studentName.trim().toLowerCase())
             );
 
-            let leaderItem;
             if (existingIdx >= 0) {
-              leaderItem = { 
+              // Always preserve student's actual earned test score (e.g. 48/50 stays 48/50)
+              const realScore = testMap[key].leaders[existingIdx].mcqScore;
+              const leaderItem = { 
                 ...testMap[key].leaders[existingIdx], 
-                mcqScore: ov.score ?? testMap[key].leaders[existingIdx].mcqScore, 
+                mcqScore: realScore, 
                 isTeacherOverride: true,
                 overrideNote: ov.note
               };
               testMap[key].leaders.splice(existingIdx, 1);
-            } else {
-              leaderItem = {
-                submissionId: ov.submissionId,
-                studentName: ov.studentName,
-                mobile: ov.mobile ? (ov.mobile.slice(0, 5) + '*****') : '******',
-                rawMobile: ov.mobile,
-                mcqScore: ov.score,
-                totalMCQ: ov.totalMarks || 100,
-                totalMarks: ov.totalMarks || 100,
-                percentage: (ov.totalMarks && ov.totalMarks > 0) ? Math.round((ov.score / ov.totalMarks) * 100) : 100,
-                submittedAt: ov.updatedAt || ov.createdAt,
-                isTeacherOverride: true,
-                overrideNote: ov.note
-              };
-            }
-            const targetPos = Math.min(testMap[key].leaders.length, Math.max(0, (ov.rank || 1) - 1));
-            testMap[key].leaders.splice(targetPos, 0, leaderItem);
+              const targetPos = Math.min(testMap[key].leaders.length, Math.max(0, (ov.rank || 1) - 1));
+              testMap[key].leaders.splice(targetPos, 0, leaderItem);
 
-            // Also sync studentRankMap
-            if (ov.mobile) {
-              const cleanM = String(ov.mobile).replace(/\D/g, '').slice(-10);
-              if (cleanM && testMap[key].studentRankMap[cleanM]) {
-                testMap[key].studentRankMap[cleanM].rank = ov.rank || 1;
-                testMap[key].studentRankMap[cleanM].isTeacherOverride = true;
+              // Also sync studentRankMap
+              if (ov.mobile) {
+                const cleanM = String(ov.mobile).replace(/\D/g, '').slice(-10);
+                if (cleanM && testMap[key].studentRankMap[cleanM]) {
+                  testMap[key].studentRankMap[cleanM].rank = ov.rank || 1;
+                  testMap[key].studentRankMap[cleanM].isTeacherOverride = true;
+                }
               }
             }
           });
