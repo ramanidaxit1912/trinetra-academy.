@@ -70,6 +70,7 @@ import ResultCard from '../components/ResultCard';
 import { useStore } from '../store/useStore';
 import { sendOTP, verifyOTP, getQuestions, submitTest, getSubmissionReview, getActiveTestSession, discardActiveTestSession, checkStudentEnrollment } from '../services/api';
 import { clearShuffledTestCache, getPersistentShuffledQuestions } from '../utils/shuffleUtils';
+import { usePageSEO } from '../utils/usePageSEO';
 
 const isImg = (val) => {
   if (!val || typeof val !== 'string') return false;
@@ -97,6 +98,13 @@ const extractImgSrc = (val) => {
 const STEPS = { LOGIN: 'login', OTP: 'otp', SELECT_TEST: 'select_test', RULES: 'rules', EXAM: 'exam', UPLOAD: 'upload', RESULT: 'result' };
 
 export default function ExamPage() {
+  usePageSEO({
+    title: 'ઓનલાઇન મોક ટેસ્ટ (TET-1, TET-2 & TAT) | Trinetra Online Academy',
+    description:
+      'TET-1, TET-2 અને TAT પરીક્ષા માટે ઓનલાઇન MCQ મોક ટેસ્ટ આપો. Option E, નેગેટિવ માર્કિંગ, લાઈવ ટાઈમર અને ત્વરિત સ્કોરકાર્ડ — Trinetra Online Academy.',
+    canonicalPath: '/exam',
+  });
+
   const { user, loginStudent, questions, answers, startExam, resumeExam, finishExam, lastResult, resetExam } = useStore();
   const [step, setStep] = useState(STEPS.LOGIN);
   const [form, setForm] = useState({ name: '', mobile: '' });

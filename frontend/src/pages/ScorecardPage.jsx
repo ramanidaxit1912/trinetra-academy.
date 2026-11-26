@@ -5,8 +5,16 @@ import Navbar from '../components/Navbar';
 import { ConfettiCanvas } from '../components/ConfettiBadges';
 import { formatMathText, formatQuestionText } from '../utils/mathFormatter';
 import { isImg, extractImgSrc } from '../components/ExamEngine';
+import { usePageSEO } from '../utils/usePageSEO';
 
 export default function ScorecardPage() {
+  usePageSEO({
+    title: 'વિદ્યાર્થી સ્કોરકાર્ડ (Official Scorecard) | Trinetra Online Academy',
+    description: 'Trinetra Online Academy ઓફિશિયલ ટેસ્ટ સ્કોરકાર્ડ અને પ્રશ્નવાર સોલ્યુશન.',
+    canonicalPath: '/scorecard',
+    noIndex: true,
+  });
+
   const { id } = useParams();
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);

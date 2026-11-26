@@ -2,8 +2,16 @@ import { useState } from 'react';
 import Navbar from '../components/Navbar';
 import { getMySubmissions } from '../services/api';
 import ResultCard from '../components/ResultCard';
+import { usePageSEO } from '../utils/usePageSEO';
 
 export default function ResultPage() {
+  usePageSEO({
+    title: 'પરીક્ષા પરિણામ અને લીડરબોર્ડ (Results) | Trinetra Online Academy',
+    description:
+      'Trinetra Online Academy પર તમારા TET-1, TET-2 અને TAT મોક ટેસ્ટના પરિણામ, રેન્ક અને સોલ્યુશન મોબાઈલ નંબરથી તપાસો.',
+    canonicalPath: '/result',
+  });
+
   const [mobile, setMobile] = useState('');
   const [submissions, setSubmissions] = useState([]);
   const [searched, setSearched] = useState(false);

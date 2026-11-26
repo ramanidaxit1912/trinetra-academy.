@@ -3,8 +3,16 @@ import { useStore } from '../store/useStore';
 import { teacherRequestOTP, teacherVerifyOTP } from '../services/api';
 import TeacherDashboard from '../components/TeacherDashboard';
 import { ShieldCheck, Lock, Key, User, ArrowLeft, Smartphone, CheckCircle, Sparkles, Fingerprint, Award, Eye, EyeOff } from 'lucide-react';
+import { usePageSEO } from '../utils/usePageSEO';
 
 export default function TeacherPage() {
+  usePageSEO({
+    title: 'Teacher Desk | Trinetra Online Academy',
+    description: 'Trinetra Online Academy Teacher Administration Desk.',
+    canonicalPath: '/teacher',
+    noIndex: true,
+  });
+
   const { isTeacher, loginTeacher } = useStore();
   const [step, setStep] = useState('credentials'); // 'credentials' | 'otp'
   const [form, setForm] = useState({ username: '', password: '', masterPin: '', otp: '' });

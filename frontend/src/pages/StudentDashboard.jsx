@@ -68,6 +68,7 @@ import { useNavigate, Link, useSearchParams } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import { useStore } from '../store/useStore';
 import { downloadHtmlAsPdf } from '../utils/pdfDownloader';
+import { usePageSEO } from '../utils/usePageSEO';
 import { AchievementBadges, ConfettiCanvas } from '../components/ConfettiBadges';
 import {
   sendOTP, verifyOTP, getQuestions, getMySubmissions, getStudentHistoryByMobile,
@@ -681,6 +682,13 @@ function getSubjectTheme(subject = '') {
 }
 
 export default function StudentDashboard() {
+  usePageSEO({
+    title: 'વિદ્યાર્થી પોર્ટલ (Student Login & Tests) | Trinetra Online Academy',
+    description:
+      'Trinetra Online Academy વિદ્યાર્થી પોર્ટલ - મોબાઈલ નંબરથી લોગિન કરો, TET-1, TET-2 & TAT મોક ટેસ્ટ આપો, સ્કોરકાર્ડ અને લાઈવ રેન્કિંગ જુઓ.',
+    canonicalPath: '/student',
+  });
+
   const { user, loginStudent, logout, startExam } = useStore();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();

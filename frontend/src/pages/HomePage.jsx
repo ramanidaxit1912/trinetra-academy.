@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
+import SeoFaqSection from '../components/SeoFaqSection';
 import { getMarketingItems, getImageSrc } from '../services/api';
+import { usePageSEO } from '../utils/usePageSEO';
 import { ChevronLeft, ChevronRight, Sparkles, ExternalLink, Maximize2, X, Ticket, Copy, Check } from 'lucide-react';
 
 const DEFAULT_CAROUSEL = [
@@ -105,6 +107,13 @@ const getInitialOffers = () => {
 };
 
 export default function HomePage() {
+  usePageSEO({
+    title: 'Trinetra Online Academy | TET-1, TET-2 & TAT ઓનલાઇન મોક ટેસ્ટ પોર્ટલ',
+    description:
+      'Trinetra Online Academy (ત્રિનેત્ર એકેડેમી) - ગુજરાતનું નં. 1 ઓનલાઇન મોક ટેસ્ટ પોર્ટલ. TET-1, TET-2 અને TAT માટે GCERT/NCERT ચેપ્ટર-વાઇઝ MCQ ટેસ્ટ સિરીઝ, લાઈવ રેન્કિંગ અને પ્રગતિ રિપોર્ટ.',
+    canonicalPath: '/',
+  });
+
   const [carouselList, setCarouselList] = useState(getInitialCarousel);
   const [offersList, setOffersList] = useState(getInitialOffers);
   const [heroIdx, setHeroIdx] = useState(0);
@@ -794,6 +803,9 @@ export default function HomePage() {
           </div>
         </div>
       )}
+
+      {/* ── SEO FAQ & Quick Exam Guide Section ── */}
+      <SeoFaqSection />
 
       {/* ── Footer ── */}
       <footer id="contact" style={{

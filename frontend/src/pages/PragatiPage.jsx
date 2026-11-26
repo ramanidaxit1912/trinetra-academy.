@@ -1,8 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
+import { usePageSEO } from '../utils/usePageSEO';
 
 export default function PragatiPage() {
+  usePageSEO({
+    title: 'પ્રગતિ રિપોર્ટ કાર્ડ (Pragati Scorecard) | Trinetra Online Academy',
+    description:
+      'Trinetra Online Academy પ્રગતિ પત્રક - વિદ્યાર્થીનું વિષયવાર પર્ફોર્મન્સ, તમામ ટેસ્ટના ગુણ અને પ્રગતિ એનાલિસિસ PDF ડાઉનલોડ કરો.',
+    canonicalPath: '/pragati',
+  });
+
   const params = useParams();
   const [mobile, setMobile] = useState('');
   const [downloadingPdf, setDownloadingPdf] = useState(false);
