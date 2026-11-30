@@ -263,7 +263,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
       {/* ── Stats Overview ── */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12, marginBottom: 16 }}>
         <div style={{
-          background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
           border: '1.5px solid rgba(232, 98, 42, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -271,14 +271,14 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
             <span style={{ color: '#93c5fd', fontSize: '0.76rem', fontWeight: 800 }}>કુલ એડમિશન વિદ્યાર્થીઓ</span>
-            <ShieldCheck size={18} color="#F07B47" />
+            <ShieldCheck size={18} color="#C94E1B" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#ffffff' }}>{totalEnrolled}</div>
-          <div style={{ color: '#94a3b8', fontSize: '0.7rem' }}>એક્સેલ વ્હાઇટલિસ્ટમાં નોંધાયેલા</div>
+          <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>એક્સેલ વ્હાઇટલિસ્ટમાં નોંધાયેલા</div>
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
           border: '1.5px solid rgba(16, 185, 129, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -289,11 +289,11 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <UserCheck size={18} color="#34d399" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#34d399' }}>{loggedInCount}</div>
-          <div style={{ color: '#94a3b8', fontSize: '0.7rem' }}>એકાઉન્ટ બનાવી સક્રિય થયા</div>
+          <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>એકાઉન્ટ બનાવી સક્રિય થયા</div>
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(146, 64, 14, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(146, 64, 14, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
           border: '1.5px solid rgba(245, 158, 11, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -304,11 +304,11 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <UserX size={18} color="#fbbf24" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#fbbf24' }}>{pendingCount}</div>
-          <div style={{ color: '#94a3b8', fontSize: '0.7rem' }}>હજુ સુધી લૉગિન નથી કર્યું</div>
+          <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>હજુ સુધી લૉગિન નથી કર્યું</div>
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(88, 28, 135, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(88, 28, 135, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
           border: '1.5px solid rgba(168, 85, 247, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -319,14 +319,14 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <KeyRound size={18} color="#c084fc" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#c084fc' }}>{activeOtpCount}</div>
-          <div style={{ color: '#94a3b8', fontSize: '0.7rem' }}>હાલમાં માન્ય OTP કોડ્સ</div>
+          <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>હાલમાં માન્ય OTP કોડ્સ</div>
         </div>
       </div>
 
       {/* ── Search, Filter & Action Bar ── */}
       <div style={{
-        background: 'rgba(22, 19, 17, 0.75)',
-        border: '1px solid rgba(255, 255, 255, 0.08)',
+        background: 'rgba(255, 255, 255, 0.78)',
+        border: '1px solid rgba(15, 23, 42, 0.06)',
         borderRadius: 16,
         padding: '14px 18px',
         marginBottom: 16,
@@ -350,9 +350,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
               paddingLeft: 36,
               paddingRight: 12,
               background: 'rgba(2, 6, 23, 0.6)',
-              border: '1px solid rgba(255, 255, 255, 0.12)',
+              border: '1px solid rgba(15, 23, 42, 0.12)',
               borderRadius: 10,
-              color: '#ffffff',
+              color: '#111827',
               fontSize: '0.84rem',
               outline: 'none',
               fontFamily: 'Hind Vadodara, sans-serif'
@@ -375,9 +375,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                 height: 34,
                 padding: '0 12px',
                 borderRadius: 8,
-                border: filterMode === f.id ? '1px solid #E8622A' : '1px solid rgba(255, 255, 255, 0.08)',
-                background: filterMode === f.id ? 'rgba(232, 98, 42, 0.2)' : 'rgba(255, 255, 255, 0.04)',
-                color: filterMode === f.id ? '#E8622A' : '#94a3b8',
+                border: filterMode === f.id ? '1px solid #E8622A' : '1px solid rgba(15, 23, 42, 0.06)',
+                background: filterMode === f.id ? 'rgba(232, 98, 42, 0.2)' : 'rgba(15, 23, 42, 0.06)',
+                color: filterMode === f.id ? '#E8622A' : '#4b5563',
                 fontSize: '0.78rem',
                 fontWeight: 700,
                 cursor: 'pointer',
@@ -398,9 +398,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
               height: 38,
               padding: '0 14px',
               borderRadius: 10,
-              background: 'rgba(255, 255, 255, 0.08)',
-              border: '1px solid rgba(255, 255, 255, 0.15)',
-              color: '#ffffff',
+              background: 'rgba(15, 23, 42, 0.06)',
+              border: '1px solid rgba(15, 23, 42, 0.12)',
+              color: '#111827',
               fontSize: '0.82rem',
               fontWeight: 800,
               cursor: 'pointer',
@@ -441,35 +441,35 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
 
       {/* ── Table View ── */}
       <div style={{
-        background: 'rgba(22, 19, 17, 0.85)',
-        border: '1px solid rgba(255, 255, 255, 0.08)',
+        background: 'rgba(255, 255, 255, 0.78)',
+        border: '1px solid rgba(15, 23, 42, 0.06)',
         borderRadius: 18,
         overflow: 'hidden',
         boxShadow: '0 8px 32px rgba(0, 0, 0, 0.3)'
       }}>
         {loading && students.length === 0 ? (
-          <div style={{ padding: '60px 20px', textAlign: 'center', color: '#94a3b8' }}>
+          <div style={{ padding: '60px 20px', textAlign: 'center', color: '#4b5563' }}>
             <RefreshCw size={32} className="animate-spin" style={{ margin: '0 auto 12px', color: '#E8622A' }} />
             <div style={{ fontWeight: 800 }}>એડમિશન OTP ડેટા લોડ થઈ રહ્યો છે...</div>
           </div>
         ) : filteredStudents.length === 0 ? (
-          <div style={{ padding: '50px 20px', textAlign: 'center', color: '#94a3b8' }}>
+          <div style={{ padding: '50px 20px', textAlign: 'center', color: '#4b5563' }}>
             <KeyRound size={36} style={{ margin: '0 auto 12px', color: '#64748b', opacity: 0.6 }} />
-            <div style={{ fontWeight: 800, fontSize: '1rem', color: '#cbd5e1' }}>કોઈ વિદ્યાર્થી મળ્યા નથી</div>
+            <div style={{ fontWeight: 800, fontSize: '1rem', color: '#374151' }}>કોઈ વિદ્યાર્થી મળ્યા નથી</div>
             <div style={{ fontSize: '0.82rem', marginTop: 4 }}>શોધ શબ્દ બદલીને ફરી પ્રયાસ કરો.</div>
           </div>
         ) : (
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: 900 }}>
               <thead>
-                <tr style={{ background: 'rgba(32, 28, 25, 0.7)', borderBottom: '1.5px solid rgba(255, 255, 255, 0.1)' }}>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800, width: 60 }}>ક્રમ</th>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>વિદ્યાર્થી & બેચ</th>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>મોબાઈલ નંબર</th>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>છેલ્લો OTP કોડ</th>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>લૉગિન સ્થિતિ</th>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>કસોટીઓ</th>
-                  <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800, textAlign: 'center' }}>શિક્ષક કંટ્રોલ્સ</th>
+                <tr style={{ background: 'rgba(255, 255, 255, 0.7)', borderBottom: '1.5px solid rgba(15, 23, 42, 0.12)' }}>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800, width: 60 }}>ક્રમ</th>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800 }}>વિદ્યાર્થી & બેચ</th>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800 }}>મોબાઈલ નંબર</th>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800 }}>છેલ્લો OTP કોડ</th>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800 }}>લૉગિન સ્થિતિ</th>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800 }}>કસોટીઓ</th>
+                  <th style={{ padding: '14px 16px', color: '#4b5563', fontSize: '0.78rem', fontWeight: 800, textAlign: 'center' }}>શિક્ષક કંટ્રોલ્સ</th>
                 </tr>
               </thead>
               <tbody>
@@ -481,11 +481,11 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                     <tr
                       key={s.id}
                       style={{
-                        borderBottom: '1px solid rgba(255, 255, 255, 0.05)',
+                        borderBottom: '1px solid rgba(15, 23, 42, 0.06)',
                         background: hasActiveOtp ? 'rgba(232, 98, 42, 0.05)' : 'transparent',
                         transition: 'background 0.15s'
                       }}
-                      onMouseEnter={e => { e.currentTarget.style.background = 'rgba(255, 255, 255, 0.04)'; }}
+                      onMouseEnter={e => { e.currentTarget.style.background = 'rgba(15, 23, 42, 0.06)'; }}
                       onMouseLeave={e => { e.currentTarget.style.background = hasActiveOtp ? 'rgba(232, 98, 42, 0.05)' : 'transparent'; }}
                     >
                       {/* No. */}
@@ -495,7 +495,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
 
                       {/* Name & Batch */}
                       <td style={{ padding: '14px 16px' }}>
-                        <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.9rem' }}>
+                        <div style={{ color: '#111827', fontWeight: 800, fontSize: '0.9rem' }}>
                           {s.name || 'વિદ્યાર્થી'}
                         </div>
                         <span style={{
@@ -516,7 +516,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                       {/* Mobile */}
                       <td style={{ padding: '14px 16px' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                          <span style={{ color: '#e2e8f0', fontFamily: 'monospace', fontWeight: 800, fontSize: '0.92rem', letterSpacing: '0.04em' }}>
+                          <span style={{ color: '#1f2937', fontFamily: 'monospace', fontWeight: 800, fontSize: '0.92rem', letterSpacing: '0.04em' }}>
                             +91 {s.mobile}
                           </span>
                           <button
@@ -553,7 +553,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                                   : s.latestOtp.used
                                   ? '1px solid rgba(148, 163, 184, 0.3)'
                                   : '1px solid rgba(239, 68, 68, 0.4)',
-                                color: hasActiveOtp ? '#ffffff' : s.latestOtp.used ? '#cbd5e1' : '#f87171',
+                                color: hasActiveOtp ? '#ffffff' : s.latestOtp.used ? '#374151' : '#f87171',
                                 fontSize: '1.05rem',
                                 fontWeight: 900,
                                 fontFamily: 'monospace',
@@ -569,7 +569,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                                 {s.latestOtp.otp}
                               </span>
                             </div>
-                            <div style={{ fontSize: '0.72rem', color: '#94a3b8', display: 'flex', alignItems: 'center', gap: 6 }}>
+                            <div style={{ fontSize: '0.72rem', color: '#4b5563', display: 'flex', alignItems: 'center', gap: 6 }}>
                               {hasActiveOtp ? (
                                 <span style={{ color: '#E8622A', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                                   <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#E8622A', display: 'inline-block' }} />
@@ -599,7 +599,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                               <CheckCircle2 size={14} />
                               <span>સક્રિય એકાઉન્ટ</span>
                             </div>
-                            <div style={{ fontSize: '0.72rem', color: '#94a3b8', marginTop: 2 }}>
+                            <div style={{ fontSize: '0.72rem', color: '#4b5563', marginTop: 2 }}>
                               છેલ્લું લૉગિન: {s.lastLoginAt ? new Date(s.lastLoginAt).toLocaleDateString('gu-IN') : '—'}
                             </div>
                             {isMasterAllowed && (
@@ -629,9 +629,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                       {/* Tests Taken */}
                       <td style={{ padding: '14px 16px' }}>
                         <span style={{
-                          background: 'rgba(255, 255, 255, 0.06)',
-                          border: '1px solid rgba(255, 255, 255, 0.1)',
-                          color: '#ffffff',
+                          background: 'rgba(15, 23, 42, 0.06)',
+                          border: '1px solid rgba(15, 23, 42, 0.12)',
+                          color: '#111827',
                           fontWeight: 800,
                           fontSize: '0.8rem',
                           padding: '3px 8px',
@@ -674,8 +674,8 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             disabled={!s.isRegistered || actionLoadingId === `session_${s.id}`}
                             title={s.isRegistered ? "સિંગલ ડિવાઇસ લૉગિન અનલોક કરો" : "વિદ્યાર્થી હજુ રજીસ્ટર્ડ નથી"}
                             style={{
-                              background: s.isRegistered ? 'rgba(16, 185, 129, 0.12)' : 'rgba(255, 255, 255, 0.04)',
-                              border: s.isRegistered ? '1px solid rgba(16, 185, 129, 0.3)' : '1px solid rgba(255, 255, 255, 0.08)',
+                              background: s.isRegistered ? 'rgba(16, 185, 129, 0.12)' : 'rgba(15, 23, 42, 0.06)',
+                              border: s.isRegistered ? '1px solid rgba(16, 185, 129, 0.3)' : '1px solid rgba(15, 23, 42, 0.06)',
                               color: s.isRegistered ? '#34d399' : '#64748b',
                               padding: '6px 10px',
                               borderRadius: 8,
@@ -698,9 +698,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             disabled={actionLoadingId === `master_${s.id}`}
                             title="SMS/WhatsApp મોડું થાય તો Master PIN (191219) એક્સેસ આપો"
                             style={{
-                              background: isMasterAllowed ? 'rgba(234, 88, 12, 0.25)' : 'rgba(255, 255, 255, 0.06)',
-                              border: isMasterAllowed ? '1px solid #f97316' : '1px solid rgba(255, 255, 255, 0.12)',
-                              color: isMasterAllowed ? '#fb923c' : '#cbd5e1',
+                              background: isMasterAllowed ? 'rgba(234, 88, 12, 0.25)' : 'rgba(15, 23, 42, 0.06)',
+                              border: isMasterAllowed ? '1px solid #f97316' : '1px solid rgba(15, 23, 42, 0.12)',
+                              color: isMasterAllowed ? '#fb923c' : '#374151',
                               padding: '6px 10px',
                               borderRadius: 8,
                               fontSize: '0.74rem',
