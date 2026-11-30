@@ -5,19 +5,19 @@ import { ChevronDown } from 'lucide-react';
 export const SEO_FAQS = [
   {
     q: 'Trinetra Online Academy પર કઈ પરીક્ષાઓના ઓનલાઇન મોક ટેસ્ટ ઉપલબ્ધ છે?',
-    a: 'Trinetra Online Academy (ત્રિનેત્ર ઓનલાઇન એકેડેમી) પર ગુજરાત રાજ્ય પરીક્ષા બોર્ડ (SEB) દ્વારા લેવાતી TET-1, TET-2 (સામાજિક વિજ્ઞાન, ગણિત-વિજ્ઞાન અને ભાષા), TAT (માધ્યમિક અને ઉચ્ચતર માધ્યમિક) તેમજ HMAT પરીક્ષાઓ માટે GCERT અને NCERT ધોરણ 6 થી 12 આધારિત ચેપ્ટર-વાઇઝ MCQ મોક ટેસ્ટ સિરીઝ ઉપલબ્ધ છે.',
+    a: 'Trinetra Online Academy પર SEB (ગુજરાત રાજ્ય પરીક્ષા બોર્ડ) ની TET-1, TET-2 (સામાજિક વિજ્ઞાન, ગણિત-વિજ્ઞાન, ભાષા), TAT (માધ્યમિક / ઉચ્ચતર) અને HMAT પરીક્ષાઓ માટે GCERT / NCERT ધોરણ 6–12 આધારિત ચેપ્ટર-વાઇઝ MCQ ટેસ્ટ ઉપલબ્ધ છે.',
   },
   {
-    q: 'શું Trinetra Academy ના મોક ટેસ્ટમાં Option E અને નેગેટિવ માર્કિંગ સિસ્ટમ છે?',
-    a: 'હા, રાજ્ય પરીક્ષા બોર્ડ (SEB) ની નવી પરીક્ષા પદ્ધતિ મુજબ અહીં 5-ઓપ્શન (Option E - Attempted/Not Attempted) અને નેગેટિવ માર્કિંગ સાથે રિયલ એક્ઝામ જેવું ટાઈમર, લાઈવ ઓલ-ગુજરાત રેન્કિંગ અને તરત જ વિગતવાર સોલ્યુશન મળે છે.',
+    q: 'શું Trinetra Academy ના ટેસ્ટમાં Option E અને નેગેટિવ માર્કિંગ છે?',
+    a: 'હા — SEB ની 2024 પદ્ધતિ પ્રમાણે 5-ઓપ્શન (Option E: Attempted / Not Attempted) અને નેગેટિવ માર્કિંગ સાથે ટાઈમર, ઓલ-ગુજરાત લાઈવ રેન્ક અને સ્કોરકાર્ડ — ટેસ્ટ સબમિટ થતાં 10 સેકન્ડમાં.',
   },
   {
-    q: 'વિદ્યાર્થી પોતાનું રિઝલ્ટ, સ્કોરકાર્ડ અને પ્રગતિ પત્રક (Pragati Card) કેવી રીતે જોઈ શકે?',
-    a: 'ટેસ્ટ સબમિટ કર્યા પછી તરત જ WhatsApp અને Student Portal પર તમારું ઓફિશિયલ સ્કોરકાર્ડ, સાચા-ખોટા જવાબોનું સોલ્યુશન, PDF ડાઉનલોડ અને Pragati Report Card (/pragati) જોઈ શકાય છે.',
+    q: 'વિદ્યાર્થી રિઝલ્ટ, સ્કોરકાર્ડ અને પ્રગતિ પત્રક (Pragati Card) ક્યાં જોઈ શકે?',
+    a: 'ટેસ્ટ સબમિટ થાય ત્યારે WhatsApp પર scorecard link આવે છે. Student Portal → "મારા પરિણામ" ટૅબ, અથવા /pragati પર mobile number નાખીને PDF ડાઉનલોડ — વગર login.',
   },
   {
-    q: 'Trinetra Online Academy ની મોબાઇલ એપ અને હેલ્પલાઇન નંબર શું છે?',
-    a: 'તમે Google Play Store પરથી "Trinetra Online Academy" એન્ડ્રોઇડ એપ ડાઉનલોડ કરી શકો છો અથવા www.trinetraonline.in પરથી સીધી ટેસ્ટ આપી શકો છો. કોઈપણ સહાયતા માટે WhatsApp / હેલ્પલાઇન નંબર +91 8200405300 પર સંપર્ક કરી શકો છો.',
+    q: 'Trinetra Online Academy ની Android App અને helpline number શું છે?',
+    a: 'App: Google Play Store પર "Trinetra Online Academy" સર્ચ કરો (Package: co.bolton.unhnx). Helpline / WhatsApp: +91 8200405300. Web: www.trinetraonline.in — app વગર browser મારફત પણ ટેસ્ટ આપી શકાય.',
   },
 ];
 
@@ -29,66 +29,71 @@ export default function SeoFaqSection() {
       aria-labelledby="seo-faq-heading"
       style={{
         padding: 'clamp(36px, 6vw, 60px) 16px',
-        background: 'linear-gradient(180deg, #0a0f1e 0%, #0f172a 100%)',
-        borderTop: '1px solid rgba(255,255,255,0.06)',
+        background: '#0a0f1e',
+        borderTop: '1px solid rgba(255,255,255,0.07)',
       }}
     >
       <div style={{ maxWidth: 960, margin: '0 auto' }}>
+
+        {/* Section header */}
         <div style={{ textAlign: 'center', marginBottom: 28 }}>
-          <div
+          <span
             style={{
               display: 'inline-block',
-              background: 'rgba(16, 185, 129, 0.14)',
+              background: 'rgba(16, 185, 129, 0.12)',
               color: '#34d399',
-              fontWeight: 800,
-              fontSize: '0.78rem',
+              fontWeight: 700,
+              fontSize: '0.76rem',
+              letterSpacing: '0.4px',
               padding: '4px 14px',
               borderRadius: 20,
-              marginBottom: 10,
-              border: '1px solid rgba(16, 185, 129, 0.3)',
+              marginBottom: 12,
+              border: '1px solid rgba(16, 185, 129, 0.28)',
             }}
           >
-            ❓ વિદ્યાર્થીઓ દ્વારા પૂછાતા પ્રશ્નો (FAQ)
-          </div>
+            વારંવાર પૂછાતા પ્રશ્નો
+          </span>
           <h2
             id="seo-faq-heading"
             style={{
-              fontSize: 'clamp(1.35rem, 3.8vw, 1.9rem)',
+              fontSize: 'clamp(1.3rem, 3.6vw, 1.85rem)',
               fontWeight: 900,
               color: '#ffffff',
-              marginBottom: 8,
+              margin: '0 0 10px',
+              lineHeight: 1.3,
             }}
           >
-            TET-1, TET-2 &amp; TAT ઓનલાઇન ટેસ્ટ વિશે સંપૂર્ણ માહિતી
+            TET-1, TET-2 &amp; TAT ઓનલાઇન ટેસ્ટ — સામાન્ય પ્રશ્નો
           </h2>
           <p
             className="gu-text"
             style={{
               color: '#94a3b8',
-              fontSize: 'clamp(0.84rem, 2.6vw, 0.96rem)',
-              maxWidth: 740,
+              fontSize: 'clamp(0.84rem, 2.4vw, 0.95rem)',
+              maxWidth: 680,
               margin: '0 auto',
-              lineHeight: 1.7,
+              lineHeight: 1.65,
             }}
           >
-            ગુજરાતી વ્યાકરણ, સામાજિક વિજ્ઞાન, ગણિત-વિજ્ઞાન અને શૈક્ષણિક મનોવિજ્ઞાનની શ્રેષ્ઠ ઓનલાઇન તૈયારી — Trinetra Online Academy સાથે.
+            ગુજરાતી વ્યાકરણ, સામાજિક વિજ્ઞાન, ગણિત-વિજ્ઞાન અને શૈક્ષણિક મનોવિજ્ઞાન — 4 વિષય, 1 platform.
           </p>
         </div>
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12, marginBottom: 28 }}>
+        {/* FAQ accordion */}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 28 }}>
           {SEO_FAQS.map((item, idx) => {
             const isOpen = openIdx === idx;
             return (
               <div
                 key={idx}
                 style={{
-                  background: 'rgba(30, 41, 59, 0.72)',
+                  background: '#1e293b',
                   border: isOpen
-                    ? '1.5px solid rgba(56, 189, 248, 0.5)'
+                    ? '1.5px solid rgba(56, 189, 248, 0.45)'
                     : '1px solid rgba(255, 255, 255, 0.08)',
-                  borderRadius: 14,
+                  borderRadius: 12,
                   overflow: 'hidden',
-                  transition: 'border-color 0.2s ease',
+                  transition: 'border-color 0.15s',
                 }}
               >
                 <button
@@ -97,10 +102,10 @@ export default function SeoFaqSection() {
                   aria-expanded={isOpen}
                   style={{
                     width: '100%',
-                    padding: '15px 18px',
+                    padding: '14px 18px',
                     background: 'transparent',
                     border: 'none',
-                    color: '#f8fafc',
+                    color: '#f1f5f9',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
@@ -108,19 +113,19 @@ export default function SeoFaqSection() {
                     cursor: 'pointer',
                     textAlign: 'left',
                     fontFamily: 'Hind Vadodara, sans-serif',
-                    fontWeight: 800,
-                    fontSize: 'clamp(0.92rem, 2.8vw, 1.02rem)',
+                    fontWeight: 700,
+                    fontSize: 'clamp(0.9rem, 2.6vw, 1rem)',
                     lineHeight: 1.45,
                   }}
                 >
                   <span>{item.q}</span>
                   <ChevronDown
-                    size={18}
+                    size={17}
                     style={{
                       flexShrink: 0,
                       color: '#38bdf8',
                       transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                      transition: 'transform 0.2s ease',
+                      transition: 'transform 0.15s',
                     }}
                   />
                 </button>
@@ -128,12 +133,11 @@ export default function SeoFaqSection() {
                   <div
                     className="gu-text"
                     style={{
-                      padding: '0 18px 16px',
+                      padding: '12px 18px 16px',
                       color: '#cbd5e1',
-                      fontSize: '0.9rem',
+                      fontSize: '0.88rem',
                       lineHeight: 1.75,
                       borderTop: '1px solid rgba(255,255,255,0.06)',
-                      paddingTop: 12,
                     }}
                   >
                     {item.a}
@@ -144,33 +148,33 @@ export default function SeoFaqSection() {
           })}
         </div>
 
-        {/* Clean internal navigation links for users & crawlers */}
+        {/* Internal navigation — explicit labels, no leading emojis */}
         <nav
-          aria-label="Quick Exam Links"
+          aria-label="Trinetra quick links"
           style={{
             display: 'flex',
             flexWrap: 'wrap',
             justifyContent: 'center',
-            gap: 10,
+            gap: 8,
           }}
         >
           {[
-            { to: '/exam', label: '📝 ઓનલાઇન મોક ટેસ્ટ આપો' },
-            { to: '/student', label: '🎓 વિદ્યાર્થી પોર્ટલ (Login)' },
-            { to: '/pragati', label: '📊 પ્રગતિ રિપોર્ટ કાર્ડ' },
-            { to: '/result', label: '🏆 પરીક્ષા પરિણામ (Results)' },
+            { to: '/exam',    label: 'MCQ ટેસ્ટ આપો' },
+            { to: '/student', label: 'Student Login' },
+            { to: '/pragati', label: 'Pragati PDF' },
+            { to: '/result',  label: 'પરિણામ જુઓ' },
           ].map((lnk) => (
             <Link
               key={lnk.to}
               to={lnk.to}
               style={{
-                background: 'rgba(30, 58, 138, 0.35)',
-                border: '1px solid rgba(96, 165, 250, 0.35)',
-                color: '#bfdbfe',
-                padding: '8px 14px',
-                borderRadius: 10,
-                fontSize: '0.84rem',
-                fontWeight: 700,
+                background: 'rgba(30, 58, 138, 0.3)',
+                border: '1px solid rgba(96, 165, 250, 0.3)',
+                color: '#93c5fd',
+                padding: '7px 14px',
+                borderRadius: 8,
+                fontSize: '0.83rem',
+                fontWeight: 600,
                 textDecoration: 'none',
               }}
             >
@@ -178,6 +182,7 @@ export default function SeoFaqSection() {
             </Link>
           ))}
         </nav>
+
       </div>
     </section>
   );
