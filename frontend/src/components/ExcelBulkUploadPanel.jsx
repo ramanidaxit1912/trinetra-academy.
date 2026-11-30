@@ -547,8 +547,8 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
         flexWrap: 'wrap',
         gap: 12,
         marginBottom: 20,
-        background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.25) 0%, rgba(15, 23, 42, 0.4) 100%)',
-        border: '1.5px solid rgba(59, 130, 246, 0.35)',
+        background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.25) 0%, rgba(20, 20, 20, 0.4) 100%)',
+        border: '1.5px solid rgba(232, 98, 42, 0.35)',
         borderRadius: 16,
         padding: '16px 20px'
       }}>
@@ -572,7 +572,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
             <ArrowLeft size={16} /> પાછા જાઓ
           </button>
           <div>
-            <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 900, color: '#60a5fa', display: 'flex', alignItems: 'center', gap: 8 }}>
+            <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 900, color: '#F07B47', display: 'flex', alignItems: 'center', gap: 8 }}>
               📊 એક્સેલ / CSV બલ્ક પ્રશ્નપત્ર અપલોડ
             </h2>
             <div style={{ fontSize: '0.78rem', color: '#94a3b8', marginTop: 2 }}>
@@ -644,8 +644,8 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           onDrop={handleDrop}
           onClick={() => fileInputRef.current?.click()}
           style={{
-            border: `2px dashed ${dragActive ? '#3b82f6' : 'rgba(59, 130, 246, 0.4)'}`,
-            background: dragActive ? 'rgba(59, 130, 246, 0.12)' : 'rgba(15, 23, 42, 0.6)',
+            border: `2px dashed ${dragActive ? '#E8622A' : 'rgba(232, 98, 42, 0.4)'}`,
+            background: dragActive ? 'rgba(232, 98, 42, 0.12)' : 'rgba(20, 20, 20, 0.6)',
             borderRadius: 18,
             padding: '36px 20px',
             textAlign: 'center',
@@ -658,13 +658,13 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
             width: 64,
             height: 64,
             borderRadius: '50%',
-            background: 'linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(59, 130, 246, 0.1))',
-            border: '1.5px solid rgba(59, 130, 246, 0.5)',
+            background: 'linear-gradient(135deg, rgba(232, 98, 42, 0.2), rgba(232, 98, 42, 0.1))',
+            border: '1.5px solid rgba(232, 98, 42, 0.5)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             margin: '0 auto 16px',
-            color: '#60a5fa'
+            color: '#F07B47'
           }}>
             <UploadCloud size={32} />
           </div>
@@ -678,7 +678,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
 
           <div style={{ marginTop: 16 }}>
             <span style={{
-              background: 'linear-gradient(135deg, #2563eb, #1d4ed8)',
+              background: 'linear-gradient(135deg, #E8622A, #C94E1B)',
               color: 'white',
               padding: '8px 18px',
               borderRadius: 10,
@@ -693,7 +693,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           </div>
 
           {isParsing && (
-            <div style={{ marginTop: 14, color: '#38bdf8', fontWeight: 700, fontSize: '0.85rem' }}>
+            <div style={{ marginTop: 14, color: '#E8622A', fontWeight: 700, fontSize: '0.85rem' }}>
               ⏳ ફાઇલ વાંચવામાં આવી રહી છે... કૃપા કરીને થોડી ક્ષણ રાહ જુઓ...
             </div>
           )}
@@ -708,7 +708,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           gap: 12,
           marginBottom: 24
         }}>
-          <div style={{ background: 'rgba(37, 99, 235, 0.15)', border: '1.5px solid rgba(37, 99, 235, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
+          <div style={{ background: 'rgba(232, 98, 42, 0.15)', border: '1.5px solid rgba(232, 98, 42, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
             <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#93c5fd' }}>કુલ ઓળખાયેલા પ્રશ્નો</div>
             <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#ffffff', marginTop: 4 }}>{parsedRows.length} MCQ</div>
           </div>
@@ -751,14 +751,14 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
       {/* ── STEP 3: TEST CONFIGURATION SETTINGS ── */}
       {parsedRows.length > 0 && (
         <div style={{
-          background: 'rgba(15, 23, 42, 0.7)',
+          background: 'rgba(20, 20, 20, 0.7)',
           border: '1.5px solid rgba(255, 255, 255, 0.1)',
           borderRadius: 18,
           padding: 22,
           marginBottom: 24,
           boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
         }}>
-          <h3 style={{ margin: '0 0 16px', fontSize: '1.05rem', fontWeight: 900, color: '#38bdf8', display: 'flex', alignItems: 'center', gap: 8 }}>
+          <h3 style={{ margin: '0 0 16px', fontSize: '1.05rem', fontWeight: 900, color: '#E8622A', display: 'flex', alignItems: 'center', gap: 8 }}>
             ⚙️ કસોટીની વિગતો અને સેટિંગ્સ (Test Settings)
           </h3>
 
@@ -801,7 +801,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
-                  color: '#38bdf8',
+                  color: '#E8622A',
                   fontWeight: 800,
                   fontSize: '0.88rem',
                   letterSpacing: '0.5px'
@@ -819,7 +819,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, subject: e.target.value })}
                 style={{
                   width: '100%',
-                  background: '#1e293b',
+                  background: '#1E1E1E',
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -844,7 +844,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, timerMode: e.target.value })}
                 style={{
                   width: '100%',
-                  background: '#1e293b',
+                  background: '#1E1E1E',
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -870,7 +870,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                   onChange={(e) => setTestMeta({ ...testMeta, totalMinutes: Number(e.target.value) })}
                   style={{
                     width: '100%',
-                    background: '#1e293b',
+                    background: '#1E1E1E',
                     border: '1.5px solid rgba(255, 255, 255, 0.15)',
                     borderRadius: 10,
                     padding: '10px 14px',
@@ -901,7 +901,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                   onChange={(e) => setTestMeta({ ...testMeta, perQuestionSec: Number(e.target.value) })}
                   style={{
                     width: '100%',
-                    background: '#1e293b',
+                    background: '#1E1E1E',
                     border: '1.5px solid rgba(255, 255, 255, 0.15)',
                     borderRadius: 10,
                     padding: '10px 14px',
@@ -929,7 +929,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, negativeMarking: Number(e.target.value) })}
                 style={{
                   width: '100%',
-                  background: '#1e293b',
+                  background: '#1E1E1E',
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -948,7 +948,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
 
             {/* Access Level (Enrolled vs Public) */}
             <div>
-              <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: 700, color: '#38bdf8', marginBottom: 6 }}>
+              <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: 700, color: '#E8622A', marginBottom: 6 }}>
                 🔒 પ્રવેશ મર્યાદા (Access Level)
               </label>
               <select
@@ -956,7 +956,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, isEnrolledOnly: e.target.value === 'enrolled' })}
                 style={{
                   width: '100%',
-                  background: testMeta.isEnrolledOnly ? 'rgba(79, 70, 229, 0.25)' : '#1e293b',
+                  background: testMeta.isEnrolledOnly ? 'rgba(79, 70, 229, 0.25)' : '#1E1E1E',
                   border: testMeta.isEnrolledOnly ? '1.5px solid #818cf8' : '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -983,7 +983,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 id="hasOptionECheck"
                 checked={testMeta.hasOptionE}
                 onChange={(e) => setTestMeta({ ...testMeta, hasOptionE: e.target.checked })}
-                style={{ width: 18, height: 18, cursor: 'pointer', accentColor: '#38bdf8' }}
+                style={{ width: 18, height: 18, cursor: 'pointer', accentColor: '#E8622A' }}
               />
               <label htmlFor="hasOptionECheck" style={{ fontSize: '0.84rem', fontWeight: 700, color: '#cbd5e1', cursor: 'pointer' }}>
                 ૫ વિકલ્પો (Option E) ઓટોમેટિક સેટ કરો (TAT/GPSC સ્પર્ધાત્મક પરીક્ષા નિયમ મુજબ "ઉત્તર આપવા માંગતા નથી")
@@ -1010,7 +1010,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
               <div
                 key={q.id}
                 style={{
-                  background: 'rgba(15, 23, 42, 0.65)',
+                  background: 'rgba(20, 20, 20, 0.65)',
                   border: '1px solid rgba(255, 255, 255, 0.1)',
                   borderRadius: 14,
                   padding: '16px 18px',
@@ -1021,9 +1021,9 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10, marginBottom: 10 }}>
                   <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
                     <span style={{
-                      background: 'rgba(56, 189, 248, 0.18)',
-                      color: '#38bdf8',
-                      border: '1px solid rgba(56, 189, 248, 0.35)',
+                      background: 'rgba(232, 98, 42, 0.18)',
+                      color: '#E8622A',
+                      border: '1px solid rgba(232, 98, 42, 0.35)',
                       padding: '2px 8px',
                       borderRadius: 6,
                       fontSize: '0.75rem',
@@ -1099,7 +1099,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                           height: 20,
                           borderRadius: '50%',
                           background: isCorrect ? '#10b981' : 'rgba(255, 255, 255, 0.1)',
-                          color: isCorrect ? '#0f172a' : '#94a3b8',
+                          color: isCorrect ? '#181818' : '#94a3b8',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -1138,9 +1138,9 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
         <div style={{
           position: 'sticky',
           bottom: 16,
-          background: 'rgba(15, 23, 42, 0.95)',
+          background: 'rgba(20, 20, 20, 0.95)',
           backdropFilter: 'blur(12px)',
-          border: '1.5px solid rgba(59, 130, 246, 0.4)',
+          border: '1.5px solid rgba(232, 98, 42, 0.4)',
           borderRadius: 18,
           padding: '16px 20px',
           display: 'flex',
@@ -1206,14 +1206,14 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
 
           {isUploading && uploadProgress.total > 0 && (
             <div style={{ width: '100%', marginTop: 8 }}>
-              <div style={{ fontSize: '0.78rem', color: '#38bdf8', marginBottom: 4 }}>
+              <div style={{ fontSize: '0.78rem', color: '#E8622A', marginBottom: 4 }}>
                 પ્રશ્નો સેવ થઈ રહ્યા છે... {uploadProgress.current} / {uploadProgress.total}
               </div>
               <div style={{ width: '100%', height: 6, background: 'rgba(255,255,255,0.1)', borderRadius: 3, overflow: 'hidden' }}>
                 <div style={{
                   width: `${(uploadProgress.current / uploadProgress.total) * 100}%`,
                   height: '100%',
-                  background: 'linear-gradient(90deg, #38bdf8, #10b981)',
+                  background: 'linear-gradient(90deg, #E8622A, #10b981)',
                   transition: 'width 0.2s ease'
                 }} />
               </div>

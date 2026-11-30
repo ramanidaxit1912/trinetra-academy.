@@ -267,7 +267,7 @@ export default function EnrolledStudentsManager({ showToast }) {
       {/* ─── Top Info Banner ─── */}
       <div className="glass-card" style={{
         padding: '16px 20px',
-        background: 'linear-gradient(135deg, rgba(30, 41, 59, 0.7), rgba(15, 23, 42, 0.85))',
+        background: 'linear-gradient(135deg, rgba(30, 30, 30, 0.7), rgba(20, 20, 20, 0.85))',
         border: '1px solid rgba(255, 255, 255, 0.1)',
         borderRadius: 14,
         display: 'flex',
@@ -319,8 +319,8 @@ export default function EnrolledStudentsManager({ showToast }) {
             title="નમૂનાની એક્સેલ ફાઈલ ડાઉનલોડ કરો"
             style={{
               height: 38,
-              background: 'rgba(59, 130, 246, 0.15)',
-              border: '1px solid rgba(59, 130, 246, 0.4)',
+              background: 'rgba(232, 98, 42, 0.15)',
+              border: '1px solid rgba(232, 98, 42, 0.4)',
               color: '#93c5fd',
               padding: '0 14px',
               borderRadius: 8,
@@ -360,14 +360,14 @@ export default function EnrolledStudentsManager({ showToast }) {
         <div className="glass-card" style={{
           padding: '16px 18px',
           background: 'rgba(255, 255, 255, 0.025)',
-          border: '1.5px dashed rgba(56, 189, 248, 0.35)',
+          border: '1.5px dashed rgba(232, 98, 42, 0.35)',
           borderRadius: 12,
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between'
         }}>
           <div>
-            <div style={{ color: '#38bdf8', fontWeight: 800, fontSize: '0.9rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}>
+            <div style={{ color: '#E8622A', fontWeight: 800, fontSize: '0.9rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}>
               <FileSpreadsheet size={16} /> 📂 Excel / CSV બલ્ક અપલોડ (એકસાથે 50-500 વિદ્યાર્થીઓ)
             </div>
             <p style={{ color: '#94a3b8', fontSize: '0.78rem', lineHeight: 1.45, margin: '0 0 12px 0' }}>
@@ -379,10 +379,10 @@ export default function EnrolledStudentsManager({ showToast }) {
             <label style={{
               width: '100%',
               height: 42,
-              background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(37, 99, 235, 0.3))',
-              border: '1.5px solid #38bdf8',
+              background: 'linear-gradient(135deg, rgba(232, 98, 42, 0.2), rgba(232, 98, 42, 0.3))',
+              border: '1.5px solid #E8622A',
               borderRadius: 8,
-              color: '#38bdf8',
+              color: '#E8622A',
               fontWeight: 800,
               fontSize: '0.84rem',
               display: 'flex',
@@ -477,13 +477,13 @@ export default function EnrolledStudentsManager({ showToast }) {
       {parsedPreview && (
         <div className="glass-card animate-fade-in" style={{
           padding: '16px 18px',
-          background: 'rgba(30, 41, 59, 0.95)',
-          border: '1.5px solid #38bdf8',
+          background: 'rgba(30, 30, 30, 0.95)',
+          border: '1.5px solid #E8622A',
           borderRadius: 12
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <CheckCircle2 size={18} color="#38bdf8" />
+              <CheckCircle2 size={18} color="#E8622A" />
               <strong style={{ color: 'white', fontSize: '0.92rem' }}>
                 એક્સેલ ફાઇલ પ્રિવ્યૂ: {uploadFile?.name}
               </strong>
@@ -519,7 +519,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                 {parsedPreview.rows.slice(0, 8).map((r, i) => (
                   <tr key={i} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                     <td style={{ padding: '4px 8px' }}>{i + 1}</td>
-                    <td style={{ padding: '4px 8px', fontFamily: 'monospace', color: r.isValid ? '#38bdf8' : '#f87171' }}>{r.mobile || 'ખાલી'}</td>
+                    <td style={{ padding: '4px 8px', fontFamily: 'monospace', color: r.isValid ? '#E8622A' : '#f87171' }}>{r.mobile || 'ખાલી'}</td>
                     <td style={{ padding: '4px 8px' }}>{r.name}</td>
                     <td style={{ padding: '4px 8px' }}>{r.batch}</td>
                     <td style={{ padding: '4px 8px' }}>
@@ -626,7 +626,7 @@ export default function EnrolledStudentsManager({ showToast }) {
         {/* Table View */}
         {loading ? (
           <div style={{ textAlign: 'center', padding: '30px 0', color: '#94a3b8', fontSize: '0.85rem' }}>
-            <RefreshCw size={20} className="animate-spin" style={{ margin: '0 auto 8px auto', display: 'block', color: '#38bdf8' }} />
+            <RefreshCw size={20} className="animate-spin" style={{ margin: '0 auto 8px auto', display: 'block', color: '#E8622A' }} />
             વિદ્યાર્થીઓની યાદી લોડ થઈ રહી છે...
           </div>
         ) : students.length === 0 ? (
@@ -651,7 +651,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                 {students.map((s, idx) => (
                   <tr key={s.id} style={{ borderBottom: '1px solid rgba(255,255,255,0.04)', transition: 'background 0.15s ease' }}>
                     <td style={{ padding: '8px 10px', color: '#64748b' }}>{idx + 1}</td>
-                    <td style={{ padding: '8px 10px', fontWeight: 800, fontFamily: 'monospace', color: '#38bdf8' }}>
+                    <td style={{ padding: '8px 10px', fontWeight: 800, fontFamily: 'monospace', color: '#E8622A' }}>
                       {s.mobile}
                     </td>
                     <td style={{ padding: '8px 10px', fontWeight: 600 }}>
