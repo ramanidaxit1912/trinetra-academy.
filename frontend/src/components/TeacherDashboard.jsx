@@ -867,21 +867,21 @@ export default function TeacherDashboard() {
       <aside className="dash-sidebar" style={{ display: 'flex', flexDirection: 'column' }}>
 
         {/* Logo */}
-        <div style={{ padding: '20px 16px 16px', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
+        <div style={{ padding: '18px 16px 14px', borderBottom: '1px solid #2A2A2A' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12 }}>
-            <div style={{ width: 42, height: 42, borderRadius: 10, background: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', boxShadow: '0 0 16px rgba(37,99,235,0.4)', padding: 2, flexShrink: 0 }}>
+            <div style={{ width: 38, height: 38, borderRadius: 8, background: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', padding: 2, flexShrink: 0 }}>
               <img src="/images/logo.jpg" alt="Trinetra Academy Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
             <div>
-              <div style={{ color: 'white', fontWeight: 900, fontSize: '0.88rem', lineHeight: 1.2 }}>Trinetra Academy</div>
-              <div style={{ color: '#22c55e', fontSize: '0.68rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
-                <span className="live-dot" style={{ width: 6, height: 6 }} />
+              <div style={{ color: '#F0F0F0', fontWeight: 700, fontSize: '0.86rem', lineHeight: 1.2 }}>Trinetra Academy</div>
+              <div style={{ color: '#22c55e', fontSize: '0.65rem', fontWeight: 600, display: 'flex', alignItems: 'center', gap: 4 }}>
+                <span className="live-dot" style={{ width: 5, height: 5 }} />
                 Teacher Portal
               </div>
             </div>
           </div>
           {/* Live Clock */}
-          <div style={{ background: 'rgba(255,255,255,0.04)', borderRadius: 8, padding: '7px 12px', fontSize: '0.78rem', color: '#60a5fa', fontWeight: 700, border: '1px solid rgba(255,255,255,0.06)', fontVariantNumeric: 'tabular-nums' }}>
+          <div style={{ background: '#252525', borderRadius: 6, padding: '6px 11px', fontSize: '0.76rem', color: '#E8622A', fontWeight: 600, border: '1px solid #2A2A2A', fontVariantNumeric: 'tabular-nums' }}>
             <LiveClock />
           </div>
         </div>
@@ -899,9 +899,9 @@ export default function TeacherDashboard() {
         </nav>
 
         {/* Logout */}
-        <div style={{ padding: '12px 10px', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
-          <button className="dash-nav-item" onClick={handleAnimatedLogout} style={{ color: '#f87171', width: '100%', cursor: 'pointer' }}>
-            <LogOut size={16} /> Logout
+        <div style={{ padding: '10px 10px', borderTop: '1px solid #2A2A2A' }}>
+          <button className="dash-nav-item" onClick={handleAnimatedLogout} style={{ color: '#E8622A', width: '100%', cursor: 'pointer' }}>
+            <LogOut size={15} /> Logout
           </button>
         </div>
       </aside>
@@ -909,14 +909,14 @@ export default function TeacherDashboard() {
       {/* ── Main Content ── */}
       <main className="dash-main">
         {/* Top bar */}
-        <div className="dash-topbar" style={{ padding: '14px 20px', borderBottom: '1px solid rgba(255,255,255,0.06)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'rgba(255,255,255,0.02)', backdropFilter: 'blur(8px)', position: 'sticky', top: 0, zIndex: 40 }}>
+        <div className="dash-topbar" style={{ padding: '14px 20px', borderBottom: '1px solid #2A2A2A', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: '#1C1C1C', position: 'sticky', top: 0, zIndex: 40 }}>
           <div>
-            <span style={{ color: '#60a5fa', fontWeight: 700, fontSize: '0.8rem' }}>Teacher Dashboard / </span>
-            <span style={{ color: 'white', fontWeight: 800, fontSize: '0.95rem' }}>
-              {TABS.find(t => t.id === activeTab)?.icon} {TABS.find(t => t.id === activeTab)?.label}
+            <span style={{ color: '#8B8B8B', fontWeight: 600, fontSize: '0.8rem' }}>Teacher Dashboard / </span>
+            <span style={{ color: '#F5F5F5', fontWeight: 800, fontSize: '0.95rem' }}>
+              {TABS.find(t => t.id === activeTab)?.label}
             </span>
           </div>
-          <button onClick={handleAnimatedLogout} style={{ background: 'rgba(248,113,113,0.15)', border: '1px solid rgba(248,113,113,0.3)', color: '#f87171', padding: '8px 14px', borderRadius: 9, fontWeight: 700, cursor: 'pointer', fontSize: '0.82rem', display: 'flex', alignItems: 'center', gap: 6, fontFamily: 'Hind Vadodara, sans-serif' }}>
+          <button onClick={handleAnimatedLogout} style={{ background: '#272118', border: '1px solid rgba(232,98,42,0.38)', color: '#E8622A', padding: '8px 14px', borderRadius: 9, fontWeight: 700, cursor: 'pointer', fontSize: '0.82rem', display: 'flex', alignItems: 'center', gap: 6, fontFamily: 'Hind Vadodara, sans-serif' }}>
             <LogOut size={14} /> Logout
           </button>
         </div>
