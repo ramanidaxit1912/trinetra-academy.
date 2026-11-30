@@ -267,7 +267,7 @@ export default function EnrolledStudentsManager({ showToast }) {
       {/* ─── Top Info Banner ─── */}
       <div className="glass-card" style={{
         padding: '16px 20px',
-        background: 'linear-gradient(135deg, rgba(30, 30, 30, 0.7), rgba(20, 20, 20, 0.85))',
+        background: 'linear-gradient(135deg, rgba(32, 28, 25, 0.7), rgba(22, 19, 17, 0.85))',
         border: '1px solid rgba(255, 255, 255, 0.1)',
         borderRadius: 14,
         display: 'flex',
@@ -477,7 +477,7 @@ export default function EnrolledStudentsManager({ showToast }) {
       {parsedPreview && (
         <div className="glass-card animate-fade-in" style={{
           padding: '16px 18px',
-          background: 'rgba(30, 30, 30, 0.95)',
+          background: 'rgba(32, 28, 25, 0.95)',
           border: '1.5px solid #E8622A',
           borderRadius: 12
         }}>

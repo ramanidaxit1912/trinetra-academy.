@@ -547,7 +547,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
         flexWrap: 'wrap',
         gap: 12,
         marginBottom: 20,
-        background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.25) 0%, rgba(20, 20, 20, 0.4) 100%)',
+        background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.25) 0%, rgba(22, 19, 17, 0.4) 100%)',
         border: '1.5px solid rgba(232, 98, 42, 0.35)',
         borderRadius: 16,
         padding: '16px 20px'
@@ -645,7 +645,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           onClick={() => fileInputRef.current?.click()}
           style={{
             border: `2px dashed ${dragActive ? '#E8622A' : 'rgba(232, 98, 42, 0.4)'}`,
-            background: dragActive ? 'rgba(232, 98, 42, 0.12)' : 'rgba(20, 20, 20, 0.6)',
+            background: dragActive ? 'rgba(232, 98, 42, 0.12)' : 'rgba(22, 19, 17, 0.6)',
             borderRadius: 18,
             padding: '36px 20px',
             textAlign: 'center',
@@ -751,7 +751,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
       {/* ── STEP 3: TEST CONFIGURATION SETTINGS ── */}
       {parsedRows.length > 0 && (
         <div style={{
-          background: 'rgba(20, 20, 20, 0.7)',
+          background: 'rgba(22, 19, 17, 0.7)',
           border: '1.5px solid rgba(255, 255, 255, 0.1)',
           borderRadius: 18,
           padding: 22,
@@ -819,7 +819,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, subject: e.target.value })}
                 style={{
                   width: '100%',
-                  background: '#1E1E1E',
+                  background: 'rgba(30, 26, 23, 0.56)',
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -844,7 +844,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, timerMode: e.target.value })}
                 style={{
                   width: '100%',
-                  background: '#1E1E1E',
+                  background: 'rgba(30, 26, 23, 0.56)',
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -870,7 +870,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                   onChange={(e) => setTestMeta({ ...testMeta, totalMinutes: Number(e.target.value) })}
                   style={{
                     width: '100%',
-                    background: '#1E1E1E',
+                    background: 'rgba(30, 26, 23, 0.56)',
                     border: '1.5px solid rgba(255, 255, 255, 0.15)',
                     borderRadius: 10,
                     padding: '10px 14px',
@@ -901,7 +901,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                   onChange={(e) => setTestMeta({ ...testMeta, perQuestionSec: Number(e.target.value) })}
                   style={{
                     width: '100%',
-                    background: '#1E1E1E',
+                    background: 'rgba(30, 26, 23, 0.56)',
                     border: '1.5px solid rgba(255, 255, 255, 0.15)',
                     borderRadius: 10,
                     padding: '10px 14px',
@@ -929,7 +929,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, negativeMarking: Number(e.target.value) })}
                 style={{
                   width: '100%',
-                  background: '#1E1E1E',
+                  background: 'rgba(30, 26, 23, 0.56)',
                   border: '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -956,7 +956,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 onChange={(e) => setTestMeta({ ...testMeta, isEnrolledOnly: e.target.value === 'enrolled' })}
                 style={{
                   width: '100%',
-                  background: testMeta.isEnrolledOnly ? 'rgba(79, 70, 229, 0.25)' : '#1E1E1E',
+                  background: testMeta.isEnrolledOnly ? 'rgba(79, 70, 229, 0.25)' : 'rgba(30, 26, 23, 0.56)',
                   border: testMeta.isEnrolledOnly ? '1.5px solid #818cf8' : '1.5px solid rgba(255, 255, 255, 0.15)',
                   borderRadius: 10,
                   padding: '10px 14px',
@@ -1010,7 +1010,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
               <div
                 key={q.id}
                 style={{
-                  background: 'rgba(20, 20, 20, 0.65)',
+                  background: 'rgba(22, 19, 17, 0.65)',
                   border: '1px solid rgba(255, 255, 255, 0.1)',
                   borderRadius: 14,
                   padding: '16px 18px',
@@ -1099,7 +1099,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                           height: 20,
                           borderRadius: '50%',
                           background: isCorrect ? '#10b981' : 'rgba(255, 255, 255, 0.1)',
-                          color: isCorrect ? '#181818' : '#94a3b8',
+                          color: isCorrect ? 'rgba(22, 19, 17, 0.62)' : '#94a3b8',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -1138,7 +1138,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
         <div style={{
           position: 'sticky',
           bottom: 16,
-          background: 'rgba(20, 20, 20, 0.95)',
+          background: 'rgba(22, 19, 17, 0.95)',
           backdropFilter: 'blur(12px)',
           border: '1.5px solid rgba(232, 98, 42, 0.4)',
           borderRadius: 18,

@@ -263,7 +263,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
       {/* ── Stats Overview ── */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12, marginBottom: 16 }}>
         <div style={{
-          background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.4) 0%, rgba(20, 20, 20, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
           border: '1.5px solid rgba(232, 98, 42, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -278,7 +278,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, rgba(20, 20, 20, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
           border: '1.5px solid rgba(16, 185, 129, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -293,7 +293,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(146, 64, 14, 0.4) 0%, rgba(20, 20, 20, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(146, 64, 14, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
           border: '1.5px solid rgba(245, 158, 11, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -308,7 +308,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(88, 28, 135, 0.4) 0%, rgba(20, 20, 20, 0.8) 100%)',
+          background: 'linear-gradient(135deg, rgba(88, 28, 135, 0.4) 0%, rgba(22, 19, 17, 0.8) 100%)',
           border: '1.5px solid rgba(168, 85, 247, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -325,7 +325,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
 
       {/* ── Search, Filter & Action Bar ── */}
       <div style={{
-        background: 'rgba(20, 20, 20, 0.75)',
+        background: 'rgba(22, 19, 17, 0.75)',
         border: '1px solid rgba(255, 255, 255, 0.08)',
         borderRadius: 16,
         padding: '14px 18px',
@@ -441,7 +441,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
 
       {/* ── Table View ── */}
       <div style={{
-        background: 'rgba(20, 20, 20, 0.85)',
+        background: 'rgba(22, 19, 17, 0.85)',
         border: '1px solid rgba(255, 255, 255, 0.08)',
         borderRadius: 18,
         overflow: 'hidden',
@@ -462,7 +462,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: 900 }}>
               <thead>
-                <tr style={{ background: 'rgba(30, 30, 30, 0.7)', borderBottom: '1.5px solid rgba(255, 255, 255, 0.1)' }}>
+                <tr style={{ background: 'rgba(32, 28, 25, 0.7)', borderBottom: '1.5px solid rgba(255, 255, 255, 0.1)' }}>
                   <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800, width: 60 }}>ક્રમ</th>
                   <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>વિદ્યાર્થી & બેચ</th>
                   <th style={{ padding: '14px 16px', color: '#94a3b8', fontSize: '0.78rem', fontWeight: 800 }}>મોબાઈલ નંબર</th>
