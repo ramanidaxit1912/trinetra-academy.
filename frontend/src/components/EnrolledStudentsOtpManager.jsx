@@ -270,10 +270,10 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
           boxShadow: '0 4px 14px rgba(232, 98, 42, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-            <span style={{ color: '#93c5fd', fontSize: '0.76rem', fontWeight: 800 }}>કુલ એડમિશન વિદ્યાર્થીઓ</span>
+            <span style={{ color: '#1e40af', fontSize: '0.76rem', fontWeight: 800 }}>કુલ એડમિશન વિદ્યાર્થીઓ</span>
             <ShieldCheck size={18} color="#C94E1B" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#ffffff' }}>{totalEnrolled}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#111827' }}>{totalEnrolled}</div>
           <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>એક્સેલ વ્હાઇટલિસ્ટમાં નોંધાયેલા</div>
         </div>
 
@@ -300,7 +300,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
           boxShadow: '0 4px 14px rgba(245, 158, 11, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-            <span style={{ color: '#fde68a', fontSize: '0.76rem', fontWeight: 800 }}>પ્રથમ લૉગિન બાકી</span>
+            <span style={{ color: '#92400e', fontSize: '0.76rem', fontWeight: 800 }}>પ્રથમ લૉગિન બાકી</span>
             <UserX size={18} color="#fbbf24" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#fbbf24' }}>{pendingCount}</div>

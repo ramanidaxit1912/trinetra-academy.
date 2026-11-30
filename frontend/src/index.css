@@ -5818,6 +5818,31 @@ body {
   }
 }
 
+/* ─── Teacher Dashboard Scoped Input & Label Contrast (White Glass + Black Text) ─── */
+.dash-bg .input-dark {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1.5px solid rgba(15, 23, 42, 0.15) !important;
+  color: #111827 !important;
+}
+.dash-bg .input-dark::placeholder {
+  color: #6b7280 !important;
+}
+.dash-bg .input-dark:focus {
+  border-color: #E8622A !important;
+  box-shadow: 0 0 0 3px rgba(232, 98, 42, 0.16) !important;
+}
+.dash-bg .input-dark option {
+  background: #ffffff !important;
+  color: #111827 !important;
+}
+.dash-bg .upload-input-label {
+  color: #1f2937 !important;
+}
+.dash-bg .upload-modal-footer {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-top: 1px solid rgba(15, 23, 42, 0.1) !important;
+}
+
 
 
 

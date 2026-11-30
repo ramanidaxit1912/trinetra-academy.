@@ -321,7 +321,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               height: 38,
               background: 'rgba(232, 98, 42, 0.15)',
               border: '1px solid rgba(232, 98, 42, 0.4)',
-              color: '#93c5fd',
+              color: '#1e40af',
               padding: '0 14px',
               borderRadius: 8,
               cursor: 'pointer',
@@ -484,14 +484,14 @@ export default function EnrolledStudentsManager({ showToast }) {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
               <CheckCircle2 size={18} color="#E8622A" />
-              <strong style={{ color: 'white', fontSize: '0.92rem' }}>
+              <strong style={{ color: '#111827', fontSize: '0.92rem' }}>
                 એક્સેલ ફાઇલ પ્રિવ્યૂ: {uploadFile?.name}
               </strong>
-              <span style={{ background: '#0369a1', color: '#e0f2fe', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
+              <span style={{ background: '#0369a1', color: '#ffffff', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
                 {parsedPreview.validCount} માન્ય નંબર્સ
               </span>
               {parsedPreview.invalidCount > 0 && (
-                <span style={{ background: '#7f1d1d', color: '#b91c1c', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
+                <span style={{ background: '#dc2626', color: '#ffffff', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
                   {parsedPreview.invalidCount} અમાન્ય
                 </span>
               )}
