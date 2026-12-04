@@ -709,7 +709,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           marginBottom: 24
         }}>
           <div style={{ background: 'rgba(232, 98, 42, 0.15)', border: '1.5px solid rgba(232, 98, 42, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
-            <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#1e40af' }}>કુલ ઓળખાયેલા પ્રશ્નો</div>
+            <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#C94E1B' }}>કુલ ઓળખાયેલા પ્રશ્નો</div>
             <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#111827', marginTop: 4 }}>{parsedRows.length} MCQ</div>
           </div>
           <div style={{ background: 'rgba(16, 185, 129, 0.15)', border: '1.5px solid rgba(16, 185, 129, 0.4)', borderRadius: 14, padding: '14px 16px' }}>

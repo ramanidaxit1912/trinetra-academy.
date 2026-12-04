@@ -270,7 +270,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
           boxShadow: '0 4px 14px rgba(232, 98, 42, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-            <span style={{ color: '#1e40af', fontSize: '0.76rem', fontWeight: 800 }}>કુલ એડમિશન વિદ્યાર્થીઓ</span>
+            <span style={{ color: '#C94E1B', fontSize: '0.76rem', fontWeight: 800 }}>કુલ એડમિશન વિદ્યાર્થીઓ</span>
             <ShieldCheck size={18} color="#C94E1B" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#111827' }}>{totalEnrolled}</div>
@@ -309,10 +309,10 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
 
         <div style={{
           background: 'linear-gradient(135deg, rgba(88, 28, 135, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
-          border: '1.5px solid rgba(168, 85, 247, 0.4)',
+          border: '1.5px solid rgba(232, 98, 42, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
-          boxShadow: '0 4px 14px rgba(168, 85, 247, 0.2)'
+          boxShadow: '0 4px 14px rgba(232, 98, 42, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
             <span style={{ color: '#d8b4fe', fontSize: '0.76rem', fontWeight: 800 }}>લાઇવ / સક્રિય OTPs</span>
@@ -544,7 +544,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                               <span style={{
                                 background: hasActiveOtp
-                                  ? 'linear-gradient(135deg, #0284c7, #0369a1)'
+                                  ? 'linear-gradient(135deg, #E8622A, #C94E1B)'
                                   : s.latestOtp.used
                                   ? 'rgba(100, 116, 139, 0.3)'
                                   : 'rgba(239, 68, 68, 0.2)',

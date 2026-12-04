@@ -321,7 +321,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               height: 38,
               background: 'rgba(232, 98, 42, 0.15)',
               border: '1px solid rgba(232, 98, 42, 0.4)',
-              color: '#1e40af',
+              color: '#C94E1B',
               padding: '0 14px',
               borderRadius: 8,
               cursor: 'pointer',
@@ -487,7 +487,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               <strong style={{ color: '#111827', fontSize: '0.92rem' }}>
                 એક્સેલ ફાઇલ પ્રિવ્યૂ: {uploadFile?.name}
               </strong>
-              <span style={{ background: '#0369a1', color: '#ffffff', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
+              <span style={{ background: '#C94E1B', color: '#ffffff', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
                 {parsedPreview.validCount} માન્ય નંબર્સ
               </span>
               {parsedPreview.invalidCount > 0 && (
