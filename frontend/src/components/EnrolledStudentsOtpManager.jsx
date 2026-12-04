@@ -263,7 +263,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
       {/* ── Stats Overview ── */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12, marginBottom: 16 }}>
         <div style={{
-          background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
+          background: 'linear-gradient(135deg, rgba(232, 98, 42, 0.1) 0%, rgba(255, 255, 255, 0.78) 100%)',
           border: '1.5px solid rgba(232, 98, 42, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
@@ -278,17 +278,17 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, rgba(255, 255, 255, 0.78) 100%)',
+          background: 'linear-gradient(135deg, rgba(22, 163, 74, 0.1) 0%, rgba(255, 255, 255, 0.78) 100%)',
           border: '1.5px solid rgba(16, 185, 129, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
           boxShadow: '0 4px 14px rgba(16, 185, 129, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-            <span style={{ color: '#6ee7b7', fontSize: '0.76rem', fontWeight: 800 }}>લૉગિન થયેલા (Active)</span>
+            <span style={{ color: '#047857', fontSize: '0.76rem', fontWeight: 800 }}>લૉગિન થયેલા (Active)</span>
             <UserCheck size={18} color="#34d399" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#34d399' }}>{loggedInCount}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#047857' }}>{loggedInCount}</div>
           <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>એકાઉન્ટ બનાવી સક્રિય થયા</div>
         </div>
 
@@ -303,7 +303,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <span style={{ color: '#92400e', fontSize: '0.76rem', fontWeight: 800 }}>પ્રથમ લૉગિન બાકી</span>
             <UserX size={18} color="#fbbf24" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#fbbf24' }}>{pendingCount}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#b45309' }}>{pendingCount}</div>
           <div style={{ color: '#4b5563', fontSize: '0.7rem' }}>હજુ સુધી લૉગિન નથી કર્યું</div>
         </div>
 
@@ -503,7 +503,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                           marginTop: 4,
                           background: 'rgba(245, 158, 11, 0.15)',
                           border: '1px solid rgba(245, 158, 11, 0.3)',
-                          color: '#fbbf24',
+                          color: '#b45309',
                           fontSize: '0.7rem',
                           fontWeight: 800,
                           padding: '2px 8px',
@@ -595,7 +595,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                       <td style={{ padding: '14px 16px' }}>
                         {s.isRegistered ? (
                           <div>
-                            <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#34d399', fontWeight: 800, fontSize: '0.82rem' }}>
+                            <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#047857', fontWeight: 800, fontSize: '0.82rem' }}>
                               <CheckCircle2 size={14} />
                               <span>સક્રિય એકાઉન્ટ</span>
                             </div>
@@ -619,7 +619,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             )}
                           </div>
                         ) : (
-                          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#fbbf24', fontWeight: 800, fontSize: '0.82rem' }}>
+                          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#b45309', fontWeight: 800, fontSize: '0.82rem' }}>
                             <Clock size={14} />
                             <span>લૉગિન બાકી</span>
                           </div>

@@ -286,7 +286,7 @@ export default function EnrolledStudentsManager({ showToast }) {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: '#fbbf24'
+            color: '#b45309'
           }}>
             <ShieldCheck size={24} />
           </div>
@@ -412,7 +412,7 @@ export default function EnrolledStudentsManager({ showToast }) {
           border: '1px solid rgba(15, 23, 42, 0.06)',
           borderRadius: 12
         }}>
-          <div style={{ color: '#fbbf24', fontWeight: 800, fontSize: '0.9rem', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6 }}>
+          <div style={{ color: '#b45309', fontWeight: 800, fontSize: '0.9rem', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6 }}>
             <Plus size={16} /> ➕ એક વિદ્યાર્થી સીધો ઉમેરો (Quick Add)
           </div>
 
