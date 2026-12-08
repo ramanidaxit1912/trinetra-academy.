@@ -685,13 +685,15 @@ body {
 ═══════════════════════════════════════════════════════ */
 
 /* ─── Dashboard Dark Layout (Fixed Left Sidebar & Independent Content Scroll) ─── */
-/* ─── Teacher Dashboard — 4-Color System (White, Black, Orange, Green) ─── */
+/* ─── Teacher Dashboard — Water-Drop Transparent White Liquid Glass ─── */
 
 .dash-bg {
   background:
-    radial-gradient(circle at 14% 18%, rgba(232, 98, 42, 0.12) 0%, transparent 40%),
-    radial-gradient(circle at 86% 20%, rgba(22, 163, 74, 0.1) 0%, transparent 38%),
-    linear-gradient(135deg, #fafaf9 0%, #f3f4f6 55%, #f5f5f4 100%);
+    radial-gradient(circle at 12% 16%, rgba(255, 255, 255, 0.95) 0%, rgba(224, 242, 254, 0.45) 14%, transparent 28%),
+    radial-gradient(circle at 86% 18%, rgba(255, 255, 255, 0.9) 0%, rgba(226, 232, 240, 0.45) 12%, transparent 26%),
+    radial-gradient(circle at 72% 76%, rgba(255, 255, 255, 0.88) 0%, rgba(209, 250, 229, 0.32) 12%, transparent 28%),
+    radial-gradient(circle at 26% 82%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 237, 213, 0.32) 10%, transparent 25%),
+    linear-gradient(135deg, #eef3f8 0%, #f8fafc 48%, #ebf1f6 100%);
   height: 100vh;
   max-height: 100vh;
   overflow: hidden;
@@ -704,12 +706,15 @@ body {
   flex-shrink: 0;
   height: calc(100vh - 24px);
   margin: 12px 0 12px 12px;
-  border-radius: 22px;
-  background: rgba(255, 255, 255, 0.62);
-  backdrop-filter: blur(26px) saturate(160%);
-  -webkit-backdrop-filter: blur(26px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.88);
-  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.36) 100%);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  box-shadow:
+    0 10px 32px rgba(15, 23, 42, 0.06),
+    inset 0 2px 6px rgba(255, 255, 255, 0.95),
+    inset 0 -3px 10px rgba(148, 163, 184, 0.14);
   display: flex;
   flex-direction: column;
   overflow-y: auto;
@@ -769,33 +774,39 @@ body {
   border-radius: 0 3px 3px 0;
 }
 
-/* ─── White Frosted Glass Card ─── */
+/* ─── Water-Drop White Frosted Glass Card ─── */
 .glass-card {
-  background: rgba(255, 255, 255, 0.62);
-  backdrop-filter: blur(22px) saturate(155%);
-  -webkit-backdrop-filter: blur(22px) saturate(155%);
-  border: 1px solid rgba(255, 255, 255, 0.88);
-  border-radius: 20px;
-  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07), inset 0 1px 1px rgba(255, 255, 255, 0.92);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.58) 0%, rgba(255, 255, 255, 0.34) 100%);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 22px;
+  box-shadow:
+    0 8px 26px rgba(15, 23, 42, 0.05),
+    inset 0 2px 6px rgba(255, 255, 255, 0.95),
+    inset 0 -3px 8px rgba(148, 163, 184, 0.14);
   color: #111827;
 }
 
-/* ─── Stat Cards (4-Color: White Frosted Glass, Black Text, Orange/Green Accents) ─── */
-.stat-grad-blue   { background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(17, 24, 39, 0.12); }
-.stat-grad-purple { background: rgba(255, 247, 242, 0.78); border: 1px solid rgba(232, 98, 42, 0.25); }
-.stat-grad-green  { background: rgba(240, 253, 244, 0.78); border: 1px solid rgba(22, 163, 74, 0.28); }
-.stat-grad-orange { background: rgba(255, 247, 242, 0.82); border: 1px solid rgba(232, 98, 42, 0.35); }
-.stat-grad-cyan   { background: rgba(240, 253, 244, 0.74); border: 1px solid rgba(22, 163, 74, 0.25); }
-.stat-grad-red    { background: rgba(255, 247, 242, 0.78); border: 1px solid rgba(232, 98, 42, 0.32); }
+/* ─── Stat Cards (Water-Drop Clear White Glass) ─── */
+.stat-grad-blue   { background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.36)); border: 1px solid rgba(255, 255, 255, 0.94); }
+.stat-grad-purple { background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(255, 247, 242, 0.42)); border: 1px solid rgba(255, 255, 255, 0.94); }
+.stat-grad-green  { background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(240, 253, 244, 0.45)); border: 1px solid rgba(255, 255, 255, 0.94); }
+.stat-grad-orange { background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(255, 247, 242, 0.48)); border: 1px solid rgba(255, 255, 255, 0.94); }
+.stat-grad-cyan   { background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(240, 253, 244, 0.42)); border: 1px solid rgba(255, 255, 255, 0.94); }
+.stat-grad-red    { background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(255, 247, 242, 0.45)); border: 1px solid rgba(255, 255, 255, 0.94); }
 
 .stat-grad-card {
-  border-radius: 18px;
+  border-radius: 20px;
   padding: 18px 16px;
   color: #111827;
   cursor: pointer;
-  backdrop-filter: blur(20px) saturate(150%);
-  -webkit-backdrop-filter: blur(20px) saturate(150%);
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06), inset 0 1px 1px rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.05),
+    inset 0 2px 5px rgba(255, 255, 255, 0.95),
+    inset 0 -3px 8px rgba(148, 163, 184, 0.14);
   transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
   position: relative;
   overflow: hidden;
@@ -3175,12 +3186,15 @@ textarea.input-dark {
 
 .gt-card {
   position: relative;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(17, 24, 39, 0.12);
-  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
-  backdrop-filter: blur(20px) saturate(150%);
-  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.34) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  box-shadow:
+    0 8px 26px rgba(15, 23, 42, 0.05),
+    inset 0 2px 6px rgba(255, 255, 255, 0.95),
+    inset 0 -3px 8px rgba(148, 163, 184, 0.14);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
   padding: 16px 18px;
   display: flex;
   flex-direction: column;
@@ -3193,15 +3207,20 @@ textarea.input-dark {
 
 .gt-card:hover {
   transform: translateY(-2px);
-  border-color: rgba(232, 98, 42, 0.4);
-  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09);
+  border-color: rgba(255, 255, 255, 1);
+  box-shadow:
+    0 12px 30px rgba(15, 23, 42, 0.08),
+    inset 0 2px 8px rgba(255, 255, 255, 0.98),
+    inset 0 -3px 8px rgba(148, 163, 184, 0.18);
 }
 
 .gt-card.card-expanded {
   grid-column: 1 / -1 !important;
-  border-color: rgba(232, 98, 42, 0.45);
-  background: rgba(255, 255, 255, 0.9);
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1);
+  border-color: rgba(255, 255, 255, 1);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.56) 100%);
+  box-shadow:
+    0 14px 36px rgba(15, 23, 42, 0.09),
+    inset 0 2px 8px rgba(255, 255, 255, 0.98);
 }
 
 .gt-card-beam {

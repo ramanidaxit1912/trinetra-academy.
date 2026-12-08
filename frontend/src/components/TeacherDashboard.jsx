@@ -909,7 +909,7 @@ export default function TeacherDashboard() {
       {/* ── Main Content ── */}
       <main className="dash-main">
         {/* Top bar */}
-        <div className="dash-topbar" style={{ margin: '12px 16px 4px', padding: '12px 18px', borderRadius: 18, border: '1px solid rgba(255,255,255,0.88)', boxShadow: '0 8px 24px rgba(15,23,42,0.06), inset 0 1px 1px rgba(255,255,255,0.95)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'rgba(255, 255, 255, 0.65)', backdropFilter: 'blur(24px) saturate(160%)', WebkitBackdropFilter: 'blur(24px) saturate(160%)', position: 'sticky', top: 12, zIndex: 40 }}>
+        <div className="dash-topbar" style={{ margin: '12px 16px 4px', padding: '12px 18px', borderRadius: 20, border: '1px solid rgba(255,255,255,0.94)', boxShadow: '0 8px 26px rgba(15,23,42,0.05), inset 0 2px 6px rgba(255,255,255,0.95), inset 0 -3px 8px rgba(148,163,184,0.14)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.34) 100%)', backdropFilter: 'blur(20px) saturate(180%)', WebkitBackdropFilter: 'blur(20px) saturate(180%)', position: 'sticky', top: 12, zIndex: 40 }}>
           <div>
             <span style={{ color: '#4b5563', fontWeight: 600, fontSize: '0.8rem' }}>Teacher Dashboard / </span>
             <span style={{ color: '#111827', fontWeight: 800, fontSize: '0.95rem' }}>
@@ -1539,14 +1539,14 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
 
       {/* ── Mobile-Optimized Top Hero Header ── */}
       <div style={{
-        background: 'rgba(255, 255, 255, 0.65)',
-        backdropFilter: 'blur(22px) saturate(155%)',
-        WebkitBackdropFilter: 'blur(22px) saturate(155%)',
-        borderRadius: 22,
+        background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 100%)',
+        backdropFilter: 'blur(20px) saturate(180%)',
+        WebkitBackdropFilter: 'blur(20px) saturate(180%)',
+        borderRadius: 24,
         padding: '20px',
         marginBottom: 18,
-        border: '1px solid rgba(255, 255, 255, 0.9)',
-        boxShadow: '0 8px 24px rgba(15, 23, 42, 0.06)',
+        border: '1px solid rgba(255, 255, 255, 0.94)',
+        boxShadow: '0 10px 30px rgba(15, 23, 42, 0.05), inset 0 2px 6px rgba(255, 255, 255, 0.95), inset 0 -3px 8px rgba(148, 163, 184, 0.14)',
         position: 'relative',
         overflow: 'hidden'
       }}>
@@ -6948,15 +6948,15 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
             <div
               onClick={handleStartNewTest}
               style={{
-                background: 'rgba(255, 255, 255, 0.78)',
-                backdropFilter: 'blur(20px)',
-                WebkitBackdropFilter: 'blur(20px)',
-                border: '1px solid rgba(17, 24, 39, 0.14)',
-                borderRadius: 18,
+                background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 100%)',
+                backdropFilter: 'blur(18px) saturate(180%)',
+                WebkitBackdropFilter: 'blur(18px) saturate(180%)',
+                border: '1px solid rgba(255, 255, 255, 0.94)',
+                borderRadius: 20,
                 padding: '18px 20px',
                 cursor: planeFlying ? 'wait' : 'pointer',
                 transition: 'transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease',
-                boxShadow: '0 6px 20px rgba(15, 23, 42, 0.05)',
+                boxShadow: '0 8px 24px rgba(15, 23, 42, 0.05), inset 0 2px 6px rgba(255, 255, 255, 0.95), inset 0 -3px 8px rgba(148, 163, 184, 0.14)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
@@ -7032,15 +7032,15 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
             <div
               onClick={() => setMainChoice('edit_old')}
               style={{
-                background: 'rgba(255, 255, 255, 0.78)',
-                backdropFilter: 'blur(20px)',
-                WebkitBackdropFilter: 'blur(20px)',
-                border: '1px solid rgba(232, 98, 42, 0.28)',
-                borderRadius: 18,
+                background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 100%)',
+                backdropFilter: 'blur(18px) saturate(180%)',
+                WebkitBackdropFilter: 'blur(18px) saturate(180%)',
+                border: '1px solid rgba(255, 255, 255, 0.94)',
+                borderRadius: 20,
                 padding: '18px 20px',
                 cursor: 'pointer',
                 transition: 'transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease',
-                boxShadow: '0 6px 20px rgba(15, 23, 42, 0.05)',
+                boxShadow: '0 8px 24px rgba(15, 23, 42, 0.05), inset 0 2px 6px rgba(255, 255, 255, 0.95), inset 0 -3px 8px rgba(148, 163, 184, 0.14)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
