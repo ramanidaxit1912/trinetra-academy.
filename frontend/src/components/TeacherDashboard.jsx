@@ -8266,9 +8266,9 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                         </div>
 
                         <span style={{
-                          background: isMixed ? 'rgba(17, 24, 39, 0.06)' : isMCQOnly ? 'rgba(34,197,94,0.16)' : 'rgba(245,158,11,0.18)',
-                          color: isMixed ? '#c084fc' : isMCQOnly ? '#16a34a' : '#fbbf24',
-                          border: isMixed ? '1px solid rgba(17, 24, 39, 0.22)' : isMCQOnly ? '1px solid rgba(34,197,94,0.35)' : '1px solid rgba(245,158,11,0.35)',
+                          background: isMixed ? '#f3f4f6' : isMCQOnly ? '#dcfce7' : '#ffedd5',
+                          color: isMixed ? '#111827' : isMCQOnly ? '#15803d' : '#9a3412',
+                          border: isMixed ? '1px solid rgba(17, 24, 39, 0.18)' : isMCQOnly ? '1px solid rgba(22, 163, 74, 0.3)' : '1px solid rgba(232, 98, 42, 0.3)',
                           fontSize: '0.68rem',
                           fontWeight: 800,
                           padding: '3px 8px',
@@ -8350,9 +8350,9 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                             }}
                             className="sa-btn-pressable"
                             style={{
-                              background: 'linear-gradient(135deg, #047857, #10b981)',
-                              color: 'white',
-                              border: 'none',
+                              background: '#dcfce7',
+                              color: '#15803d',
+                              border: '1px solid rgba(22, 163, 74, 0.32)',
                               padding: '8px 12px',
                               borderRadius: 8,
                               fontWeight: 800,
@@ -8362,11 +8362,10 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                               alignItems: 'center',
                               justifyContent: 'center',
                               gap: 6,
-                              fontFamily: 'Hind Vadodara, sans-serif',
-                              boxShadow: '0 4px 12px rgba(16, 185, 129, 0.35)'
+                              fontFamily: 'Hind Vadodara, sans-serif'
                             }}
                           >
-                            <Play size={13} fill="white" />
+                            <Play size={13} fill="#15803d" />
                             <span>Live કરો</span>
                           </button>
                         </div>
@@ -8377,9 +8376,9 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                             onClick={() => { setMainChoice('edit_old'); setSelectedOldTest(t); }}
                             className="sa-btn-pressable"
                             style={{
-                              background: 'rgba(245,158,11,0.15)',
-                              border: '1px solid rgba(245,158,11,0.3)',
-                              color: '#b45309',
+                              background: '#fff7ed',
+                              border: '1px solid rgba(232, 98, 42, 0.3)',
+                              color: '#9a3412',
                               padding: '6px 10px',
                               borderRadius: 8,
                               cursor: 'pointer',
