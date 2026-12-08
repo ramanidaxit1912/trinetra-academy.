@@ -8317,7 +8317,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                       </div>
 
                       {/* Action Bar */}
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: 8, paddingTop: 10, borderTop: '1px solid rgba(15, 23, 42, 0.06)' }}>
+                      <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 8, paddingTop: 10, borderTop: '1px solid rgba(15, 23, 42, 0.06)' }}>
                         {/* Primary Buttons */}
                         <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr', gap: 8 }}>
                           <button
