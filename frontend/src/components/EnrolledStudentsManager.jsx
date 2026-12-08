@@ -487,7 +487,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               <strong style={{ color: '#111827', fontSize: '0.92rem' }}>
                 એક્સેલ ફાઇલ પ્રિવ્યૂ: {uploadFile?.name}
               </strong>
-              <span style={{ background: '#C94E1B', color: '#ffffff', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
+              <span style={{ background: '#ffedd5', color: '#ffffff', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
                 {parsedPreview.validCount} માન્ય નંબર્સ
               </span>
               {parsedPreview.invalidCount > 0 && (

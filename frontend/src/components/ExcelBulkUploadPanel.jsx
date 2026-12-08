@@ -678,8 +678,8 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
 
           <div style={{ marginTop: 16 }}>
             <span style={{
-              background: 'linear-gradient(135deg, #111827, #1f2937)',
-              color: 'white',
+              background: 'linear-gradient(135deg, #ffffff, #f3f4f6)',
+              color: '#111827',
               padding: '8px 18px',
               borderRadius: 10,
               fontSize: '0.82rem',
