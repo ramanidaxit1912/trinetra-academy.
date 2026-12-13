@@ -64,7 +64,7 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
 
   return (
     <div className="card" style={{ padding: 24, textAlign: 'center' }}>
-      <h3 className="gu-text" style={{ fontSize: '1.15rem', fontWeight: 700, color: '#0f172a', marginBottom: 8 }}>
+      <h3 className="gu-text" style={{ fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc', marginBottom: 8 }}>
         📸 ઉત્તરપત્રનો ફોટો અપલોડ કરો
       </h3>
       <p className="gu-text" style={{ color: '#64748b', fontSize: '0.92rem', marginBottom: 20 }}>
@@ -102,10 +102,10 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
           <img
             src={preview}
             alt="Answer preview"
-            style={{ maxWidth: '100%', maxHeight: 350, borderRadius: 12, border: '2px solid #e2e8f0', objectFit: 'contain', marginBottom: 14 }}
+            style={{ maxWidth: '100%', maxHeight: 350, borderRadius: 12, border: '2px solid #1f2937', objectFit: 'contain', marginBottom: 14 }}
           />
           {uploading && (
-            <div style={{ color: '#2563eb', fontWeight: 600, fontSize: '0.9rem', marginBottom: 12 }}>
+            <div style={{ color: '#E8622A', fontWeight: 600, fontSize: '0.9rem', marginBottom: 12 }}>
               ⏳ Upload ચાલી રહ્યું છે...
             </div>
           )}

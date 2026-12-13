@@ -35,12 +35,12 @@ export default function ResultPage() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', background: '#f1f5f9' }}>
+    <div style={{ minHeight: '100vh', background: '#111827' }}>
       <Navbar />
       <div style={{ maxWidth: 680, margin: '40px auto', padding: '0 16px' }}>
         <div className="card animate-fade-in" style={{ padding: '32px', marginBottom: 24, textAlign: 'center' }}>
           <div style={{ fontSize: '2.5rem', marginBottom: 10 }}>📊</div>
-          <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#0f172a', marginBottom: 8 }}>
+          <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#f8fafc', marginBottom: 8 }}>
             ટેસ્ટ Results
           </h2>
           <p className="gu-text" style={{ color: '#64748b', marginBottom: 24 }}>
@@ -64,7 +64,7 @@ export default function ResultPage() {
         </div>
 
         {searched && submissions.length === 0 && (
-          <div className="card" style={{ padding: '32px', textAlign: 'center', color: '#94a3b8' }}>
+          <div className="card" style={{ padding: '32px', textAlign: 'center', color: '#4b5563' }}>
             <div style={{ fontSize: '2rem', marginBottom: 8 }}>📭</div>
             <p className="gu-text">આ mobile number નો કોઈ submission નથી.</p>
           </div>

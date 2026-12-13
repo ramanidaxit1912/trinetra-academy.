@@ -29,8 +29,8 @@ export default function Navbar() {
         top: 0,
         zIndex: 1000,
         width: '100%',
-        background: '#0b1329',
-        borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+        background: '#f8fafc',
+        borderBottom: '1px solid rgba(17, 24, 39, 0.12)',
         boxShadow: '0 4px 24px rgba(0, 0, 0, 0.4)'
       }}>
         <div style={{
@@ -48,16 +48,16 @@ export default function Navbar() {
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               overflow: 'hidden',
               boxShadow: '0 2px 10px rgba(0,0,0,0.3)',
-              border: '1.5px solid rgba(56, 189, 248, 0.5)',
+              border: '1.5px solid rgba(232, 98, 42, 0.5)',
               padding: 2
             }}>
               <img src="/images/logo.jpg" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
             <div>
-              <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 900, color: '#ffffff', lineHeight: 1.2 }}>
+              <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 900, color: '#111827', lineHeight: 1.2 }}>
                 Trinetra Online Academy
               </div>
-              <div style={{ fontSize: '0.68rem', color: '#38bdf8', fontWeight: 700 }}>
+              <div style={{ fontSize: '0.68rem', color: '#E8622A', fontWeight: 700 }}>
                 Learning Is Limitless
               </div>
             </div>
@@ -72,14 +72,14 @@ export default function Navbar() {
               if (nav.to === '/student') {
                 return (
                   <Link key={nav.to} to={nav.to} style={{
-                    background: 'linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%)',
+                    background: 'linear-gradient(135deg, #9a3412 0%, #E8622A 100%)',
                     color: 'white',
                     border: '1.5px solid rgba(255,255,255,0.2)',
                     padding: '8px 16px', borderRadius: 10,
                     fontWeight: 800, textDecoration: 'none',
                     fontSize: '0.88rem', whiteSpace: 'nowrap',
                     display: 'flex', alignItems: 'center', gap: 6,
-                    boxShadow: '0 3px 12px rgba(37,99,235,0.4)'
+                    boxShadow: '0 3px 12px rgba(232, 98, 42,0.4)'
                   }}>
                     {nav.label}
                   </Link>
@@ -90,12 +90,12 @@ export default function Navbar() {
               if (nav.to === '/teacher') {
                 return (
                   <Link key={nav.to} to={nav.to} style={{
-                    background: 'rgba(255, 255, 255, 0.08)',
-                    color: '#f8fafc',
+                    background: 'rgba(17, 24, 39, 0.06)',
+                    color: '#111827',
                     padding: '8px 16px', borderRadius: 10,
                     fontWeight: 700, textDecoration: 'none',
                     fontSize: '0.88rem', whiteSpace: 'nowrap',
-                    border: '1px solid rgba(255, 255, 255, 0.15)',
+                    border: '1px solid rgba(17, 24, 39, 0.12)',
                     backdropFilter: 'blur(8px)'
                   }}>
                     {nav.label}
@@ -108,9 +108,9 @@ export default function Navbar() {
                 <Link key={nav.to} to={nav.to} style={{
                   padding: '8px 14px', borderRadius: 8,
                   fontWeight: 700,
-                  color: active ? '#38bdf8' : '#cbd5e1',
+                  color: active ? '#E8622A' : '#374151',
                   textDecoration: 'none', fontSize: '0.88rem',
-                  background: active ? 'rgba(56, 189, 248, 0.12)' : 'transparent',
+                  background: active ? 'rgba(232, 98, 42, 0.12)' : 'transparent',
                   whiteSpace: 'nowrap',
                   transition: 'all 0.18s ease',
                 }}>
@@ -127,7 +127,7 @@ export default function Navbar() {
             id="hamburger-btn"
             onClick={() => setMenuOpen(!menuOpen)}
             style={{
-              background: menuOpen ? 'rgba(56, 189, 248, 0.15)' : 'rgba(255, 255, 255, 0.08)',
+              background: menuOpen ? 'rgba(232, 98, 42, 0.15)' : 'rgba(17, 24, 39, 0.06)',
               border: '1px solid rgba(255, 255, 255, 0.18)',
               borderRadius: 10, cursor: 'pointer',
               padding: '7px 9px',
@@ -143,15 +143,15 @@ export default function Navbar() {
         {/* ── Dark Luxury Glass Mobile Dropdown ── */}
         {menuOpen && (
           <div style={{
-            background: '#0b1329',
-            borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+            background: '#f8fafc',
+            borderTop: '1px solid rgba(17, 24, 39, 0.06)',
             padding: '14px 16px 18px',
             display: 'flex',
             flexDirection: 'column',
             gap: 10,
             borderRadius: '0 0 20px 20px',
             boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
+            border: '1px solid rgba(17, 24, 39, 0.12)',
             borderTop: 'none',
             animation: 'fade-in 0.2s ease-out'
           }}>
@@ -162,12 +162,12 @@ export default function Navbar() {
                 padding: '10px 12px',
                 borderRadius: 10,
                 fontWeight: 800,
-                color: location.pathname === '/' ? '#38bdf8' : '#e2e8f0',
+                color: location.pathname === '/' ? '#E8622A' : '#1f2937',
                 textDecoration: 'none',
                 textAlign: 'center',
                 fontSize: '0.88rem',
-                background: location.pathname === '/' ? 'rgba(56, 189, 248, 0.15)' : 'rgba(255, 255, 255, 0.05)',
-                border: location.pathname === '/' ? '1.5px solid #38bdf8' : '1px solid rgba(255, 255, 255, 0.1)',
+                background: location.pathname === '/' ? 'rgba(232, 98, 42, 0.15)' : 'rgba(17, 24, 39, 0.06)',
+                border: location.pathname === '/' ? '1.5px solid #E8622A' : '1px solid rgba(17, 24, 39, 0.12)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -179,12 +179,12 @@ export default function Navbar() {
                 padding: '10px 12px',
                 borderRadius: 10,
                 fontWeight: 800,
-                color: '#e2e8f0',
+                color: '#1f2937',
                 textDecoration: 'none',
                 textAlign: 'center',
                 fontSize: '0.88rem',
-                background: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.1)',
+                background: 'rgba(17, 24, 39, 0.06)',
+                border: '1px solid rgba(17, 24, 39, 0.12)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -196,7 +196,7 @@ export default function Navbar() {
 
             {/* Row 2: Student Portal — Primary Gradient Action */}
             <Link to="/student" onClick={() => setMenuOpen(false)} style={{
-              background: 'linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%)',
+              background: 'linear-gradient(135deg, #9a3412 0%, #E8622A 100%)',
               color: 'white',
               padding: '12px 16px',
               borderRadius: 12,
@@ -208,7 +208,7 @@ export default function Navbar() {
               alignItems: 'center',
               justifyContent: 'center',
               gap: 8,
-              boxShadow: '0 4px 16px rgba(37,99,235,0.4)',
+              boxShadow: '0 4px 16px rgba(232, 98, 42,0.4)',
               border: '1.5px solid rgba(255,255,255,0.2)'
             }}>
               🎓 Student Portal (વિદ્યાર્થી પોર્ટલ & રિઝલ્ટ) →
@@ -216,8 +216,8 @@ export default function Navbar() {
 
             {/* Row 3: Teacher Login */}
             <Link to="/teacher" onClick={() => setMenuOpen(false)} style={{
-              background: 'rgba(255, 255, 255, 0.06)',
-              color: '#f8fafc',
+              background: 'rgba(17, 24, 39, 0.06)',
+              color: '#111827',
               padding: '11px 16px',
               borderRadius: 12,
               fontWeight: 800,
@@ -228,7 +228,7 @@ export default function Navbar() {
               alignItems: 'center',
               justifyContent: 'center',
               gap: 6,
-              border: '1px solid rgba(255, 255, 255, 0.15)'
+              border: '1px solid rgba(17, 24, 39, 0.12)'
             }}>
               🔐 Teacher Login (શિક્ષક પ્રવેશ)
             </Link>
@@ -275,11 +275,11 @@ function MobileNavItem({ to, label, onClick, active }) {
     <Link to={to} onClick={onClick} style={{
       padding: '12px 14px', borderRadius: 10,
       fontWeight: 600,
-      color: active ? '#1e3a8a' : '#374151',
+      color: active ? '#9a3412' : '#374151',
       textDecoration: 'none', display: 'block',
       fontSize: '0.97rem',
-      background: active ? '#eff6ff' : '#f8fafc',
-      border: `1px solid ${active ? '#bfdbfe' : '#f1f5f9'}`
+      background: active ? '#eff6ff' : '#111827',
+      border: `1px solid ${active ? '#1f2937' : '#111827'}`
     }}>
       {label}
     </Link>

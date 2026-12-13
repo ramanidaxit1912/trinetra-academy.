@@ -16,12 +16,12 @@ export default function QuestionPalette({ total, currentIndex, answers, question
   return (
     <div className="card" style={{ padding: 16, position: 'sticky', top: 80 }}>
       <div style={{ marginBottom: 14 }}>
-        <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#0f172a', marginBottom: 8 }}>
+        <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#f8fafc', marginBottom: 8 }}>
           📋 Question Palette
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', fontSize: '0.75rem' }}>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#2563eb', display: 'inline-block' }} />
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#E8622A', display: 'inline-block' }} />
             Current
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
@@ -29,7 +29,7 @@ export default function QuestionPalette({ total, currentIndex, answers, question
             Answered
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#e2e8f0', border: '1px solid #cbd5e1', display: 'inline-block' }} />
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#1f2937', border: '1px solid #374151', display: 'inline-block' }} />
             Pending
           </span>
         </div>
@@ -53,7 +53,7 @@ export default function QuestionPalette({ total, currentIndex, answers, question
       </div>
 
       {/* Summary */}
-      <div style={{ borderTop: '1px solid #e2e8f0', paddingTop: 12 }}>
+      <div style={{ borderTop: '1px solid #1f2937', paddingTop: 12 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#64748b', marginBottom: 4 }}>
           <span>✅ Answered</span>
           <strong style={{ color: '#059669' }}>{answeredCount}</strong>

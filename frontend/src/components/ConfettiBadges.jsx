@@ -12,7 +12,7 @@ export function ConfettiCanvas({ duration = 3500 }) {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
-    const colors = ['#38bdf8', '#fbbf24', '#34d399', '#f43f5e', '#a855f7', '#60a5fa'];
+    const colors = ['#E8622A', '#9a3412', '#15803d', '#f43f5e', '#E8622A', '#E8622A'];
     const particleCount = 75;
     const particles = [];
 
@@ -103,7 +103,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       title: 'સુવર્ણ ટોપર (Gold Topper)',
       desc: '૮૫%+ શાનદાર સ્કોર પ્રાપ્ત કર્યો!',
       grad: 'linear-gradient(135deg,#f59e0b,#d97706)',
-      border: '#fde68a',
+      border: '#9a3412',
       bg: '#fffbeb',
       color: '#92400e'
     });
@@ -114,8 +114,8 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       title: 'સ્ટાર પરફોર્મર (Silver Star)',
       desc: 'સફળતાપૂર્વક ઉત્કૃષ્ટ પાસિંગ સ્કોર!',
       grad: 'linear-gradient(135deg,#64748b,#475569)',
-      border: '#cbd5e1',
-      bg: '#f8fafc',
+      border: '#374151',
+      bg: '#111827',
       color: '#334155'
     });
   }
@@ -126,10 +126,10 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '⚡',
       title: 'સ્પીડ માસ્ટર (Speed Master)',
       desc: `પ્રશ્ન દીઠ સરેરાશ માત્ર ${Math.round(avgTimePerQ)} સેકન્ડમાં ઝડપી નિર્ણય!`,
-      grad: 'linear-gradient(135deg,#0284c7,#0369a1)',
-      border: '#bae6fd',
+      grad: 'linear-gradient(135deg,#E8622A,#9a3412)',
+      border: '#1f2937',
       bg: '#f0f9ff',
-      color: '#0369a1'
+      color: '#9a3412'
     });
   }
 
@@ -152,8 +152,8 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🚀',
       title: 'પ્રેક્ટિસ યોદ્ધા (Consistent Warrior)',
       desc: 'સતત ૩ કે વધુ ટેસ્ટ આપીને લગન સાબિત કરી!',
-      grad: 'linear-gradient(135deg,#7c3aed,#6d28d9)',
-      border: '#ddd6fe',
+      grad: 'linear-gradient(135deg,#E8622A,#9a3412)',
+      border: '#9a3412',
       bg: '#f5f3ff',
       color: '#5b21b6'
     });
@@ -165,8 +165,8 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🌱',
       title: 'પ્રયાસશીલ વિદ્યાર્થી (Keep Growing)',
       desc: 'સતત મહાવરો તમને આગળ લઈ જશે!',
-      grad: 'linear-gradient(135deg,#2563eb,#1d4ed8)',
-      border: '#bfdbfe',
+      grad: 'linear-gradient(135deg,#E8622A,#C94E1B)',
+      border: '#1f2937',
       bg: '#eff6ff',
       color: '#1e40af'
     });
@@ -191,7 +191,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
           }}>
             <div style={{
               width: 42, height: 42, borderRadius: 12,
-              background: b.grad, color: 'white',
+              background: b.grad, color: '#111827',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: '1.35rem', flexShrink: 0,
               boxShadow: '0 4px 12px rgba(0,0,0,0.18)'

@@ -5,7 +5,7 @@ const POSTERS = [
     desc: 'ચેપ્ટર વાઈઝ MCQ ટેસ્ટ સિરીઝ + પ્રેક્ટીસ PDF (નવા પાઠ્યપુસ્તક સાથે)',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagColor: '#2563eb',
+    tagColor: '#E8622A',
     features: ['ધોરણ-6 નવા પાઠ્યપુસ્તક', 'Chapter-wise MCQ Test', 'Solution PDF'],
     wa: 'I want TET-2 Maths Test Series Rs.149',
     badge: 'BEST SELLER',
@@ -27,7 +27,7 @@ const POSTERS = [
     desc: 'ભારત અને તેના આગળ, સમાજ શોધયાત્રા - Chapter-wise MCQ',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagColor: '#7c3aed',
+    tagColor: '#E8622A',
     features: ['Social Science Full', 'Chapter-wise Practice', 'MCQ + Explanation'],
     wa: 'I want TET-2 Social Science Test Series Rs.149',
   },
@@ -45,16 +45,16 @@ const POSTERS = [
 
 export default function PosterShowcase({ onPosterClick }) {
   return (
-    <section id="courses" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: '#0b1120' }}>
+    <section id="courses" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: '#f8fafc' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto' }}>
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
-          <div style={{ display: 'inline-block', background: 'rgba(37,99,235,0.15)', color: '#60a5fa', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(37,99,235,0.3)' }}>
+          <div style={{ display: 'inline-block', background: 'rgba(232, 98, 42,0.15)', color: '#E8622A', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(232, 98, 42,0.3)' }}>
             📚 વિષયવાર કોર્સ
           </div>
           <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2rem)', fontWeight: 900, color: 'white', marginBottom: 8 }}>
             TET-2 Study Material & Test Series
           </h2>
-          <p className="gu-text" style={{ color: '#94a3b8', fontSize: 'clamp(0.88rem,3vw,1rem)' }}>
+          <p className="gu-text" style={{ color: '#4b5563', fontSize: 'clamp(0.88rem,3vw,1rem)' }}>
             Trinetra Academy ના ઉચ્ચ ગુણવત્તાવાળા MCQ ટેસ્ટ સિરીઝ અને PDF મટીરીયલ
           </p>
         </div>
@@ -63,9 +63,9 @@ export default function PosterShowcase({ onPosterClick }) {
           {POSTERS.map((p, i) => (
             <div key={i}
               style={{
-                background: '#1e293b',
+                background: '#ffffff',
                 borderRadius: 16,
-                border: '1px solid rgba(255,255,255,0.1)',
+                border: '1px solid rgba(17, 24, 39, 0.12)',
                 overflow: 'hidden',
                 position: 'relative',
                 transition: 'transform 0.2s, box-shadow 0.2s',
@@ -85,7 +85,7 @@ export default function PosterShowcase({ onPosterClick }) {
 
               <div
                 onClick={() => onPosterClick?.(p.img)}
-                style={{ background: '#0f172a', height: 190, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', cursor: onPosterClick ? 'zoom-in' : 'default', position: 'relative' }}
+                style={{ background: '#f8fafc', height: 190, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', cursor: onPosterClick ? 'zoom-in' : 'default', position: 'relative' }}
                 title="ક્લિક કરીને મોટું પોસ્ટર જુઓ"
               >
                 <img src={p.img} alt={p.subject} style={{ width: '100%', height: '100%', objectFit: 'cover' }}
@@ -97,12 +97,12 @@ export default function PosterShowcase({ onPosterClick }) {
                   <span style={{ background: p.tagColor + '25', color: p.tagColor, border: `1px solid ${p.tagColor}50`, fontWeight: 800, fontSize: '0.74rem', padding: '3px 9px', borderRadius: 6, marginBottom: 10, display: 'inline-block' }}>
                     {p.tag}
                   </span>
-                  <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.05rem', color: '#ffffff', marginBottom: 8 }}>{p.subject}</h3>
-                  <p className="gu-text" style={{ color: '#94a3b8', fontSize: '0.86rem', lineHeight: 1.55, marginBottom: 12 }}>{p.desc}</p>
+                  <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.05rem', color: '#111827', marginBottom: 8 }}>{p.subject}</h3>
+                  <p className="gu-text" style={{ color: '#4b5563', fontSize: '0.86rem', lineHeight: 1.55, marginBottom: 12 }}>{p.desc}</p>
 
                   <ul style={{ listStyle: 'none', marginBottom: 16, padding: 0 }}>
                     {p.features.map((f, j) => (
-                      <li key={j} style={{ color: '#cbd5e1', fontSize: '0.84rem', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 6 }}>
+                      <li key={j} style={{ color: '#374151', fontSize: '0.84rem', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 6 }}>
                         <span style={{ color: '#4ade80', fontWeight: 800 }}>✓</span> {f}
                       </li>
                     ))}
@@ -110,7 +110,7 @@ export default function PosterShowcase({ onPosterClick }) {
                 </div>
 
                 <div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(255,255,255,0.1)' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(17, 24, 39, 0.12)' }}>
                     {p.oldPrice && <span style={{ textDecoration: 'line-through', color: '#64748b', fontSize: '0.92rem' }}>{p.oldPrice}</span>}
                     <span style={{ fontSize: '1.45rem', fontWeight: 900, color: '#4ade80' }}>{p.price}</span>
                   </div>
