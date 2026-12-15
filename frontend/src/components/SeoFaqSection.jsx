@@ -29,7 +29,7 @@ export default function SeoFaqSection() {
       aria-labelledby="seo-faq-heading"
       style={{
         padding: 'clamp(36px, 6vw, 60px) 16px',
-        background: '#f1f5f9',
+        background: 'rgba(243, 247, 251, 0.38)',
         borderTop: '1px solid rgba(17, 24, 39, 0.06)',
       }}
     >

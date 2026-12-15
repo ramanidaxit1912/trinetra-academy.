@@ -212,7 +212,7 @@ export default function HomePage() {
         }}>
 
           {/* Left Text / CTA Content */}
-          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left' }}>
+          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'rgba(255, 255, 255, 0.62)', backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)', padding: '22px 24px', borderRadius: 18, border: '1px solid rgba(255, 255, 255, 0.75)' }}>
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: 6,
               background: '#f8fafc',
@@ -669,7 +669,7 @@ export default function HomePage() {
       </div>
 
       {/* ── About Us Section ── */}
-      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(255, 255, 255, 0.86)' }}>
+      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(255, 255, 255, 0.35)' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
 
           {/* Heading */}
@@ -715,7 +715,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Dynamic Dhamaka Offers Section ── */}
-      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(243, 247, 251, 0.88)' }}>
+      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(243, 247, 251, 0.32)' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
             <div style={{ display: 'inline-block', background: 'rgba(239,68,68,0.15)', color: '#f87171', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(239,68,68,0.3)' }}>
