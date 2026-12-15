@@ -1881,7 +1881,7 @@ export default function ExamEngine({ onFinish }) {
             </button>
           ) : (
             isPerQuestionTimer && currentIndex > 0 && (
-              <span style={{ fontSize: '0.75rem', color: '#445d65', fontStyle: 'italic', padding: '6px 10px', background: '#014751', borderRadius: 8, border: '1px solid #014751' }}>
+              <span style={{ fontSize: '0.75rem', color: '#ffffff', fontStyle: 'italic', padding: '6px 10px', background: '#014751', borderRadius: 8, border: '1px solid #014751' }}>
                 🔒 અગાઉના પ્રશ્નોનો સમય સમાપ્ત
               </span>
             )

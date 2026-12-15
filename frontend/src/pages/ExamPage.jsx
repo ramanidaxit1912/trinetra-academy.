@@ -815,7 +815,7 @@ export default function ExamPage() {
                             🔒 એડમિશન સ્પેશિયલ
                           </span>
                         )}
-                        <span style={{ background: '#014751', color: '#586e85', fontSize: '0.72rem', fontFamily: 'monospace', fontWeight: 800, padding: '3px 8px', borderRadius: 6 }}>
+                        <span style={{ background: '#014751', color: '#ffffff', fontSize: '0.72rem', fontFamily: 'monospace', fontWeight: 800, padding: '3px 8px', borderRadius: 6 }}>
                           ID: {t.testCode}
                         </span>
                       </div>
@@ -866,7 +866,7 @@ export default function ExamPage() {
                   ) : (t.scheduledEndAt && Date.now() >= new Date(t.scheduledEndAt).getTime()) ? (
                     <button
                       disabled
-                      style={{ width: '100%', justifyContent: 'center', padding: '11px', fontSize: '0.92rem', background: '#014751', color: '#445d65', border: 'none', borderRadius: 10, fontWeight: 800, cursor: 'not-allowed' }}>
+                      style={{ width: '100%', justifyContent: 'center', padding: '11px', fontSize: '0.92rem', background: '#014751', color: '#ffffff', border: 'none', borderRadius: 10, fontWeight: 800, cursor: 'not-allowed' }}>
                       ⚠️ આ કસોટીનો સમય પૂર્ણ થયો છે
                     </button>
                   ) : (
@@ -1286,7 +1286,7 @@ export default function ExamPage() {
               <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
                 {availableLiveTests.length > 1 && (
                   <button onClick={() => setStep(STEPS.SELECT_TEST)}
-                    style={{ background: '#014751', border: '1px solid #445d65', color: '#425e6a', padding: '12px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.9rem' }}>
+                    style={{ background: '#014751', border: '1px solid #445d65', color: '#ffffff', padding: '12px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.9rem' }}>
                     ← બીજી કસોટી પસંદ કરો
                   </button>
                 )}

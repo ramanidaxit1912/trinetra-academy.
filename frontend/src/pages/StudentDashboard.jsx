@@ -625,7 +625,7 @@ function getSubjectTheme(subject = '') {
     return {
       icon: '🔤',
       name: 'અંગ્રેજી',
-      gradient: 'linear-gradient(135deg, #014751 0%, #9333ea 100%)',
+      gradient: 'linear-gradient(135deg, #014751 0%, #006b7b 100%)',
       badgeBg: 'rgba(124, 58, 237, 0.12)',
       badgeBorder: '#014751',
       badgeColor: '#6b21a8',
@@ -2756,7 +2756,7 @@ export default function StudentDashboard() {
                 onClick={() => setActiveTab('results')}
                 className="btn-primary"
                 style={{
-                  background: 'linear-gradient(135deg,#014751,#9333ea)',
+                  background: 'linear-gradient(135deg,#014751,#006b7b)',
                   padding: '9px 18px',
                   fontSize: '0.86rem',
                   border: 'none',
@@ -2983,7 +2983,7 @@ export default function StudentDashboard() {
                           <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                             <span style={{
                               background: '#014751',
-                              color: '#014751',
+                              color: '#ffffff',
                               fontSize: '0.72rem',
                               fontFamily: 'monospace',
                               fontWeight: 900,
@@ -3590,7 +3590,7 @@ export default function StudentDashboard() {
                           <span style={{ background: '#dbeafe', color: '#1e40af', fontSize: '0.74rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6 }}>
                             📚 {sub.subject || 'કસોટી'}
                           </span>
-                          <span style={{ color: '#586e85', fontSize: '0.72rem', fontFamily: 'monospace', background: '#014751', padding: '2px 6px', borderRadius: 6 }}>
+                          <span style={{ color: '#ffffff', fontSize: '0.72rem', fontFamily: 'monospace', background: '#014751', padding: '2px 6px', borderRadius: 6 }}>
                             ID: {sub.testCode}
                           </span>
                         </div>
@@ -3996,7 +3996,7 @@ export default function StudentDashboard() {
                           <div
                             style={{
                               background: '#014751',
-                              color: '#014751',
+                              color: '#ffffff',
                               fontWeight: 900,
                               fontSize: '0.72rem',
                               padding: '1px 6px',
@@ -5476,7 +5476,7 @@ export default function StudentDashboard() {
                   
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.8rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '6px 10px', background: '#014751', borderRadius: 8 }}>
-                      <span style={{ color: '#425e6a', fontWeight: 700 }}>📅 સોમવાર - શનિવાર</span>
+                      <span style={{ color: '#ffffff', fontWeight: 700 }}>📅 સોમવાર - શનિવાર</span>
                       <strong style={{ color: '#014751' }}>સવારે ૯:૦૦ થી રાત્રે ૮:૦૦</strong>
                     </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '6px 10px', background: '#f0fdf4', borderRadius: 8, border: '1px solid #e6fcf2' }}>
@@ -5752,7 +5752,7 @@ export default function StudentDashboard() {
                                 ✓ સાચો જવાબ (+{q.marks || 1})
                               </span>
                             ) : isSkipped ? (
-                              <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: 6, background: '#014751', color: '#425e6a', border: '1px solid #445d65' }}>
+                              <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: 6, background: '#014751', color: '#ffffff', border: '1px solid #445d65' }}>
                                 ⏭️ છોડેલો પ્રશ્ન (Skipped / 0 ગુણ)
                               </span>
                             ) : (
@@ -5797,7 +5797,7 @@ export default function StudentDashboard() {
                                   padding: '8px 12px',
                                   borderRadius: 8,
                                   fontSize: '0.85rem',
-                                  border: isRight ? '2px solid #00d37f' : (isSelected && !isOptE) ? '2px solid #ef4444' : isSelected && isOptE ? '2px solid #9333ea' : '1px solid #014751',
+                                  border: isRight ? '2px solid #00d37f' : (isSelected && !isOptE) ? '2px solid #ef4444' : isSelected && isOptE ? '2px solid #006b7b' : '1px solid #014751',
                                   background: isRight ? '#e6fcf2' : (isSelected && !isOptE) ? '#fee2e2' : isSelected && isOptE ? '#f3e8ff' : 'white',
                                   color: isRight ? '#014751' : (isSelected && !isOptE) ? '#b91c1c' : isSelected && isOptE ? '#7e22ce' : '#334155',
                                   fontWeight: isRight || isSelected ? 800 : 500,

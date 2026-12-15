@@ -20,7 +20,7 @@ const SUBJECT_COLORS = [
   { bg: '#eff6ff', border: '#014751', text: '#1e40af', badge: '#014751' },
   { bg: '#f0fdf4', border: '#bbf7d0', text: '#166534', badge: '#00a865' },
   { bg: '#fef3c7', border: '#014751', text: '#014751', badge: '#014751' },
-  { bg: '#fdf4ff', border: '#014751', text: '#6b21a8', badge: '#9333ea' },
+  { bg: '#fdf4ff', border: '#014751', text: '#6b21a8', badge: '#006b7b' },
   { bg: '#fff1f2', border: '#fecdd3', text: '#9f1239', badge: '#e11d48' },
   { bg: '#ecfdf5', border: '#a7f3d0', text: '#065f46', badge: '#00a865' },
 ];
@@ -978,7 +978,7 @@ export function LeaderboardUI({
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
                             width: 44, height: 44, borderRadius: '50%',
-                            background: '#014751', color: '#014751',
+                            background: '#014751', color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '1.2rem', fontWeight: 900,
                             border: '2.5px solid #445d65',
@@ -1229,7 +1229,7 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.4rem', lineHeight: 1 }}>🥉</span>
-                          <span style={{ color: '#fff9e4', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
+                          <span style={{ color: '#014751', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
                           <span style={{ color: '#fb923c', fontWeight: 900, fontSize: '0.82rem' }}>
                             {top3.mcqScore}/{top3.totalMCQ}
                           </span>

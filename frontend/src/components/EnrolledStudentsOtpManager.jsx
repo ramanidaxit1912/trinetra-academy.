@@ -571,7 +571,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             </div>
                             <div style={{ fontSize: '0.72rem', color: '#445d65', display: 'flex', alignItems: 'center', gap: 6 }}>
                               {hasActiveOtp ? (
-                                <span style={{ color: '#014751', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                                <span style={{ color: '#ffffff', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                                   <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#014751', display: 'inline-block' }} />
                                   સક્રિય (Active)
                                 </span>
