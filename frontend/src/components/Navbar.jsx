@@ -125,18 +125,19 @@ export default function Navbar() {
           {/* ── Mobile Hamburger ── */}
           <button
             id="hamburger-btn"
+            type="button"
             onClick={() => setMenuOpen(!menuOpen)}
+            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={menuOpen}
             style={{
-              background: menuOpen ? 'rgba(232, 98, 42, 0.15)' : 'rgba(17, 24, 39, 0.06)',
-              border: '1px solid rgba(255, 255, 255, 0.18)',
+              background: menuOpen ? 'rgba(232, 98, 42, 0.14)' : 'rgba(17, 24, 39, 0.06)',
+              border: '1px solid rgba(17, 24, 39, 0.14)',
               borderRadius: 10, cursor: 'pointer',
               padding: '7px 9px',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-              backdropFilter: 'blur(8px)'
+              display: 'flex', alignItems: 'center', justifyContent: 'center'
             }}
-            aria-label="Menu"
           >
-            {menuOpen ? <X size={22} color="#ffffff" /> : <Menu size={22} color="#ffffff" />}
+            {menuOpen ? <X size={22} color="#111827" aria-hidden="true" /> : <Menu size={22} color="#111827" aria-hidden="true" />}
           </button>
         </div>
 

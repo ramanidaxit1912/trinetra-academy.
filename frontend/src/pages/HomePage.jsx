@@ -616,6 +616,9 @@ export default function HomePage() {
                 {carouselList.map((_, i) => (
                   <button
                     key={i}
+                    type="button"
+                    aria-label={`Slide ${i + 1}`}
+                    aria-current={heroIdx === i ? 'true' : undefined}
                     onClick={() => {
                       setFadeIn(false);
                       setTimeout(() => {
@@ -626,8 +629,8 @@ export default function HomePage() {
                     style={{
                       width: heroIdx === i ? 22 : 6, height: 6,
                       borderRadius: 4, border: 'none', cursor: 'pointer',
-                      background: heroIdx === i ? '#f59e0b' : 'rgba(255,255,255,0.3)',
-                      transition: 'all 0.25s ease', padding: 0
+                      background: heroIdx === i ? '#E8622A' : 'rgba(17, 24, 39, 0.22)',
+                      transition: 'width 0.2s ease-out, background 0.2s ease-out', padding: 0
                     }}
                   />
                 ))}
@@ -759,16 +762,18 @@ export default function HomePage() {
             }}
           >
             <button
+              type="button"
+              aria-label="Close preview"
               onClick={() => setZoomPoster(null)}
               style={{
                 position: 'absolute', top: 12, right: 12,
-                background: 'rgba(0,0,0,0.7)', color: '#111827',
-                border: 'none', borderRadius: '50%', width: 34, height: 34,
+                background: 'rgba(17, 24, 39, 0.85)', color: '#ffffff',
+                border: '1px solid rgba(255, 255, 255, 0.2)', borderRadius: '50%', width: 34, height: 34,
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 cursor: 'pointer', zIndex: 10
               }}
             >
-              <X size={20} />
+              <X size={20} aria-hidden="true" />
             </button>
 
             <img
