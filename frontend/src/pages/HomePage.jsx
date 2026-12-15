@@ -425,30 +425,30 @@ export default function HomePage() {
 
                   return (
                     <div style={{
-                      background: 'linear-gradient(135deg, rgba(0, 211, 127, 0.08) 0%, rgba(255, 255, 255, 0.86) 100%)',
-                      border: '1.5px solid rgba(0, 211, 127, 0.3)',
+                      background: 'transparent',
+                      border: 'none',
                       borderRadius: 14,
-                      padding: '10px 14px',
+                      padding: '6px 2px',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'space-between',
                       gap: 10,
                       marginTop: 6,
-                      boxShadow: '0 6px 20px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(17, 24, 39, 0.06)'
+                      boxShadow: 'none'
                     }}>
                       {/* Left Price Group */}
                       <div>
                         <div style={{ display: 'flex', alignItems: 'baseline', gap: 10 }}>
                           {/* Discounted Offer Price */}
                           {currentPoster.price && (
-                            <div style={{ display: 'flex', alignItems: 'flex-start', color: '#00d37f' }}>
-                              <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#4ade80' }}>₹</span>
+                            <div style={{ display: 'flex', alignItems: 'flex-start', color: '#014751' }}>
+                              <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#014751', textShadow: '0 1px 8px rgba(255, 255, 255, 0.95)' }}>₹</span>
                               <span style={{
                                 fontSize: 'clamp(1.45rem, 4.2vw, 1.85rem)',
                                 fontWeight: 900,
                                 lineHeight: 1,
                                 letterSpacing: '-0.02em',
-                                textShadow: '0 0 16px rgba(0, 211, 127, 0.5)'
+                                textShadow: '0 1px 8px rgba(255, 255, 255, 0.95)'
                               }}>
                                 {pNew !== null ? pNew : currentPoster.price.replace(/[^\d]/g, '') || currentPoster.price}
                               </span>
