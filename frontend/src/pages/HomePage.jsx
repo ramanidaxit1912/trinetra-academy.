@@ -212,7 +212,7 @@ export default function HomePage() {
         }}>
 
           {/* Left Text / CTA Content */}
-          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'rgba(255, 255, 255, 0.14)', backdropFilter: 'blur(2px)', WebkitBackdropFilter: 'blur(2px)', padding: '22px 24px', borderRadius: 18, border: '1px solid rgba(255, 255, 255, 0.45)' }}>
+          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'transparent', padding: '10px 4px', textShadow: '0 1px 8px rgba(255, 255, 255, 0.9)' }}>
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: 6,
               background: '#f8fafc',
@@ -265,13 +265,11 @@ export default function HomePage() {
           {/* Right Marketing Carousel Container */}
           <div style={{ flex: '1 1 340px', maxWidth: 420, margin: '0 auto', width: '100%', zIndex: 1 }}>
             <div style={{
-              background: 'rgba(255, 255, 255, 0.15)',
-              backdropFilter: 'blur(2px)',
-              WebkitBackdropFilter: 'blur(2px)',
+              background: 'transparent',
               borderRadius: 22,
-              padding: '13px 13px 15px',
-              border: '1px solid rgba(255, 255, 255, 0.48)',
-              boxShadow: '0 4px 18px rgba(1, 71, 81, 0.06)',
+              padding: '8px',
+              border: 'none',
+              boxShadow: 'none',
               position: 'relative'
             }}>
               
@@ -285,11 +283,11 @@ export default function HomePage() {
                   overflow: 'hidden',
                   position: 'relative',
                   cursor: 'zoom-in',
-                  background: 'rgba(255, 255, 255, 0.06)',
+                  background: 'transparent',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  border: '1px solid rgba(255, 255, 255, 0.35)'
+                  border: 'none'
                 }}
                 title="ક્લિક કરીને મોટું પોસ્ટર જુઓ (Zoom HD)"
               >
@@ -668,7 +666,7 @@ export default function HomePage() {
       </div>
 
       {/* ── About Us Section ── */}
-      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(255, 255, 255, 0.14)' }}>
+      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
 
           {/* Heading */}
@@ -714,7 +712,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Dynamic Dhamaka Offers Section ── */}
-      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(243, 247, 251, 0.14)' }}>
+      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
             <div style={{ display: 'inline-block', background: 'rgba(239,68,68,0.15)', color: '#f87171', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(239,68,68,0.3)' }}>

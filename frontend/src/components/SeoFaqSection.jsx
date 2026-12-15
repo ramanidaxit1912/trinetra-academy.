@@ -29,8 +29,8 @@ export default function SeoFaqSection() {
       aria-labelledby="seo-faq-heading"
       style={{
         padding: 'clamp(36px, 6vw, 60px) 16px',
-        background: 'rgba(243, 247, 251, 0.16)',
-        borderTop: '1px solid rgba(17, 24, 39, 0.06)',
+        background: 'transparent',
+        borderTop: 'none',
       }}
     >
       <div style={{ maxWidth: 960, margin: '0 auto' }}>

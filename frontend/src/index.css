@@ -5870,9 +5870,7 @@ textarea:focus-visible {
 /* ─── HomePage Responsive Empty Classroom Background (Desktop vs Mobile) ─── */
 .home-classroom-bg {
   background-color: #f3f7fb;
-  background-image:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, rgba(243, 247, 251, 0.1) 100%),
-    url('/images/classroom_bg_desktop.jpg');
+  background-image: url('/images/classroom_bg_desktop.jpg');
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
@@ -5881,9 +5879,7 @@ textarea:focus-visible {
 
 @media (max-width: 768px) {
   .home-classroom-bg {
-    background-image:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(243, 247, 251, 0.12) 100%),
-      url('/images/classroom_bg_mobile.jpg');
+    background-image: url('/images/classroom_bg_mobile.jpg');
     background-attachment: scroll;
     background-position: center top;
   }
