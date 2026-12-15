@@ -212,7 +212,7 @@ export default function HomePage() {
         }}>
 
           {/* Left Text / CTA Content */}
-          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'rgba(255, 255, 255, 0.62)', backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)', padding: '22px 24px', borderRadius: 18, border: '1px solid rgba(255, 255, 255, 0.75)' }}>
+          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'rgba(255, 255, 255, 0.28)', backdropFilter: 'blur(4px)', WebkitBackdropFilter: 'blur(4px)', padding: '22px 24px', borderRadius: 18, border: '1px solid rgba(255, 255, 255, 0.55)' }}>
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: 6,
               background: '#f8fafc',
@@ -265,11 +265,13 @@ export default function HomePage() {
           {/* Right Marketing Carousel Container */}
           <div style={{ flex: '1 1 340px', maxWidth: 420, margin: '0 auto', width: '100%', zIndex: 1 }}>
             <div style={{
-              background: 'linear-gradient(180deg, #131d31 0%, #0c1322 100%)',
+              background: 'rgba(255, 255, 255, 0.32)',
+              backdropFilter: 'blur(6px)',
+              WebkitBackdropFilter: 'blur(6px)',
               borderRadius: 22,
               padding: '13px 13px 15px',
-              border: '1.5px solid rgba(17, 24, 39, 0.12)',
-              boxShadow: '0 24px 60px -12px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(17, 24, 39, 0.06), 0 0 30px rgba(1, 71, 81, 0.15)',
+              border: '1px solid rgba(255, 255, 255, 0.6)',
+              boxShadow: '0 8px 28px rgba(1, 71, 81, 0.1)',
               position: 'relative'
             }}>
               
@@ -283,12 +285,11 @@ export default function HomePage() {
                   overflow: 'hidden',
                   position: 'relative',
                   cursor: 'zoom-in',
-                  background: '#070b14',
+                  background: 'rgba(255, 255, 255, 0.16)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  border: '1px solid rgba(17, 24, 39, 0.06)',
-                  boxShadow: 'inset 0 0 20px rgba(0,0,0,0.6)'
+                  border: '1px solid rgba(255, 255, 255, 0.45)'
                 }}
                 title="ક્લિક કરીને મોટું પોસ્ટર જુઓ (Zoom HD)"
               >
@@ -386,21 +387,19 @@ export default function HomePage() {
                   margin: 0,
                   lineHeight: 1.32,
                   letterSpacing: '-0.01em',
-                  fontFamily: 'Hind Vadodara, sans-serif',
-                  textShadow: '0 2px 8px rgba(0,0,0,0.5)'
+                  fontFamily: 'Hind Vadodara, sans-serif'
                 }}>
                   {currentPoster.title}
                 </h3>
 
-                {/* Subtitle (Golden Amber) */}
+                {/* Subtitle */}
                 {currentPoster.subtitle && (
                   <div style={{
-                    color: '#00d37f',
+                    color: '#006b7b',
                     fontSize: 'clamp(0.88rem, 2.5vw, 0.98rem)',
                     fontWeight: 700,
                     lineHeight: 1.45,
-                    fontFamily: 'Hind Vadodara, sans-serif',
-                    textShadow: '0 1px 3px rgba(0,0,0,0.4)'
+                    fontFamily: 'Hind Vadodara, sans-serif'
                   }}>
                     {currentPoster.subtitle}
                   </div>
@@ -545,9 +544,9 @@ export default function HomePage() {
                     📄 પ્રેક્ટિસ PDF
                   </span>
                   <span style={{
-                    background: 'rgba(245, 158, 11, 0.12)',
-                    border: '1px solid rgba(245, 158, 11, 0.25)',
-                    color: '#fcd34d',
+                    background: '#ffeeb4',
+                    border: '1px solid rgba(1, 71, 81, 0.28)',
+                    color: '#014751',
                     borderRadius: 6,
                     fontSize: '0.7rem',
                     fontWeight: 700,
