@@ -12,7 +12,7 @@ export function ConfettiCanvas({ duration = 3500 }) {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
-    const colors = ['#E8622A', '#9a3412', '#15803d', '#f43f5e', '#E8622A', '#E8622A'];
+    const colors = ['#014751', '#014751', '#014751', '#f43f5e', '#014751', '#014751'];
     const particleCount = 75;
     const particles = [];
 
@@ -102,10 +102,10 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🥇',
       title: 'સુવર્ણ ટોપર (Gold Topper)',
       desc: '૮૫%+ શાનદાર સ્કોર પ્રાપ્ત કર્યો!',
-      grad: 'linear-gradient(135deg,#f59e0b,#d97706)',
-      border: '#9a3412',
+      grad: 'linear-gradient(135deg,#00d37f,#014751)',
+      border: '#014751',
       bg: '#fffbeb',
-      color: '#92400e'
+      color: '#014751'
     });
   } else if (pct >= 65) {
     badges.push({
@@ -113,9 +113,9 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🥈',
       title: 'સ્ટાર પરફોર્મર (Silver Star)',
       desc: 'સફળતાપૂર્વક ઉત્કૃષ્ટ પાસિંગ સ્કોર!',
-      grad: 'linear-gradient(135deg,#64748b,#475569)',
-      border: '#374151',
-      bg: '#111827',
+      grad: 'linear-gradient(135deg,#586e85,#425e6a)',
+      border: '#445d65',
+      bg: '#014751',
       color: '#334155'
     });
   }
@@ -126,10 +126,10 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '⚡',
       title: 'સ્પીડ માસ્ટર (Speed Master)',
       desc: `પ્રશ્ન દીઠ સરેરાશ માત્ર ${Math.round(avgTimePerQ)} સેકન્ડમાં ઝડપી નિર્ણય!`,
-      grad: 'linear-gradient(135deg,#E8622A,#9a3412)',
-      border: '#1f2937',
+      grad: 'linear-gradient(135deg,#014751,#014751)',
+      border: '#014751',
       bg: '#f0f9ff',
-      color: '#9a3412'
+      color: '#014751'
     });
   }
 
@@ -139,7 +139,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🎯',
       title: 'ચોકસાઈ ચેમ્પિયન (90%+ Accuracy)',
       desc: 'અચૂક અને સચોટ જવાબો!',
-      grad: 'linear-gradient(135deg,#059669,#047857)',
+      grad: 'linear-gradient(135deg,#00a865,#014751)',
       border: '#a7f3d0',
       bg: '#ecfdf5',
       color: '#065f46'
@@ -152,8 +152,8 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🚀',
       title: 'પ્રેક્ટિસ યોદ્ધા (Consistent Warrior)',
       desc: 'સતત ૩ કે વધુ ટેસ્ટ આપીને લગન સાબિત કરી!',
-      grad: 'linear-gradient(135deg,#E8622A,#9a3412)',
-      border: '#9a3412',
+      grad: 'linear-gradient(135deg,#014751,#014751)',
+      border: '#014751',
       bg: '#f5f3ff',
       color: '#5b21b6'
     });
@@ -165,8 +165,8 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🌱',
       title: 'પ્રયાસશીલ વિદ્યાર્થી (Keep Growing)',
       desc: 'સતત મહાવરો તમને આગળ લઈ જશે!',
-      grad: 'linear-gradient(135deg,#E8622A,#C94E1B)',
-      border: '#1f2937',
+      grad: 'linear-gradient(135deg,#014751,#006b7b)',
+      border: '#014751',
       bg: '#eff6ff',
       color: '#1e40af'
     });
@@ -174,7 +174,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
 
   return (
     <div style={{ margin: '14px 0 18px' }}>
-      <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#475569', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6, textTransform: 'uppercase' }}>
+      <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#425e6a', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6, textTransform: 'uppercase' }}>
         <span>🎖️</span> તમારા અચીવમેન્ટ બેજ (Earned Badges):
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 10 }}>
@@ -191,7 +191,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
           }}>
             <div style={{
               width: 42, height: 42, borderRadius: 12,
-              background: b.grad, color: '#111827',
+              background: b.grad, color: '#014751',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: '1.35rem', flexShrink: 0,
               boxShadow: '0 4px 12px rgba(0,0,0,0.18)'
@@ -202,7 +202,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
               <div style={{ fontSize: '0.88rem', fontWeight: 900, color: b.color, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                 {b.title}
               </div>
-              <div style={{ fontSize: '0.74rem', color: '#475569', lineHeight: 1.3, marginTop: 2, fontWeight: 600 }}>
+              <div style={{ fontSize: '0.74rem', color: '#425e6a', lineHeight: 1.3, marginTop: 2, fontWeight: 600 }}>
                 {b.desc}
               </div>
             </div>

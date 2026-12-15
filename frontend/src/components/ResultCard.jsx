@@ -33,9 +33,9 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
   const avgTimePerQ = answeredQuestions.length > 0 ? (totalTimeSpent / answeredQuestions.length) : 0;
 
   const getGrade = (pct) => {
-    if (pct >= 90) return { label: 'A+ Outstanding!', color: '#059669' };
-    if (pct >= 75) return { label: 'A Very Good!', color: '#E8622A' };
-    if (pct >= 60) return { label: 'B Pass!', color: '#d97706' };
+    if (pct >= 90) return { label: 'A+ Outstanding!', color: '#00a865' };
+    if (pct >= 75) return { label: 'A Very Good!', color: '#014751' };
+    if (pct >= 60) return { label: 'B Pass!', color: '#014751' };
     return { label: 'C Need Improvement', color: '#ef4444' };
   };
 
@@ -48,14 +48,14 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
       {isPassing && <ConfettiCanvas duration={4000} />}
 
       {/* Score Banner */}
-      <div className="card" style={{ padding: '32px 24px', textAlign: 'center', marginBottom: 20, background: isPassing ? 'linear-gradient(135deg,#ecfdf5,#d1fae5)' : 'linear-gradient(135deg,#fef2f2,#fee2e2)', border: isPassing ? '2px solid #15803d' : '2px solid #fca5a5' }}>
+      <div className="card" style={{ padding: '32px 24px', textAlign: 'center', marginBottom: 20, background: isPassing ? 'linear-gradient(135deg,#ecfdf5,#d1fae5)' : 'linear-gradient(135deg,#fef2f2,#fee2e2)', border: isPassing ? '2px solid #014751' : '2px solid #fca5a5' }}>
         <div style={{ fontSize: '3.5rem', marginBottom: 8 }}>
           {isPassing ? '🎉' : '📖'}
         </div>
 
         {percentage != null ? (
           <>
-            <div style={{ fontSize: '3rem', fontWeight: 900, color: isPassing ? '#059669' : '#ef4444', lineHeight: 1.2, marginBottom: 4 }}>
+            <div style={{ fontSize: '3rem', fontWeight: 900, color: isPassing ? '#00a865' : '#ef4444', lineHeight: 1.2, marginBottom: 4 }}>
               {mcqScore} / {totalMCQ}
             </div>
             <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#f8fafc', marginBottom: 8 }}>
@@ -73,7 +73,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
           </div>
         )}
 
-        <p className="gu-text" style={{ color: '#475569', fontSize: '0.9rem', marginTop: 14 }}>
+        <p className="gu-text" style={{ color: '#425e6a', fontSize: '0.9rem', marginTop: 14 }}>
           ⏰ {new Date(submittedAt).toLocaleString('gu-IN')}
         </p>
       </div>
@@ -94,7 +94,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
               📊 પ્રશ્નવાર પરિણામ & સ્પીડોમીટર (Question Analysis)
             </h3>
             {avgTimePerQ > 0 && (
-              <span style={{ fontSize: '0.78rem', background: '#eff6ff', color: '#1e40af', padding: '3px 10px', borderRadius: 20, fontWeight: 700, border: '1px solid #1f2937' }}>
+              <span style={{ fontSize: '0.78rem', background: '#eff6ff', color: '#1e40af', padding: '3px 10px', borderRadius: 20, fontWeight: 700, border: '1px solid #014751' }}>
                 ⚡ સરેરાશ સ્પીડ: {Math.round(avgTimePerQ)}s / પ્રશ્ન
               </span>
             )}
@@ -134,8 +134,8 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
               return (
                 <div key={q.id} style={{
                   padding: '14px 16px', borderRadius: 12,
-                  background: isCorrect ? '#f0fdf4' : isWrong ? '#fef2f2' : '#111827',
-                  border: `1.5px solid ${isCorrect ? '#86efac' : isWrong ? '#fca5a5' : '#1f2937'}`
+                  background: isCorrect ? '#f0fdf4' : isWrong ? '#fef2f2' : '#014751',
+                  border: `1.5px solid ${isCorrect ? '#86efac' : isWrong ? '#fca5a5' : '#014751'}`
                 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10, marginBottom: 10 }}>
                     <div className="gu-text" style={{ fontSize: '0.92rem', fontWeight: 800, color: '#f8fafc', flex: 1 }}>
@@ -143,7 +143,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                     </div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexShrink: 0 }}>
                       {timeSpent > 0 && (
-                        <span style={{ fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 12, background: timeSpent <= 30 ? '#dcfce7' : timeSpent <= 60 ? '#fef3c7' : '#fee2e2', color: timeSpent <= 30 ? '#166534' : timeSpent <= 60 ? '#92400e' : '#991b1b' }}>
+                        <span style={{ fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 12, background: timeSpent <= 30 ? '#e6fcf2' : timeSpent <= 60 ? '#fef3c7' : '#fee2e2', color: timeSpent <= 30 ? '#166534' : timeSpent <= 60 ? '#014751' : '#991b1b' }}>
                           ⏱️ {timeSpent}s {timeSpent <= 30 ? '⚡' : ''}
                         </span>
                       )}
@@ -156,7 +156,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                   {/* Question Image if any */}
                   {(q.image || q.imageUrl) && (
                     <div style={{ textAlign: 'center', marginBottom: 10 }}>
-                      <img src={q.image || q.imageUrl} alt="Q" style={{ maxHeight: 120, maxWidth: '100%', borderRadius: 8, border: '1px solid #374151' }} />
+                      <img src={q.image || q.imageUrl} alt="Q" style={{ maxHeight: 120, maxWidth: '100%', borderRadius: 8, border: '1px solid #445d65' }} />
                     </div>
                   )}
 
@@ -166,11 +166,11 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                       const isSel = selected === o.key;
                       const isTarget = q.correctOpt === o.key;
                       let bg = '#ffffff';
-                      let bdr = '#1f2937';
+                      let bdr = '#014751';
                       let badge = null;
 
                       if (isTarget) {
-                        bg = '#dcfce7';
+                        bg = '#e6fcf2';
                         bdr = '#86efac';
                         badge = <span style={{ color: '#166534', fontWeight: 800, fontSize: '0.75rem', marginLeft: 6 }}>[🎯 સાચો જવાબ]</span>;
                       }
@@ -185,13 +185,13 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                       }
 
                       return (
-                        <div key={o.key} style={{ padding: '8px 12px', borderRadius: 8, background: bg, border: `1.5px solid ${bdr}`, fontSize: '0.85rem', color: '#111827', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                        <div key={o.key} style={{ padding: '8px 12px', borderRadius: 8, background: bg, border: `1.5px solid ${bdr}`, fontSize: '0.85rem', color: '#014751', display: 'flex', flexDirection: 'column', gap: 4 }}>
                           <div>
                             <strong>{o.key}.</strong> {o.text} {badge}
                           </div>
                           {o.img && (
                             <div style={{ marginTop: 2, textAlign: 'center' }}>
-                              <img src={o.img} alt={`Opt ${o.key}`} style={{ maxHeight: 70, maxWidth: '100%', borderRadius: 4, border: '1px solid #374151' }} />
+                              <img src={o.img} alt={`Opt ${o.key}`} style={{ maxHeight: 70, maxWidth: '100%', borderRadius: 4, border: '1px solid #445d65' }} />
                             </div>
                           )}
                         </div>
@@ -199,8 +199,8 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                     })}
                   </div>
 
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: '#64748b', borderTop: '1px dashed #374151', paddingTop: 6 }}>
-                    <span>તમે ટીક કરેલ જવાબ: <strong style={{ color: isCorrect ? '#166534' : isWrong ? '#991b1b' : '#64748b' }}>{selected || 'અનુત્તર'}</strong></span>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: '#586e85', borderTop: '1px dashed #445d65', paddingTop: 6 }}>
+                    <span>તમે ટીક કરેલ જવાબ: <strong style={{ color: isCorrect ? '#166534' : isWrong ? '#991b1b' : '#586e85' }}>{selected || 'અનુત્તર'}</strong></span>
                     <span>સાચો જવાબ: <strong style={{ color: '#166534' }}>{q.correctOpt}</strong></span>
                   </div>
                 </div>
@@ -212,10 +212,10 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
 
       {/* Teacher Remarks (if any) */}
       {result.teacherMarks && (
-        <div className="card" style={{ padding: 20, marginBottom: 20, background: '#eff6ff', border: '1px solid #1f2937' }}>
+        <div className="card" style={{ padding: 20, marginBottom: 20, background: '#eff6ff', border: '1px solid #014751' }}>
           <h3 style={{ fontWeight: 700, color: '#1e40af', marginBottom: 10 }}>📋 Teacher Evaluation</h3>
           <div style={{ fontSize: '1rem' }}>
-            <span style={{ color: '#059669', fontWeight: 700 }}>Marks: {result.teacherMarks}</span>
+            <span style={{ color: '#00a865', fontWeight: 700 }}>Marks: {result.teacherMarks}</span>
           </div>
           {result.remarks && (
             <p className="gu-text" style={{ color: '#ffffff', marginTop: 8, fontStyle: 'italic' }}>

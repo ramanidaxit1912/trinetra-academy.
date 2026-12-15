@@ -15,7 +15,7 @@ const DEFAULT_CAROUSEL = [
     badge: 'BEST SELLER',
     price: '₹149',
     oldPrice: '₹299',
-    tagColor: '#E8622A',
+    tagColor: '#014751',
     waMessage: 'મને TET-2 ગણિત ટેસ્ટ સિરીઝ ₹149 માટે વિગત આપો.',
     linkUrl: '/exam'
   },
@@ -27,7 +27,7 @@ const DEFAULT_CAROUSEL = [
     badge: '50% OFF',
     price: '₹149',
     oldPrice: '₹299',
-    tagColor: '#059669',
+    tagColor: '#00a865',
     waMessage: 'મને TET-2 વિજ્ઞાન ટેસ્ટ સિરીઝ ₹149 માટે વિગત આપો.',
     linkUrl: '/exam'
   },
@@ -39,7 +39,7 @@ const DEFAULT_CAROUSEL = [
     badge: 'POPULAR',
     price: '₹149',
     oldPrice: '₹299',
-    tagColor: '#E8622A',
+    tagColor: '#014751',
     waMessage: 'મને TET-2 સામાજિક વિજ્ઞાન ટેસ્ટ સિરીઝ ₹149 માટે વિગત આપો.',
     linkUrl: '/exam'
   },
@@ -51,7 +51,7 @@ const DEFAULT_CAROUSEL = [
     badge: 'SUPER SAVER',
     price: '₹99',
     oldPrice: '₹199',
-    tagColor: '#d97706',
+    tagColor: '#014751',
     waMessage: 'મને ગુજરાતી વર્ણનાત્મક PDF ₹99 માટે વિગત આપો.',
     linkUrl: '/materials'
   },
@@ -61,7 +61,7 @@ const DEFAULT_OFFERS = [
   {
     id: 1,
     badge: '🔥 SUPER SAVER',
-    tagColor: '#d97706',
+    tagColor: '#014751',
     couponCode: 'GUJ99',
     title: 'ગુજરાતી વર્ણનાત્મક PDF',
     description: 'ALL Lecture PDF, Grammar PDF, Reference + Full Mock Test',
@@ -73,7 +73,7 @@ const DEFAULT_OFFERS = [
   {
     id: 2,
     badge: '💥 50% DISCOUNT',
-    tagColor: '#E8622A',
+    tagColor: '#014751',
     couponCode: 'TET50',
     title: 'TET-2 SPECIAL (ગણિત/વિજ્ઞાન/સામ.)',
     description: 'ધોરણ ૬,૭,૮ Chapter-wise MCQ Test + PDF (નવા Textbook)',
@@ -203,7 +203,7 @@ export default function HomePage() {
       <Navbar />
 
       {/* ── Hero Section with Dynamic Carousel ── */}
-      <section className="hero-section" style={{ position: 'relative', padding: ' clamp(30px, 5vw, 60px) 16px', background: 'radial-gradient(ellipse at top, #9a3412 0%, #f8fafc 70%)' }}>
+      <section className="hero-section" style={{ position: 'relative', padding: ' clamp(30px, 5vw, 60px) 16px', background: 'radial-gradient(ellipse at top, #014751 0%, #f8fafc 70%)' }}>
         <div style={{
           maxWidth: 1180, margin: '0 auto', width: '100%',
           display: 'flex', alignItems: 'center', gap: 32,
@@ -216,10 +216,10 @@ export default function HomePage() {
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: 6,
               background: '#f8fafc',
-              color: '#9a3412',
+              color: '#014751',
               fontWeight: 900, fontSize: '0.82rem',
               padding: '6px 14px', borderRadius: 20, marginBottom: 16,
-              border: '1.5px solid #d97706',
+              border: '1.5px solid #014751',
               boxShadow: '0 4px 14px rgba(0,0,0,0.4)'
             }}>
               <Sparkles size={14} /> Trinetra Online Academy — શિક્ષક ભરતી સ્પેશિયલ
@@ -228,19 +228,19 @@ export default function HomePage() {
             <h1 style={{
               fontSize: 'clamp(1.42rem, 5.2vw, 2.4rem)',
               fontWeight: 900,
-              color: '#111827',
+              color: '#014751',
               lineHeight: 1.35,
               marginBottom: 12,
               letterSpacing: '-0.2px'
             }}>
               <div>મહેનત તમારી, માર્ગદર્શન અમારું</div>
-              <div style={{ color: '#9a3412', textShadow: '0 2px 14px rgba(251,191,36,0.4)', marginTop: 4, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              <div style={{ color: '#014751', textShadow: '0 2px 14px rgba(251,191,36,0.4)', marginTop: 4, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                 <span>✨ સફળતા તમારી! 🏆</span>
               </div>
             </h1>
 
             <p className="gu-text" style={{
-              color: '#111827', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
+              color: '#014751', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
               marginBottom: 18, lineHeight: 1.65, maxWidth: 540
             }}>
               TET-1, TET-2, TAT (માધ્યમિક & ઉચ્ચતર માધ્યમિક) અને તમામ શિક્ષક ભરતી પરીક્ષાઓ માટે વિષયવાર MCQ ટેસ્ટ, પાઠ્યપુસ્તક આધારિત PDF મટીરીયલ અને ઓનલાઇન મોક ટેસ્ટ પ્લેટફોર્મ.
@@ -248,13 +248,13 @@ export default function HomePage() {
 
             {/* Micro Highlights Glass Badges */}
             <div style={{ display: 'flex', gap: 7, marginTop: 12, marginBottom: 18, flexWrap: 'wrap' }}>
-              <span style={{ background: '#052e16', border: '1.5px solid #22c55e', color: '#86efac', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
+              <span style={{ background: '#052e16', border: '1.5px solid #00d37f', color: '#86efac', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
                 ✓ TET & TAT ટેસ્ટ સિરીઝ
               </span>
-              <span style={{ background: '#082f49', border: '1.5px solid #E8622A', color: '#7dd3fc', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
+              <span style={{ background: '#082f49', border: '1.5px solid #014751', color: '#7dd3fc', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
                 ✓ NCERT / GCERT મટીરીયલ
               </span>
-              <span style={{ background: '#451a03', border: '1.5px solid #f59e0b', color: '#9a3412', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
+              <span style={{ background: '#451a03', border: '1.5px solid #00d37f', color: '#014751', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
                 ✓ ઓલ ગુજરાત લાઈવ રેન્ક
               </span>
             </div>
@@ -269,7 +269,7 @@ export default function HomePage() {
               borderRadius: 22,
               padding: '13px 13px 15px',
               border: '1.5px solid rgba(17, 24, 39, 0.12)',
-              boxShadow: '0 24px 60px -12px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(17, 24, 39, 0.06), 0 0 30px rgba(232, 98, 42, 0.15)',
+              boxShadow: '0 24px 60px -12px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(17, 24, 39, 0.06), 0 0 30px rgba(1, 71, 81, 0.15)',
               position: 'relative'
             }}>
               
@@ -296,7 +296,7 @@ export default function HomePage() {
                 {currentPoster.badge && (
                   <div style={{
                     position: 'absolute', top: 12, left: 12,
-                    background: currentPoster.tagColor || (currentPoster.badge.toUpperCase().includes('BEST') ? '#ea580c' : '#f59e0b'),
+                    background: currentPoster.tagColor || (currentPoster.badge.toUpperCase().includes('BEST') ? '#ea580c' : '#00d37f'),
                     color: 'white', fontWeight: 900, fontSize: '0.74rem',
                     padding: '4px 11px', borderRadius: 20, zIndex: 3,
                     boxShadow: '0 2px 10px rgba(0,0,0,0.5)',
@@ -311,7 +311,7 @@ export default function HomePage() {
                 {/* Zoom Icon Hint (Bottom Right as in reference image) */}
                 <div style={{
                   position: 'absolute', bottom: 10, right: 10,
-                  background: 'rgba(255, 255, 255, 0.86)', color: '#111827',
+                  background: 'rgba(255, 255, 255, 0.86)', color: '#014751',
                   fontSize: '0.74rem', fontWeight: 800,
                   padding: '4px 11px', borderRadius: 20,
                   display: 'flex', alignItems: 'center', gap: 5,
@@ -345,7 +345,7 @@ export default function HomePage() {
                   onClick={(e) => { e.stopPropagation(); handlePrev(); }}
                   style={{
                     position: 'absolute', left: 8, top: '50%', transform: 'translateY(-50%)',
-                    background: 'rgba(255, 255, 255, 0.86)', color: '#111827', border: '1px solid rgba(255,255,255,0.25)',
+                    background: 'rgba(255, 255, 255, 0.86)', color: '#014751', border: '1px solid rgba(255,255,255,0.25)',
                     width: 33, height: 33, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
                     cursor: 'pointer', zIndex: 4, backdropFilter: 'blur(6px)',
                     boxShadow: '0 4px 12px rgba(0,0,0,0.5)'
@@ -360,7 +360,7 @@ export default function HomePage() {
                   onClick={(e) => { e.stopPropagation(); handleNext(); }}
                   style={{
                     position: 'absolute', right: 8, top: '50%', transform: 'translateY(-50%)',
-                    background: 'rgba(255, 255, 255, 0.86)', color: '#111827', border: '1px solid rgba(255,255,255,0.25)',
+                    background: 'rgba(255, 255, 255, 0.86)', color: '#014751', border: '1px solid rgba(255,255,255,0.25)',
                     width: 33, height: 33, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
                     cursor: 'pointer', zIndex: 4, backdropFilter: 'blur(6px)',
                     boxShadow: '0 4px 12px rgba(0,0,0,0.5)'
@@ -380,7 +380,7 @@ export default function HomePage() {
               }}>
                 {/* Title */}
                 <h3 style={{
-                  color: '#111827',
+                  color: '#014751',
                   fontWeight: 900,
                   fontSize: 'clamp(1.15rem, 3.4vw, 1.32rem)',
                   margin: 0,
@@ -395,7 +395,7 @@ export default function HomePage() {
                 {/* Subtitle (Golden Amber) */}
                 {currentPoster.subtitle && (
                   <div style={{
-                    color: '#f59e0b',
+                    color: '#00d37f',
                     fontSize: 'clamp(0.88rem, 2.5vw, 0.98rem)',
                     fontWeight: 700,
                     lineHeight: 1.45,
@@ -428,8 +428,8 @@ export default function HomePage() {
 
                   return (
                     <div style={{
-                      background: 'linear-gradient(135deg, rgba(34, 197, 94, 0.08) 0%, rgba(255, 255, 255, 0.86) 100%)',
-                      border: '1.5px solid rgba(34, 197, 94, 0.3)',
+                      background: 'linear-gradient(135deg, rgba(0, 211, 127, 0.08) 0%, rgba(255, 255, 255, 0.86) 100%)',
+                      border: '1.5px solid rgba(0, 211, 127, 0.3)',
                       borderRadius: 14,
                       padding: '10px 14px',
                       display: 'flex',
@@ -444,14 +444,14 @@ export default function HomePage() {
                         <div style={{ display: 'flex', alignItems: 'baseline', gap: 10 }}>
                           {/* Discounted Offer Price */}
                           {currentPoster.price && (
-                            <div style={{ display: 'flex', alignItems: 'flex-start', color: '#22c55e' }}>
+                            <div style={{ display: 'flex', alignItems: 'flex-start', color: '#00d37f' }}>
                               <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#4ade80' }}>₹</span>
                               <span style={{
                                 fontSize: 'clamp(1.45rem, 4.2vw, 1.85rem)',
                                 fontWeight: 900,
                                 lineHeight: 1,
                                 letterSpacing: '-0.02em',
-                                textShadow: '0 0 16px rgba(34, 197, 94, 0.5)'
+                                textShadow: '0 0 16px rgba(0, 211, 127, 0.5)'
                               }}>
                                 {pNew !== null ? pNew : currentPoster.price.replace(/[^\d]/g, '') || currentPoster.price}
                               </span>
@@ -461,7 +461,7 @@ export default function HomePage() {
                           {/* Strikethrough Old Price */}
                           {currentPoster.oldPrice && (
                             <span style={{
-                              color: '#4b5563',
+                              color: '#445d65',
                               textDecoration: 'line-through',
                               fontSize: '1.02rem',
                               fontWeight: 700,
@@ -478,7 +478,7 @@ export default function HomePage() {
                             🎉 તમારી બચત: ₹{savingsAmount}
                           </div>
                         ) : (
-                          <div style={{ color: '#4b5563', fontSize: '0.72rem', fontWeight: 700, marginTop: 2 }}>
+                          <div style={{ color: '#445d65', fontSize: '0.72rem', fontWeight: 700, marginTop: 2 }}>
                             ⚡ સ્પેશિયલ ઓફર પ્રાઇસ
                           </div>
                         )}
@@ -486,7 +486,7 @@ export default function HomePage() {
 
                       {/* Right Flaming Discount Tag */}
                       <div style={{
-                        background: 'linear-gradient(135deg, #ef4444 0%, #ea580c 50%, #f59e0b 100%)',
+                        background: 'linear-gradient(135deg, #ef4444 0%, #ea580c 50%, #00d37f 100%)',
                         color: '#ffffff',
                         padding: '6px 14px',
                         borderRadius: 20,
@@ -517,9 +517,9 @@ export default function HomePage() {
                   marginTop: 4
                 }}>
                   <span style={{
-                    background: 'rgba(232, 98, 42, 0.12)',
-                    border: '1px solid rgba(232, 98, 42, 0.25)',
-                    color: '#111827',
+                    background: 'rgba(1, 71, 81, 0.12)',
+                    border: '1px solid rgba(1, 71, 81, 0.25)',
+                    color: '#014751',
                     borderRadius: 6,
                     fontSize: '0.7rem',
                     fontWeight: 700,
@@ -531,9 +531,9 @@ export default function HomePage() {
                     ⚡ ઓનલાઈન મોક ટેસ્ટ
                   </span>
                   <span style={{
-                    background: 'rgba(16, 185, 129, 0.12)',
-                    border: '1px solid rgba(16, 185, 129, 0.25)',
-                    color: '#15803d',
+                    background: 'rgba(0, 211, 127, 0.12)',
+                    border: '1px solid rgba(0, 211, 127, 0.25)',
+                    color: '#014751',
                     borderRadius: 6,
                     fontSize: '0.7rem',
                     fontWeight: 700,
@@ -568,7 +568,7 @@ export default function HomePage() {
                   target="_blank"
                   rel="noreferrer"
                   style={{
-                    background: 'linear-gradient(135deg, #C94E1B 0%, #E8622A 50%, #E8622A 100%)',
+                    background: 'linear-gradient(135deg, #006b7b 0%, #014751 50%, #014751 100%)',
                     color: 'white',
                     padding: '10px 16px',
                     borderRadius: 10,
@@ -580,7 +580,7 @@ export default function HomePage() {
                     gap: 8,
                     flex: 1,
                     justifyContent: 'center',
-                    boxShadow: '0 6px 18px rgba(232, 98, 42,0.45)',
+                    boxShadow: '0 6px 18px rgba(1, 71, 81,0.45)',
                     border: '1px solid rgba(255,255,255,0.22)',
                     letterSpacing: '0.2px'
                   }}
@@ -593,7 +593,7 @@ export default function HomePage() {
                     to={currentPoster.linkUrl.startsWith('/') ? currentPoster.linkUrl : '/exam'}
                     style={{
                       background: 'rgba(17, 24, 39, 0.06)',
-                      color: '#111827',
+                      color: '#014751',
                       border: '1px solid rgba(255,255,255,0.18)',
                       padding: '10px 14px',
                       borderRadius: 10,
@@ -629,7 +629,7 @@ export default function HomePage() {
                     style={{
                       width: heroIdx === i ? 22 : 6, height: 6,
                       borderRadius: 4, border: 'none', cursor: 'pointer',
-                      background: heroIdx === i ? '#E8622A' : 'rgba(17, 24, 39, 0.22)',
+                      background: heroIdx === i ? '#014751' : 'rgba(17, 24, 39, 0.22)',
                       transition: 'width 0.2s ease-out, background 0.2s ease-out', padding: 0
                     }}
                   />
@@ -644,7 +644,7 @@ export default function HomePage() {
 
       {/* ── Quick Stats Strip ── */}
       <div style={{
-        background: '#9a3412', color: 'white',
+        background: '#014751', color: 'white',
         padding: '12px 16px',
         borderTop: '1px solid rgba(17, 24, 39, 0.12)',
         borderBottom: '1px solid rgba(17, 24, 39, 0.12)'
@@ -661,8 +661,8 @@ export default function HomePage() {
             { num: '4+', label: 'મુખ્ય વિષયો (TET-2)' },
           ].map((s, i) => (
             <div key={i}>
-              <div style={{ fontSize: 'clamp(1rem, 4vw, 1.5rem)', fontWeight: 900, color: '#9a3412' }}>{s.num}</div>
-              <div style={{ fontSize: 'clamp(0.68rem, 2vw, 0.82rem)', color: '#111827', fontWeight: 700 }}>{s.label}</div>
+              <div style={{ fontSize: 'clamp(1rem, 4vw, 1.5rem)', fontWeight: 900, color: '#014751' }}>{s.num}</div>
+              <div style={{ fontSize: 'clamp(0.68rem, 2vw, 0.82rem)', color: '#014751', fontWeight: 700 }}>{s.label}</div>
             </div>
           ))}
         </div>
@@ -674,13 +674,13 @@ export default function HomePage() {
 
           {/* Heading */}
           <div style={{ textAlign: 'center', marginBottom: 36 }}>
-            <div style={{ display: 'inline-block', background: 'rgba(232, 98, 42,0.15)', color: '#E8622A', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 12, border: '1.5px solid rgba(232, 98, 42,0.35)', boxShadow: '0 4px 14px rgba(232, 98, 42,0.2)' }}>
+            <div style={{ display: 'inline-block', background: 'rgba(1, 71, 81,0.15)', color: '#014751', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 12, border: '1.5px solid rgba(1, 71, 81,0.35)', boxShadow: '0 4px 14px rgba(1, 71, 81,0.2)' }}>
               🏛️ Trinetra Online Academy — શિક્ષક સજ્જતા મંચ
             </div>
             <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2.1rem)', fontWeight: 900, color: '#ffffff', marginBottom: 12, letterSpacing: '-0.2px' }}>
               ત્રિનેત્ર ઓનલાઇન એકેડેમી વિશે
             </h2>
-            <p className="gu-text" style={{ color: '#111827', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8 }}>
+            <p className="gu-text" style={{ color: '#014751', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8 }}>
               TET-1, TET-2, TAT (માધ્યમિક & ઉચ્ચતર) અને HMAT પરીક્ષાઓ માટે ગુજરાતનું સર્વશ્રેષ્ઠ અને વિશ્વસનીય સ્માર્ટ ઓનલાઇન મોક ટેસ્ટ & પ્રિપેરેશન પ્લેટફોર્મ.
             </p>
           </div>
@@ -702,12 +702,12 @@ export default function HomePage() {
                 boxShadow: '0 8px 24px rgba(0,0,0,0.3)',
                 transition: 'transform 0.2s, border-color 0.2s'
               }}
-              onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.borderColor = 'rgba(232, 98, 42,0.5)'; }}
+              onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.borderColor = 'rgba(1, 71, 81,0.5)'; }}
               onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.borderColor = 'rgba(17, 24, 39, 0.06)'; }}
               >
                 <div style={{ fontSize: '2.2rem', marginBottom: 12 }}>{c.emoji}</div>
-                <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1rem', color: '#111827', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
-                <p className="gu-text" style={{ color: '#4b5563', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
+                <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1rem', color: '#014751', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
+                <p className="gu-text" style={{ color: '#445d65', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
               </div>
             ))}
           </div>
@@ -721,10 +721,10 @@ export default function HomePage() {
             <div style={{ display: 'inline-block', background: 'rgba(239,68,68,0.15)', color: '#f87171', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(239,68,68,0.3)' }}>
               🔥 ખાસ સમય મર્યાદિત ઑફર્સ
             </div>
-            <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#111827', marginBottom: 6 }}>
+            <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#014751', marginBottom: 6 }}>
               ધમાકા ઑફર્સ (Dhamaka Offers)
             </h2>
-            <p className="gu-text" style={{ color: '#4b5563', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)' }}>
+            <p className="gu-text" style={{ color: '#445d65', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)' }}>
               TET-2 અને સ્પર્ધાત્મક પરીક્ષાની તૈયારી માટે ખાસ ડિસ્કાઉન્ટ પેકેજ & કૂપન કોડ્સ
             </p>
           </div>
@@ -786,7 +786,7 @@ export default function HomePage() {
             />
 
             <div style={{ padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, background: '#f8fafc' }}>
-              <span style={{ color: '#111827', fontSize: '0.85rem', fontWeight: 700 }}>
+              <span style={{ color: '#014751', fontSize: '0.85rem', fontWeight: 700 }}>
                 🎓 Trinetra Online Academy
               </span>
               <a
@@ -794,11 +794,11 @@ export default function HomePage() {
                 target="_blank"
                 rel="noreferrer"
                 style={{
-                  background: 'linear-gradient(135deg, #9a3412 0%, #E8622A 100%)',
+                  background: 'linear-gradient(135deg, #014751 0%, #014751 100%)',
                   color: 'white', padding: '8px 16px',
                   borderRadius: 8, fontWeight: 900, fontSize: '0.82rem',
                   textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
-                  boxShadow: '0 2px 10px rgba(232, 98, 42,0.4)',
+                  boxShadow: '0 2px 10px rgba(1, 71, 81,0.4)',
                   border: '1px solid rgba(255,255,255,0.2)'
                 }}
               >
@@ -814,15 +814,15 @@ export default function HomePage() {
 
       {/* ── Footer ── */}
       <footer id="contact" style={{
-        background: '#f8fafc', color: '#64748b',
+        background: '#f8fafc', color: '#586e85',
         textAlign: 'center', padding: '28px 16px 36px',
         borderTop: '1px solid rgba(17, 24, 39, 0.06)'
       }}>
-        <div style={{ marginBottom: 6, color: '#111827', fontWeight: 800, fontSize: 'clamp(0.95rem,3vw,1.15rem)' }}>
+        <div style={{ marginBottom: 6, color: '#014751', fontWeight: 800, fontSize: 'clamp(0.95rem,3vw,1.15rem)' }}>
           🎓 Trinetra Online Academy
         </div>
-        <div style={{ fontSize: 'clamp(0.85rem,3vw,0.95rem)', color: '#4b5563', marginBottom: 12 }}>
-          📞 WhatsApp / Helpline: <strong style={{ color: '#f59e0b' }}>8200405300</strong>
+        <div style={{ fontSize: 'clamp(0.85rem,3vw,0.95rem)', color: '#445d65', marginBottom: 12 }}>
+          📞 WhatsApp / Helpline: <strong style={{ color: '#00d37f' }}>8200405300</strong>
         </div>
 
         {/* 🌐 Social Links Strip */}
@@ -832,7 +832,7 @@ export default function HomePage() {
             target="_blank"
             rel="noreferrer"
             style={{
-              background: '#E8622A', color: 'white', padding: '6px 14px', borderRadius: 20,
+              background: '#014751', color: 'white', padding: '6px 14px', borderRadius: 20,
               fontSize: '0.8rem', fontWeight: 800, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
               boxShadow: '0 2px 8px rgba(2,132,199,0.3)'
             }}>
@@ -854,7 +854,7 @@ export default function HomePage() {
             target="_blank"
             rel="noreferrer"
             style={{
-              background: 'linear-gradient(135deg, #E8622A, #E8622A)', color: 'white', padding: '6px 14px', borderRadius: 20,
+              background: 'linear-gradient(135deg, #014751, #014751)', color: 'white', padding: '6px 14px', borderRadius: 20,
               fontSize: '0.8rem', fontWeight: 800, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
               boxShadow: '0 2px 8px rgba(236,72,153,0.3)'
             }}>
@@ -862,7 +862,7 @@ export default function HomePage() {
           </a>
         </div>
 
-        <div style={{ fontSize: 'clamp(0.72rem,2.5vw,0.8rem)', color: '#475569' }}>
+        <div style={{ fontSize: 'clamp(0.72rem,2.5vw,0.8rem)', color: '#425e6a' }}>
           © 2026 Trinetra Online Academy. All rights reserved.
         </div>
       </footer>
@@ -873,7 +873,7 @@ export default function HomePage() {
 function OfferCard({ offer, onZoom }) {
   const {
     badge = '🔥 SPECIAL OFFER',
-    tagColor = '#f59e0b',
+    tagColor = '#00d37f',
     title,
     subtitle,
     description,
@@ -922,7 +922,7 @@ function OfferCard({ offer, onZoom }) {
         {/* Badge & Poster Preview */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
           <span style={{
-            background: tagColor || '#f59e0b',
+            background: tagColor || '#00d37f',
             color: 'white',
             fontWeight: 900,
             fontSize: '0.74rem',
@@ -934,7 +934,7 @@ function OfferCard({ offer, onZoom }) {
           </span>
 
           {imageUrl && (
-            <span style={{ color: '#111827', fontSize: '0.75rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
+            <span style={{ color: '#014751', fontSize: '0.75rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
               🔍 ઝૂમ માટે ક્લિક કરો
             </span>
           )}
@@ -980,8 +980,8 @@ function OfferCard({ offer, onZoom }) {
               bottom: 10,
               right: 10,
               background: 'rgba(255, 255, 255, 0.86)',
-              border: '1px solid rgba(232, 98, 42,0.4)',
-              color: '#E8622A',
+              border: '1px solid rgba(1, 71, 81,0.4)',
+              color: '#014751',
               padding: '4px 10px',
               borderRadius: 8,
               fontSize: '0.72rem',
@@ -998,17 +998,17 @@ function OfferCard({ offer, onZoom }) {
         )}
 
         {/* Title */}
-        <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#111827', marginBottom: 6, lineHeight: 1.35 }}>
+        <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#014751', marginBottom: 6, lineHeight: 1.35 }}>
           {title}
         </h3>
 
         {subtitle && (
-          <div style={{ color: '#9a3412', fontSize: '0.84rem', fontWeight: 800, marginBottom: 8 }}>
+          <div style={{ color: '#014751', fontSize: '0.84rem', fontWeight: 800, marginBottom: 8 }}>
             {subtitle}
           </div>
         )}
 
-        <p className="gu-text" style={{ color: '#4b5563', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: 14 }}>
+        <p className="gu-text" style={{ color: '#445d65', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: 14 }}>
           {description}
         </p>
       </div>
@@ -1029,11 +1029,11 @@ function OfferCard({ offer, onZoom }) {
             boxShadow: 'inset 0 0 12px rgba(245,158,11,0.05)'
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <div style={{ background: 'rgba(245,158,11,0.25)', color: '#9a3412', width: 28, height: 28, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <div style={{ background: 'rgba(245,158,11,0.25)', color: '#014751', width: 28, height: 28, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <Ticket size={16} />
               </div>
               <div>
-                <div style={{ color: '#111827', fontSize: '0.68rem', fontWeight: 800, letterSpacing: '0.5px' }}>
+                <div style={{ color: '#014751', fontSize: '0.68rem', fontWeight: 800, letterSpacing: '0.5px' }}>
                   🎟️ કૂપન કોડ (COUPON):
                 </div>
                 <div style={{ color: '#fde047', fontWeight: 900, fontSize: '0.96rem', letterSpacing: '1px', fontFamily: 'monospace' }}>
@@ -1046,9 +1046,9 @@ function OfferCard({ offer, onZoom }) {
               type="button"
               onClick={() => handleCopyCode(couponCode)}
               style={{
-                background: copied ? 'linear-gradient(135deg,#16a34a,#22c55e)' : 'rgba(17, 24, 39, 0.12)',
+                background: copied ? 'linear-gradient(135deg,#00a865,#00d37f)' : 'rgba(17, 24, 39, 0.12)',
                 color: copied ? 'white' : '#fde047',
-                border: copied ? '1px solid #22c55e' : '1px solid rgba(245,158,11,0.4)',
+                border: copied ? '1px solid #00d37f' : '1px solid rgba(245,158,11,0.4)',
                 padding: '5px 11px',
                 borderRadius: 6,
                 fontSize: '0.74rem',
@@ -1059,7 +1059,7 @@ function OfferCard({ offer, onZoom }) {
                 gap: 4,
                 fontFamily: 'Hind Vadodara, sans-serif',
                 transition: 'all 0.2s',
-                boxShadow: copied ? '0 2px 8px rgba(34,197,94,0.4)' : 'none'
+                boxShadow: copied ? '0 2px 8px rgba(0, 211, 127,0.4)' : 'none'
               }}
               title="કૂપન કોડ કૉપી કરો"
             >
@@ -1080,7 +1080,7 @@ function OfferCard({ offer, onZoom }) {
         {price && (
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(17, 24, 39, 0.12)' }}>
             {oldPrice && (
-              <span style={{ textDecoration: 'line-through', color: '#64748b', fontSize: '1rem', fontWeight: 700 }}>
+              <span style={{ textDecoration: 'line-through', color: '#586e85', fontSize: '1rem', fontWeight: 700 }}>
                 {oldPrice}
               </span>
             )}
@@ -1096,7 +1096,7 @@ function OfferCard({ offer, onZoom }) {
           target="_blank"
           rel="noreferrer"
           style={{
-            background: 'linear-gradient(135deg, #9a3412 0%, #E8622A 50%, #E8622A 100%)',
+            background: 'linear-gradient(135deg, #014751 0%, #014751 50%, #014751 100%)',
             color: 'white',
             width: '100%',
             justifyContent: 'center',
@@ -1108,7 +1108,7 @@ function OfferCard({ offer, onZoom }) {
             borderRadius: 10,
             fontWeight: 900,
             fontSize: '0.92rem',
-            boxShadow: '0 4px 16px rgba(232, 98, 42,0.4)',
+            boxShadow: '0 4px 16px rgba(1, 71, 81,0.4)',
             border: '1px solid rgba(255,255,255,0.2)'
           }}
         >

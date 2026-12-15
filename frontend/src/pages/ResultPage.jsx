@@ -35,7 +35,7 @@ export default function ResultPage() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', background: '#111827' }}>
+    <div style={{ minHeight: '100vh', background: '#014751' }}>
       <Navbar />
       <div style={{ maxWidth: 680, margin: '40px auto', padding: '0 16px' }}>
         <div className="card animate-fade-in" style={{ padding: '32px', marginBottom: 24, textAlign: 'center' }}>
@@ -43,7 +43,7 @@ export default function ResultPage() {
           <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#f8fafc', marginBottom: 8 }}>
             ટેસ્ટ Results
           </h2>
-          <p className="gu-text" style={{ color: '#64748b', marginBottom: 24 }}>
+          <p className="gu-text" style={{ color: '#586e85', marginBottom: 24 }}>
             Login ના Mobile Numberથી Results ચેક કરો
           </p>
           <form onSubmit={handleSearch} style={{ display: 'flex', gap: 10, maxWidth: 380, margin: '0 auto' }}>
@@ -64,7 +64,7 @@ export default function ResultPage() {
         </div>
 
         {searched && submissions.length === 0 && (
-          <div className="card" style={{ padding: '32px', textAlign: 'center', color: '#4b5563' }}>
+          <div className="card" style={{ padding: '32px', textAlign: 'center', color: '#445d65' }}>
             <div style={{ fontSize: '2rem', marginBottom: 8 }}>📭</div>
             <p className="gu-text">આ mobile number નો કોઈ submission નથી.</p>
           </div>
