@@ -199,11 +199,11 @@ export default function HomePage() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', overflowX: 'clip', background: '#f8fafc' }}>
+    <div className="home-classroom-bg" style={{ minHeight: '100dvh', overflowX: 'clip' }}>
       <Navbar />
 
       {/* ── Hero Section with Dynamic Carousel ── */}
-      <section className="hero-section" style={{ position: 'relative', padding: ' clamp(30px, 5vw, 60px) 16px', background: 'radial-gradient(ellipse at top, #014751 0%, #f8fafc 70%)' }}>
+      <section className="hero-section" style={{ position: 'relative', padding: 'clamp(30px, 5vw, 60px) 16px', background: 'transparent' }}>
         <div style={{
           maxWidth: 1180, margin: '0 auto', width: '100%',
           display: 'flex', alignItems: 'center', gap: 32,
@@ -248,13 +248,13 @@ export default function HomePage() {
 
             {/* Micro Highlights Glass Badges */}
             <div style={{ display: 'flex', gap: 7, marginTop: 12, marginBottom: 18, flexWrap: 'wrap' }}>
-              <span style={{ background: '#052e16', border: '1.5px solid #00d37f', color: '#86efac', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
+              <span style={{ background: '#014751', border: '1.5px solid #00d37f', color: '#aff8c8', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                 ✓ TET & TAT ટેસ્ટ સિરીઝ
               </span>
-              <span style={{ background: '#082f49', border: '1.5px solid #014751', color: '#7dd3fc', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
+              <span style={{ background: '#ffffff', border: '1.5px solid #014751', color: '#014751', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                 ✓ NCERT / GCERT મટીરીયલ
               </span>
-              <span style={{ background: '#451a03', border: '1.5px solid #00d37f', color: '#014751', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5, boxShadow: '0 2px 8px rgba(0,0,0,0.25)' }}>
+              <span style={{ background: '#ffeeb4', border: '1.5px solid #014751', color: '#014751', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                 ✓ ઓલ ગુજરાત લાઈવ રેન્ક
               </span>
             </div>
@@ -669,7 +669,7 @@ export default function HomePage() {
       </div>
 
       {/* ── About Us Section ── */}
-      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: '#f8fafc' }}>
+      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(255, 255, 255, 0.86)' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
 
           {/* Heading */}
@@ -715,7 +715,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Dynamic Dhamaka Offers Section ── */}
-      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: '#f1f5f9' }}>
+      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'rgba(243, 247, 251, 0.88)' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
             <div style={{ display: 'inline-block', background: 'rgba(239,68,68,0.15)', color: '#f87171', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(239,68,68,0.3)' }}>
