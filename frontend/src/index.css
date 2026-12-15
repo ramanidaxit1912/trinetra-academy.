@@ -5869,19 +5869,28 @@ textarea:focus-visible {
 
 /* ─── HomePage Responsive Empty Classroom Background (Desktop vs Mobile) ─── */
 .home-classroom-bg {
+  position: relative;
+  isolation: isolate;
   background-color: #f3f7fb;
+}
+
+.home-classroom-bg::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image: url('/images/classroom_bg_desktop.jpg');
   background-size: cover;
-  background-position: center top;
+  background-position: center center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
 }
 
 @media (max-width: 768px) {
-  .home-classroom-bg {
+  .home-classroom-bg::before {
     background-image: url('/images/classroom_bg_mobile.jpg');
-    background-attachment: scroll;
-    background-position: center top;
+    background-size: cover;
+    background-position: center center;
   }
 }
 
