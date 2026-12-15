@@ -5871,7 +5871,7 @@ textarea:focus-visible {
 .home-classroom-bg {
   background-color: #f3f7fb;
   background-image:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(243, 247, 251, 0.24) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, rgba(243, 247, 251, 0.1) 100%),
     url('/images/classroom_bg_desktop.jpg');
   background-size: cover;
   background-position: center top;
@@ -5882,7 +5882,7 @@ textarea:focus-visible {
 @media (max-width: 768px) {
   .home-classroom-bg {
     background-image:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(243, 247, 251, 0.26) 100%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(243, 247, 251, 0.12) 100%),
       url('/images/classroom_bg_mobile.jpg');
     background-attachment: scroll;
     background-position: center top;
