@@ -2224,59 +2224,67 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 </div>
               </div>
 
-              {/* Visual Bar Chart */}
+              {/* Compact Round Circular 7-Day Rings */}
               <div style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(7, 1fr)',
-                gap: 'clamp(6px, 2vw, 16px)',
-                alignItems: 'flex-end',
-                height: 160,
-                padding: '16px 10px 8px',
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                justifyContent: 'space-around',
+                gap: 10,
+                padding: '14px 10px',
                 background: '#F3EADB',
-                borderRadius: 12,
+                borderRadius: 14,
                 border: '1.5px solid #2D493B'
               }}>
                 {last7Days.map((day, idx) => {
-                  const heightPercent = maxDayCount > 0 ? Math.max((day.count / maxDayCount) * 100, 8) : 8;
+                  const pct = maxDayCount > 0 ? Math.min(100, Math.round((day.count / maxDayCount) * 100)) : 0;
+                  const radius = 19;
+                  const circumference = 2 * Math.PI * radius;
+                  const strokeDashoffset = circumference - (pct / 100) * circumference;
+                  const ringColor = day.isToday ? '#FF7F50' : '#2D493B';
+
                   return (
-                    <div key={idx} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', height: '100%', justifyContent: 'flex-end' }}>
-                      {/* Top Count Tooltip Pill */}
-                      <div style={{
-                        fontSize: '0.72rem',
-                        fontWeight: 900,
-                        color: day.isToday ? '#000000' : '#2D493B',
-                        marginBottom: 6,
-                        background: day.isToday ? '#FF7F50' : '#FFFFFF',
-                        padding: '2px 7px',
-                        borderRadius: 6,
-                        border: day.isToday ? '1px solid #000000' : '1px solid #2D493B'
-                      }}>
-                        {day.count}
+                    <div key={idx} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, minWidth: 46 }}>
+                      <div style={{ position: 'relative', width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <svg width="48" height="48" viewBox="0 0 48 48" style={{ transform: 'rotate(-90deg)' }}>
+                          <circle
+                            cx="24"
+                            cy="24"
+                            r={radius}
+                            fill="#FFFFFF"
+                            stroke="rgba(45, 73, 59, 0.16)"
+                            strokeWidth="4.5"
+                          />
+                          {day.count > 0 && (
+                            <circle
+                              cx="24"
+                              cy="24"
+                              r={radius}
+                              fill="none"
+                              stroke={ringColor}
+                              strokeWidth="4.5"
+                              strokeLinecap="round"
+                              strokeDasharray={circumference}
+                              strokeDashoffset={strokeDashoffset}
+                              style={{ transition: 'stroke-dashoffset 0.5s ease' }}
+                            />
+                          )}
+                        </svg>
+                        <span style={{
+                          position: 'absolute',
+                          fontSize: '0.78rem',
+                          fontWeight: 900,
+                          color: day.isToday ? '#FF7F50' : '#2D493B'
+                        }}>
+                          {day.count}
+                        </span>
                       </div>
 
-                      {/* Gradient Bar */}
-                      <div
-                        style={{
-                          width: '100%',
-                          maxWidth: 42,
-                          height: `${heightPercent}%`,
-                          borderRadius: '6px 6px 2px 2px',
-                          background: day.isToday
-                            ? '#FF7F50'
-                            : day.count > 0
-                              ? '#2D493B'
-                              : 'rgba(45, 73, 59, 0.18)',
-                          boxShadow: day.isToday ? '0 2px 10px rgba(255, 127, 80, 0.4)' : day.count > 0 ? '0 2px 8px rgba(45, 73, 59, 0.25)' : 'none',
-                          transition: 'height 0.6s ease'
-                        }}
-                      />
-
-                      {/* Day & Date Labels */}
-                      <div style={{ marginTop: 8, textAlign: 'center' }}>
-                        <div style={{ color: day.isToday ? '#FF7F50' : '#2D493B', fontSize: '0.74rem', fontWeight: 900 }}>
+                      <div style={{ textAlign: 'center', lineHeight: 1.15 }}>
+                        <div style={{ color: day.isToday ? '#FF7F50' : '#2D493B', fontSize: '0.72rem', fontWeight: 900 }}>
                           {day.dayName}
                         </div>
-                        <div style={{ color: '#000000', fontSize: '0.65rem', fontWeight: 700 }}>
+                        <div style={{ color: '#000000', fontSize: '0.62rem', fontWeight: 700 }}>
                           {day.dateStr}
                         </div>
                       </div>
