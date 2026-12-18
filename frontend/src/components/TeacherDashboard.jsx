@@ -2231,10 +2231,10 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 gap: 'clamp(6px, 2vw, 16px)',
                 alignItems: 'flex-end',
                 height: 160,
-                padding: '16px 10px 0',
-                background: 'rgba(0,0,0,0.2)',
+                padding: '16px 10px 8px',
+                background: '#F3EADB',
                 borderRadius: 12,
-                border: '1px solid rgba(0, 0, 0, 0.06)'
+                border: '1.5px solid #2D493B'
               }}>
                 {last7Days.map((day, idx) => {
                   const heightPercent = maxDayCount > 0 ? Math.max((day.count / maxDayCount) * 100, 8) : 8;
@@ -2244,12 +2244,12 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                       <div style={{
                         fontSize: '0.72rem',
                         fontWeight: 900,
-                        color: day.isToday ? '#FF7F50' : '#FF7F50',
+                        color: day.isToday ? '#000000' : '#2D493B',
                         marginBottom: 6,
-                        background: day.isToday ? 'rgba(245,158,11,0.2)' : 'rgba(0, 0, 0, 0.06)',
-                        padding: '2px 6px',
+                        background: day.isToday ? '#FF7F50' : '#FFFFFF',
+                        padding: '2px 7px',
                         borderRadius: 6,
-                        border: day.isToday ? '1px solid rgba(245,158,11,0.4)' : '1px solid rgba(0, 0, 0, 0.06)'
+                        border: day.isToday ? '1px solid #000000' : '1px solid #2D493B'
                       }}>
                         {day.count}
                       </div>
@@ -2262,21 +2262,21 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                           height: `${heightPercent}%`,
                           borderRadius: '6px 6px 2px 2px',
                           background: day.isToday
-                            ? 'linear-gradient(180deg, #FF7F50 0%, #2D493B 100%)'
+                            ? '#FF7F50'
                             : day.count > 0
-                              ? 'linear-gradient(180deg, #2D493B 0%, #2D493B 100%)'
-                              : 'rgba(0, 0, 0, 0.06)',
-                          boxShadow: day.isToday ? '0 0 12px rgba(245,158,11,0.4)' : day.count > 0 ? '0 0 10px rgba(45, 73, 59,0.3)' : 'none',
+                              ? '#2D493B'
+                              : 'rgba(45, 73, 59, 0.18)',
+                          boxShadow: day.isToday ? '0 2px 10px rgba(255, 127, 80, 0.4)' : day.count > 0 ? '0 2px 8px rgba(45, 73, 59, 0.25)' : 'none',
                           transition: 'height 0.6s ease'
                         }}
                       />
 
                       {/* Day & Date Labels */}
                       <div style={{ marginTop: 8, textAlign: 'center' }}>
-                        <div style={{ color: day.isToday ? '#FF7F50' : 'white', fontSize: '0.74rem', fontWeight: 800 }}>
+                        <div style={{ color: day.isToday ? '#FF7F50' : '#2D493B', fontSize: '0.74rem', fontWeight: 900 }}>
                           {day.dayName}
                         </div>
-                        <div style={{ color: '#2D493B', fontSize: '0.65rem' }}>
+                        <div style={{ color: '#000000', fontSize: '0.65rem', fontWeight: 700 }}>
                           {day.dateStr}
                         </div>
                       </div>
@@ -2422,11 +2422,11 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                     <button
                       onClick={() => setShowTop10Modal(true)}
                       style={{
-                        color: '#ffffff', background: 'linear-gradient(135deg, #F3EADB, #F3EADB)',
-                        border: '1px solid rgba(45, 73, 59, 0.5)', borderRadius: 10,
+                        color: '#FFFFFF', background: '#2D493B',
+                        border: '1.5px solid #2D493B', borderRadius: 10,
                         padding: '6px 13px', cursor: 'pointer', fontWeight: 900, fontSize: '0.76rem',
                         display: 'inline-flex', alignItems: 'center', gap: 6,
-                        boxShadow: '0 4px 14px rgba(45, 73, 59,0.4)',
+                        boxShadow: '0 4px 12px rgba(45, 73, 59, 0.3)',
                         transition: 'all 0.15s ease'
                       }}
                       onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-1px)'}
@@ -2495,11 +2495,11 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                             <span style={{ fontSize: '1.35rem', lineHeight: 1 }}>{pod.medal}</span>
                             <div style={{
                               width: 38, height: 38, borderRadius: 12,
-                              background: i === 1 ? 'linear-gradient(135deg, #2D493B, #2D493B)' : 'linear-gradient(135deg, #F3EADB, #F3EADB)',
-                              color: '#2D493B', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                              background: i === 1 ? '#2D493B' : '#F3EADB',
+                              color: i === 1 ? '#FFFFFF' : '#2D493B', display: 'flex', alignItems: 'center', justifyContent: 'center',
                               fontWeight: 900, fontSize: '1rem',
-                              border: i === 1 ? '2px solid #FF7F50' : '1px solid rgba(255,255,255,0.2)',
-                              boxShadow: i === 1 ? '0 0 14px rgba(245,158,11,0.5)' : 'none'
+                              border: i === 1 ? '2px solid #FF7F50' : '1.5px solid #2D493B',
+                              boxShadow: i === 1 ? '0 0 14px rgba(255, 127, 80, 0.4)' : 'none'
                             }}>
                               {(sName[0] || 'V').toUpperCase()}
                             </div>
@@ -2507,15 +2507,15 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                               {sName}
                             </div>
                             <div style={{
-                              background: 'rgba(0,0,0,0.35)',
+                              background: '#2D493B',
                               padding: '3px 10px',
                               borderRadius: 8,
-                              color: sScore > 0 ? '#FF7F50' : '#FF7F50',
+                              color: '#FF7F50',
                               fontWeight: 900,
                               fontSize: '0.86rem',
-                              border: '1px solid rgba(0, 0, 0, 0.06)'
+                              border: '1px solid #2D493B'
                             }}>
-                              {sScore} <span style={{ fontSize: '0.66rem', color: '#2D493B' }}>ગુણ</span>
+                              {sScore} <span style={{ fontSize: '0.66rem', color: '#F3EADB' }}>ગુણ</span>
                             </div>
                             <span style={{ fontSize: '0.64rem', color: pod.color, fontWeight: 800 }}>
                               {pod.rank}
@@ -17092,8 +17092,8 @@ ${topperList}
                   type="button"
                   onClick={() => setShowTop10Only(true)}
                   style={{
-                    background: showTop10Only ? 'linear-gradient(135deg, #FF7F50, #2D493B)' : 'transparent',
-                    color: showTop10Only ? '#ffffff' : '#2D493B',
+                    background: showTop10Only ? '#FF7F50' : 'transparent',
+                    color: showTop10Only ? '#000000' : '#2D493B',
                     border: 'none',
                     padding: '3px 10px',
                     borderRadius: 6,
@@ -17108,8 +17108,8 @@ ${topperList}
                   type="button"
                   onClick={() => setShowTop10Only(false)}
                   style={{
-                    background: !showTop10Only ? 'linear-gradient(135deg, #F3EADB, #F3EADB)' : 'transparent',
-                    color: !showTop10Only ? '#ffffff' : '#2D493B',
+                    background: !showTop10Only ? '#2D493B' : 'transparent',
+                    color: !showTop10Only ? '#FFFFFF' : '#2D493B',
                     border: 'none',
                     padding: '3px 10px',
                     borderRadius: 6,

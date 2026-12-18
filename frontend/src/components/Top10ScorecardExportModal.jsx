@@ -1531,13 +1531,13 @@ export default function Top10ScorecardExportModal({
       padding: 16
     }}>
       <div className="animate-fade-in" style={{
-        background: 'radial-gradient(120% 120% at 50% 0%, rgba(30, 58, 138, 0.6) 0%, rgba(0, 0, 0, 0.98) 100%)',
-        border: '1.5px solid rgba(245, 158, 11, 0.45)',
+        background: 'linear-gradient(160deg, #2D493B 0%, #000000 100%)',
+        border: '1.5px solid #FF7F50',
         borderRadius: 22,
         padding: '24px',
         width: '100%',
         maxWidth: showPhotoStep ? 720 : 620,
-        boxShadow: '0 25px 60px rgba(0,0,0,0.8), 0 0 30px rgba(245,158,11,0.15)',
+        boxShadow: '0 25px 60px rgba(0, 0, 0, 0.85)',
         position: 'relative',
         maxHeight: '90vh',
         overflowY: 'auto',
@@ -1908,8 +1908,8 @@ export default function Top10ScorecardExportModal({
               onClick={() => setShowPhotoStep(false)}
               style={{
                 background: 'transparent',
-                border: '1px solid rgba(255,255,255,0.15)',
-                color: '#2D493B',
+                border: '1px solid rgba(243, 234, 219, 0.35)',
+                color: '#F3EADB',
                 padding: '9px 14px',
                 borderRadius: 10,
                 fontSize: '0.78rem',
@@ -1925,8 +1925,8 @@ export default function Top10ScorecardExportModal({
                 onClick={() => handleDownloadPoster(false)}
                 disabled={downloading}
                 style={{
-                  background: 'rgba(255,255,255,0.06)',
-                  border: '1px solid rgba(255,255,255,0.15)',
+                  background: 'rgba(255,255,255,0.08)',
+                  border: '1px solid rgba(243, 234, 219, 0.35)',
                   color: '#F3EADB',
                   padding: '9px 14px',
                   borderRadius: 10,
@@ -1942,21 +1942,21 @@ export default function Top10ScorecardExportModal({
                 onClick={() => handleDownloadPoster(true)}
                 disabled={downloading}
                 style={{
-                  background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
-                  border: 'none',
-                  color: '#2D493B',
+                  background: '#FF7F50',
+                  border: '1px solid #000000',
+                  color: '#000000',
                   padding: '9px 20px',
                   borderRadius: 10,
                   fontSize: '0.84rem',
                   fontWeight: 900,
                   cursor: 'pointer',
-                  boxShadow: '0 4px 18px rgba(245,158,11,0.4)',
+                  boxShadow: '0 4px 14px rgba(255, 127, 80, 0.35)',
                   display: 'flex',
                   alignItems: 'center',
                   gap: 8
                 }}
               >
-                <Printer size={16} color="#2D493B" />
+                <Printer size={16} color="#000000" />
                 {downloading ? 'જનરેટ થઈ રહ્યું છે...' : '🖨️ ફોટા સાથે પોસ્ટર બનાવો (PDF)'}
               </button>
             </div>
@@ -1985,7 +1985,7 @@ export default function Top10ScorecardExportModal({
                 <h2 style={{ color: 'white', fontWeight: 900, fontSize: '1.15rem', margin: 0 }}>
                   Top 10 સ્કોરકાર્ડ & મેરિટ એક્સપોર્ટ
                 </h2>
-                <p style={{ color: '#2D493B', fontSize: '0.74rem', margin: '3px 0 0', fontWeight: 600 }}>
+                <p style={{ color: '#F3EADB', fontSize: '0.74rem', margin: '3px 0 0', fontWeight: 600 }}>
                   ટેસ્ટ વાઇઝ અથવા ઓવરઓલ ૧૦ વિદ્યાર્થીઓના રિપોર્ટ ડાઉનલોડ કરો
                 </p>
               </div>
@@ -2008,8 +2008,8 @@ export default function Top10ScorecardExportModal({
 
           {/* ── Test-Wise Dropdown Selector ── */}
           <div style={{
-            background: 'rgba(0, 0, 0, 0.75)',
-            border: '1.5px solid rgba(56, 189, 248, 0.4)',
+            background: 'rgba(0, 0, 0, 0.65)',
+            border: '1.5px solid #FF7F50',
             borderRadius: 14,
             padding: '12px 14px',
             marginBottom: 16
@@ -2018,7 +2018,7 @@ export default function Top10ScorecardExportModal({
               <label style={{ color: '#FF7F50', fontSize: '0.78rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
                 <Filter size={14} /> કસોટી પસંદ કરો (Select Test-Wise):
               </label>
-              <span style={{ color: '#2D493B', fontSize: '0.7rem' }}>
+              <span style={{ color: '#F3EADB', fontSize: '0.7rem', fontWeight: 700 }}>
                 {testOptions.length - 1} કસોટીઓ ઉપલબ્ધ
               </span>
             </div>
@@ -2029,7 +2029,7 @@ export default function Top10ScorecardExportModal({
               style={{
                 width: '100%',
                 background: '#2D493B',
-                border: '1px solid rgba(56, 189, 248, 0.3)',
+                border: '1px solid #F3EADB',
                 borderRadius: 10,
                 padding: '10px 12px',
                 color: '#ffffff',
@@ -2110,7 +2110,7 @@ export default function Top10ScorecardExportModal({
                     <span>શિક્ષક સ્પેશિયલ: નામ & સહીઓ એડિટ કરો</span>
                     <span style={{ background: '#FF7F50', color: '#000000', fontSize: '0.62rem', padding: '1px 6px', borderRadius: 4, fontWeight: 900 }}>નવું</span>
                   </div>
-                  <div style={{ color: '#2D493B', fontSize: '0.71rem' }}>
+                  <div style={{ color: '#F3EADB', fontSize: '0.71rem' }}>
                     વિદ્યાર્થીઓના નામ સુધારો, ફોટો અપલોડ કરો અથવા કન્વીનર/આચાર્યનું નામ બદલો
                   </div>
                 </div>
@@ -2236,8 +2236,8 @@ export default function Top10ScorecardExportModal({
                           gap: 8
                         }}>
                           <span style={{
-                            background: rankNum === 1 ? '#FF7F50' : rankNum === 2 ? '#2D493B' : rankNum === 3 ? '#FF7F50' : '#2D493B',
-                            color: rankNum <= 3 ? '#2D493B' : '#ffffff',
+                            background: rankNum === 1 ? '#FF7F50' : rankNum === 2 ? '#2D493B' : rankNum === 3 ? '#FF7F50' : '#F3EADB',
+                            color: rankNum === 2 ? '#FFFFFF' : '#000000',
                             fontSize: '0.68rem',
                             fontWeight: 900,
                             width: 22,
@@ -2269,7 +2269,7 @@ export default function Top10ScorecardExportModal({
                                 outline: 'none'
                               }}
                             />
-                            <div style={{ fontSize: '0.65rem', color: '#2D493B', marginTop: 2 }}>
+                            <div style={{ fontSize: '0.65rem', color: '#F3EADB', marginTop: 2 }}>
                               {score} ગુણ {customStudentNames[key] && <span style={{ color: '#FF7F50' }}>• એડિટ થયેલ</span>}
                             </div>
                           </div>
