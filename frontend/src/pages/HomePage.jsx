@@ -642,32 +642,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Quick Stats Strip (3 Separate Floating Pills) ── */}
+      {/* ── Quick Stats Strip (3 Separate Compact Pills) ── */}
       <div style={{
         background: 'transparent',
-        padding: '8px 16px 12px'
+        padding: '6px 12px 10px'
       }}>
-        <div style={{
-          maxWidth: 860, margin: '0 auto',
-          display: 'grid',
-          gridTemplateColumns: 'repeat(3, 1fr)',
-          gap: 'clamp(8px, 2vw, 16px)',
-          textAlign: 'center'
-        }}>
+        <div className="quick-stats-grid">
           {[
             { num: '500+', label: 'સક્રિય વિદ્યાર્થીઓ' },
             { num: '1000+', label: 'MCQ પ્રશ્નોત્તરી' },
             { num: '4+', label: 'મુખ્ય વિષયો (TET-2)' },
           ].map((s, i) => (
-            <div key={i} style={{
-              background: '#F3EADB',
-              border: '1.5px solid #2D493B',
-              borderRadius: 16,
-              padding: 'clamp(10px, 2vw, 14px) 10px',
-              boxShadow: '0 6px 18px rgba(0, 0, 0, 0.22)'
-            }}>
-              <div style={{ fontSize: 'clamp(1.1rem, 3.8vw, 1.55rem)', fontWeight: 900, color: '#FF7F50', lineHeight: 1.15 }}>{s.num}</div>
-              <div style={{ fontSize: 'clamp(0.68rem, 2vw, 0.84rem)', color: '#2D493B', fontWeight: 800, marginTop: 3 }}>{s.label}</div>
+            <div key={i} className="quick-stat-pill">
+              <div className="quick-stat-num">{s.num}</div>
+              <div className="quick-stat-label">{s.label}</div>
             </div>
           ))}
         </div>
