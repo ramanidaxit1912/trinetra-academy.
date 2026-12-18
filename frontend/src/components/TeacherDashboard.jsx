@@ -2194,16 +2194,12 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
             ))}
           </div>
 
-          {/* ── 7-Day Weekly Test Activity Chart & Animated Interactive Calendar ── */}
+          {/* ── 7-Day Weekly Test Activity (Compact Round Pills, Calendar Removed) ── */}
           <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
-            gap: 16,
-            marginBottom: 24,
-            alignItems: 'stretch'
+            marginBottom: 20
           }}>
-            {/* Visual 7-Day Activity Chart */}
-            <div className="glass-card" style={{ padding: '20px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', height: '100%', boxSizing: 'border-box', margin: 0 }}>
+            {/* Visual 7-Day Activity */}
+            <div className="glass-card" style={{ padding: '16px 18px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', boxSizing: 'border-box', margin: 0 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
                 <div>
                   <h3 style={{ color: '#2D493B', fontWeight: 800, fontSize: '0.98rem', margin: 0, display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -2287,9 +2283,6 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 ))}
               </div>
             </div>
-
-            {/* Right: Animated Overview Calendar Widget */}
-            <AnimatedOverviewCalendar subs={subs} setActiveTab={setActiveTab} />
           </div>
 
           {/* ── ⚡ Quick Actions Hub (Executive Micro-Cards) ── */}
@@ -2462,18 +2455,17 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                   </div>
                 ) : (
                   <>
-                    {/* 3D Elevated Horizontal Podiums */}
+                    {/* Compact Top-3 Chips */}
                     <div style={{
                       display: 'grid',
-                      gridTemplateColumns: 'repeat(3, 1fr)',
-                      gap: 12,
-                      marginBottom: 16,
-                      alignItems: 'flex-end'
+                      gridTemplateColumns: 'repeat(auto-fit, minmax(145px, 1fr))',
+                      gap: 8,
+                      marginBottom: 10
                     }}>
                       {[
-                        { idx: 1, s: topStudents[1], rank: '૨ જો ક્રમ', medal: '🥈', bg: 'linear-gradient(180deg, rgba(148,163,184,0.18) 0%, rgba(255, 255, 255, 0.7) 100%)', border: 'rgba(148,163,184,0.4)', color: '#2D493B', padTop: 12 },
-                        { idx: 0, s: topStudents[0], rank: '૧ લો ટોપર', medal: '👑 🥇', bg: 'linear-gradient(180deg, rgba(245,158,11,0.28) 0%, rgba(255, 255, 255, 0.7) 100%)', border: 'rgba(245,158,11,0.65)', color: '#2D493B', padTop: 20, glow: '0 8px 25px rgba(245,158,11,0.28)' },
-                        { idx: 2, s: topStudents[2], rank: '૩ જો ક્રમ', medal: '🥉', bg: 'linear-gradient(180deg, rgba(217,119,6,0.18) 0%, rgba(255, 255, 255, 0.7) 100%)', border: 'rgba(217,119,6,0.4)', color: '#2D493B', padTop: 12 },
+                        { idx: 0, s: topStudents[0], rank: '૧ લો ટોપર', medal: '🥇', bg: '#2D493B', textCol: '#FFFFFF', border: '#FF7F50' },
+                        { idx: 1, s: topStudents[1], rank: '૨ જો ક્રમ', medal: '🥈', bg: '#F3EADB', textCol: '#2D493B', border: '#2D493B' },
+                        { idx: 2, s: topStudents[2], rank: '૩ જો ક્રમ', medal: '🥉', bg: '#F3EADB', textCol: '#2D493B', border: '#2D493B' },
                       ].map((pod, i) => {
                         const sObj = pod.s;
                         const sScore = Number(sObj?.score ?? sObj?.marks ?? 0);
@@ -2483,75 +2475,51 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                           <div key={i} style={{
                             background: pod.bg,
                             border: `1.5px solid ${pod.border}`,
-                            borderRadius: 16,
-                            padding: `${pod.padTop}px 8px 14px`,
-                            textAlign: 'center',
-                            boxShadow: pod.glow || 'none',
+                            borderRadius: 12,
+                            padding: '9px 10px',
                             display: 'flex',
-                            flexDirection: 'column',
                             alignItems: 'center',
-                            gap: 6,
-                            position: 'relative',
-                            transition: 'all 0.2s ease'
+                            gap: 8
                           }}>
-                            <span style={{ fontSize: '1.35rem', lineHeight: 1 }}>{pod.medal}</span>
-                            <div style={{
-                              width: 38, height: 38, borderRadius: 12,
-                              background: i === 1 ? '#2D493B' : '#F3EADB',
-                              color: i === 1 ? '#FFFFFF' : '#2D493B', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                              fontWeight: 900, fontSize: '1rem',
-                              border: i === 1 ? '2px solid #FF7F50' : '1.5px solid #2D493B',
-                              boxShadow: i === 1 ? '0 0 14px rgba(255, 127, 80, 0.4)' : 'none'
-                            }}>
-                              {(sName[0] || 'V').toUpperCase()}
+                            <span style={{ fontSize: '1.15rem', lineHeight: 1, flexShrink: 0 }}>{pod.medal}</span>
+                            <div style={{ flex: 1, minWidth: 0 }}>
+                              <div style={{ color: pod.textCol, fontWeight: 900, fontSize: '0.78rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                                {sName}
+                              </div>
+                              <div style={{ fontSize: '0.64rem', color: i === 0 ? '#FF7F50' : '#2D493B', fontWeight: 800 }}>
+                                {pod.rank} • <strong>{sScore} ગુણ</strong>
+                              </div>
                             </div>
-                            <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                              {sName}
-                            </div>
-                            <div style={{
-                              background: '#2D493B',
-                              padding: '3px 10px',
-                              borderRadius: 8,
-                              color: '#FF7F50',
-                              fontWeight: 900,
-                              fontSize: '0.86rem',
-                              border: '1px solid #2D493B'
-                            }}>
-                              {sScore} <span style={{ fontSize: '0.66rem', color: '#F3EADB' }}>ગુણ</span>
-                            </div>
-                            <span style={{ fontSize: '0.64rem', color: pod.color, fontWeight: 800 }}>
-                              {pod.rank}
-                            </span>
                           </div>
                         );
                       })}
                     </div>
 
-                    {/* Top 4 & 5 Compact Ranking Chips */}
+                    {/* Top 4 & 5 Slim Rows */}
                     {topStudents.length > 3 && (
-                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 8, marginBottom: 12 }}>
+                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 6, marginBottom: 10 }}>
                         {topStudents.slice(3, 5).map((s, i) => {
                           const itemScore = Number(s.score ?? s.marks ?? 0);
                           const itemName = s.student?.name || 'વિદ્યાર્થી';
                           return (
                             <div key={s.id || i} style={{
-                              display: 'flex', alignItems: 'center', gap: 10, padding: '8px 12px',
-                              borderRadius: 12, background: 'rgba(0, 0, 0, 0.06)',
-                              border: '1px solid rgba(0, 0, 0, 0.06)'
+                              display: 'flex', alignItems: 'center', gap: 8, padding: '6px 10px',
+                              borderRadius: 10, background: '#F3EADB',
+                              border: '1px solid #2D493B'
                             }}>
                               <span style={{
-                                width: 22, height: 22, borderRadius: 6,
-                                background: 'rgba(0, 0, 0, 0.06)',
-                                color: '#2D493B', fontSize: '0.74rem', fontWeight: 900,
-                                display: 'flex', alignItems: 'center', justifyContent: 'center'
+                                width: 20, height: 20, borderRadius: 6,
+                                background: '#2D493B',
+                                color: '#FFFFFF', fontSize: '0.7rem', fontWeight: 900,
+                                display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0
                               }}>
                                 #{i + 4}
                               </span>
-                              <div style={{ flex: 1, minWidth: 0, color: '#2D493B', fontSize: '0.82rem', fontWeight: 800, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                              <div style={{ flex: 1, minWidth: 0, color: '#2D493B', fontSize: '0.78rem', fontWeight: 800, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                                 {itemName}
                               </div>
-                              <div style={{ color: '#FF7F50', fontWeight: 900, fontSize: '0.84rem' }}>
-                                {itemScore} <span style={{ fontSize: '0.65rem', color: '#2D493B' }}>ગુણ</span>
+                              <div style={{ color: '#FF7F50', fontWeight: 900, fontSize: '0.8rem', flexShrink: 0 }}>
+                                {itemScore} <span style={{ fontSize: '0.62rem', color: '#2D493B' }}>ગુણ</span>
                               </div>
                             </div>
                           );
@@ -2602,13 +2570,13 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
               </div>
             </div>
 
-            {/* BENTO 2 (Narrow: Span 5): 📊 Question Bank Mastery Hub */}
+            {/* BENTO 2 (Narrow: Span 5): 📊 Compact 2x2 Question Bank Analytics */}
             <div className="glass-card bento-narrow" style={{
-              padding: 22,
-              borderRadius: 20,
-              background: 'radial-gradient(120% 120% at 50% 0%, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.78) 100%)',
-              border: '1px solid rgba(45, 73, 59, 0.3)',
-              boxShadow: '0 12px 36px rgba(0, 0, 0, 0.55)',
+              padding: 16,
+              borderRadius: 18,
+              background: '#FFFFFF',
+              border: '1.5px solid #2D493B',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.12)',
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'space-between',
@@ -2617,40 +2585,38 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
             }}>
               <div>
                 {/* Header */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                     <div style={{
-                      width: 36, height: 36, borderRadius: 12,
-                      background: 'linear-gradient(135deg, rgba(45, 73, 59,0.25), rgba(79,70,229,0.15))',
-                      border: '1px solid rgba(129,140,248,0.4)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      boxShadow: '0 0 14px rgba(45, 73, 59,0.2)'
+                      width: 32, height: 32, borderRadius: 10,
+                      background: '#F3EADB',
+                      border: '1.5px solid #2D493B',
+                      display: 'flex', alignItems: 'center', justifyContent: 'center'
                     }}>
-                      <FileText size={18} color="#FF7F50" />
+                      <FileText size={16} color="#FF7F50" />
                     </div>
                     <div>
-                      <h3 style={{ color: '#2D493B', fontWeight: 900, fontSize: '1rem', margin: 0, letterSpacing: '-0.01em' }}>
+                      <h3 style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.96rem', margin: 0, letterSpacing: '-0.01em' }}>
                         પ્રશ્ન બેંક એનાલિટિક્સ
                       </h3>
-                      <p style={{ color: '#2D493B', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 600 }}>
-                        વિષયવાર સંગ્રહિત પ્રશ્નોનું વિતરણ
+                      <p style={{ color: '#2D493B', fontSize: '0.7rem', margin: '1px 0 0', fontWeight: 600 }}>
+                        વિષયવાર પ્રશ્નોના મિની ચિપ્સ
                       </p>
                     </div>
                   </div>
 
                   <span style={{
                     fontSize: '0.72rem', fontWeight: 900,
-                    background: 'rgba(45, 73, 59,0.18)', color: '#F3EADB',
-                    padding: '3px 10px', borderRadius: 8,
-                    border: '1px solid rgba(129,140,248,0.3)'
+                    background: '#2D493B', color: '#FFFFFF',
+                    padding: '4px 10px', borderRadius: 8
                   }}>
                     કુલ: {qs.length} પ્રશ્નો
                   </span>
                 </div>
 
-                {/* Subject List with Visual Bars */}
+                {/* 2x2 Mini Stat Chips Grid */}
                 {qs.length === 0 ? (
-                  <div style={{ textAlign: 'center', padding: '24px 10px', color: '#2D493B', fontSize: '0.84rem' }}>
+                  <div style={{ textAlign: 'center', padding: '18px 10px', color: '#2D493B', fontSize: '0.82rem' }}>
                     કોઈ પ્રશ્નો ઉપલબ્ધ નથી
                   </div>
                 ) : (
@@ -2660,48 +2626,31 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                       const name = (q.subject || 'અન્ય વિષય').trim();
                       subjects[name] = (subjects[name] || 0) + 1;
                     });
-                    const colorPalette = [
-                      { color: '#2D493B', icon: '🔬' },
-                      { color: '#FF7F50', icon: '📐' },
-                      { color: '#2D493B', icon: '🌍' },
-                      { color: '#2D493B', icon: '📚' },
-                      { color: '#FF7F50', icon: '📝' },
-                      { color: '#FF7F50', icon: '💡' }
-                    ];
+                    const icons = ['🔬', '📐', '🌍', '📚', '📝', '💡'];
 
                     return (
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: 11, marginBottom: 12 }}>
-                        {Object.entries(subjects).map(([subj, count], i) => {
-                          const itemTheme = colorPalette[i % colorPalette.length];
+                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 8, marginBottom: 10 }}>
+                        {Object.entries(subjects).slice(0, 4).map(([subj, count], i) => {
                           const percent = Math.min(100, Math.round((count / qs.length) * 100));
-
                           return (
                             <div key={i} style={{
-                              background: 'rgba(0, 0, 0, 0.06)',
-                              padding: '8px 12px',
+                              background: '#F3EADB',
+                              padding: '9px 10px',
                               borderRadius: 12,
-                              border: '1px solid rgba(0, 0, 0, 0.06)'
+                              border: '1.5px solid #2D493B',
+                              display: 'flex',
+                              flexDirection: 'column',
+                              gap: 2
                             }}>
-                              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
-                                <div style={{ display: 'flex', alignItems: 'center', gap: 8, maxWidth: '70%' }}>
-                                  <span style={{ fontSize: '0.95rem' }}>{itemTheme.icon}</span>
-                                  <span style={{ color: '#2D493B', fontSize: '0.82rem', fontWeight: 800, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                                    {subj}
-                                  </span>
-                                </div>
-                                <span style={{ color: itemTheme.color, fontWeight: 900, fontSize: '0.8rem', background: 'rgba(0, 0, 0, 0.06)', padding: '2px 8px', borderRadius: 6 }}>
-                                  {count} પ્રશ્નો ({percent}%)
-                                </span>
+                              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 4 }}>
+                                <span style={{ fontSize: '0.9rem' }}>{icons[i % icons.length]}</span>
+                                <span style={{ fontSize: '0.7rem', fontWeight: 900, color: '#FF7F50' }}>{percent}%</span>
                               </div>
-                              <div style={{ height: 6, background: 'rgba(0, 0, 0, 0.06)', borderRadius: 999, overflow: 'hidden' }}>
-                                <div style={{
-                                  height: '100%',
-                                  width: `${percent}%`,
-                                  borderRadius: 999,
-                                  background: `linear-gradient(90deg, ${itemTheme.color}, ${itemTheme.color}aa)`,
-                                  boxShadow: `0 0 8px ${itemTheme.color}55`,
-                                  transition: 'width 0.8s ease'
-                                }} />
+                              <div style={{ color: '#2D493B', fontSize: '0.74rem', fontWeight: 800, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                                {subj}
+                              </div>
+                              <div style={{ color: '#000000', fontSize: '0.88rem', fontWeight: 900 }}>
+                                {count} <span style={{ fontSize: '0.65rem', fontWeight: 700, color: '#2D493B' }}>પ્રશ્નો</span>
                               </div>
                             </div>
                           );
@@ -2717,26 +2666,23 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 onClick={() => setActiveTab('generate')}
                 style={{
                   width: '100%',
-                  marginTop: 6,
-                  background: 'rgba(45, 73, 59,0.15)',
-                  color: '#F3EADB',
-                  border: '1px solid rgba(129,140,248,0.35)',
-                  padding: '11px 16px',
-                  borderRadius: 12,
+                  marginTop: 4,
+                  background: '#2D493B',
+                  color: '#FFFFFF',
+                  border: '1.5px solid #2D493B',
+                  padding: '9px 14px',
+                  borderRadius: 10,
                   fontWeight: 900,
-                  fontSize: '0.84rem',
+                  fontSize: '0.82rem',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  gap: 8,
-                  fontFamily: 'Hind Vadodara, sans-serif',
-                  transition: 'all 0.18s ease'
+                  gap: 6,
+                  fontFamily: 'Hind Vadodara, sans-serif'
                 }}
-                onMouseEnter={e => e.currentTarget.style.background = 'rgba(45, 73, 59,0.25)'}
-                onMouseLeave={e => e.currentTarget.style.background = 'rgba(45, 73, 59,0.15)'}
               >
-                <Plus size={16} /> નવો પ્રશ્ન ઉમેરો અથવા AI જનરેટ કરો ➔
+                <Plus size={15} /> નવો પ્રશ્ન ઉમેરો ➔
               </button>
             </div>
 
