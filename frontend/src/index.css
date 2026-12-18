@@ -359,24 +359,26 @@ h1, h2, h3, .gu-display {
   font-weight: 700;
 }
 
-/* ─── Announcement Bar (Centered RGB Rainbow Neon Glow) ──────── */
+/* ─── Announcement Bar (Transparent Glass) ──────── */
 .announcement-bar {
-  background: #F3EADB !important;
-  border-bottom: 2px solid transparent !important;
-  background: linear-gradient(#F3EADB, #F3EADB) padding-box,
-              linear-gradient(90deg, #FF7F50 0%, #F3EADB 25%, #FF7F50 50%, #2D493B 75%, #2D493B 100%) border-box !important;
+  background: rgba(0, 0, 0, 0.38) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(255, 127, 80, 0.45) !important;
   text-align: center !important;
   padding: 8px 14px !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  box-shadow: 0 2px 16px rgba(45, 73, 59, 0.3) !important;
+  box-shadow: none !important;
 }
 
 .rgb-rainbow-text {
-  background: linear-gradient(90deg, #FF7F50 0%, #2D493B 25%, #FF7F50 50%, #FF7F50 75%, #2D493B 100%) !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85) !important;
   font-weight: 900 !important;
   display: inline-flex !important;
   align-items: center !important;
@@ -4121,18 +4123,18 @@ body {
   }
 }
 
-/* ─── 👑 Option 2: Royal Gold Ribbon & Midnight Blue Theme ─── */
+/* ─── 👑 Transparent Announcement Bar Override ─── */
 .announcement-bar {
-  background: #F3EADB !important;
-  border-bottom: 2px solid transparent !important;
-  background: linear-gradient(#F3EADB, #F3EADB) padding-box,
-              linear-gradient(90deg, #FF7F50 0%, #F3EADB 25%, #FF7F50 50%, #2D493B 75%, #2D493B 100%) border-box !important;
+  background: rgba(0, 0, 0, 0.38) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(255, 127, 80, 0.45) !important;
   text-align: center !important;
   padding: 8px 14px !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  box-shadow: 0 2px 16px rgba(45, 73, 59, 0.3) !important;
+  box-shadow: none !important;
 }
 
 .gold-ribbon-text {
