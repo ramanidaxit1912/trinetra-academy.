@@ -17,9 +17,11 @@
   top: 0 !important;
   z-index: 1000 !important;
   width: 100% !important;
-  background: #ffffff !important;
-  border-bottom: 1px solid #F3EADB !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
+  background: rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(243, 234, 219, 0.25) !important;
+  box-shadow: none !important;
 }
 
 /* ─── 5-Color Design Tokens (#2D493B, #F3EADB, #FF7F50, #000000, #FFFFFF) ─── */

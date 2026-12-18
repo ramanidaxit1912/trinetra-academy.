@@ -23,15 +23,15 @@ export default function Navbar() {
         </span>
       </div>
 
-      {/* Main Dark Luxury Glass Navbar */}
+      {/* Main Transparent Glass Navbar */}
       <nav className="navbar" style={{
         position: 'relative',
         top: 0,
         zIndex: 1000,
         width: '100%',
-        background: '#F3EADB',
-        borderBottom: '1px solid rgba(0, 0, 0, 0.12)',
-        boxShadow: '0 4px 24px rgba(0, 0, 0, 0.4)'
+        background: 'transparent',
+        borderBottom: '1px solid rgba(243, 234, 219, 0.25)',
+        boxShadow: 'none'
       }}>
         <div style={{
           maxWidth: 1200, margin: '0 auto',
@@ -54,10 +54,10 @@ export default function Navbar() {
               <img src="/images/logo.jpg" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
             <div>
-              <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 900, color: '#2D493B', lineHeight: 1.2 }}>
+              <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 900, color: '#FFFFFF', lineHeight: 1.2, textShadow: '0 2px 8px rgba(0,0,0,0.85)' }}>
                 Trinetra Online Academy
               </div>
-              <div style={{ fontSize: '0.68rem', color: '#2D493B', fontWeight: 700 }}>
+              <div style={{ fontSize: '0.68rem', color: '#F3EADB', fontWeight: 700, textShadow: '0 1px 6px rgba(0,0,0,0.85)' }}>
                 Learning Is Limitless
               </div>
             </div>
@@ -86,17 +86,16 @@ export default function Navbar() {
                 );
               }
 
-              /* Teacher Login → outlined button */
+              /* Teacher Login → Cream pill button */
               if (nav.to === '/teacher') {
                 return (
                   <Link key={nav.to} to={nav.to} style={{
-                    background: 'rgba(0, 0, 0, 0.06)',
+                    background: '#F3EADB',
                     color: '#2D493B',
                     padding: '8px 16px', borderRadius: 10,
-                    fontWeight: 700, textDecoration: 'none',
+                    fontWeight: 800, textDecoration: 'none',
                     fontSize: '0.88rem', whiteSpace: 'nowrap',
-                    border: '1px solid rgba(0, 0, 0, 0.12)',
-                    backdropFilter: 'blur(8px)'
+                    border: '1.5px solid #2D493B'
                   }}>
                     {nav.label}
                   </Link>
@@ -107,10 +106,12 @@ export default function Navbar() {
               return (
                 <Link key={nav.to} to={nav.to} style={{
                   padding: '8px 14px', borderRadius: 8,
-                  fontWeight: 700,
-                  color: active ? '#2D493B' : '#2D493B',
+                  fontWeight: 800,
+                  color: '#FFFFFF',
                   textDecoration: 'none', fontSize: '0.88rem',
-                  background: active ? 'rgba(45, 73, 59, 0.12)' : 'transparent',
+                  background: active ? 'rgba(255, 127, 80, 0.28)' : 'transparent',
+                  border: active ? '1px solid #FF7F50' : '1px solid transparent',
+                  textShadow: '0 2px 8px rgba(0,0,0,0.85)',
                   whiteSpace: 'nowrap',
                   transition: 'all 0.18s ease',
                 }}>
@@ -130,8 +131,8 @@ export default function Navbar() {
             aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={menuOpen}
             style={{
-              background: menuOpen ? 'rgba(45, 73, 59, 0.14)' : 'rgba(0, 0, 0, 0.06)',
-              border: '1px solid rgba(0, 0, 0, 0.14)',
+              background: '#F3EADB',
+              border: '1.5px solid #2D493B',
               borderRadius: 10, cursor: 'pointer',
               padding: '7px 9px',
               display: 'flex', alignItems: 'center', justifyContent: 'center'
