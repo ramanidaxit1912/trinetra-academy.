@@ -6009,6 +6009,42 @@ textarea:focus-visible {
   }
 }
 
+/* ─── Teacher Login Responsive Study Office Background (Desktop vs Mobile) ─── */
+.teacher-login-bg {
+  position: relative;
+  isolation: isolate;
+  background-color: #2D493B;
+}
+
+.teacher-login-bg::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image: url('/images/teacher_login_bg_desktop.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.teacher-login-bg::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.42);
+}
+
+@media (max-width: 768px) {
+  .teacher-login-bg::before {
+    background-image: url('/images/teacher_login_bg_mobile.jpg');
+    background-size: cover;
+    background-position: center center;
+  }
+}
+
 
 
 
