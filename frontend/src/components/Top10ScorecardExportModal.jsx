@@ -1687,7 +1687,7 @@ export default function Top10ScorecardExportModal({
                           </div>
                         )}
                         {photo && (
-                          <span style={{ position: 'absolute', bottom: -2, right: -2, background: '#FF7F50', color: 'white', borderRadius: '50%', width: 22, height: 22, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 900, border: '2px solid #2D493B', boxShadow: '0 2px 6px rgba(0,0,0,0.5)' }}>
+                          <span style={{ position: 'absolute', bottom: -2, right: -2, background: '#FF7F50', color: '#000000', borderRadius: '50%', width: 22, height: 22, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 900, border: '2px solid #2D493B', boxShadow: '0 2px 6px rgba(0,0,0,0.5)' }}>
                             ✓
                           </span>
                         )}

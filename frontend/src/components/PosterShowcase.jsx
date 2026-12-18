@@ -78,7 +78,7 @@ export default function PosterShowcase({ onPosterClick }) {
             >
               
               {p.badge && (
-                <div style={{ position: 'absolute', top: 12, left: 12, background: '#FF7F50', color: 'white', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
+                <div style={{ position: 'absolute', top: 12, left: 12, background: '#FF7F50', color: '#000000', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
                   {p.badge}
                 </div>
               )}

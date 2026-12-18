@@ -1094,7 +1094,7 @@ export function LeaderboardUI({
                           {isStudentMatch(top1) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: '#FF7F50', color: 'white',
+                              background: '#FF7F50', color: '#000000',
                               fontSize: '0.6rem', fontWeight: 900,
                               padding: '1px 6px', borderRadius: 8,
                               border: '1.5px solid #F3EADB'
@@ -1609,7 +1609,7 @@ export function LeaderboardUI({
                               alignItems: 'center',
                               gap: 3,
                               marginTop: 1,
-                              background: '#2D493B',
+                              background: '#F3EADB',
                               border: '1px solid #2D493B',
                               padding: '1px 5px',
                               borderRadius: 6

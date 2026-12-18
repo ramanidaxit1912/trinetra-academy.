@@ -212,7 +212,7 @@ export default function HomePage() {
         }}>
 
           {/* Left Text / CTA Content */}
-          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'transparent', padding: '10px 4px', textShadow: '0 1px 8px rgba(255, 255, 255, 0.9)' }}>
+          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'transparent', padding: '10px 4px', textShadow: '0 2px 12px rgba(0, 0, 0, 0.85)' }}>
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: 6,
               background: '#F3EADB',
@@ -220,7 +220,8 @@ export default function HomePage() {
               fontWeight: 900, fontSize: '0.82rem',
               padding: '6px 14px', borderRadius: 20, marginBottom: 16,
               border: '1.5px solid #2D493B',
-              boxShadow: '0 4px 14px rgba(0,0,0,0.4)'
+              boxShadow: '0 4px 14px rgba(0,0,0,0.4)',
+              textShadow: 'none'
             }}>
               <Sparkles size={14} /> Trinetra Online Academy — શિક્ષક ભરતી સ્પેશિયલ
             </div>
@@ -228,19 +229,20 @@ export default function HomePage() {
             <h1 style={{
               fontSize: 'clamp(1.42rem, 5.2vw, 2.4rem)',
               fontWeight: 900,
-              color: '#2D493B',
+              color: '#FFFFFF',
               lineHeight: 1.35,
               marginBottom: 12,
               letterSpacing: '-0.2px'
             }}>
               <div>મહેનત તમારી, માર્ગદર્શન અમારું</div>
-              <div style={{ color: '#2D493B', textShadow: '0 2px 14px rgba(251,191,36,0.4)', marginTop: 4, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              <div style={{ color: '#FF7F50', textShadow: '0 2px 12px rgba(0,0,0,0.9)', marginTop: 4, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                 <span>✨ સફળતા તમારી! 🏆</span>
               </div>
             </h1>
 
             <p className="gu-text" style={{
-              color: '#2D493B', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
+              color: '#F3EADB', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
+              fontWeight: 600,
               marginBottom: 18, lineHeight: 1.65, maxWidth: 540
             }}>
               TET-1, TET-2, TAT (માધ્યમિક & ઉચ્ચતર માધ્યમિક) અને તમામ શિક્ષક ભરતી પરીક્ષાઓ માટે વિષયવાર MCQ ટેસ્ટ, પાઠ્યપુસ્તક આધારિત PDF મટીરીયલ અને ઓનલાઇન મોક ટેસ્ટ પ્લેટફોર્મ.
@@ -379,13 +381,13 @@ export default function HomePage() {
               }}>
                 {/* Title */}
                 <h3 style={{
-                  color: '#2D493B',
+                  color: '#FFFFFF',
                   fontWeight: 900,
                   fontSize: 'clamp(1.15rem, 3.4vw, 1.32rem)',
                   margin: 0,
                   lineHeight: 1.32,
                   letterSpacing: '-0.01em',
-                  fontFamily: 'Hind Vadodara, sans-serif'
+                  textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)'
                 }}>
                   {currentPoster.title}
                 </h3>
@@ -393,11 +395,11 @@ export default function HomePage() {
                 {/* Subtitle */}
                 {currentPoster.subtitle && (
                   <div style={{
-                    color: '#2D493B',
+                    color: '#F3EADB',
                     fontSize: 'clamp(0.88rem, 2.5vw, 0.98rem)',
                     fontWeight: 700,
                     lineHeight: 1.45,
-                    fontFamily: 'Hind Vadodara, sans-serif'
+                    textShadow: '0 2px 8px rgba(0, 0, 0, 0.9)'
                   }}>
                     {currentPoster.subtitle}
                   </div>
@@ -441,14 +443,14 @@ export default function HomePage() {
                         <div style={{ display: 'flex', alignItems: 'baseline', gap: 10 }}>
                           {/* Discounted Offer Price */}
                           {currentPoster.price && (
-                            <div style={{ display: 'flex', alignItems: 'flex-start', color: '#2D493B' }}>
-                              <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#2D493B', textShadow: '0 1px 8px rgba(255, 255, 255, 0.95)' }}>₹</span>
+                            <div style={{ display: 'flex', alignItems: 'flex-start', color: '#FFFFFF' }}>
+                              <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#FF7F50', textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>₹</span>
                               <span style={{
                                 fontSize: 'clamp(1.45rem, 4.2vw, 1.85rem)',
                                 fontWeight: 900,
                                 lineHeight: 1,
                                 letterSpacing: '-0.02em',
-                                textShadow: '0 1px 8px rgba(255, 255, 255, 0.95)'
+                                textShadow: '0 2px 10px rgba(0, 0, 0, 0.95)'
                               }}>
                                 {pNew !== null ? pNew : currentPoster.price.replace(/[^\d]/g, '') || currentPoster.price}
                               </span>
@@ -458,11 +460,12 @@ export default function HomePage() {
                           {/* Strikethrough Old Price */}
                           {currentPoster.oldPrice && (
                             <span style={{
-                              color: '#2D493B',
+                              color: '#F3EADB',
                               textDecoration: 'line-through',
                               fontSize: '1.02rem',
                               fontWeight: 700,
-                              letterSpacing: '0.2px'
+                              letterSpacing: '0.2px',
+                              textShadow: '0 2px 8px rgba(0, 0, 0, 0.9)'
                             }}>
                               {formatCurrency(currentPoster.oldPrice)}
                             </span>
@@ -471,11 +474,11 @@ export default function HomePage() {
 
                         {/* Savings Subtext */}
                         {savingsAmount ? (
-                          <div style={{ color: '#F3EADB', fontSize: '0.74rem', fontWeight: 800, marginTop: 3 }}>
+                          <div style={{ color: '#FF7F50', fontSize: '0.78rem', fontWeight: 800, marginTop: 3, textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>
                             🎉 તમારી બચત: ₹{savingsAmount}
                           </div>
                         ) : (
-                          <div style={{ color: '#2D493B', fontSize: '0.72rem', fontWeight: 700, marginTop: 2 }}>
+                          <div style={{ color: '#F3EADB', fontSize: '0.74rem', fontWeight: 700, marginTop: 2, textShadow: '0 2px 8px rgba(0, 0, 0, 0.9)' }}>
                             ⚡ સ્પેશિયલ ઓફર પ્રાઇસ
                           </div>
                         )}
@@ -483,8 +486,8 @@ export default function HomePage() {
 
                       {/* Right Flaming Discount Tag */}
                       <div style={{
-                        background: 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 50%, #FF7F50 100%)',
-                        color: '#ffffff',
+                        background: '#FF7F50',
+                        color: '#000000',
                         padding: '6px 14px',
                         borderRadius: 20,
                         fontSize: '0.78rem',
@@ -514,8 +517,8 @@ export default function HomePage() {
                   marginTop: 4
                 }}>
                   <span style={{
-                    background: 'rgba(45, 73, 59, 0.12)',
-                    border: '1px solid rgba(45, 73, 59, 0.25)',
+                    background: '#F3EADB',
+                    border: '1px solid #2D493B',
                     color: '#2D493B',
                     borderRadius: 6,
                     fontSize: '0.7rem',
@@ -528,8 +531,8 @@ export default function HomePage() {
                     ⚡ ઓનલાઈન મોક ટેસ્ટ
                   </span>
                   <span style={{
-                    background: 'rgba(255, 127, 80, 0.12)',
-                    border: '1px solid rgba(255, 127, 80, 0.25)',
+                    background: '#F3EADB',
+                    border: '1px solid #2D493B',
                     color: '#2D493B',
                     borderRadius: 6,
                     fontSize: '0.7rem',

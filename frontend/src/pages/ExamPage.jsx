@@ -1096,7 +1096,7 @@ export default function ExamPage() {
                   boxShadow: '0 6px 20px rgba(255, 127, 80,0.15)'
                 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8, flexWrap: 'wrap' }}>
-                    <div style={{ width: 44, height: 44, borderRadius: 12, background: '#FF7F50', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', flexShrink: 0 }}>
+                    <div style={{ width: 44, height: 44, borderRadius: 12, background: '#FF7F50', color: '#000000', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', flexShrink: 0 }}>
                       ⚡
                     </div>
                     <div>

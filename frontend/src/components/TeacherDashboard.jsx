@@ -7651,7 +7651,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                   }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 3 }}>
                     <span style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.9rem' }}>📘 સામાન્ય કસોટી (TET / અન્ય)</span>
-                    <span style={{ background: '#F3EADB', color: 'white', fontSize: '0.66rem', fontWeight: 800, padding: '2px 7px', borderRadius: 8 }}>૪ ઓપ્શન</span>
+                    <span style={{ background: '#2D493B', color: '#FFFFFF', fontSize: '0.66rem', fontWeight: 800, padding: '2px 7px', borderRadius: 8 }}>૪ ઓપ્શન</span>
                   </div>
                   <div style={{ color: '#2D493B', fontSize: '0.72rem' }}>Standard (A, B, C, D) સામાન્ય પદ્ધતિ</div>
                 </div>
@@ -13698,7 +13698,7 @@ function StudentAnswers({ showToast }) {
                                       </div>
                                       <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                                         {suspiciousFast.length > 0 && (
-                                          <span style={{ background: '#FF7F50', color: 'white', fontSize: '0.72rem', fontWeight: 900, padding: '3px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                                          <span style={{ background: '#FF7F50', color: '#000000', fontSize: '0.72rem', fontWeight: 900, padding: '3px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                                             🚨 {suspiciousFast.length} શંકાસ્પદ ઝડપી ઉત્તર!
                                           </span>
                                         )}
@@ -14092,7 +14092,7 @@ function StudentAnswers({ showToast }) {
                                                     </span>
                                                   )}
                                                   {isStudentChoice && !isRightOpt && (
-                                                    <span style={{ background: '#FF7F50', color: 'white', fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
+                                                    <span style={{ background: '#FF7F50', color: '#000000', fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
                                                       ✗ વિદ્યાર્થીનો જવાબ
                                                     </span>
                                                   )}
@@ -19350,7 +19350,7 @@ function MaterialManager({ showToast }) {
                       selectedFile ? (
                         <div style={{ background: 'rgba(255, 127, 80,0.12)', border: '1.5px solid #FF7F50', borderRadius: 12, padding: '14px', display: 'flex', flexDirection: 'column', gap: 10, flex: 1, justifyContent: 'center' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                            <div style={{ width: 40, height: 40, borderRadius: 8, background: '#FF7F50', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', flexShrink: 0 }}>
+                            <div style={{ width: 40, height: 40, borderRadius: 8, background: '#FF7F50', color: '#000000', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', flexShrink: 0 }}>
                               📄
                             </div>
                             <div style={{ minWidth: 0, flex: 1 }}>
@@ -20247,7 +20247,7 @@ function MarketingManager({ showToast }) {
                           <div style={{ color: '#2D493B', fontSize: '0.78rem' }}>
                             (PNG / JPG / JPEG • વિદ્યાર્થીની PDF Answer Sheet માં આખું પોસ્ટર ડાયરેક્ટ દેખાશે)
                           </div>
-                          <div style={{ marginTop: 8, background: '#FF7F50', color: 'white', padding: '9px 22px', borderRadius: 10, fontSize: '0.86rem', fontWeight: 900, boxShadow: '0 4px 12px rgba(5,150,105,0.4)' }}>
+                          <div style={{ marginTop: 8, background: '#FF7F50', color: '#000000', padding: '9px 22px', borderRadius: 10, fontSize: '0.86rem', fontWeight: 900, boxShadow: '0 4px 12px rgba(5,150,105,0.4)' }}>
                             👆 Choose File / ફોટો પસંદ કરો
                           </div>
                         </div>

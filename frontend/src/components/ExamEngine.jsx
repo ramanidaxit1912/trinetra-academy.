@@ -1222,13 +1222,13 @@ export default function ExamEngine({ onFinish }) {
               </p>
 
               <div style={{
-                background: '#2D493B',
+                background: '#F3EADB',
                 border: '1px dashed #2D493B',
                 borderRadius: 12,
                 padding: '10px 14px',
                 marginBottom: 22,
                 fontSize: '0.84rem',
-                color: '#2D493B',
+                color: '#000000',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-around'

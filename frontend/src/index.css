@@ -312,7 +312,7 @@ h1, h2, h3, .gu-display {
 .btn-success:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(5,150,105,0.35); }
 
 .btn-danger {
-  background: #FF7F50; color: white; font-weight: 700;
+  background: #FF7F50; color: #000000; font-weight: 700;
   padding: 9px 16px; border-radius: 8px; border: none; cursor: pointer;
   font-family: 'Hind Vadodara', sans-serif; transition: all 0.2s ease;
   min-height: 40px; touch-action: manipulation;
@@ -320,7 +320,7 @@ h1, h2, h3, .gu-display {
 .btn-danger:hover { background: #2D493B; }
 
 .btn-whatsapp {
-  background: #FF7F50; color: white; font-weight: 700;
+  background: #FF7F50; color: #000000; font-weight: 700;
   padding: 12px 18px; border-radius: 10px; border: none; cursor: pointer;
   font-family: 'Hind Vadodara', sans-serif; transition: all 0.2s ease;
   display: inline-flex; align-items: center; gap: 6px;
@@ -477,8 +477,8 @@ h1, h2, h3, .gu-display {
   transition: all 0.2s ease;
 }
 .mcq-option.selected .option-label { background: #2D493B; color: white; }
-.mcq-option.correct  .option-label { background: #FF7F50; color: white; }
-.mcq-option.wrong    .option-label { background: #FF7F50; color: white; }
+.mcq-option.correct  .option-label { background: #FF7F50; color: #000000; }
+.mcq-option.wrong    .option-label { background: #FF7F50; color: #000000; }
 
 /* ─── Timer ─────────────────────────────────────────────────── */
 .timer-display {
@@ -605,8 +605,8 @@ h1, h2, h3, .gu-display {
   bottom: 80px; /* above mobile palette */
   left: 50%;
   transform: translateX(-50%);
-  background: #F3EADB;
-  color: white;
+  background: #2D493B;
+  color: #FFFFFF;
   padding: 12px 22px;
   border-radius: 24px;
   font-weight: 600;
@@ -5883,12 +5883,21 @@ textarea:focus-visible {
   content: '';
   position: fixed;
   inset: 0;
-  z-index: -1;
+  z-index: -2;
   pointer-events: none;
   background-image: url('/images/classroom_bg_desktop.jpg');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
+}
+
+.home-classroom-bg::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.42);
 }
 
 @media (max-width: 768px) {

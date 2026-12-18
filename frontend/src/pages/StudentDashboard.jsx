@@ -3727,7 +3727,7 @@ export default function StudentDashboard() {
                             style={{
                               background: '#2D493B',
                               border: '1px solid #2D493B',
-                              color: '#2D493B',
+                              color: '#FFFFFF',
                               padding: '10px 10px',
                               borderRadius: 10,
                               fontWeight: 700,
@@ -5571,7 +5571,7 @@ export default function StudentDashboard() {
                           type="button"
                           onClick={() => setDoubtText(prev => prev ? `${prev}\n${chipText}` : chipText)}
                           style={{
-                            background: '#2D493B',
+                            background: '#F3EADB',
                             border: '1px solid #2D493B',
                             borderRadius: 14,
                             padding: '4px 9px',
@@ -5919,7 +5919,7 @@ export default function StudentDashboard() {
                     border: '1.5px solid #2D493B',
                     borderRadius: 10,
                     padding: '11px 14px',
-                    color: 'white',
+                    color: '#000000',
                     fontSize: '1.05rem',
                     fontWeight: 800,
                     letterSpacing: '1px',
