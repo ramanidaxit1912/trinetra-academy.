@@ -863,31 +863,31 @@ export default function TeacherDashboard() {
         document.body
       )}
 
-      {/* ── Premium Sidebar ── */}
+      {/* ── Capitalio Clean Sidebar ── */}
       <aside className="dash-sidebar" style={{ display: 'flex', flexDirection: 'column' }}>
 
         {/* Logo */}
-        <div style={{ padding: '18px 16px 14px', borderBottom: '1px solid rgba(255,255,255,0.14)' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12 }}>
-            <div style={{ width: 38, height: 38, borderRadius: 10, background: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', padding: 2, flexShrink: 0 }}>
+        <div style={{ padding: '14px 14px 12px', borderBottom: '1px solid #F3EADB' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 10 }}>
+            <div style={{ width: 34, height: 34, borderRadius: 8, background: '#FFFFFF', border: '1px solid #2D493B', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', padding: 2, flexShrink: 0 }}>
               <img src="/images/logo.jpg" alt="Trinetra Academy Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
             <div>
-              <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.88rem', lineHeight: 1.2 }}>Trinetra Academy</div>
-              <div style={{ color: '#F3EADB', fontSize: '0.66rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
+              <div style={{ color: '#000000', fontWeight: 800, fontSize: '0.88rem', lineHeight: 1.2 }}>Trinetra Academy</div>
+              <div style={{ color: '#2D493B', fontSize: '0.68rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
                 <span className="live-dot" style={{ width: 5, height: 5 }} />
                 Teacher Portal
               </div>
             </div>
           </div>
           {/* Live Clock */}
-          <div style={{ background: 'rgba(255,255,255,0.12)', borderRadius: 10, padding: '6px 11px', fontSize: '0.78rem', color: '#ffffff', fontWeight: 700, border: '1px solid rgba(255,255,255,0.18)', fontVariantNumeric: 'tabular-nums' }}>
+          <div style={{ background: '#F3EADB', borderRadius: 8, padding: '6px 10px', fontSize: '0.76rem', color: '#2D493B', fontWeight: 800, border: '1px solid rgba(45, 73, 59, 0.2)', fontVariantNumeric: 'tabular-nums' }}>
             <LiveClock />
           </div>
         </div>
 
         {/* Nav */}
-        <nav style={{ padding: '12px 10px', flex: 1 }}>
+        <nav style={{ padding: '10px 10px', flex: 1 }}>
           {TABS.map(tab => (
             <button key={tab.id}
               className={`dash-nav-item ${activeTab === tab.id ? 'active' : ''}`}
@@ -899,24 +899,25 @@ export default function TeacherDashboard() {
         </nav>
 
         {/* Logout */}
-        <div style={{ padding: '10px 10px', borderTop: '1px solid rgba(255,255,255,0.14)' }}>
+        <div style={{ padding: '10px 10px', borderTop: '1px solid #F3EADB' }}>
           <button className="dash-nav-item" onClick={handleAnimatedLogout} style={{ color: '#2D493B', fontWeight: 700, width: '100%', cursor: 'pointer' }}>
             <LogOut size={15} /> Logout
           </button>
         </div>
       </aside>
 
-      {/* ── Main Content ── */}
+      {/* ── Main Content (Capitalio Framed Canvas) ── */}
       <main className="dash-main">
-        {/* Top bar */}
-        <div className="dash-topbar" style={{ margin: '12px 16px 4px', padding: '12px 18px', borderRadius: 12, border: '1px solid #F3EADB', boxShadow: '0 8px 24px rgba(0, 0, 0, 0.08)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: '#ffffff', position: 'sticky', top: 12, zIndex: 40 }}>
-          <div>
-            <span style={{ color: '#2D493B', fontWeight: 600, fontSize: '0.8rem' }}>Teacher Dashboard / </span>
-            <span style={{ color: '#2D493B', fontWeight: 800, fontSize: '0.95rem' }}>
+        {/* Minimalist Topbar */}
+        <div className="dash-topbar" style={{ margin: 0, padding: '10px 20px', borderRadius: 0, borderBottom: '1px solid #F3EADB', boxShadow: 'none', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: '#FFFFFF', position: 'sticky', top: 0, zIndex: 40 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={{ color: '#2D493B', fontWeight: 600, fontSize: '0.8rem' }}>Teacher Dashboard</span>
+            <span style={{ color: '#FF7F50', fontWeight: 800 }}>/</span>
+            <span style={{ color: '#000000', fontWeight: 800, fontSize: '0.9rem' }}>
               {TABS.find(t => t.id === activeTab)?.label}
             </span>
           </div>
-          <button onClick={handleAnimatedLogout} style={{ background: '#F3EADB', border: '2px solid transparent', color: '#2D493B', padding: '7px 16px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.82rem', display: 'flex', alignItems: 'center', gap: 6, fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif' }}>
+          <button onClick={handleAnimatedLogout} style={{ background: '#F3EADB', border: '1px solid #2D493B', color: '#2D493B', padding: '6px 14px', borderRadius: 8, fontWeight: 700, cursor: 'pointer', fontSize: '0.8rem', display: 'flex', alignItems: 'center', gap: 6, fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif' }}>
             <LogOut size={14} /> Logout
           </button>
         </div>
