@@ -814,14 +814,15 @@ export default function HomePage() {
 
       {/* ── Footer ── */}
       <footer id="contact" style={{
-        background: '#F3EADB', color: '#2D493B',
+        background: 'transparent', color: '#FFFFFF',
         textAlign: 'center', padding: '28px 16px 36px',
-        borderTop: '1px solid rgba(0, 0, 0, 0.06)'
+        borderTop: '1px solid rgba(243, 234, 219, 0.35)',
+        textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)'
       }}>
-        <div style={{ marginBottom: 6, color: '#2D493B', fontWeight: 800, fontSize: 'clamp(0.95rem,3vw,1.15rem)' }}>
+        <div style={{ marginBottom: 6, color: '#FFFFFF', fontWeight: 800, fontSize: 'clamp(0.95rem,3vw,1.15rem)' }}>
           🎓 Trinetra Online Academy
         </div>
-        <div style={{ fontSize: 'clamp(0.85rem,3vw,0.95rem)', color: '#2D493B', marginBottom: 12 }}>
+        <div style={{ fontSize: 'clamp(0.85rem,3vw,0.95rem)', color: '#F3EADB', fontWeight: 700, marginBottom: 12 }}>
           📞 WhatsApp / Helpline: <strong style={{ color: '#FF7F50' }}>8200405300</strong>
         </div>
 
@@ -862,7 +863,7 @@ export default function HomePage() {
           </a>
         </div>
 
-        <div style={{ fontSize: 'clamp(0.72rem,2.5vw,0.8rem)', color: '#2D493B' }}>
+        <div style={{ fontSize: 'clamp(0.72rem,2.5vw,0.8rem)', color: '#F3EADB', fontWeight: 600 }}>
           © 2026 Trinetra Online Academy. All rights reserved.
         </div>
       </footer>
@@ -901,15 +902,17 @@ function OfferCard({ offer, onZoom }) {
   return (
     <div
       style={{
-        background: '#2D493B',
-        border: '1.5px solid rgba(245,158,11,0.28)',
+        background: 'rgba(0, 0, 0, 0.38)',
+        backdropFilter: 'blur(10px)',
+        WebkitBackdropFilter: 'blur(10px)',
+        border: '1.5px solid rgba(243, 234, 219, 0.35)',
         borderRadius: 16,
         padding: '20px 20px',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'space-between',
         position: 'relative',
-        boxShadow: '0 8px 24px rgba(0,0,0,0.35)',
+        boxShadow: '0 8px 28px rgba(0, 0, 0, 0.35)',
         transition: 'transform 0.2s, box-shadow 0.2s',
         maxWidth: 520,
         width: '100%',
@@ -1077,9 +1080,9 @@ function OfferCard({ offer, onZoom }) {
 
         {/* Pricing */}
         {price && (
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(0, 0, 0, 0.12)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(243, 234, 219, 0.35)' }}>
             {oldPrice && (
-              <span style={{ textDecoration: 'line-through', color: '#2D493B', fontSize: '1rem', fontWeight: 700 }}>
+              <span style={{ textDecoration: 'line-through', color: '#F3EADB', fontSize: '1rem', fontWeight: 700 }}>
                 {oldPrice}
               </span>
             )}
@@ -1095,8 +1098,8 @@ function OfferCard({ offer, onZoom }) {
           target="_blank"
           rel="noreferrer"
           style={{
-            background: 'linear-gradient(135deg, #2D493B 0%, #2D493B 50%, #2D493B 100%)',
-            color: 'white',
+            background: '#2D493B',
+            color: '#FFFFFF',
             width: '100%',
             justifyContent: 'center',
             textDecoration: 'none',
@@ -1107,8 +1110,8 @@ function OfferCard({ offer, onZoom }) {
             borderRadius: 10,
             fontWeight: 900,
             fontSize: '0.92rem',
-            boxShadow: '0 4px 16px rgba(45, 73, 59,0.4)',
-            border: '1px solid rgba(255,255,255,0.2)'
+            boxShadow: '0 4px 16px rgba(0, 0, 0, 0.35)',
+            border: '1px solid rgba(243, 234, 219, 0.4)'
           }}
         >
           📱 એપ્લિકેશન પર મેળવો →
