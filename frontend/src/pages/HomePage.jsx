@@ -661,8 +661,8 @@ export default function HomePage() {
             { num: '4+', label: 'મુખ્ય વિષયો (TET-2)' },
           ].map((s, i) => (
             <div key={i}>
-              <div style={{ fontSize: 'clamp(1rem, 4vw, 1.5rem)', fontWeight: 900, color: '#2D493B' }}>{s.num}</div>
-              <div style={{ fontSize: 'clamp(0.68rem, 2vw, 0.82rem)', color: '#2D493B', fontWeight: 700 }}>{s.label}</div>
+              <div style={{ fontSize: 'clamp(1rem, 4vw, 1.5rem)', fontWeight: 900, color: '#FF7F50' }}>{s.num}</div>
+              <div style={{ fontSize: 'clamp(0.68rem, 2vw, 0.82rem)', color: '#F3EADB', fontWeight: 700 }}>{s.label}</div>
             </div>
           ))}
         </div>
@@ -674,13 +674,13 @@ export default function HomePage() {
 
           {/* Heading */}
           <div style={{ textAlign: 'center', marginBottom: 36 }}>
-            <div style={{ display: 'inline-block', background: 'rgba(45, 73, 59,0.15)', color: '#2D493B', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 12, border: '1.5px solid rgba(45, 73, 59,0.35)', boxShadow: '0 4px 14px rgba(45, 73, 59,0.2)' }}>
+            <div style={{ display: 'inline-block', background: '#F3EADB', color: '#2D493B', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 12, border: '1.5px solid #2D493B', boxShadow: '0 4px 14px rgba(0,0,0,0.3)' }}>
               🏛️ Trinetra Online Academy — શિક્ષક સજ્જતા મંચ
             </div>
-            <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2.1rem)', fontWeight: 900, color: '#ffffff', marginBottom: 12, letterSpacing: '-0.2px' }}>
+            <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2.1rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 12, letterSpacing: '-0.2px', textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
               ત્રિનેત્ર ઓનલાઇન એકેડેમી વિશે
             </h2>
-            <p className="gu-text" style={{ color: '#2D493B', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8 }}>
+            <p className="gu-text" style={{ color: '#F3EADB', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8, fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
               TET-1, TET-2, TAT (માધ્યમિક & ઉચ્ચતર) અને HMAT પરીક્ષાઓ માટે ગુજરાતનું સર્વશ્રેષ્ઠ અને વિશ્વસનીય સ્માર્ટ ઓનલાઇન મોક ટેસ્ટ & પ્રિપેરેશન પ્લેટફોર્મ.
             </p>
           </div>
@@ -718,13 +718,13 @@ export default function HomePage() {
       <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
-            <div style={{ display: 'inline-block', background: 'rgba(239,68,68,0.15)', color: '#FF7F50', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(239,68,68,0.3)' }}>
+            <div style={{ display: 'inline-block', background: '#FF7F50', color: '#000000', fontWeight: 900, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 10, border: '1.5px solid #2D493B', boxShadow: '0 4px 12px rgba(0,0,0,0.3)' }}>
               🔥 ખાસ સમય મર્યાદિત ઑફર્સ
             </div>
-            <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#2D493B', marginBottom: 6 }}>
+            <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 6, textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
               ધમાકા ઑફર્સ (Dhamaka Offers)
             </h2>
-            <p className="gu-text" style={{ color: '#2D493B', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)' }}>
+            <p className="gu-text" style={{ color: '#F3EADB', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)', fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
               TET-2 અને સ્પર્ધાત્મક પરીક્ષાની તૈયારી માટે ખાસ ડિસ્કાઉન્ટ પેકેજ & કૂપન કોડ્સ
             </p>
           </div>
@@ -922,8 +922,8 @@ function OfferCard({ offer, onZoom }) {
         {/* Badge & Poster Preview */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
           <span style={{
-            background: tagColor || '#FF7F50',
-            color: 'white',
+            background: '#FF7F50',
+            color: '#000000',
             fontWeight: 900,
             fontSize: '0.74rem',
             padding: '4px 12px',
@@ -934,7 +934,7 @@ function OfferCard({ offer, onZoom }) {
           </span>
 
           {imageUrl && (
-            <span style={{ color: '#2D493B', fontSize: '0.75rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
+            <span style={{ color: '#F3EADB', fontSize: '0.75rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
               🔍 ઝૂમ માટે ક્લિક કરો
             </span>
           )}
@@ -998,17 +998,17 @@ function OfferCard({ offer, onZoom }) {
         )}
 
         {/* Title */}
-        <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#2D493B', marginBottom: 6, lineHeight: 1.35 }}>
+        <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#FFFFFF', marginBottom: 6, lineHeight: 1.35 }}>
           {title}
         </h3>
 
         {subtitle && (
-          <div style={{ color: '#2D493B', fontSize: '0.84rem', fontWeight: 800, marginBottom: 8 }}>
+          <div style={{ color: '#FF7F50', fontSize: '0.84rem', fontWeight: 800, marginBottom: 8 }}>
             {subtitle}
           </div>
         )}
 
-        <p className="gu-text" style={{ color: '#2D493B', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: 14 }}>
+        <p className="gu-text" style={{ color: '#F3EADB', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: 14 }}>
           {description}
         </p>
       </div>
@@ -1017,26 +1017,25 @@ function OfferCard({ offer, onZoom }) {
         {/* ── Coupon Code Voucher Box ── */}
         {couponCode && (
           <div style={{
-            background: 'linear-gradient(135deg, rgba(245,158,11,0.12), rgba(255, 255, 255, 0.86))',
-            border: '1.5px dashed rgba(245,158,11,0.55)',
+            background: '#F3EADB',
+            border: '1.5px dashed #FF7F50',
             borderRadius: 10,
             padding: '8px 12px',
             marginBottom: 14,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            gap: 8,
-            boxShadow: 'inset 0 0 12px rgba(245,158,11,0.05)'
+            gap: 8
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <div style={{ background: 'rgba(245,158,11,0.25)', color: '#2D493B', width: 28, height: 28, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <div style={{ background: '#FF7F50', color: '#000000', width: 28, height: 28, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <Ticket size={16} />
               </div>
               <div>
                 <div style={{ color: '#2D493B', fontSize: '0.68rem', fontWeight: 800, letterSpacing: '0.5px' }}>
                   🎟️ કૂપન કોડ (COUPON):
                 </div>
-                <div style={{ color: '#F3EADB', fontWeight: 900, fontSize: '0.96rem', letterSpacing: '1px', fontFamily: 'monospace' }}>
+                <div style={{ color: '#000000', fontWeight: 900, fontSize: '0.96rem', letterSpacing: '1px', fontFamily: 'monospace' }}>
                   {couponCode}
                 </div>
               </div>
@@ -1046,9 +1045,9 @@ function OfferCard({ offer, onZoom }) {
               type="button"
               onClick={() => handleCopyCode(couponCode)}
               style={{
-                background: copied ? 'linear-gradient(135deg,#FF7F50,#FF7F50)' : 'rgba(0, 0, 0, 0.12)',
-                color: copied ? 'white' : '#F3EADB',
-                border: copied ? '1px solid #FF7F50' : '1px solid rgba(245,158,11,0.4)',
+                background: copied ? '#FF7F50' : '#2D493B',
+                color: copied ? '#000000' : '#FFFFFF',
+                border: '1px solid #2D493B',
                 padding: '5px 11px',
                 borderRadius: 6,
                 fontSize: '0.74rem',

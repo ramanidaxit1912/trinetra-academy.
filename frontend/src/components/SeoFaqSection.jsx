@@ -40,15 +40,16 @@ export default function SeoFaqSection() {
           <span
             style={{
               display: 'inline-block',
-              background: 'rgba(255, 127, 80, 0.12)',
+              background: '#F3EADB',
               color: '#2D493B',
-              fontWeight: 700,
+              fontWeight: 800,
               fontSize: '0.76rem',
               letterSpacing: '0.4px',
-              padding: '4px 14px',
+              padding: '5px 14px',
               borderRadius: 20,
               marginBottom: 12,
-              border: '1px solid rgba(255, 127, 80, 0.28)',
+              border: '1.5px solid #2D493B',
+              boxShadow: '0 4px 12px rgba(0,0,0,0.3)'
             }}
           >
             વારંવાર પૂછાતા પ્રશ્નો
@@ -58,9 +59,10 @@ export default function SeoFaqSection() {
             style={{
               fontSize: 'clamp(1.3rem, 3.6vw, 1.85rem)',
               fontWeight: 900,
-              color: '#2D493B',
+              color: '#FFFFFF',
               margin: '0 0 10px',
               lineHeight: 1.3,
+              textShadow: '0 2px 10px rgba(0,0,0,0.9)'
             }}
           >
             TET-1, TET-2 &amp; TAT ઓનલાઇન ટેસ્ટ — સામાન્ય પ્રશ્નો
@@ -68,11 +70,13 @@ export default function SeoFaqSection() {
           <p
             className="gu-text"
             style={{
-              color: '#2D493B',
+              color: '#F3EADB',
               fontSize: 'clamp(0.84rem, 2.4vw, 0.95rem)',
+              fontWeight: 600,
               maxWidth: 680,
               margin: '0 auto',
               lineHeight: 1.65,
+              textShadow: '0 2px 8px rgba(0,0,0,0.9)'
             }}
           >
             ગુજરાતી વ્યાકરણ, સામાજિક વિજ્ઞાન, ગણિત-વિજ્ઞાન અને શૈક્ષણિક મનોવિજ્ઞાન — 4 વિષય, 1 platform.
@@ -168,14 +172,15 @@ export default function SeoFaqSection() {
               key={lnk.to}
               to={lnk.to}
               style={{
-                background: 'rgba(30, 58, 138, 0.3)',
-                border: '1px solid rgba(96, 165, 250, 0.3)',
+                background: '#F3EADB',
+                border: '1.5px solid #2D493B',
                 color: '#2D493B',
                 padding: '7px 14px',
                 borderRadius: 8,
                 fontSize: '0.83rem',
-                fontWeight: 600,
+                fontWeight: 800,
                 textDecoration: 'none',
+                boxShadow: '0 2px 8px rgba(0,0,0,0.25)'
               }}
             >
               {lnk.label}
