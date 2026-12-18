@@ -2224,73 +2224,67 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 </div>
               </div>
 
-              {/* Compact Round Circular 7-Day Rings */}
+              {/* Compact Round Pills (No Box) */}
               <div style={{
                 display: 'flex',
                 flexWrap: 'wrap',
                 alignItems: 'center',
-                justifyContent: 'space-around',
-                gap: 10,
-                padding: '14px 10px',
-                background: '#F3EADB',
-                borderRadius: 14,
-                border: '1.5px solid #2D493B'
+                justifyContent: 'space-between',
+                gap: 6,
+                padding: '4px 0',
+                background: 'transparent',
+                border: 'none'
               }}>
-                {last7Days.map((day, idx) => {
-                  const pct = maxDayCount > 0 ? Math.min(100, Math.round((day.count / maxDayCount) * 100)) : 0;
-                  const radius = 19;
-                  const circumference = 2 * Math.PI * radius;
-                  const strokeDashoffset = circumference - (pct / 100) * circumference;
-                  const ringColor = day.isToday ? '#FF7F50' : '#2D493B';
-
-                  return (
-                    <div key={idx} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, minWidth: 46 }}>
-                      <div style={{ position: 'relative', width: 48, height: 48, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                        <svg width="48" height="48" viewBox="0 0 48 48" style={{ transform: 'rotate(-90deg)' }}>
-                          <circle
-                            cx="24"
-                            cy="24"
-                            r={radius}
-                            fill="#FFFFFF"
-                            stroke="rgba(45, 73, 59, 0.16)"
-                            strokeWidth="4.5"
-                          />
-                          {day.count > 0 && (
-                            <circle
-                              cx="24"
-                              cy="24"
-                              r={radius}
-                              fill="none"
-                              stroke={ringColor}
-                              strokeWidth="4.5"
-                              strokeLinecap="round"
-                              strokeDasharray={circumference}
-                              strokeDashoffset={strokeDashoffset}
-                              style={{ transition: 'stroke-dashoffset 0.5s ease' }}
-                            />
-                          )}
-                        </svg>
-                        <span style={{
-                          position: 'absolute',
-                          fontSize: '0.78rem',
-                          fontWeight: 900,
-                          color: day.isToday ? '#FF7F50' : '#2D493B'
-                        }}>
-                          {day.count}
-                        </span>
-                      </div>
-
-                      <div style={{ textAlign: 'center', lineHeight: 1.15 }}>
-                        <div style={{ color: day.isToday ? '#FF7F50' : '#2D493B', fontSize: '0.72rem', fontWeight: 900 }}>
-                          {day.dayName}
-                        </div>
-                        <div style={{ color: '#000000', fontSize: '0.62rem', fontWeight: 700 }}>
-                          {day.dateStr}
-                        </div>
-                      </div>
-                    </div>
-                  );
-                })}
+                {last7Days.map((day, idx) => (
+                  <div
+                    key={idx}
+                    style={{
+                      display: 'flex',
+                      flexDirection: 'column',
+                      alignItems: 'center',
+                      gap: 4,
+                      padding: '7px 9px',
+                      borderRadius: 999,
+                      background: day.isToday ? '#FF7F50' : '#F3EADB',
+                      border: day.isToday ? '1.5px solid #000000' : '1.5px solid #2D493B',
+                      minWidth: 44,
+                      flex: '1 1 0',
+                      boxShadow: day.isToday ? '0 3px 10px rgba(255, 127, 80, 0.35)' : '0 2px 6px rgba(0, 0, 0, 0.08)'
+                    }}
+                  >
+                    <span style={{
+                      fontSize: '0.66rem',
+                      fontWeight: 900,
+                      color: day.isToday ? '#000000' : '#2D493B',
+                      lineHeight: 1
+                    }}>
+                      {day.dayName}
+                    </span>
+                    <span style={{
+                      width: 26,
+                      height: 26,
+                      borderRadius: '50%',
+                      background: day.isToday ? '#000000' : day.count > 0 ? '#2D493B' : '#FFFFFF',
+                      color: day.isToday ? '#FFFFFF' : day.count > 0 ? '#FFFFFF' : '#2D493B',
+                      border: day.count === 0 && !day.isToday ? '1px solid #2D493B' : 'none',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      fontSize: '0.74rem',
+                      fontWeight: 900
+                    }}>
+                      {day.count}
+                    </span>
+                    <span style={{
+                      fontSize: '0.58rem',
+                      fontWeight: 700,
+                      color: day.isToday ? '#000000' : '#2D493B',
+                      lineHeight: 1
+                    }}>
+                      {day.dateStr}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
 
