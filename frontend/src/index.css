@@ -394,9 +394,11 @@ h1, h2, h3, .gu-display {
   top: 0 !important;
   z-index: 1000 !important;
   width: 100% !important;
-  background: #F3EADB !important;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4) !important;
+  background: rgba(0, 0, 0, 0.32) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(243, 234, 219, 0.25) !important;
+  box-shadow: none !important;
 }
 
 /* ─── Hero Section ──────────────────────────────────────────── */
@@ -4107,9 +4109,11 @@ body {
   top: 0 !important;
   z-index: 1000 !important;
   width: 100% !important;
-  background: #F3EADB !important;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4) !important;
+  background: rgba(0, 0, 0, 0.32) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(243, 234, 219, 0.25) !important;
+  box-shadow: none !important;
 }
   .hero-section {
     padding: 22px 14px 34px !important;
@@ -4152,9 +4156,11 @@ body {
   top: 0 !important;
   z-index: 1000 !important;
   width: 100% !important;
-  background: #F3EADB !important;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4) !important;
+  background: rgba(0, 0, 0, 0.32) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(243, 234, 219, 0.25) !important;
+  box-shadow: none !important;
 }
 
 
