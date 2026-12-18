@@ -1949,13 +1949,13 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
             marginBottom: 24
           }}>
 
-            {/* BENTO 1 (Wide: Span 7): 🏆 Luxury Top Performers Leaderboard & Academy Pulse */}
-            <div className="glass-card bento-wide" style={{
-              padding: 22,
-              borderRadius: 20,
-              background: 'radial-gradient(120% 120% at 50% 0%, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.78) 100%)',
-              border: '1.5px solid rgba(245, 158, 11, 0.35)',
-              boxShadow: '0 12px 36px rgba(0, 0, 0, 0.55), 0 0 25px rgba(245, 158, 11, 0.1)',
+            {/* BENTO 1 (Half: Span 6 — 50% Middle Split): 🏆 Top Performers Leaderboard */}
+            <div className="glass-card bento-half" style={{
+              padding: 18,
+              borderRadius: 18,
+              background: '#FFFFFF',
+              border: '1.5px solid #2D493B',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.12)',
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'space-between',
@@ -2149,9 +2149,9 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
               </div>
             </div>
 
-            {/* BENTO 2 (Narrow: Span 5): 📊 Compact 2x2 Question Bank Analytics */}
-            <div className="glass-card bento-narrow" style={{
-              padding: 16,
+            {/* BENTO 2 (Half: Span 6 — 50% Middle Split): 📊 Question Bank Pie Chart */}
+            <div className="glass-card bento-half" style={{
+              padding: 18,
               borderRadius: 18,
               background: '#FFFFFF',
               border: '1.5px solid #2D493B',
@@ -2179,7 +2179,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                         પ્રશ્ન બેંક એનાલિટિક્સ
                       </h3>
                       <p style={{ color: '#2D493B', fontSize: '0.7rem', margin: '1px 0 0', fontWeight: 600 }}>
-                        વિષયવાર પ્રશ્નોના મિની ચિપ્સ
+                        વિષયવાર પ્રશ્નોનું Pie Chart વિતરણ
                       </p>
                     </div>
                   </div>
@@ -2193,7 +2193,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                   </span>
                 </div>
 
-                {/* 2x2 Mini Stat Chips Grid */}
+                {/* SVG Pie / Donut Chart + Legend */}
                 {qs.length === 0 ? (
                   <div style={{ textAlign: 'center', padding: '18px 10px', color: '#2D493B', fontSize: '0.82rem' }}>
                     કોઈ પ્રશ્નો ઉપલબ્ધ નથી
@@ -2205,35 +2205,73 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                       const name = (q.subject || 'અન્ય વિષય').trim();
                       subjects[name] = (subjects[name] || 0) + 1;
                     });
-                    const icons = ['🔬', '📐', '🌍', '📚', '📝', '💡'];
+                    const entries = Object.entries(subjects);
+                    const sliceColors = ['#2D493B', '#FF7F50', '#000000', '#F3EADB'];
+                    const radius = 44;
+                    const circumference = 2 * Math.PI * radius;
+                    let cumulativePct = 0;
 
                     return (
-                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 8, marginBottom: 10 }}>
-                        {Object.entries(subjects).slice(0, 4).map(([subj, count], i) => {
-                          const percent = Math.min(100, Math.round((count / qs.length) * 100));
-                          return (
-                            <div key={i} style={{
-                              background: '#F3EADB',
-                              padding: '9px 10px',
-                              borderRadius: 12,
-                              border: '1.5px solid #2D493B',
-                              display: 'flex',
-                              flexDirection: 'column',
-                              gap: 2
-                            }}>
-                              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 4 }}>
-                                <span style={{ fontSize: '0.9rem' }}>{icons[i % icons.length]}</span>
-                                <span style={{ fontSize: '0.7rem', fontWeight: 900, color: '#FF7F50' }}>{percent}%</span>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14, flexWrap: 'wrap', marginBottom: 10 }}>
+                        {/* SVG Donut Pie Chart */}
+                        <div style={{ position: 'relative', width: 122, height: 122, margin: '0 auto', flexShrink: 0 }}>
+                          <svg width="122" height="122" viewBox="0 0 122 122" style={{ transform: 'rotate(-90deg)' }}>
+                            <circle cx="61" cy="61" r={radius} fill="#FFFFFF" stroke="#F3EADB" strokeWidth="20" />
+                            {entries.map(([, count], idx) => {
+                              const pct = count / qs.length;
+                              const dash = pct * circumference;
+                              const offset = -cumulativePct * circumference;
+                              cumulativePct += pct;
+                              return (
+                                <circle
+                                  key={idx}
+                                  cx="61"
+                                  cy="61"
+                                  r={radius}
+                                  fill="none"
+                                  stroke={sliceColors[idx % sliceColors.length]}
+                                  strokeWidth="20"
+                                  strokeDasharray={`${dash} ${circumference}`}
+                                  strokeDashoffset={offset}
+                                />
+                              );
+                            })}
+                          </svg>
+                          <div style={{
+                            position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column',
+                            alignItems: 'center', justifyContent: 'center', textAlign: 'center', pointerEvents: 'none'
+                          }}>
+                            <span style={{ fontSize: '1.08rem', fontWeight: 900, color: '#2D493B', lineHeight: 1 }}>{qs.length}</span>
+                            <span style={{ fontSize: '0.62rem', fontWeight: 800, color: '#000000' }}>પ્રશ્નો</span>
+                          </div>
+                        </div>
+
+                        {/* Compact Legend */}
+                        <div style={{ flex: '1 1 170px', display: 'flex', flexDirection: 'column', gap: 6, minWidth: 0 }}>
+                          {entries.slice(0, 5).map(([subj, count], i) => {
+                            const percent = Math.round((count / qs.length) * 100);
+                            const dotColor = sliceColors[i % sliceColors.length];
+                            return (
+                              <div key={i} style={{
+                                display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8,
+                                background: '#F3EADB', padding: '5px 10px', borderRadius: 8, border: '1px solid #2D493B'
+                              }}>
+                                <div style={{ display: 'flex', alignItems: 'center', gap: 6, minWidth: 0 }}>
+                                  <span style={{
+                                    width: 10, height: 10, borderRadius: '50%',
+                                    background: dotColor, border: '1px solid #000000', flexShrink: 0
+                                  }} />
+                                  <span style={{ color: '#2D493B', fontSize: '0.74rem', fontWeight: 800, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                                    {subj}
+                                  </span>
+                                </div>
+                                <span style={{ color: '#000000', fontSize: '0.74rem', fontWeight: 900, flexShrink: 0 }}>
+                                  {count} ({percent}%)
+                                </span>
                               </div>
-                              <div style={{ color: '#2D493B', fontSize: '0.74rem', fontWeight: 800, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                                {subj}
-                              </div>
-                              <div style={{ color: '#000000', fontSize: '0.88rem', fontWeight: 900 }}>
-                                {count} <span style={{ fontSize: '0.65rem', fontWeight: 700, color: '#2D493B' }}>પ્રશ્નો</span>
-                              </div>
-                            </div>
-                          );
-                        })}
+                            );
+                          })}
+                        </div>
                       </div>
                     );
                   })()
