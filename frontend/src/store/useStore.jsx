@@ -188,7 +188,7 @@ export function StoreProvider({ children }) {
           zIndex: 99999, padding: 16, backdropFilter: 'blur(8px)'
         }}>
           <div style={{
-            background: '#131c2e',
+            background: '#2D493B',
             border: '2px solid rgba(239,68,68,0.5)',
             borderRadius: 18,
             maxWidth: 460,
@@ -202,7 +202,7 @@ export function StoreProvider({ children }) {
               width: 64, height: 64, borderRadius: '50%',
               background: 'rgba(239,68,68,0.15)',
               border: '1.5px solid rgba(239,68,68,0.4)',
-              color: '#f87171',
+              color: '#FF7F50',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               margin: '0 auto 16px',
               fontSize: '2rem'
@@ -214,11 +214,11 @@ export function StoreProvider({ children }) {
               સુરક્ષા એલર્ટ: અન્ય ડિવાઇસમાં લોગિન થયું છે!
             </h3>
 
-            <p className="gu-text" style={{ color: '#cbd5e1', fontSize: '0.92rem', lineHeight: 1.65, marginBottom: 20 }}>
+            <p className="gu-text" style={{ color: '#F3EADB', fontSize: '0.92rem', lineHeight: 1.65, marginBottom: 20 }}>
               {sessionAlert}
             </p>
 
-            <div style={{ background: 'rgba(255,255,255,0.04)', borderRadius: 10, padding: '10px 14px', border: '1px solid rgba(255,255,255,0.08)', marginBottom: 22, textAlign: 'left', fontSize: '0.8rem', color: '#94a3b8' }}>
+            <div style={{ background: 'rgba(255,255,255,0.04)', borderRadius: 10, padding: '10px 14px', border: '1px solid rgba(255,255,255,0.08)', marginBottom: 22, textAlign: 'left', fontSize: '0.8rem', color: '#2D493B' }}>
               🔒 <strong>સુરક્ષા નિયમ:</strong> Trinetra Academy માં એક સમયે માત્ર ૧ જ મોબાઈલ/કમ્પ્યુટરમાં લોગિન રહી શકાય છે જેથી તમારું એકાઉન્ટ સુરક્ષિત રહે.
             </div>
 
@@ -226,7 +226,7 @@ export function StoreProvider({ children }) {
               onClick={handleDismissAlert}
               style={{
                 width: '100%',
-                background: 'linear-gradient(135deg, #2563eb, #38bdf8)',
+                background: 'linear-gradient(135deg, #2D493B, #FF7F50)',
                 color: 'white',
                 border: 'none',
                 padding: '12px 20px',

@@ -161,15 +161,15 @@ export default function TeacherPage() {
       }}
     >
       {/* 🌟 Floating Ambient Glow Orbs */}
-      <div style={{ position: 'absolute', top: '-10%', right: '15%', width: 450, height: 450, borderRadius: '50%', background: 'radial-gradient(circle, rgba(1, 71, 81,0.18) 0%, transparent 70%)', pointerEvents: 'none' }} />
+      <div style={{ position: 'absolute', top: '-10%', right: '15%', width: 450, height: 450, borderRadius: '50%', background: 'radial-gradient(circle, rgba(45, 73, 59,0.18) 0%, transparent 70%)', pointerEvents: 'none' }} />
       <div style={{ position: 'absolute', bottom: '-10%', left: '10%', width: 420, height: 420, borderRadius: '50%', background: 'radial-gradient(circle, rgba(234,179,8,0.15) 0%, transparent 70%)', pointerEvents: 'none' }} />
-      <div style={{ position: 'absolute', top: '40%', left: '50%', transform: 'translate(-50%, -50%)', width: 600, height: 600, borderRadius: '50%', background: 'radial-gradient(circle, rgba(0, 211, 127,0.08) 0%, transparent 70%)', pointerEvents: 'none' }} />
+      <div style={{ position: 'absolute', top: '40%', left: '50%', transform: 'translate(-50%, -50%)', width: 600, height: 600, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255, 127, 80,0.08) 0%, transparent 70%)', pointerEvents: 'none' }} />
 
       {/* 🔬📐 FLOATING MATHEMATICS & SCIENCE EQUATIONS BACKGROUND ANIMATIONS (25 Rich Medium-Speed Drift Formulas) */}
       <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 0 }}>
         
         {/* 1. Math: Quadratic Formula */}
-        <div className="floating-equation-item" style={{ top: '10%', left: '6%', color: 'rgba(1, 71, 81, 0.45)', fontSize: 'clamp(0.95rem, 1.8vw, 1.35rem)', animation: 'floatFormulaDrift1 18s ease-in-out infinite' }}>
+        <div className="floating-equation-item" style={{ top: '10%', left: '6%', color: 'rgba(45, 73, 59, 0.45)', fontSize: 'clamp(0.95rem, 1.8vw, 1.35rem)', animation: 'floatFormulaDrift1 18s ease-in-out infinite' }}>
           📐 x = (-b ± √(b² - 4ac)) / 2a
         </div>
 
@@ -224,7 +224,7 @@ export default function TeacherPage() {
         </div>
 
         {/* 12. Physics: Wave Speed & Frequency */}
-        <div className="floating-equation-item" style={{ bottom: '32%', right: '9%', color: 'rgba(1, 71, 81, 0.42)', fontSize: 'clamp(0.9rem, 1.6vw, 1.25rem)', animation: 'floatFormulaDrift2 19s ease-in-out infinite' }}>
+        <div className="floating-equation-item" style={{ bottom: '32%', right: '9%', color: 'rgba(45, 73, 59, 0.42)', fontSize: 'clamp(0.9rem, 1.6vw, 1.25rem)', animation: 'floatFormulaDrift2 19s ease-in-out infinite' }}>
           🌊 v = f × λ  •  T = 1 / f
         </div>
 
@@ -259,7 +259,7 @@ export default function TeacherPage() {
         </div>
 
         {/* 19. Math: Coordinate Geometry Distance Formula */}
-        <div className="floating-equation-item" style={{ top: '80%', left: '14%', color: 'rgba(1, 71, 81, 0.38)', fontSize: 'clamp(0.88rem, 1.6vw, 1.25rem)', animation: 'floatFormulaDrift4 22s ease-in-out infinite' }}>
+        <div className="floating-equation-item" style={{ top: '80%', left: '14%', color: 'rgba(45, 73, 59, 0.38)', fontSize: 'clamp(0.88rem, 1.6vw, 1.25rem)', animation: 'floatFormulaDrift4 22s ease-in-out infinite' }}>
           📍 d = √((x₂ - x₁)² + (y₂ - y₁)²)
         </div>
 
@@ -299,22 +299,22 @@ export default function TeacherPage() {
 
         {/* 1. Visual Mini Bar Chart with Trending Graph Line */}
         <div className="floating-visual-graph" style={{ top: '24%', left: '20%', animation: 'floatFormulaDrift1 26s ease-in-out infinite' }}>
-          <svg width="110" height="75" viewBox="0 0 110 75" fill="none" style={{ filter: 'drop-shadow(0 0 12px rgba(1, 71, 81,0.4))' }}>
+          <svg width="110" height="75" viewBox="0 0 110 75" fill="none" style={{ filter: 'drop-shadow(0 0 12px rgba(45, 73, 59,0.4))' }}>
             <line x1="10" y1="65" x2="100" y2="65" stroke="rgba(255,255,255,0.25)" strokeWidth="1.5" />
             <line x1="10" y1="10" x2="10" y2="65" stroke="rgba(255,255,255,0.25)" strokeWidth="1.5" />
-            <rect x="18" y="38" width="12" height="27" rx="3" fill="rgba(1, 71, 81,0.35)" />
-            <rect x="36" y="24" width="12" height="41" rx="3" fill="rgba(1, 71, 81,0.45)" />
+            <rect x="18" y="38" width="12" height="27" rx="3" fill="rgba(45, 73, 59,0.35)" />
+            <rect x="36" y="24" width="12" height="41" rx="3" fill="rgba(45, 73, 59,0.45)" />
             <rect x="54" y="44" width="12" height="21" rx="3" fill="rgba(234,179,8,0.35)" />
-            <rect x="72" y="15" width="12" height="50" rx="3" fill="rgba(0, 211, 127,0.45)" />
-            <path d="M 24 38 L 42 24 L 60 44 L 78 15 L 96 10" stroke="#014751" strokeWidth="2" strokeDasharray="3 2" fill="none" />
-            <circle cx="78" cy="15" r="3.5" fill="#4ade80" />
-            <circle cx="96" cy="10" r="3.5" fill="#014751" />
+            <rect x="72" y="15" width="12" height="50" rx="3" fill="rgba(255, 127, 80,0.45)" />
+            <path d="M 24 38 L 42 24 L 60 44 L 78 15 L 96 10" stroke="#2D493B" strokeWidth="2" strokeDasharray="3 2" fill="none" />
+            <circle cx="78" cy="15" r="3.5" fill="#FF7F50" />
+            <circle cx="96" cy="10" r="3.5" fill="#2D493B" />
           </svg>
         </div>
 
         {/* 2. Trigonometric Sine / Cosine Wave Waveform Graph */}
         <div className="floating-visual-graph" style={{ bottom: '26%', right: '18%', animation: 'floatFormulaDrift3 28s ease-in-out infinite' }}>
-          <svg width="130" height="60" viewBox="0 0 130 60" fill="none" style={{ filter: 'drop-shadow(0 0 14px rgba(1, 71, 81,0.4))' }}>
+          <svg width="130" height="60" viewBox="0 0 130 60" fill="none" style={{ filter: 'drop-shadow(0 0 14px rgba(45, 73, 59,0.4))' }}>
             <line x1="5" y1="30" x2="125" y2="30" stroke="rgba(255,255,255,0.2)" strokeWidth="1" strokeDasharray="2 2" />
             <path d="M 5 30 Q 20 5 35 30 T 65 30 T 95 30 T 125 30" stroke="rgba(192,132,252,0.6)" strokeWidth="2.5" fill="none" />
             <path d="M 5 10 Q 20 35 35 10 T 65 10 T 95 10 T 125 10" stroke="rgba(244,114,182,0.35)" strokeWidth="1.5" strokeDasharray="3 2" fill="none" />
@@ -325,8 +325,8 @@ export default function TeacherPage() {
         {/* 3. Rotating Rutherford Bohr Atomic Orbit Model */}
         <div className="floating-visual-graph" style={{ top: '8%', right: '20%', animation: 'floatFormulaDrift2 24s ease-in-out infinite' }}>
           <div style={{ position: 'relative', width: 70, height: 70, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <div style={{ width: 14, height: 14, borderRadius: '50%', background: 'radial-gradient(circle, #facc15 0%, #ca8a04 100%)', boxShadow: '0 0 15px #ffeeb4' }} />
-            <div style={{ position: 'absolute', width: 64, height: 26, borderRadius: '50%', border: '1.5px solid rgba(1, 71, 81,0.55)', animation: 'spinOrbitSlow 8s linear infinite' }} />
+            <div style={{ width: 14, height: 14, borderRadius: '50%', background: 'radial-gradient(circle, #F3EADB 0%, #FF7F50 100%)', boxShadow: '0 0 15px #F3EADB' }} />
+            <div style={{ position: 'absolute', width: 64, height: 26, borderRadius: '50%', border: '1.5px solid rgba(45, 73, 59,0.55)', animation: 'spinOrbitSlow 8s linear infinite' }} />
             <div style={{ position: 'absolute', width: 64, height: 26, borderRadius: '50%', border: '1.5px solid rgba(244,114,182,0.5)', transform: 'rotate(60deg)', animation: 'spinOrbitSlow 10s linear infinite reverse' }} />
             <div style={{ position: 'absolute', width: 64, height: 26, borderRadius: '50%', border: '1.5px solid rgba(74,222,128,0.5)', transform: 'rotate(120deg)', animation: 'spinOrbitSlow 12s linear infinite' }} />
           </div>
@@ -334,10 +334,10 @@ export default function TeacherPage() {
 
         {/* 4. Normal Distribution / Gaussian Bell Curve Diagram */}
         <div className="floating-visual-graph" style={{ bottom: '10%', left: '16%', animation: 'floatFormulaDrift5 27s ease-in-out infinite' }}>
-          <svg width="120" height="65" viewBox="0 0 120 65" fill="none" style={{ filter: 'drop-shadow(0 0 12px rgba(0, 211, 127,0.4))' }}>
+          <svg width="120" height="65" viewBox="0 0 120 65" fill="none" style={{ filter: 'drop-shadow(0 0 12px rgba(255, 127, 80,0.4))' }}>
             <line x1="5" y1="58" x2="115" y2="58" stroke="rgba(255,255,255,0.25)" strokeWidth="1.5" />
             <line x1="60" y1="12" x2="60" y2="58" stroke="rgba(234,179,8,0.4)" strokeWidth="1" strokeDasharray="2 2" />
-            <path d="M 10 58 C 35 58, 42 12, 60 12 C 78 12, 85 58, 110 58" stroke="rgba(74,222,128,0.65)" strokeWidth="2.5" fill="rgba(0, 211, 127,0.08)" />
+            <path d="M 10 58 C 35 58, 42 12, 60 12 C 78 12, 85 58, 110 58" stroke="rgba(74,222,128,0.65)" strokeWidth="2.5" fill="rgba(255, 127, 80,0.08)" />
             <text x="56" y="8" fill="rgba(234,179,8,0.8)" fontSize="9" fontWeight="bold">μ, σ</text>
             <text x="80" y="52" fill="rgba(74,222,128,0.6)" fontSize="8">Normal Dist</text>
           </svg>
@@ -350,27 +350,27 @@ export default function TeacherPage() {
             <line x1="5" y1="42" x2="80" y2="42" stroke="rgba(255,255,255,0.3)" strokeWidth="1.5" />
             <polygon points="42,2 39,7 45,7" fill="rgba(255,255,255,0.5)" />
             <polygon points="83,42 78,39 78,45" fill="rgba(255,255,255,0.5)" />
-            <line x1="12" y1="72" x2="72" y2="12" stroke="#014751" strokeWidth="2.5" />
-            <circle cx="42" cy="42" r="3" fill="#facc15" />
-            <text x="55" y="24" fill="#014751" fontSize="8.5" fontWeight="bold">y = mx + c</text>
+            <line x1="12" y1="72" x2="72" y2="12" stroke="#2D493B" strokeWidth="2.5" />
+            <circle cx="42" cy="42" r="3" fill="#F3EADB" />
+            <text x="55" y="24" fill="#2D493B" fontSize="8.5" fontWeight="bold">y = mx + c</text>
           </svg>
         </div>
 
         {/* 6. Glowing Circular Pie / Donut Chart */}
         <div className="floating-visual-graph" style={{ top: '70%', right: '22%', animation: 'floatFormulaDrift2 29s ease-in-out infinite' }}>
           <svg width="75" height="75" viewBox="0 0 75 75" style={{ filter: 'drop-shadow(0 0 12px rgba(234,179,8,0.45))' }}>
-            <circle cx="37.5" cy="37.5" r="28" fill="none" stroke="rgba(1, 71, 81,0.35)" strokeWidth="12" strokeDasharray="45 130" strokeDashoffset="0" />
-            <circle cx="37.5" cy="37.5" r="28" fill="none" stroke="rgba(0, 211, 127,0.45)" strokeWidth="12" strokeDasharray="60 115" strokeDashoffset="-45" />
+            <circle cx="37.5" cy="37.5" r="28" fill="none" stroke="rgba(45, 73, 59,0.35)" strokeWidth="12" strokeDasharray="45 130" strokeDashoffset="0" />
+            <circle cx="37.5" cy="37.5" r="28" fill="none" stroke="rgba(255, 127, 80,0.45)" strokeWidth="12" strokeDasharray="60 115" strokeDashoffset="-45" />
             <circle cx="37.5" cy="37.5" r="28" fill="none" stroke="rgba(234,179,8,0.5)" strokeWidth="12" strokeDasharray="70 105" strokeDashoffset="-105" />
-            <text x="37.5" y="41" fill="#014751" fontSize="9" fontWeight="900" textAnchor="middle">100%</text>
+            <text x="37.5" y="41" fill="#2D493B" fontSize="9" fontWeight="900" textAnchor="middle">100%</text>
           </svg>
         </div>
 
         {/* 7. DNA Double Helix Abstract Representation */}
         <div className="floating-visual-graph" style={{ top: '3%', left: '16%', animation: 'floatFormulaDrift3 23s ease-in-out infinite' }}>
           <svg width="90" height="35" viewBox="0 0 90 35" fill="none" style={{ filter: 'drop-shadow(0 0 10px rgba(52,211,153,0.4))' }}>
-            <path d="M 5 8 Q 25 28 45 8 T 85 8" stroke="#014751" strokeWidth="2" fill="none" />
-            <path d="M 5 28 Q 25 8 45 28 T 85 28" stroke="#014751" strokeWidth="2" fill="none" />
+            <path d="M 5 8 Q 25 28 45 8 T 85 8" stroke="#2D493B" strokeWidth="2" fill="none" />
+            <path d="M 5 28 Q 25 8 45 28 T 85 28" stroke="#2D493B" strokeWidth="2" fill="none" />
             <line x1="15" y1="13" x2="15" y2="23" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" />
             <line x1="35" y1="18" x2="35" y2="18" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" />
             <line x1="55" y1="13" x2="55" y2="23" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" />
@@ -394,10 +394,10 @@ export default function TeacherPage() {
           backdropFilter: 'blur(20px)',
           WebkitBackdropFilter: 'blur(20px)',
           borderRadius: 24,
-          border: '1.5px solid rgba(17, 24, 39, 0.12)',
+          border: '1.5px solid rgba(0, 0, 0, 0.12)',
           boxShadow: isVaultOpening
-            ? '0 0 80px rgba(0, 211, 127, 0.8), 0 0 120px rgba(234, 179, 8, 0.5)'
-            : '0 30px 70px rgba(0, 0, 0, 0.8), 0 0 40px rgba(1, 71, 81, 0.2)',
+            ? '0 0 80px rgba(255, 127, 80, 0.8), 0 0 120px rgba(234, 179, 8, 0.5)'
+            : '0 30px 70px rgba(0, 0, 0, 0.8), 0 0 40px rgba(45, 73, 59, 0.2)',
           position: 'relative',
           zIndex: 1,
           transform: isVaultOpening ? undefined : `perspective(1000px) rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)`,
@@ -415,7 +415,7 @@ export default function TeacherPage() {
               background: '#ffffff',
               padding: 6,
               overflow: 'hidden',
-              boxShadow: isVaultOpening ? '0 0 50px #4ade80' : undefined
+              boxShadow: isVaultOpening ? '0 0 50px #FF7F50' : undefined
             }}
           >
             <div className="teacher-shield-ring" />
@@ -433,12 +433,12 @@ export default function TeacherPage() {
             />
           </div>
 
-          <h2 style={{ fontSize: '1.55rem', fontWeight: 900, color: '#014751', margin: '6px 0 0 0', letterSpacing: '-0.02em', textShadow: '0 2px 10px rgba(0,0,0,0.5)' }}>
+          <h2 style={{ fontSize: '1.55rem', fontWeight: 900, color: '#2D493B', margin: '6px 0 0 0', letterSpacing: '-0.02em', textShadow: '0 2px 10px rgba(0,0,0,0.5)' }}>
             {isVaultOpening ? '🔓 ACCESS GRANTED: વૉલ્ટ અનલોક થઈ રહ્યું છે...' : 'ત્રિનેત્ર સુરક્ષિત એડમિન પોર્ટલ'}
           </h2>
           
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: isVaultOpening ? 'rgba(0, 211, 127,0.2)' : 'rgba(1, 71, 81,0.12)', color: isVaultOpening ? '#4ade80' : '#014751', border: `1px solid ${isVaultOpening ? '#00d37f' : 'rgba(1, 71, 81,0.3)'}`, padding: '4px 14px', borderRadius: 20, fontSize: '0.76rem', fontWeight: 800, marginTop: 8 }}>
-            <ShieldCheck size={14} color={isVaultOpening ? '#4ade80' : '#014751'} />
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: isVaultOpening ? 'rgba(255, 127, 80,0.2)' : 'rgba(45, 73, 59,0.12)', color: isVaultOpening ? '#FF7F50' : '#2D493B', border: `1px solid ${isVaultOpening ? '#FF7F50' : 'rgba(45, 73, 59,0.3)'}`, padding: '4px 14px', borderRadius: 20, fontSize: '0.76rem', fontWeight: 800, marginTop: 8 }}>
+            <ShieldCheck size={14} color={isVaultOpening ? '#FF7F50' : '#2D493B'} />
             {isVaultOpening ? '🌟 BIOMETRIC SUCCESSFUL' : step === 'credentials' ? 'સ્ટેપ ૧: Credentials & Master PIN' : 'સ્ટેપ ૨: 2FA એડમિન OTP ઓથેન્ટિકેશન'}
           </div>
         </div>
@@ -449,8 +449,8 @@ export default function TeacherPage() {
             
             {/* 1. Username */}
             <div style={{ marginBottom: 16 }}>
-              <label style={{ fontWeight: 700, fontSize: '0.82rem', color: '#445d65', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
-                <User size={14} color="#014751" /> એડમિન યુઝરનેમ (Username) *
+              <label style={{ fontWeight: 700, fontSize: '0.82rem', color: '#2D493B', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
+                <User size={14} color="#2D493B" /> એડમિન યુઝરનેમ (Username) *
               </label>
               <input
                 className="input-dark"
@@ -462,8 +462,8 @@ export default function TeacherPage() {
                   borderRadius: 12,
                   fontSize: '0.94rem',
                   background: 'rgba(2, 6, 23, 0.65)',
-                  border: '1.5px solid rgba(17, 24, 39, 0.12)',
-                  color: '#014751'
+                  border: '1.5px solid rgba(0, 0, 0, 0.12)',
+                  color: '#2D493B'
                 }}
                 required
               />
@@ -471,8 +471,8 @@ export default function TeacherPage() {
 
             {/* 2. Password */}
             <div style={{ marginBottom: 18 }}>
-              <label style={{ fontWeight: 700, fontSize: '0.82rem', color: '#445d65', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
-                <Lock size={14} color="#014751" /> ગુપ્ત પાસવર્ડ (Password) *
+              <label style={{ fontWeight: 700, fontSize: '0.82rem', color: '#2D493B', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
+                <Lock size={14} color="#2D493B" /> ગુપ્ત પાસવર્ડ (Password) *
               </label>
               <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
                 <input
@@ -486,8 +486,8 @@ export default function TeacherPage() {
                     borderRadius: 12,
                     fontSize: '0.94rem',
                     background: 'rgba(2, 6, 23, 0.65)',
-                    border: '1.5px solid rgba(17, 24, 39, 0.12)',
-                    color: '#014751'
+                    border: '1.5px solid rgba(0, 0, 0, 0.12)',
+                    color: '#2D493B'
                   }}
                   required
                 />
@@ -499,7 +499,7 @@ export default function TeacherPage() {
                     right: 12,
                     background: 'none',
                     border: 'none',
-                    color: '#445d65',
+                    color: '#2D493B',
                     cursor: 'pointer',
                     display: 'flex',
                     alignItems: 'center',
@@ -515,9 +515,9 @@ export default function TeacherPage() {
 
             {/* 3. 6-Digit Master Security PIN Pods */}
             <div style={{ marginBottom: 22 }}>
-              <label style={{ fontWeight: 800, fontSize: '0.82rem', color: '#fde047', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
+              <label style={{ fontWeight: 800, fontSize: '0.82rem', color: '#F3EADB', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
                 <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <Key size={14} color="#ffeeb4" /> ૬-અંકનો સિક્રેટ Master PIN *
+                  <Key size={14} color="#F3EADB" /> ૬-અંકનો સિક્રેટ Master PIN *
                 </span>
               </label>
 
@@ -569,7 +569,7 @@ export default function TeacherPage() {
             {error && (
               <div style={{
                 background: 'rgba(239, 68, 68, 0.15)',
-                color: '#fca5a5',
+                color: '#FF7F50',
                 padding: '11px 14px',
                 borderRadius: 12,
                 fontSize: '0.86rem',
@@ -600,9 +600,9 @@ export default function TeacherPage() {
                 fontWeight: 900,
                 borderRadius: 14,
                 color: 'white',
-                background: 'linear-gradient(135deg, #1e40af 0%, #014751 50%, #014751 100%)',
+                background: 'linear-gradient(135deg, #2D493B 0%, #2D493B 50%, #2D493B 100%)',
                 border: '1px solid rgba(255,255,255,0.2)',
-                boxShadow: '0 8px 25px rgba(1, 71, 81,0.45)',
+                boxShadow: '0 8px 25px rgba(45, 73, 59,0.45)',
                 cursor: loading ? 'not-allowed' : 'pointer',
                 fontFamily: 'Hind Vadodara, sans-serif'
               }}
@@ -620,19 +620,19 @@ export default function TeacherPage() {
           <form onSubmit={handleVerify2FA}>
             
             <div style={{
-              background: 'rgba(0, 211, 127, 0.12)',
-              border: '1px solid rgba(0, 211, 127, 0.35)',
+              background: 'rgba(255, 127, 80, 0.12)',
+              border: '1px solid rgba(255, 127, 80, 0.35)',
               borderRadius: 14,
               padding: '14px',
               marginBottom: 18,
               textAlign: 'center',
-              color: '#86efac'
+              color: '#F3EADB'
             }}>
               <div style={{ fontSize: '0.9rem', fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
-                <Fingerprint size={18} color="#4ade80" /> 2FA બાયોમેટ્રિક ઓથેન્ટિકેશન
+                <Fingerprint size={18} color="#FF7F50" /> 2FA બાયોમેટ્રિક ઓથેન્ટિકેશન
               </div>
-              <div style={{ fontSize: '0.8rem', color: '#445d65', marginTop: 4 }}>
-                ડિરેક્ટર મોબાઈલ <strong style={{ color: '#4ade80' }}>{adminMobile}</strong> પર OTP મોકલાયો છે.
+              <div style={{ fontSize: '0.8rem', color: '#2D493B', marginTop: 4 }}>
+                ડિરેક્ટર મોબાઈલ <strong style={{ color: '#FF7F50' }}>{adminMobile}</strong> પર OTP મોકલાયો છે.
               </div>
             </div>
 
@@ -644,18 +644,18 @@ export default function TeacherPage() {
                 padding: '10px 14px',
                 marginBottom: 18,
                 fontSize: '0.9rem',
-                color: '#014751',
+                color: '#2D493B',
                 fontWeight: 900,
                 textAlign: 'center'
               }}>
-                🔧 Dev Mode Admin OTP: <span style={{ letterSpacing: '3px', color: '#facc15' }}>{devOtp}</span>
+                🔧 Dev Mode Admin OTP: <span style={{ letterSpacing: '3px', color: '#F3EADB' }}>{devOtp}</span>
               </div>
             )}
 
             {/* Visual OTP Input Pods */}
             <div style={{ marginBottom: 20 }}>
-              <label style={{ fontWeight: 800, fontSize: '0.82rem', color: '#445d65', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8 }}>
-                <Smartphone size={14} color="#4ade80" /> ૬-અંકનો 2FA Security OTP દાખલ કરો *
+              <label style={{ fontWeight: 800, fontSize: '0.82rem', color: '#2D493B', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8 }}>
+                <Smartphone size={14} color="#FF7F50" /> ૬-અંકનો 2FA Security OTP દાખલ કરો *
               </label>
 
               <div style={{ position: 'relative', marginBottom: 10 }}>
@@ -675,9 +675,9 @@ export default function TeacherPage() {
                         key={idx}
                         className={`pin-pod-box ${isActive ? 'active' : ''} ${isFilled ? 'filled' : ''}`}
                         style={{
-                          borderColor: isFilled ? '#00d37f' : isActive ? '#014751' : 'rgba(17, 24, 39, 0.12)',
-                          color: isFilled ? '#4ade80' : 'white',
-                          background: isFilled ? 'rgba(0, 211, 127, 0.15)' : undefined
+                          borderColor: isFilled ? '#FF7F50' : isActive ? '#2D493B' : 'rgba(0, 0, 0, 0.12)',
+                          color: isFilled ? '#FF7F50' : 'white',
+                          background: isFilled ? 'rgba(255, 127, 80, 0.15)' : undefined
                         }}
                       >
                         {isFilled ? digit : isActive ? '│' : ''}
@@ -711,7 +711,7 @@ export default function TeacherPage() {
             {error && (
               <div style={{
                 background: 'rgba(239, 68, 68, 0.15)',
-                color: '#fca5a5',
+                color: '#FF7F50',
                 padding: '11px 14px',
                 borderRadius: 12,
                 fontSize: '0.86rem',
@@ -738,9 +738,9 @@ export default function TeacherPage() {
                 fontWeight: 900,
                 borderRadius: 14,
                 color: 'white',
-                background: 'linear-gradient(135deg, #00a865 0%, #00d37f 50%, #00d37f 100%)',
+                background: 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 50%, #FF7F50 100%)',
                 border: '1px solid rgba(255,255,255,0.2)',
-                boxShadow: '0 8px 25px rgba(0, 211, 127,0.45)',
+                boxShadow: '0 8px 25px rgba(255, 127, 80,0.45)',
                 cursor: loading ? 'not-allowed' : 'pointer',
                 fontFamily: 'Hind Vadodara, sans-serif'
               }}
@@ -754,20 +754,20 @@ export default function TeacherPage() {
               <button
                 type="button"
                 onClick={() => setStep('credentials')}
-                style={{ background: 'none', border: 'none', color: '#445d65', cursor: 'pointer', fontWeight: 700 }}
+                style={{ background: 'none', border: 'none', color: '#2D493B', cursor: 'pointer', fontWeight: 700 }}
               >
                 ← Credentials બદલો
               </button>
 
               {otpCooldown > 0 ? (
-                <span style={{ color: '#fde047', fontWeight: 800, background: 'rgba(234,179,8,0.15)', border: '1px solid rgba(234,179,8,0.3)', padding: '4px 10px', borderRadius: 8, fontSize: '0.78rem' }}>
+                <span style={{ color: '#F3EADB', fontWeight: 800, background: 'rgba(234,179,8,0.15)', border: '1px solid rgba(234,179,8,0.3)', padding: '4px 10px', borderRadius: 8, fontSize: '0.78rem' }}>
                   ⏱️ {otpCooldown}s પછી Resend
                 </span>
               ) : (
                 <button
                   type="button"
                   onClick={handleRequestOTP}
-                  style={{ background: 'none', border: 'none', color: '#014751', cursor: 'pointer', fontWeight: 800 }}
+                  style={{ background: 'none', border: 'none', color: '#2D493B', cursor: 'pointer', fontWeight: 800 }}
                 >
                   🔄 ફરીથી 2FA OTP મોકલો
                 </button>
@@ -777,8 +777,8 @@ export default function TeacherPage() {
           </form>
         )}
 
-        <div style={{ textAlign: 'center', marginTop: 24, paddingTop: 18, borderTop: '1px solid rgba(17, 24, 39, 0.06)' }}>
-          <a href="/" style={{ color: '#445d65', textDecoration: 'none', fontSize: '0.86rem', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 6, transition: 'color 0.2s' }}>
+        <div style={{ textAlign: 'center', marginTop: 24, paddingTop: 18, borderTop: '1px solid rgba(0, 0, 0, 0.06)' }}>
+          <a href="/" style={{ color: '#2D493B', textDecoration: 'none', fontSize: '0.86rem', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 6, transition: 'color 0.2s' }}>
             <ArrowLeft size={14} /> હોમ પેજ પર પાછા જાઓ
           </a>
         </div>

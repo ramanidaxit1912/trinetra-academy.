@@ -64,10 +64,10 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
 
   return (
     <div className="card" style={{ padding: 24, textAlign: 'center' }}>
-      <h3 className="gu-text" style={{ fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc', marginBottom: 8 }}>
+      <h3 className="gu-text" style={{ fontSize: '1.15rem', fontWeight: 700, color: '#F3EADB', marginBottom: 8 }}>
         📸 ઉત્તરપત્રનો ફોટો અપલોડ કરો
       </h3>
-      <p className="gu-text" style={{ color: '#586e85', fontSize: '0.92rem', marginBottom: 20 }}>
+      <p className="gu-text" style={{ color: '#2D493B', fontSize: '0.92rem', marginBottom: 20 }}>
         તમારા નોટબુકના જવાબ ની <strong>સ્પષ્ટ ફોટો</strong> લઈ અહીં અપલોડ કરો. (Optional)
       </p>
 
@@ -90,7 +90,7 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
             </button>
             <button
               className="btn-primary"
-              style={{ background: 'linear-gradient(135deg,#00a865,#00d37f)' }}
+              style={{ background: 'linear-gradient(135deg,#FF7F50,#FF7F50)' }}
               onClick={() => { if (inputRef.current) { inputRef.current.setAttribute('capture', 'environment'); inputRef.current.click(); } }}
             >
               <Upload size={18} /> File Upload
@@ -102,20 +102,20 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
           <img
             src={preview}
             alt="Answer preview"
-            style={{ maxWidth: '100%', maxHeight: 350, borderRadius: 12, border: '2px solid #014751', objectFit: 'contain', marginBottom: 14 }}
+            style={{ maxWidth: '100%', maxHeight: 350, borderRadius: 12, border: '2px solid #2D493B', objectFit: 'contain', marginBottom: 14 }}
           />
           {uploading && (
-            <div style={{ color: '#014751', fontWeight: 600, fontSize: '0.9rem', marginBottom: 12 }}>
+            <div style={{ color: '#2D493B', fontWeight: 600, fontSize: '0.9rem', marginBottom: 12 }}>
               ⏳ Upload ચાલી રહ્યું છે...
             </div>
           )}
           {photoUrl && !uploading && (
-            <div style={{ color: '#00a865', fontWeight: 700, marginBottom: 12 }}>
+            <div style={{ color: '#FF7F50', fontWeight: 700, marginBottom: 12 }}>
               ✅ ફોટો Upload સફળ!
             </div>
           )}
           {error && (
-            <div style={{ color: '#ef4444', fontWeight: 600, marginBottom: 12 }}>{error}</div>
+            <div style={{ color: '#FF7F50', fontWeight: 600, marginBottom: 12 }}>{error}</div>
           )}
           <button className="btn-danger" onClick={removePhoto} style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
             <Trash2 size={16} /> ફોટો દૂર કરો

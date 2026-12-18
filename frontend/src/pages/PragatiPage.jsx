@@ -51,12 +51,12 @@ export default function PragatiPage() {
 
   if (loading) {
     return (
-      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#014751', display: 'flex', flexDirection: 'column' }}>
+      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', display: 'flex', flexDirection: 'column' }}>
         <Navbar />
         <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <div style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '3rem', marginBottom: 12 }}>📊</div>
-            <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#014751' }}>પ્રગતિ રિપોર્ટ લોડ થઈ રહ્યો છે...</h3>
+            <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#2D493B' }}>પ્રગતિ રિપોર્ટ લોડ થઈ રહ્યો છે...</h3>
           </div>
         </div>
       </div>
@@ -65,18 +65,18 @@ export default function PragatiPage() {
 
   if (!mobile) {
     return (
-      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#014751' }}>
+      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B' }}>
         <Navbar />
         <div style={{ maxWidth: 500, margin: '60px auto', padding: '0 20px', textAlign: 'center' }}>
-          <div style={{ background: '#ffffff', border: '1px solid rgba(17, 24, 39, 0.12)', borderRadius: 20, padding: 32 }}>
+          <div style={{ background: '#ffffff', border: '1px solid rgba(0, 0, 0, 0.12)', borderRadius: 20, padding: 32 }}>
             <div style={{ fontSize: '3rem', marginBottom: 12 }}>📋</div>
-            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#014751', marginBottom: 10 }}>
+            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#2D493B', marginBottom: 10 }}>
               પ્રગતિ રિપોર્ટ માટે મોબાઈલ નંબર જરૂરી છે
             </h2>
-            <p style={{ color: '#445d65', fontSize: '0.88rem', marginBottom: 20 }}>
+            <p style={{ color: '#2D493B', fontSize: '0.88rem', marginBottom: 20 }}>
               કૃપા કરીને પહેલાં પોર્ટલ પર લોગિન કરો અથવા સાચો મોબાઈલ નંબર દાખલ કરો.
             </p>
-            <Link to="/" style={{ display: 'inline-block', background: '#014751', color: '#ffffff', padding: '10px 24px', borderRadius: 12, fontWeight: 700, textDecoration: 'none' }}>
+            <Link to="/" style={{ display: 'inline-block', background: '#2D493B', color: '#ffffff', padding: '10px 24px', borderRadius: 12, fontWeight: 700, textDecoration: 'none' }}>
               🏠 હોમ પેજ પર જાઓ
             </Link>
           </div>
@@ -86,27 +86,27 @@ export default function PragatiPage() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#014751', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
+    <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
       <Navbar />
 
       <div style={{ maxWidth: 940, margin: '20px auto', padding: '0 12px' }}>
         {/* Top Control Bar */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginBottom: 16 }}>
-          <Link to="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: '#445d65', textDecoration: 'none', fontSize: '0.88rem', fontWeight: 600 }}>
+          <Link to="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: '#2D493B', textDecoration: 'none', fontSize: '0.88rem', fontWeight: 600 }}>
             ← હોમ પેજ
           </Link>
 
           <div style={{ display: 'flex', gap: 10 }}>
             <button
               onClick={handlePrint}
-              style={{ background: 'rgba(17, 24, 39, 0.06)', border: '1px solid rgba(17, 24, 39, 0.12)', color: '#014751', padding: '8px 16px', borderRadius: 10, fontSize: '0.84rem', fontWeight: 700, cursor: 'pointer' }}
+              style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1px solid rgba(0, 0, 0, 0.12)', color: '#2D493B', padding: '8px 16px', borderRadius: 10, fontSize: '0.84rem', fontWeight: 700, cursor: 'pointer' }}
             >
               🖨️ પ્રિન્ટ / સેવ
             </button>
             <button
               onClick={handleDownloadPdf}
               disabled={downloadingPdf}
-              style={{ background: 'linear-gradient(135deg, #00d37f, #00a865)', border: 'none', color: '#ffffff', padding: '8px 20px', borderRadius: 10, fontSize: '0.88rem', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 6, boxShadow: '0 4px 14px rgba(0, 211, 127,0.35)' }}
+              style={{ background: 'linear-gradient(135deg, #FF7F50, #FF7F50)', border: 'none', color: '#ffffff', padding: '8px 20px', borderRadius: 10, fontSize: '0.88rem', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 6, boxShadow: '0 4px 14px rgba(255, 127, 80,0.35)' }}
             >
               {downloadingPdf ? '⏳ PDF તૈયાર થઈ રહી છે...' : '📥 Download Pragati PDF'}
             </button>
@@ -114,7 +114,7 @@ export default function PragatiPage() {
         </div>
 
         {/* Official Pragati Report (Exact 100% PDF Formation View) */}
-        <div style={{ background: '#ffffff', borderRadius: 16, overflow: 'hidden', boxShadow: '0 25px 50px -12px rgba(0,0,0,0.7)', border: '1px solid rgba(17, 24, 39, 0.12)' }}>
+        <div style={{ background: '#ffffff', borderRadius: 16, overflow: 'hidden', boxShadow: '0 25px 50px -12px rgba(0,0,0,0.7)', border: '1px solid rgba(0, 0, 0, 0.12)' }}>
           <iframe
             id="pragati-iframe"
             title="Official Trinetra Pragati Report"

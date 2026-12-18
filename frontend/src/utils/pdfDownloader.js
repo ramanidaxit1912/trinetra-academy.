@@ -23,7 +23,7 @@ export async function downloadHtmlAsPdf(htmlContent, filename = 'document.pdf') 
     min-width: 794px;
     max-width: 794px;
     background: #ffffff;
-    color: #0f172a;
+    color: #2D493B;
     z-index: -999999;
     opacity: 1;
     visibility: visible;
@@ -134,7 +134,7 @@ export async function generatePdfBlobFromHtml(htmlContent) {
     min-width: 794px;
     max-width: 794px;
     background: #ffffff;
-    color: #0f172a;
+    color: #2D493B;
     z-index: -999999;
     opacity: 1;
     visibility: visible;

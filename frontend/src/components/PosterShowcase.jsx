@@ -5,7 +5,7 @@ const POSTERS = [
     desc: 'ચેપ્ટર વાઈઝ MCQ ટેસ્ટ સિરીઝ + પ્રેક્ટીસ PDF (નવા પાઠ્યપુસ્તક સાથે)',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagColor: '#014751',
+    tagColor: '#2D493B',
     features: ['ધોરણ-6 નવા પાઠ્યપુસ્તક', 'Chapter-wise MCQ Test', 'Solution PDF'],
     wa: 'I want TET-2 Maths Test Series Rs.149',
     badge: 'BEST SELLER',
@@ -17,7 +17,7 @@ const POSTERS = [
     desc: 'ચેપ્ટર વાઈઝ ઓનલાઈન MCQ ટેસ્ટ + કૂતૂહલ & પાઠ્યપુસ્તક PDF',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagColor: '#00a865',
+    tagColor: '#FF7F50',
     features: ['કૂતૂહલ Coverage', 'Chapter-wise Test', 'Full PDF Material'],
     wa: 'I want TET-2 Science Test Series Rs.149',
   },
@@ -27,7 +27,7 @@ const POSTERS = [
     desc: 'ભારત અને તેના આગળ, સમાજ શોધયાત્રા - Chapter-wise MCQ',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagColor: '#014751',
+    tagColor: '#2D493B',
     features: ['Social Science Full', 'Chapter-wise Practice', 'MCQ + Explanation'],
     wa: 'I want TET-2 Social Science Test Series Rs.149',
   },
@@ -37,7 +37,7 @@ const POSTERS = [
     desc: 'ALL Lecture PDF, ગુજરાતી વ્યાકરણ PDF, સંદર્ભ સાહિત્ય + FULL Mock Test PDF',
     price: '₹99',
     tag: 'SUPER SAVER',
-    tagColor: '#014751',
+    tagColor: '#2D493B',
     features: ['ALL Lecture PDF', 'Grammar PDF', 'Full Mock Test'],
     wa: 'I want Gujarati Varnanatmak Material PDF Rs.99',
   },
@@ -45,16 +45,16 @@ const POSTERS = [
 
 export default function PosterShowcase({ onPosterClick }) {
   return (
-    <section id="courses" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: '#f8fafc' }}>
+    <section id="courses" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: '#F3EADB' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto' }}>
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
-          <div style={{ display: 'inline-block', background: 'rgba(1, 71, 81,0.15)', color: '#014751', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(1, 71, 81,0.3)' }}>
+          <div style={{ display: 'inline-block', background: 'rgba(45, 73, 59,0.15)', color: '#2D493B', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(45, 73, 59,0.3)' }}>
             📚 વિષયવાર કોર્સ
           </div>
           <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2rem)', fontWeight: 900, color: 'white', marginBottom: 8 }}>
             TET-2 Study Material & Test Series
           </h2>
-          <p className="gu-text" style={{ color: '#445d65', fontSize: 'clamp(0.88rem,3vw,1rem)' }}>
+          <p className="gu-text" style={{ color: '#2D493B', fontSize: 'clamp(0.88rem,3vw,1rem)' }}>
             Trinetra Academy ના ઉચ્ચ ગુણવત્તાવાળા MCQ ટેસ્ટ સિરીઝ અને PDF મટીરીયલ
           </p>
         </div>
@@ -65,7 +65,7 @@ export default function PosterShowcase({ onPosterClick }) {
               style={{
                 background: '#ffffff',
                 borderRadius: 16,
-                border: '1px solid rgba(17, 24, 39, 0.12)',
+                border: '1px solid rgba(0, 0, 0, 0.12)',
                 overflow: 'hidden',
                 position: 'relative',
                 transition: 'transform 0.2s, box-shadow 0.2s',
@@ -78,14 +78,14 @@ export default function PosterShowcase({ onPosterClick }) {
             >
               
               {p.badge && (
-                <div style={{ position: 'absolute', top: 12, left: 12, background: '#00d37f', color: 'white', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
+                <div style={{ position: 'absolute', top: 12, left: 12, background: '#FF7F50', color: 'white', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
                   {p.badge}
                 </div>
               )}
 
               <div
                 onClick={() => onPosterClick?.(p.img)}
-                style={{ background: '#f8fafc', height: 190, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', cursor: onPosterClick ? 'zoom-in' : 'default', position: 'relative' }}
+                style={{ background: '#F3EADB', height: 190, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', cursor: onPosterClick ? 'zoom-in' : 'default', position: 'relative' }}
                 title="ક્લિક કરીને મોટું પોસ્ટર જુઓ"
               >
                 <img src={p.img} alt={p.subject} style={{ width: '100%', height: '100%', objectFit: 'cover' }}
@@ -97,22 +97,22 @@ export default function PosterShowcase({ onPosterClick }) {
                   <span style={{ background: p.tagColor + '25', color: p.tagColor, border: `1px solid ${p.tagColor}50`, fontWeight: 800, fontSize: '0.74rem', padding: '3px 9px', borderRadius: 6, marginBottom: 10, display: 'inline-block' }}>
                     {p.tag}
                   </span>
-                  <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.05rem', color: '#014751', marginBottom: 8 }}>{p.subject}</h3>
-                  <p className="gu-text" style={{ color: '#445d65', fontSize: '0.86rem', lineHeight: 1.55, marginBottom: 12 }}>{p.desc}</p>
+                  <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.05rem', color: '#2D493B', marginBottom: 8 }}>{p.subject}</h3>
+                  <p className="gu-text" style={{ color: '#2D493B', fontSize: '0.86rem', lineHeight: 1.55, marginBottom: 12 }}>{p.desc}</p>
 
                   <ul style={{ listStyle: 'none', marginBottom: 16, padding: 0 }}>
                     {p.features.map((f, j) => (
-                      <li key={j} style={{ color: '#445d65', fontSize: '0.84rem', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 6 }}>
-                        <span style={{ color: '#4ade80', fontWeight: 800 }}>✓</span> {f}
+                      <li key={j} style={{ color: '#2D493B', fontSize: '0.84rem', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 6 }}>
+                        <span style={{ color: '#FF7F50', fontWeight: 800 }}>✓</span> {f}
                       </li>
                     ))}
                   </ul>
                 </div>
 
                 <div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(17, 24, 39, 0.12)' }}>
-                    {p.oldPrice && <span style={{ textDecoration: 'line-through', color: '#586e85', fontSize: '0.92rem' }}>{p.oldPrice}</span>}
-                    <span style={{ fontSize: '1.45rem', fontWeight: 900, color: '#4ade80' }}>{p.price}</span>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(0, 0, 0, 0.12)' }}>
+                    {p.oldPrice && <span style={{ textDecoration: 'line-through', color: '#2D493B', fontSize: '0.92rem' }}>{p.oldPrice}</span>}
+                    <span style={{ fontSize: '1.45rem', fontWeight: 900, color: '#FF7F50' }}>{p.price}</span>
                   </div>
 
                   <a

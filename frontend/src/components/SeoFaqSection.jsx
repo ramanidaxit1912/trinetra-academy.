@@ -40,15 +40,15 @@ export default function SeoFaqSection() {
           <span
             style={{
               display: 'inline-block',
-              background: 'rgba(0, 211, 127, 0.12)',
-              color: '#014751',
+              background: 'rgba(255, 127, 80, 0.12)',
+              color: '#2D493B',
               fontWeight: 700,
               fontSize: '0.76rem',
               letterSpacing: '0.4px',
               padding: '4px 14px',
               borderRadius: 20,
               marginBottom: 12,
-              border: '1px solid rgba(0, 211, 127, 0.28)',
+              border: '1px solid rgba(255, 127, 80, 0.28)',
             }}
           >
             વારંવાર પૂછાતા પ્રશ્નો
@@ -58,7 +58,7 @@ export default function SeoFaqSection() {
             style={{
               fontSize: 'clamp(1.3rem, 3.6vw, 1.85rem)',
               fontWeight: 900,
-              color: '#014751',
+              color: '#2D493B',
               margin: '0 0 10px',
               lineHeight: 1.3,
             }}
@@ -68,7 +68,7 @@ export default function SeoFaqSection() {
           <p
             className="gu-text"
             style={{
-              color: '#445d65',
+              color: '#2D493B',
               fontSize: 'clamp(0.84rem, 2.4vw, 0.95rem)',
               maxWidth: 680,
               margin: '0 auto',
@@ -89,8 +89,8 @@ export default function SeoFaqSection() {
                 style={{
                   background: '#ffffff',
                   border: isOpen
-                    ? '1.5px solid rgba(1, 71, 81, 0.45)'
-                    : '1px solid rgba(17, 24, 39, 0.06)',
+                    ? '1.5px solid rgba(45, 73, 59, 0.45)'
+                    : '1px solid rgba(0, 0, 0, 0.06)',
                   borderRadius: 12,
                   overflow: 'hidden',
                   transition: 'border-color 0.15s',
@@ -105,7 +105,7 @@ export default function SeoFaqSection() {
                     padding: '14px 18px',
                     background: 'transparent',
                     border: 'none',
-                    color: '#014751',
+                    color: '#2D493B',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
@@ -123,7 +123,7 @@ export default function SeoFaqSection() {
                     size={17}
                     style={{
                       flexShrink: 0,
-                      color: '#014751',
+                      color: '#2D493B',
                       transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                       transition: 'transform 0.15s',
                     }}
@@ -134,10 +134,10 @@ export default function SeoFaqSection() {
                     className="gu-text"
                     style={{
                       padding: '12px 18px 16px',
-                      color: '#445d65',
+                      color: '#2D493B',
                       fontSize: '0.88rem',
                       lineHeight: 1.75,
-                      borderTop: '1px solid rgba(17, 24, 39, 0.06)',
+                      borderTop: '1px solid rgba(0, 0, 0, 0.06)',
                     }}
                   >
                     {item.a}
@@ -170,7 +170,7 @@ export default function SeoFaqSection() {
               style={{
                 background: 'rgba(30, 58, 138, 0.3)',
                 border: '1px solid rgba(96, 165, 250, 0.3)',
-                color: '#014751',
+                color: '#2D493B',
                 padding: '7px 14px',
                 borderRadius: 8,
                 fontSize: '0.83rem',

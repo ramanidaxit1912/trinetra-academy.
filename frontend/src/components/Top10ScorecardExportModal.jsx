@@ -61,41 +61,41 @@ export const getSubmissionTimeInfo = (s) => {
 // Vector QR Code SVG Helper for Certificate Authenticity
 export const getSvgQrCode = (size = 64) => `
 <svg width="${size}" height="${size}" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="100" height="100" fill="#ffffff" rx="6" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect width="100" height="100" fill="#ffffff" rx="6" stroke="#F3EADB" stroke-width="1.5"/>
   <!-- Corner 1 -->
-  <rect x="8" y="8" width="28" height="28" rx="4" stroke="#0f172a" stroke-width="4" fill="none"/>
-  <rect x="16" y="16" width="12" height="12" rx="2" fill="#0f172a"/>
+  <rect x="8" y="8" width="28" height="28" rx="4" stroke="#2D493B" stroke-width="4" fill="none"/>
+  <rect x="16" y="16" width="12" height="12" rx="2" fill="#2D493B"/>
   <!-- Corner 2 -->
-  <rect x="64" y="8" width="28" height="28" rx="4" stroke="#0f172a" stroke-width="4" fill="none"/>
-  <rect x="72" y="16" width="12" height="12" rx="2" fill="#0f172a"/>
+  <rect x="64" y="8" width="28" height="28" rx="4" stroke="#2D493B" stroke-width="4" fill="none"/>
+  <rect x="72" y="16" width="12" height="12" rx="2" fill="#2D493B"/>
   <!-- Corner 3 -->
-  <rect x="8" y="64" width="28" height="28" rx="4" stroke="#0f172a" stroke-width="4" fill="none"/>
-  <rect x="16" y="72" width="12" height="12" rx="2" fill="#0f172a"/>
+  <rect x="8" y="64" width="28" height="28" rx="4" stroke="#2D493B" stroke-width="4" fill="none"/>
+  <rect x="16" y="72" width="12" height="12" rx="2" fill="#2D493B"/>
   <!-- Data Modules -->
-  <rect x="42" y="12" width="6" height="6" fill="#0f172a"/>
-  <rect x="52" y="12" width="6" height="6" fill="#0f172a"/>
-  <rect x="42" y="24" width="6" height="6" fill="#0f172a"/>
-  <rect x="52" y="32" width="6" height="6" fill="#0f172a"/>
-  <rect x="12" y="44" width="6" height="6" fill="#0f172a"/>
-  <rect x="22" y="44" width="6" height="6" fill="#0f172a"/>
-  <rect x="32" y="44" width="6" height="6" fill="#0f172a"/>
-  <rect x="42" y="44" width="16" height="16" rx="2" fill="#0284c7"/>
-  <rect x="64" y="44" width="6" height="6" fill="#0f172a"/>
-  <rect x="76" y="44" width="12" height="6" fill="#0f172a"/>
-  <rect x="44" y="66" width="6" height="6" fill="#0f172a"/>
-  <rect x="54" y="74" width="6" height="12" fill="#0f172a"/>
-  <rect x="68" y="66" width="12" height="6" fill="#0f172a"/>
-  <rect x="68" y="78" width="6" height="10" fill="#0f172a"/>
-  <rect x="80" y="74" width="10" height="14" fill="#0f172a"/>
+  <rect x="42" y="12" width="6" height="6" fill="#2D493B"/>
+  <rect x="52" y="12" width="6" height="6" fill="#2D493B"/>
+  <rect x="42" y="24" width="6" height="6" fill="#2D493B"/>
+  <rect x="52" y="32" width="6" height="6" fill="#2D493B"/>
+  <rect x="12" y="44" width="6" height="6" fill="#2D493B"/>
+  <rect x="22" y="44" width="6" height="6" fill="#2D493B"/>
+  <rect x="32" y="44" width="6" height="6" fill="#2D493B"/>
+  <rect x="42" y="44" width="16" height="16" rx="2" fill="#FF7F50"/>
+  <rect x="64" y="44" width="6" height="6" fill="#2D493B"/>
+  <rect x="76" y="44" width="12" height="6" fill="#2D493B"/>
+  <rect x="44" y="66" width="6" height="6" fill="#2D493B"/>
+  <rect x="54" y="74" width="6" height="12" fill="#2D493B"/>
+  <rect x="68" y="66" width="12" height="6" fill="#2D493B"/>
+  <rect x="68" y="78" width="6" height="10" fill="#2D493B"/>
+  <rect x="80" y="74" width="10" height="14" fill="#2D493B"/>
 </svg>
 `;
 
 // Official Round Seal Stamp HTML Helper
 export const getOfficialSealStampHtml = (size = 80) => `
-<div style="width: ${size}px; height: ${size}px; border: 2px dashed #0284c7; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 8px; font-weight: 900; color: #0284c7; text-align: center; text-transform: uppercase; margin: 0 auto 5px; padding: 4px; background: rgba(2,132,199,0.04); position: relative;">
+<div style="width: ${size}px; height: ${size}px; border: 2px dashed #FF7F50; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 8px; font-weight: 900; color: #FF7F50; text-align: center; text-transform: uppercase; margin: 0 auto 5px; padding: 4px; background: rgba(2,132,199,0.04); position: relative;">
   <span style="font-size: 13px; margin-bottom: 1px;">⭐</span>
   <span style="letter-spacing: 0.5px; line-height: 1.15; font-size: 8px;">TRINETRA<br/>ACADEMY<br/>VERIFIED</span>
-  <span style="font-size: 7px; color: #0369a1; font-weight: 800; margin-top: 2px;">★ 2026 ★</span>
+  <span style="font-size: 7px; color: #2D493B; font-weight: 800; margin-top: 2px;">★ 2026 ★</span>
 </div>
 `;
 
@@ -111,14 +111,14 @@ export const getRosetteMedalSvg = (rankNum = 1) => {
   <svg width="112" height="142" viewBox="0 0 120 155" fill="none" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <linearGradient id="goldMedalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#fef08a" />
-        <stop offset="35%" stop-color="#f59e0b" />
-        <stop offset="70%" stop-color="#d97706" />
-        <stop offset="100%" stop-color="#92400e" />
+        <stop offset="0%" stop-color="#F3EADB" />
+        <stop offset="35%" stop-color="#FF7F50" />
+        <stop offset="70%" stop-color="#FF7F50" />
+        <stop offset="100%" stop-color="#2D493B" />
       </linearGradient>
       <linearGradient id="ribbonTailGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#f59e0b" />
-        <stop offset="100%" stop-color="#b45309" />
+        <stop offset="0%" stop-color="#FF7F50" />
+        <stop offset="100%" stop-color="#2D493B" />
       </linearGradient>
       <filter id="medalShadow" x="-15%" y="-15%" width="130%" height="135%">
         <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0,0,0,0.35)"/>
@@ -127,32 +127,32 @@ export const getRosetteMedalSvg = (rankNum = 1) => {
 
     <!-- Ribbon Streamers / Tails with notched ends -->
     <!-- Left Tail -->
-    <path d="M44,72 L22,144 L44,132 L60,144 L50,72 Z" fill="url(#ribbonTailGrad)" stroke="#92400e" stroke-width="1.5" filter="url(#medalShadow)"/>
+    <path d="M44,72 L22,144 L44,132 L60,144 L50,72 Z" fill="url(#ribbonTailGrad)" stroke="#2D493B" stroke-width="1.5" filter="url(#medalShadow)"/>
     <!-- Right Tail -->
-    <path d="M68,72 L58,144 L74,132 L96,144 L76,72 Z" fill="url(#ribbonTailGrad)" stroke="#92400e" stroke-width="1.5" filter="url(#medalShadow)"/>
+    <path d="M68,72 L58,144 L74,132 L96,144 L76,72 Z" fill="url(#ribbonTailGrad)" stroke="#2D493B" stroke-width="1.5" filter="url(#medalShadow)"/>
 
     <!-- Scalloped Rosette Outer Medallion -->
-    <circle cx="59" cy="54" r="45" fill="url(#goldMedalGrad)" filter="url(#medalShadow)" stroke="#b45309" stroke-width="2"/>
-    <circle cx="59" cy="54" r="40" fill="none" stroke="#fef08a" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="59" cy="54" r="45" fill="url(#goldMedalGrad)" filter="url(#medalShadow)" stroke="#2D493B" stroke-width="2"/>
+    <circle cx="59" cy="54" r="40" fill="none" stroke="#F3EADB" stroke-width="2" stroke-dasharray="3 3"/>
 
     <!-- Deep Navy Center Circle -->
-    <circle cx="59" cy="54" r="33" fill="#0b1736" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="59" cy="54" r="33" fill="#2D493B" stroke="#FF7F50" stroke-width="2.5"/>
 
     <!-- Laurel Wreath (Left & Right Leaves) -->
     <!-- Left Leaves -->
-    <path d="M37,54 C37,67 45,74 53,76 C47,72 42,66 42,54 C42,44 47,38 53,34 C45,37 37,43 37,54 Z" fill="#fef08a" opacity="0.9"/>
-    <ellipse cx="43" cy="44" rx="3.5" ry="2" transform="rotate(-30 43 44)" fill="#fef08a"/>
-    <ellipse cx="41" cy="54" rx="3.5" ry="2" fill="#fef08a"/>
-    <ellipse cx="43" cy="64" rx="3.5" ry="2" transform="rotate(30 43 64)" fill="#fef08a"/>
+    <path d="M37,54 C37,67 45,74 53,76 C47,72 42,66 42,54 C42,44 47,38 53,34 C45,37 37,43 37,54 Z" fill="#F3EADB" opacity="0.9"/>
+    <ellipse cx="43" cy="44" rx="3.5" ry="2" transform="rotate(-30 43 44)" fill="#F3EADB"/>
+    <ellipse cx="41" cy="54" rx="3.5" ry="2" fill="#F3EADB"/>
+    <ellipse cx="43" cy="64" rx="3.5" ry="2" transform="rotate(30 43 64)" fill="#F3EADB"/>
 
     <!-- Right Leaves -->
-    <path d="M81,54 C81,67 73,74 65,76 C71,72 76,66 76,54 C76,44 71,38 65,34 C73,37 81,43 81,54 Z" fill="#fef08a" opacity="0.9"/>
-    <ellipse cx="75" cy="44" rx="3.5" ry="2" transform="rotate(30 75 44)" fill="#fef08a"/>
-    <ellipse cx="77" cy="54" rx="3.5" ry="2" fill="#fef08a"/>
-    <ellipse cx="75" cy="64" rx="3.5" ry="2" transform="rotate(-30 75 64)" fill="#fef08a"/>
+    <path d="M81,54 C81,67 73,74 65,76 C71,72 76,66 76,54 C76,44 71,38 65,34 C73,37 81,43 81,54 Z" fill="#F3EADB" opacity="0.9"/>
+    <ellipse cx="75" cy="44" rx="3.5" ry="2" transform="rotate(30 75 44)" fill="#F3EADB"/>
+    <ellipse cx="77" cy="54" rx="3.5" ry="2" fill="#F3EADB"/>
+    <ellipse cx="75" cy="64" rx="3.5" ry="2" transform="rotate(-30 75 64)" fill="#F3EADB"/>
 
     <!-- Big Center Number -->
-    <text x="59" y="65" font-family="'Times New Roman', serif, Georgia" font-size="${rankLabel.length > 1 ? '28' : '36'}" font-weight="900" fill="#fef08a" text-anchor="middle" filter="drop-shadow(0 2px 2px rgba(0,0,0,0.6))">
+    <text x="59" y="65" font-family="'Times New Roman', serif, Georgia" font-size="${rankLabel.length > 1 ? '28' : '36'}" font-weight="900" fill="#F3EADB" text-anchor="middle" filter="drop-shadow(0 2px 2px rgba(0,0,0,0.6))">
       ${rankLabel}
     </text>
   </svg>
@@ -166,9 +166,9 @@ export const getBestAwardBadgeSvg = (year = '2026') => `
 <svg width="68" height="68" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="goldAwardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f59e0b" />
-      <stop offset="50%" stop-color="#d97706" />
-      <stop offset="100%" stop-color="#b45309" />
+      <stop offset="0%" stop-color="#FF7F50" />
+      <stop offset="50%" stop-color="#FF7F50" />
+      <stop offset="100%" stop-color="#2D493B" />
     </linearGradient>
   </defs>
   <!-- Laurel Left Branch -->
@@ -182,10 +182,10 @@ export const getBestAwardBadgeSvg = (year = '2026') => `
   <ellipse cx="72" cy="50" rx="4" ry="2" fill="url(#goldAwardGrad)"/>
   <ellipse cx="68" cy="66" rx="4" ry="2" transform="rotate(-35 68 66)" fill="url(#goldAwardGrad)"/>
   <!-- Center Star & Text -->
-  <text x="50" y="38" font-size="12" fill="#d97706" text-anchor="middle">★</text>
-  <text x="50" y="52" font-family="'Times New Roman', Georgia, serif" font-size="10" font-weight="900" fill="#0f172a" text-anchor="middle" letter-spacing="0.5">BEST</text>
-  <text x="50" y="63" font-family="'Times New Roman', Georgia, serif" font-size="9" font-weight="900" fill="#0f172a" text-anchor="middle" letter-spacing="0.5">AWARD</text>
-  <text x="50" y="74" font-family="monospace" font-size="8" font-weight="900" fill="#d97706" text-anchor="middle">${year}</text>
+  <text x="50" y="38" font-size="12" fill="#FF7F50" text-anchor="middle">★</text>
+  <text x="50" y="52" font-family="'Times New Roman', Georgia, serif" font-size="10" font-weight="900" fill="#2D493B" text-anchor="middle" letter-spacing="0.5">BEST</text>
+  <text x="50" y="63" font-family="'Times New Roman', Georgia, serif" font-size="9" font-weight="900" fill="#2D493B" text-anchor="middle" letter-spacing="0.5">AWARD</text>
+  <text x="50" y="74" font-family="monospace" font-size="8" font-weight="900" fill="#FF7F50" text-anchor="middle">${year}</text>
 </svg>
 `;
 
@@ -232,54 +232,54 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
     const timeInfo = getSubmissionTimeInfo(s);
 
     const medalPill = rankNum === 1 
-      ? '<span style="background: #fef3c7; color: #b45309; padding: 1.5px 7px; border-radius: 10px; border: 1.5px solid #f59e0b; font-weight: 900; font-size: 11px; white-space: nowrap;">👑 ૧</span>'
+      ? '<span style="background: #F3EADB; color: #2D493B; padding: 1.5px 7px; border-radius: 10px; border: 1.5px solid #FF7F50; font-weight: 900; font-size: 11px; white-space: nowrap;">👑 ૧</span>'
       : rankNum === 2 
-        ? '<span style="background: #f1f5f9; color: #334155; padding: 1.5px 7px; border-radius: 10px; border: 1.5px solid #94a3b8; font-weight: 900; font-size: 11px; white-space: nowrap;">🥈 ૨</span>'
+        ? '<span style="background: #F3EADB; color: #2D493B; padding: 1.5px 7px; border-radius: 10px; border: 1.5px solid #2D493B; font-weight: 900; font-size: 11px; white-space: nowrap;">🥈 ૨</span>'
         : rankNum === 3 
-          ? '<span style="background: #ffedd5; color: #c2410c; padding: 1.5px 7px; border-radius: 10px; border: 1.5px solid #ea580c; font-weight: 900; font-size: 11px; white-space: nowrap;">🥉 ૩</span>'
-          : `<span style="background: #eff6ff; color: #1e3a8a; padding: 1.5px 6px; border-radius: 10px; border: 1px solid #bfdbfe; font-weight: 800; font-size: 10.5px; white-space: nowrap;">#${rankNum}</span>`;
+          ? '<span style="background: #F3EADB; color: #2D493B; padding: 1.5px 7px; border-radius: 10px; border: 1.5px solid #FF7F50; font-weight: 900; font-size: 11px; white-space: nowrap;">🥉 ૩</span>'
+          : `<span style="background: #F3EADB; color: #2D493B; padding: 1.5px 6px; border-radius: 10px; border: 1px solid #F3EADB; font-weight: 800; font-size: 10.5px; white-space: nowrap;">#${rankNum}</span>`;
 
     const grade = pct >= 80 ? 'A+' : pct >= 60 ? 'A' : pct >= 40 ? 'B' : 'પ્રયાસ';
     const initial = (sName.trim()[0] || 'V').toUpperCase();
 
     return `
-      <tr style="border-bottom: 1px solid #e2e8f0; background: ${idx % 2 === 0 ? '#f8fafc' : '#ffffff'};">
+      <tr style="border-bottom: 1px solid #F3EADB; background: ${idx % 2 === 0 ? '#F3EADB' : '#ffffff'};">
         <td style="padding: 2.5px 4px; text-align: center; width: 48px;">
           ${medalPill}
         </td>
         <td style="padding: 2.5px 8px;">
           <div style="display: flex; align-items: center; gap: 7px;">
-            <div style="width: 22px; height: 24px; border-radius: 4px; border: 1px solid ${rankNum === 1 ? '#d97706' : '#cbd5e1'}; overflow: hidden; flex-shrink: 0; background: #0f172a; display: flex; align-items: center; justify-content: center;">
-              ${sPhoto ? `<img src="${sPhoto}" alt="${sName}" style="width: 100%; height: 100%; object-fit: cover;" />` : `<span style="color: #38bdf8; font-size: 11px; font-weight: 900;">${initial}</span>`}
+            <div style="width: 22px; height: 24px; border-radius: 4px; border: 1px solid ${rankNum === 1 ? '#FF7F50' : '#F3EADB'}; overflow: hidden; flex-shrink: 0; background: #2D493B; display: flex; align-items: center; justify-content: center;">
+              ${sPhoto ? `<img src="${sPhoto}" alt="${sName}" style="width: 100%; height: 100%; object-fit: cover;" />` : `<span style="color: #FF7F50; font-size: 11px; font-weight: 900;">${initial}</span>`}
             </div>
             <div style="min-width: 0; text-align: left;">
-              <div style="font-weight: 800; color: #0f172a; font-size: 12px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;" title="${sName}">
+              <div style="font-weight: 800; color: #2D493B; font-size: 12px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;" title="${sName}">
                 ${sName}
               </div>
-              <div style="font-size: 9px; color: #64748b; font-weight: 600; line-height: 1;">મેરિટ ટોપર #${rankNum}</div>
+              <div style="font-size: 9px; color: #2D493B; font-weight: 600; line-height: 1;">મેરિટ ટોપર #${rankNum}</div>
             </div>
           </div>
         </td>
-        <td style="padding: 2.5px 6px; color: #334155; font-size: 11px; font-family: monospace; font-weight: 800; text-align: center; white-space: nowrap; width: 105px;">
+        <td style="padding: 2.5px 6px; color: #2D493B; font-size: 11px; font-family: monospace; font-weight: 800; text-align: center; white-space: nowrap; width: 105px;">
           ${sRoll}
         </td>
         <td style="padding: 2.5px 4px; text-align: center; width: 75px;">
-          <div style="font-size: 9.5px; font-weight: 800; color: #0284c7; background: #f0f9ff; border: 1px solid #bae6fd; padding: 1px 5px; border-radius: 4px; display: inline-block; white-space: nowrap;">
+          <div style="font-size: 9.5px; font-weight: 800; color: #FF7F50; background: #F3EADB; border: 1px solid #F3EADB; padding: 1px 5px; border-radius: 4px; display: inline-block; white-space: nowrap;">
             ⏱️ ${timeInfo.durationStr || '-'}
           </div>
         </td>
         <td style="padding: 2.5px 4px; text-align: center; width: 70px;">
-          <div style="font-weight: 900; color: #0f274a; font-size: 11.5px; line-height: 1.1;">${score}</div>
-          ${total > 0 ? `<div style="font-size: 8.5px; color: #64748b; line-height: 1;">કુલ: ${total}</div>` : ''}
+          <div style="font-weight: 900; color: #2D493B; font-size: 11.5px; line-height: 1.1;">${score}</div>
+          ${total > 0 ? `<div style="font-size: 8.5px; color: #2D493B; line-height: 1;">કુલ: ${total}</div>` : ''}
         </td>
         <td style="padding: 2.5px 6px; text-align: center; width: 85px;">
-          <div style="font-weight: 900; color: #059669; font-size: 11px; line-height: 1.1;">${pct}%</div>
-          <div style="background: #e2e8f0; height: 3px; border-radius: 2px; overflow: hidden; margin-top: 1.5px; width: 48px; margin-left: auto; margin-right: auto;">
-            <div style="background: ${pct >= 70 ? '#059669' : '#0284c7'}; width: ${pct}%; height: 100%;"></div>
+          <div style="font-weight: 900; color: #FF7F50; font-size: 11px; line-height: 1.1;">${pct}%</div>
+          <div style="background: #F3EADB; height: 3px; border-radius: 2px; overflow: hidden; margin-top: 1.5px; width: 48px; margin-left: auto; margin-right: auto;">
+            <div style="background: ${pct >= 70 ? '#FF7F50' : '#FF7F50'}; width: ${pct}%; height: 100%;"></div>
           </div>
         </td>
         <td style="padding: 2.5px 4px; text-align: center; width: 60px;">
-          <span style="font-weight: 800; color: #1e40af; font-size: 10px; background: #eff6ff; padding: 1px 6px; border-radius: 4px; border: 1px solid #dbeafe; display: inline-block;">
+          <span style="font-weight: 800; color: #2D493B; font-size: 10px; background: #F3EADB; padding: 1px 6px; border-radius: 4px; border: 1px solid #F3EADB; display: inline-block;">
             ${grade.split(' ')[0]}
           </span>
         </td>
@@ -314,22 +314,22 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
     return `
       <div class="page-break" style="padding: 8px;">
         <!-- Luxury Award Certificate Container (Landscape A4: 100% × 650px) -->
-        <div style="width: 100%; height: 650px; border-radius: 16px; position: relative; background: radial-gradient(circle at 75% 25%, rgba(245,158,11,0.03) 0%, transparent 60%), #ffffff; box-shadow: 0 4px 25px rgba(0,0,0,0.08); overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; border: 2px solid #e2e8f0;">
+        <div style="width: 100%; height: 650px; border-radius: 16px; position: relative; background: radial-gradient(circle at 75% 25%, rgba(245,158,11,0.03) 0%, transparent 60%), #ffffff; box-shadow: 0 4px 25px rgba(0,0,0,0.08); overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; border: 2px solid #F3EADB;">
           
           <!-- TOP ELEGANT CURVED WAVES (Expanded slightly downwards as requested) -->
           <div style="position: absolute; top: 0; left: 0; right: 0; height: 80px; pointer-events: none; z-index: 1;">
             <svg viewBox="0 0 1000 80" style="width: 100%; height: 100%; display: block;" preserveAspectRatio="none">
               <defs>
                 <linearGradient id="topGoldWave${idx}" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#b45309" />
-                  <stop offset="25%" stop-color="#f59e0b" />
-                  <stop offset="50%" stop-color="#fef08a" />
-                  <stop offset="75%" stop-color="#f59e0b" />
-                  <stop offset="100%" stop-color="#b45309" />
+                  <stop offset="0%" stop-color="#2D493B" />
+                  <stop offset="25%" stop-color="#FF7F50" />
+                  <stop offset="50%" stop-color="#F3EADB" />
+                  <stop offset="75%" stop-color="#FF7F50" />
+                  <stop offset="100%" stop-color="#2D493B" />
                 </linearGradient>
               </defs>
               <!-- Deep Navy Wave (Expanded lower down) -->
-              <path d="M0,0 L1000,0 L1000,40 C820,56 600,30 350,46 C210,58 100,68 0,58 Z" fill="#0b1736" />
+              <path d="M0,0 L1000,0 L1000,40 C820,56 600,30 350,46 C210,58 100,68 0,58 Z" fill="#2D493B" />
               <!-- Rich Gold Wave Underneath (Expanded gracefully to Y ~ 58-68px) -->
               <path d="M0,58 C100,68 210,58 350,46 C600,30 820,56 1000,40 L1000,50 C820,66 600,40 350,56 C210,68 100,78 0,68 Z" fill="url(#topGoldWave${idx})" />
             </svg>
@@ -338,7 +338,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
           <!-- Top-Left Official Trinetra Logo (Horizontally aligned with student photo & enlarged to 100px x 100px as requested) -->
           <div style="position: absolute; top: 8px; left: 20px; width: 200px; display: flex; justify-content: center; z-index: 10;">
             <!-- Big Trinetra Logo Image (100px x 100px) -->
-            <div style="width: 100px; height: 100px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 22px rgba(0,0,0,0.5); border: 3.5px solid #f59e0b; overflow: hidden; padding: 5px;">
+            <div style="width: 100px; height: 100px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 22px rgba(0,0,0,0.5); border: 3.5px solid #FF7F50; overflow: hidden; padding: 5px;">
               <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/trinetra-logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
             </div>
           </div>
@@ -350,24 +350,24 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
             <div style="width: 200px; margin-left: 20px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 135px;">
               
               <!-- Navy Ribbon Sash Running Top-to-Bottom -->
-              <div style="position: absolute; top: -10px; bottom: 0; width: 146px; background: linear-gradient(180deg, #0b1736 0%, #0f274a 100%); border-left: 3.5px solid #f59e0b; border-right: 3.5px solid #f59e0b; box-shadow: 2px 8px 24px rgba(0,0,0,0.25); z-index: 1;">
+              <div style="position: absolute; top: -10px; bottom: 0; width: 146px; background: linear-gradient(180deg, #2D493B 0%, #2D493B 100%); border-left: 3.5px solid #FF7F50; border-right: 3.5px solid #FF7F50; box-shadow: 2px 8px 24px rgba(0,0,0,0.25); z-index: 1;">
                 <!-- Inner Gold Pinstripes -->
                 <div style="position: absolute; inset: 0; border-left: 1px solid rgba(254,240,138,0.7); border-right: 1px solid rgba(254,240,138,0.7); margin: 0 3px;"></div>
               </div>
 
               <!-- Student Studio Passport Photo (Fitted precisely inside user-drawn blue box) -->
               <div style="position: relative; z-index: 3; margin-bottom: 8px;">
-                <div style="width: 132px; height: 156px; border-radius: 14px; border: 3px solid #f59e0b; overflow: hidden; background: #0b1736; box-shadow: 0 8px 24px rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; position: relative;">
+                <div style="width: 132px; height: 156px; border-radius: 14px; border: 3px solid #FF7F50; overflow: hidden; background: #2D493B; box-shadow: 0 8px 24px rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; position: relative;">
                   ${sPhoto ? `
                     <img src="${sPhoto}" alt="${sName}" style="width: 100%; height: 100%; object-fit: cover; object-position: center top;" />
                   ` : `
                     <div style="text-align: center; color: white;">
-                      <div style="font-size: 46px; font-weight: 900; color: #38bdf8;">${initial}</div>
-                      <div style="font-size: 10px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #94a3b8;">TOPPER</div>
+                      <div style="font-size: 46px; font-weight: 900; color: #FF7F50;">${initial}</div>
+                      <div style="font-size: 10px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #2D493B;">TOPPER</div>
                     </div>
                   `}
                   <!-- Floating Rank Pill on Photo -->
-                  <div style="position: absolute; bottom: 0; left: 0; right: 0; background: rgba(11,23,54,0.95); color: ${isRank1 ? '#fbbf24' : '#38bdf8'}; font-size: 10.5px; font-weight: 900; text-align: center; padding: 4px 0; letter-spacing: 0.5px; border-top: 1px solid rgba(245,158,11,0.5);">
+                  <div style="position: absolute; bottom: 0; left: 0; right: 0; background: rgba(11,23,54,0.95); color: ${isRank1 ? '#FF7F50' : '#FF7F50'}; font-size: 10.5px; font-weight: 900; text-align: center; padding: 4px 0; letter-spacing: 0.5px; border-top: 1px solid rgba(245,158,11,0.5);">
                     ${isRank1 ? '👑 RANK 1' : `TOP #${rankNum}`}
                   </div>
                 </div>
@@ -384,10 +384,10 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
               
               <!-- Certificate Title Block (Starts cleanly BELOW the yellow wave border) -->
               <div style="margin-top: 62px;">
-                <div style="font-family: 'Times New Roman', Georgia, serif; font-size: 38px; font-weight: 900; color: #0b1736; letter-spacing: 4px; text-transform: uppercase; line-height: 1;">
+                <div style="font-family: 'Times New Roman', Georgia, serif; font-size: 38px; font-weight: 900; color: #2D493B; letter-spacing: 4px; text-transform: uppercase; line-height: 1;">
                   CERTIFICATE
                 </div>
-                <div style="font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-weight: 800; color: #d97706; letter-spacing: 4px; text-transform: uppercase; margin-top: 3px;">
+                <div style="font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-weight: 800; color: #FF7F50; letter-spacing: 4px; text-transform: uppercase; margin-top: 3px;">
                   OF APPRECIATION & EXCELLENCE
                 </div>
               </div>
@@ -395,29 +395,29 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
               <!-- CENTER/MIDDLE SECTION: Recipient Name & Large Citation Paragraph (Centered to eliminate white space!) -->
               <div style="margin: auto 0; padding: 8px 0;">
                 <!-- Subtitle Line -->
-                <div style="font-size: 13.5px; color: #475569; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px;">
+                <div style="font-size: 13.5px; color: #2D493B; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px;">
                   આ સન્માન પ્રમાણપત્ર ગૌરવપૂર્વક એનાયત કરવામાં આવે છે
                 </div>
 
                 <!-- Big Student Recipient Name (Consistent Script Font Across All Certificates!) -->
                 <div style="margin: 6px 0 8px;">
-                  <span class="certificate-student-name" style="font-family: 'Brush Script MT', 'Dancing Script', 'Playfair Display', cursive, serif; font-size: 54px; font-weight: 800; color: #0b1736; letter-spacing: 0.5px; line-height: 1.1; text-shadow: 0 1px 2px rgba(0,0,0,0.12); display: inline-block;">
+                  <span class="certificate-student-name" style="font-family: 'Brush Script MT', 'Dancing Script', 'Playfair Display', cursive, serif; font-size: 54px; font-weight: 800; color: #2D493B; letter-spacing: 0.5px; line-height: 1.1; text-shadow: 0 1px 2px rgba(0,0,0,0.12); display: inline-block;">
                     ${sName}
                   </span>
                 </div>
 
                 <!-- Elegant Center Accent Divider -->
-                <div style="width: 72%; height: 2px; background: linear-gradient(90deg, transparent, #0b1736 15%, #d97706 50%, #0b1736 85%, transparent); margin: 0 auto 16px;"></div>
+                <div style="width: 72%; height: 2px; background: linear-gradient(90deg, transparent, #2D493B 15%, #FF7F50 50%, #2D493B 85%, transparent); margin: 0 auto 16px;"></div>
 
                 <!-- Dignified Citation Paragraph (Rank box on its OWN line, text after starts on a NEW line) -->
-                <div style="max-width: 740px; margin: 0 auto; font-size: 16px; color: #1e293b; line-height: 1.7; font-weight: 500;">
+                <div style="max-width: 740px; margin: 0 auto; font-size: 16px; color: #2D493B; line-height: 1.7; font-weight: 500;">
                   <div style="margin-bottom: 5px;">
                     જેમણે <strong>${academy}</strong> દ્વારા આયોજિત <strong>"${cardTestTitle}"</strong> ${testSubject ? `(વિષય: <strong>${testSubject}</strong>)` : ''} કસોટીમાં અસાધારણ શૈક્ષણિક ગુણવત્તા અને ઉત્કૃષ્ટ પરિણામ દર્શાવી સમગ્ર કક્ષામાં
                   </div>
                   
                   <!-- Standalone Rank Box on its OWN line -->
                   <div style="margin: 8px 0;">
-                    <strong style="color: #92400e; font-weight: 900; background: #fef3c7; padding: 5px 22px; border-radius: 8px; border: 1.5px solid #f59e0b; font-size: 17.5px; display: inline-block; box-shadow: 0 2px 8px rgba(245,158,11,0.22);">
+                    <strong style="color: #2D493B; font-weight: 900; background: #F3EADB; padding: 5px 22px; border-radius: 8px; border: 1.5px solid #FF7F50; font-size: 17.5px; display: inline-block; box-shadow: 0 2px 8px rgba(245,158,11,0.22);">
                       ${rankTitle}
                     </strong>
                   </div>
@@ -430,32 +430,32 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
 
                 <!-- 4 Performance Metric Badges (Enlarged and positioned nicely below citation) -->
                 <div style="display: flex; justify-content: center; gap: 12px; margin-top: 18px;">
-                  <span style="background: #f8fafc; border: 1.5px solid #cbd5e1; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #0f172a; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-                    🎯 મેળવેલ ગુણ: <strong style="color: #0284c7; font-size: 15px;">${score}</strong> ${total > 0 ? `/ ${total}` : ''}
+                  <span style="background: #F3EADB; border: 1.5px solid #F3EADB; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #2D493B; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
+                    🎯 મેળવેલ ગુણ: <strong style="color: #FF7F50; font-size: 15px;">${score}</strong> ${total > 0 ? `/ ${total}` : ''}
                   </span>
-                  <span style="background: #f8fafc; border: 1.5px solid #cbd5e1; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #0f172a; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-                    📊 ચોકસાઈ દર: <strong style="color: #059669; font-size: 15px;">${pct}%</strong>
+                  <span style="background: #F3EADB; border: 1.5px solid #F3EADB; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #2D493B; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
+                    📊 ચોકસાઈ દર: <strong style="color: #FF7F50; font-size: 15px;">${pct}%</strong>
                   </span>
-                  <span style="background: #f8fafc; border: 1.5px solid #cbd5e1; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #0f172a; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-                    ⏱️ સમયગાળો: <strong style="color: #0284c7; font-size: 15px;">${timeInfo.durationStr || 'પૂર્ણ'}</strong>
+                  <span style="background: #F3EADB; border: 1.5px solid #F3EADB; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #2D493B; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
+                    ⏱️ સમયગાળો: <strong style="color: #FF7F50; font-size: 15px;">${timeInfo.durationStr || 'પૂર્ણ'}</strong>
                   </span>
-                  <span style="background: #f8fafc; border: 1.5px solid #cbd5e1; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #0f172a; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-                    🏅 શ્રેણી: <strong style="color: #d97706; font-size: 15px;">${grade.split(' ')[0]}</strong>
+                  <span style="background: #F3EADB; border: 1.5px solid #F3EADB; padding: 7px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 800; color: #2D493B; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
+                    🏅 શ્રેણી: <strong style="color: #FF7F50; font-size: 15px;">${grade.split(' ')[0]}</strong>
                   </span>
                 </div>
               </div>
 
               <!-- BOTTOM ROW: Left (Dixit Ramani), Official APPROVED Stamp, Center (Best Award + QR), Right (Sunil Sir) -->
-              <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 6px; border-top: 1.5px solid #cbd5e1; margin-top: auto;">
+              <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 6px; border-top: 1.5px solid #F3EADB; margin-top: auto;">
                 
                 <!-- Left Signature: Convener Dixit Ramani -->
                 <div style="text-align: center; width: 155px;">
-                  <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 26px; color: #0b1736; font-weight: 700; margin-bottom: 2px;">
+                  <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 26px; color: #2D493B; font-weight: 700; margin-bottom: 2px;">
                     ${convenerName}
                   </div>
-                  <div style="border-top: 1.5px solid #0f172a; width: 145px; margin: 0 auto; padding-top: 3px;">
-                    <div style="font-size: 11.5px; font-weight: 900; color: #0f172a;">પરીક્ષા કન્વીનર</div>
-                    <div style="font-size: 9.5px; color: #0284c7; font-weight: 800;">દિક્ષિત રામાણી (${convenerName})</div>
+                  <div style="border-top: 1.5px solid #2D493B; width: 145px; margin: 0 auto; padding-top: 3px;">
+                    <div style="font-size: 11.5px; font-weight: 900; color: #2D493B;">પરીક્ષા કન્વીનર</div>
+                    <div style="font-size: 9.5px; color: #FF7F50; font-weight: 800;">દિક્ષિત રામાણી (${convenerName})</div>
                   </div>
                 </div>
 
@@ -474,18 +474,18 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
                   ${getBestAwardBadgeSvg('2026')}
                   <div style="display: flex; flex-direction: column; align-items: center;">
                     ${getSvgQrCode(44)}
-                    <div style="font-size: 8px; color: #0284c7; font-weight: 900; margin-top: 2px;">VERIFIED</div>
+                    <div style="font-size: 8px; color: #FF7F50; font-weight: 900; margin-top: 2px;">VERIFIED</div>
                   </div>
                 </div>
 
                 <!-- Right Signature: Principal Sunil Sir -->
                 <div style="text-align: center; width: 165px;">
-                  <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 28px; color: #0b1736; font-weight: 700; margin-bottom: 2px;">
+                  <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 28px; color: #2D493B; font-weight: 700; margin-bottom: 2px;">
                     ${principalName}
                   </div>
-                  <div style="border-top: 1.5px solid #0f172a; width: 150px; margin: 0 auto; padding-top: 3px;">
-                    <div style="font-size: 12px; font-weight: 900; color: #0f172a;">આચાર્યશ્રી / સંચાલક</div>
-                    <div style="font-size: 10px; color: #0284c7; font-weight: 800;">સુનિલ સર (${principalName})</div>
+                  <div style="border-top: 1.5px solid #2D493B; width: 150px; margin: 0 auto; padding-top: 3px;">
+                    <div style="font-size: 12px; font-weight: 900; color: #2D493B;">આચાર્યશ્રી / સંચાલક</div>
+                    <div style="font-size: 10px; color: #FF7F50; font-weight: 800;">સુનિલ સર (${principalName})</div>
                   </div>
                 </div>
 
@@ -516,7 +516,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
       font-family: 'Brush Script MT', 'Dancing Script', 'Playfair Display', cursive, serif !important;
       font-size: 54px !important;
       font-weight: 800 !important;
-      color: #0b1736 !important;
+      color: #2D493B !important;
       letter-spacing: 0.5px !important;
       line-height: 1.1 !important;
       text-shadow: 0 1px 2px rgba(0,0,0,0.12) !important;
@@ -538,8 +538,8 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
       font-family: 'Hind Vadodara', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       margin: 0;
       padding: 0;
-      color: #0f172a;
-      background: #f1f5f9;
+      color: #2D493B;
+      background: #F3EADB;
     }
 
     .page-break {
@@ -560,20 +560,20 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
 <body>
 
   <!-- Screen Action Bar (Hidden on print) -->
-  <div class="no-print" style="position: sticky; top: 0; z-index: 9999; background: #0b1736; color: white; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 20px rgba(0,0,0,0.4); border-bottom: 2px solid #f59e0b;">
+  <div class="no-print" style="position: sticky; top: 0; z-index: 9999; background: #2D493B; color: white; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 20px rgba(0,0,0,0.4); border-bottom: 2px solid #FF7F50;">
     <div style="display: flex; align-items: center; gap: 12px;">
       <span style="font-size: 22px;">🏆</span>
       <div>
         <div style="font-weight: 900; font-size: 15px; color: #ffffff;">ટોપ ૧૦ સંપૂર્ણ સન્માન પ્રમાણપત્ર બુકલેટ (A4 Landscape PDF)</div>
-        <div style="font-size: 12px; color: #94a3b8;">${testTitle} • પેજ ૧: સંપૂર્ણ મેરિટ સમરી | પેજ ૨ થી ૧૧: દરેક ટોપરનું રોયલ એવોર્ડ સર્ટિફિકેટ</div>
+        <div style="font-size: 12px; color: #2D493B;">${testTitle} • પેજ ૧: સંપૂર્ણ મેરિટ સમરી | પેજ ૨ થી ૧૧: દરેક ટોપરનું રોયલ એવોર્ડ સર્ટિફિકેટ</div>
       </div>
     </div>
 
     <div style="display: flex; gap: 10px;">
-      <button onclick="window.print()" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #0b1736; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 900; cursor: pointer; font-size: 14px; box-shadow: 0 2px 10px rgba(245,158,11,0.4);">
+      <button onclick="window.print()" style="background: linear-gradient(135deg, #FF7F50, #FF7F50); color: #2D493B; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 900; cursor: pointer; font-size: 14px; box-shadow: 0 2px 10px rgba(245,158,11,0.4);">
         🖨️ પ્રમાણપત્ર બુકલેટ પ્રિન્ટ કરો / Save as PDF
       </button>
-      <button onclick="window.close()" style="background: #334155; color: white; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 800; cursor: pointer; font-size: 14px;">
+      <button onclick="window.close()" style="background: #2D493B; color: white; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 800; cursor: pointer; font-size: 14px;">
         ✕ બંધ કરો
       </button>
     </div>
@@ -584,57 +584,57 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
   ═══════════════════════════════════════════════════════════════ -->
   <div style="padding: 6px;">
     
-    <div style="width: 100%; min-height: 645px; height: 645px; border-radius: 14px; border: 2.5px solid #0b1736; outline: 1.5px solid #d97706; outline-offset: -6px; background: #ffffff; padding: 10px 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; position: relative;">
+    <div style="width: 100%; min-height: 645px; height: 645px; border-radius: 14px; border: 2.5px solid #2D493B; outline: 1.5px solid #FF7F50; outline-offset: -6px; background: #ffffff; padding: 10px 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; position: relative;">
       
       <!-- Top Branding with Logo -->
       <div>
-        <div style="display: flex; align-items: center; justify-content: center; gap: 12px; border-bottom: 1.5px solid #0b1736; padding-bottom: 5px; margin-bottom: 5px;">
-          <div style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 8px rgba(0,0,0,0.2); border: 2px solid #f59e0b; overflow: hidden; padding: 2px; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 12px; border-bottom: 1.5px solid #2D493B; padding-bottom: 5px; margin-bottom: 5px;">
+          <div style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 8px rgba(0,0,0,0.2); border: 2px solid #FF7F50; overflow: hidden; padding: 2px; flex-shrink: 0;">
             <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/trinetra-logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
           </div>
           <div style="text-align: left;">
-            <div style="color: #0b1736; font-size: 20px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.15;">
+            <div style="color: #2D493B; font-size: 20px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.15;">
               ${academy}
             </div>
-            <div style="color: #1e3a8a; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; margin-top: 1px;">
+            <div style="color: #2D493B; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; margin-top: 1px;">
               TET / TAT પરીક્ષાની તૈયારી કરાવતી વિશ્વાસુ સંસ્થા
             </div>
           </div>
         </div>
 
         <div style="text-align: center; margin-bottom: 5px;">
-          <div style="display: inline-block; background: linear-gradient(135deg, #0b1736 0%, #1e3a8a 100%); color: #ffffff; padding: 3px 18px; border-radius: 16px; font-weight: 900; font-size: 11.5px; border: 1.2px solid #d97706; box-shadow: 0 2px 4px rgba(11,23,54,0.2);">
+          <div style="display: inline-block; background: linear-gradient(135deg, #2D493B 0%, #2D493B 100%); color: #ffffff; padding: 3px 18px; border-radius: 16px; font-weight: 900; font-size: 11.5px; border: 1.2px solid #FF7F50; box-shadow: 0 2px 4px rgba(11,23,54,0.2);">
             🏆 અધિકૃત ટોપ ૧૦ સ્ટેટ મેરિટ પરિણામ પુસ્તિકા (STATE MERIT BOOKLET) 🏆
           </div>
         </div>
 
         <!-- 4-Grid Test Metadata & Highlights -->
         <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 6px; margin-bottom: 5px;">
-          <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 8px;">
-            <div style="font-size: 8px; color: #64748b; font-weight: 800; text-transform: uppercase;">કસોટી & વિષય:</div>
-            <div style="font-size: 11.5px; font-weight: 900; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+          <div style="background: #F3EADB; border: 1px solid #F3EADB; border-radius: 6px; padding: 4px 8px;">
+            <div style="font-size: 8px; color: #2D493B; font-weight: 800; text-transform: uppercase;">કસોટી & વિષય:</div>
+            <div style="font-size: 11.5px; font-weight: 900; color: #2D493B; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
               📝 ${testTitle}
             </div>
-            ${testSubject ? `<div style="font-size: 9px; color: #0284c7; font-weight: 700;">વિષય: ${testSubject}</div>` : ''}
+            ${testSubject ? `<div style="font-size: 9px; color: #FF7F50; font-weight: 700;">વિષય: ${testSubject}</div>` : ''}
           </div>
-          <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 6px; text-align: center;">
-            <div style="font-size: 8px; color: #64748b; font-weight: 800; text-transform: uppercase;">કુલ ગુણ</div>
-            <div style="font-size: 13px; font-weight: 900; color: #0f172a;">${metaTotal || highestScore}</div>
+          <div style="background: #F3EADB; border: 1px solid #F3EADB; border-radius: 6px; padding: 4px 6px; text-align: center;">
+            <div style="font-size: 8px; color: #2D493B; font-weight: 800; text-transform: uppercase;">કુલ ગુણ</div>
+            <div style="font-size: 13px; font-weight: 900; color: #2D493B;">${metaTotal || highestScore}</div>
           </div>
-          <div style="background: #fefce8; border: 1px solid #fde047; border-radius: 6px; padding: 4px 6px; text-align: center;">
-            <div style="font-size: 8px; color: #854d0e; font-weight: 800; text-transform: uppercase;">સર્વોચ્ચ સ્કોર</div>
-            <div style="font-size: 13px; font-weight: 900; color: #b45309;">${highestScore} (${highestPct}%)</div>
+          <div style="background: #F3EADB; border: 1px solid #F3EADB; border-radius: 6px; padding: 4px 6px; text-align: center;">
+            <div style="font-size: 8px; color: #2D493B; font-weight: 800; text-transform: uppercase;">સર્વોચ્ચ સ્કોર</div>
+            <div style="font-size: 13px; font-weight: 900; color: #2D493B;">${highestScore} (${highestPct}%)</div>
           </div>
-          <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 6px; text-align: center;">
-            <div style="font-size: 8px; color: #64748b; font-weight: 800; text-transform: uppercase;">જાહેરાત તારીખ</div>
-            <div style="font-size: 10px; font-weight: 800; color: #0f172a; margin-top: 1px;">📅 ${dateStr}</div>
+          <div style="background: #F3EADB; border: 1px solid #F3EADB; border-radius: 6px; padding: 4px 6px; text-align: center;">
+            <div style="font-size: 8px; color: #2D493B; font-weight: 800; text-transform: uppercase;">જાહેરાત તારીખ</div>
+            <div style="font-size: 10px; font-weight: 800; color: #2D493B; margin-top: 1px;">📅 ${dateStr}</div>
           </div>
         </div>
 
         <!-- Summary Table -->
         <table style="width: 100%; border-collapse: collapse; margin-bottom: 4px;">
           <thead>
-            <tr style="background: linear-gradient(135deg, #0b1736, #1e3a8a); color: white;">
+            <tr style="background: linear-gradient(135deg, #2D493B, #2D493B); color: white;">
               <th style="padding: 4px 4px; text-align: center; font-size: 10.5px; font-weight: 900; border-top-left-radius: 6px; width: 48px;">ક્રમ</th>
               <th style="padding: 4px 8px; text-align: left; font-size: 10.5px; font-weight: 900;">વિદ્યાર્થીનું નામ</th>
               <th style="padding: 4px 6px; text-align: center; font-size: 10.5px; font-weight: 900; width: 105px;">રોલ / સંપર્ક</th>
@@ -651,16 +651,16 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
       </div>
 
       <!-- Official Signature Line with Stamp and QR (All in ONE single flex line!) -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 4px; border-top: 1px solid #e2e8f0; width: 100%;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 4px; border-top: 1px solid #F3EADB; width: 100%;">
         
         <!-- Left: Exam Convener Dixit Ramani -->
         <div style="text-align: center; width: 150px;">
-          <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 20px; color: #0b1736; font-weight: 700; margin-bottom: 1px;">
+          <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 20px; color: #2D493B; font-weight: 700; margin-bottom: 1px;">
             ${convenerName}
           </div>
-          <div style="border-top: 1.2px solid #0f172a; width: 135px; margin: 0 auto; padding-top: 1px;">
-            <div style="font-size: 10px; font-weight: 900; color: #0f172a;">પરીક્ષા કન્વીનર</div>
-            <div style="font-size: 8.5px; color: #0284c7; font-weight: 800;">દિક્ષિત રામાણી (${convenerName})</div>
+          <div style="border-top: 1.2px solid #2D493B; width: 135px; margin: 0 auto; padding-top: 1px;">
+            <div style="font-size: 10px; font-weight: 900; color: #2D493B;">પરીક્ષા કન્વીનર</div>
+            <div style="font-size: 8.5px; color: #FF7F50; font-weight: 800;">દિક્ષિત રામાણી (${convenerName})</div>
           </div>
         </div>
 
@@ -674,18 +674,18 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
           />
           <div style="text-align: center;">
             ${getSvgQrCode(38)}
-            <div style="font-size: 7.5px; color: #0284c7; font-weight: 800; margin-top: 1px;">સ્કેન કરીને પરિણામ ચકાસો</div>
+            <div style="font-size: 7.5px; color: #FF7F50; font-weight: 800; margin-top: 1px;">સ્કેન કરીને પરિણામ ચકાસો</div>
           </div>
         </div>
 
         <!-- Right: Principal Sunil Sir -->
         <div style="text-align: center; width: 150px;">
-          <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 22px; color: #0b1736; font-weight: 700; margin-bottom: 1px;">
+          <div style="font-family: 'Brush Script MT', cursive, sans-serif; font-size: 22px; color: #2D493B; font-weight: 700; margin-bottom: 1px;">
             ${principalName}
           </div>
-          <div style="border-top: 1.2px solid #0f172a; width: 135px; margin: 0 auto; padding-top: 1px;">
-            <div style="font-size: 10px; font-weight: 900; color: #0f172a;">આચાર્યશ્રી / સંચાલક</div>
-            <div style="font-size: 8.5px; color: #0284c7; font-weight: 800;">સુનિલ સર (${principalName})</div>
+          <div style="border-top: 1.2px solid #2D493B; width: 135px; margin: 0 auto; padding-top: 1px;">
+            <div style="font-size: 10px; font-weight: 900; color: #2D493B;">આચાર્યશ્રી / સંચાલક</div>
+            <div style="font-size: 8.5px; color: #FF7F50; font-weight: 800;">સુનિલ સર (${principalName})</div>
           </div>
         </div>
 
@@ -731,22 +731,22 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
     const isTopper2 = rankNum === 2;
     const isTopper3 = rankNum === 3;
 
-    const ringBorder = isTopper1 ? '#f59e0b' : isTopper2 ? '#cbd5e1' : isTopper3 ? '#ea580c' : '#38bdf8';
+    const ringBorder = isTopper1 ? '#FF7F50' : isTopper2 ? '#F3EADB' : isTopper3 ? '#FF7F50' : '#FF7F50';
     const glow = isTopper1 ? 'rgba(245,158,11,0.75)' : isTopper2 ? 'rgba(203,213,225,0.45)' : isTopper3 ? 'rgba(234,88,12,0.45)' : 'rgba(56,189,248,0.3)';
     const ringGradient = isTopper1 
-      ? 'linear-gradient(135deg, #fbbf24 0%, #d97706 50%, #f59e0b 100%)' 
+      ? 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 50%, #FF7F50 100%)' 
       : isTopper2 
-        ? 'linear-gradient(135deg, #f8fafc 0%, #94a3b8 50%, #cbd5e1 100%)' 
+        ? 'linear-gradient(135deg, #F3EADB 0%, #2D493B 50%, #F3EADB 100%)' 
         : isTopper3 
-          ? 'linear-gradient(135deg, #fed7aa 0%, #ea580c 50%, #c2410c 100%)' 
-          : 'linear-gradient(135deg, #38bdf8, #1e3a8a)';
+          ? 'linear-gradient(135deg, #F3EADB 0%, #FF7F50 50%, #2D493B 100%)' 
+          : 'linear-gradient(135deg, #FF7F50, #2D493B)';
     const bg = isTopper1 
-      ? 'linear-gradient(135deg, #d97706, #78350f)' 
+      ? 'linear-gradient(135deg, #FF7F50, #2D493B)' 
       : isTopper2 
-        ? 'linear-gradient(135deg, #64748b, #334155)' 
+        ? 'linear-gradient(135deg, #2D493B, #2D493B)' 
         : isTopper3 
-          ? 'linear-gradient(135deg, #c2410c, #7c2d12)' 
-          : 'linear-gradient(135deg, #1e3a8a, #0f172a)';
+          ? 'linear-gradient(135deg, #2D493B, #2D493B)' 
+          : 'linear-gradient(135deg, #2D493B, #2D493B)';
 
     const borderRadius = isTopper1 ? '16px' : (isTopper2 || isTopper3 ? '14px' : '10px');
     const imgRadius = isTopper1 ? '13px' : (isTopper2 || isTopper3 ? '11px' : '8px');
@@ -760,7 +760,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
             </div>
           ` : ''}
           <div style="width: ${width}px; height: ${height}px; border-radius: ${borderRadius}; padding: ${isTopper1 ? '3.5px' : '2.5px'}; background: ${ringGradient}; box-shadow: 0 0 25px ${glow}, 0 6px 18px rgba(0,0,0,0.6); flex-shrink: 0; display: inline-block;">
-            <img src="${photo}" alt="${sName}" style="width: 100%; height: 100%; border-radius: ${imgRadius}; object-fit: cover; object-position: center top; display: block; background: #0f172a; border: 2px solid #0f172a;" />
+            <img src="${photo}" alt="${sName}" style="width: 100%; height: 100%; border-radius: ${imgRadius}; object-fit: cover; object-position: center top; display: block; background: #2D493B; border: 2px solid #2D493B;" />
           </div>
         </div>
       `;
@@ -801,10 +801,10 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
     const timeInfo = getSubmissionTimeInfo(s);
 
     return `
-      <div style="flex: ${isFirst ? '1.25' : '1'}; background: ${isFirst ? 'radial-gradient(130% 120% at 50% 0%, rgba(245,158,11,0.25) 0%, rgba(15,23,42,0.98) 100%)' : 'radial-gradient(130% 120% at 50% 0%, rgba(255,255,255,0.08) 0%, rgba(15,23,42,0.96) 100%)'}; border: ${isFirst ? '2.5px solid #f59e0b' : `2px solid ${color}`}; border-radius: 20px; padding: ${isFirst ? '16px 12px' : '14px 10px'}; text-align: center; box-shadow: 0 12px 36px ${borderGlow}, inset 0 0 20px rgba(0,0,0,0.5); position: relative; ${isFirst ? 'transform: translateY(-10px); z-index: 2;' : ''}">
+      <div style="flex: ${isFirst ? '1.25' : '1'}; background: ${isFirst ? 'radial-gradient(130% 120% at 50% 0%, rgba(245,158,11,0.25) 0%, rgba(0, 0, 0,0.98) 100%)' : 'radial-gradient(130% 120% at 50% 0%, rgba(255,255,255,0.08) 0%, rgba(0, 0, 0,0.96) 100%)'}; border: ${isFirst ? '2.5px solid #FF7F50' : `2px solid ${color}`}; border-radius: 20px; padding: ${isFirst ? '16px 12px' : '14px 10px'}; text-align: center; box-shadow: 0 12px 36px ${borderGlow}, inset 0 0 20px rgba(0,0,0,0.5); position: relative; ${isFirst ? 'transform: translateY(-10px); z-index: 2;' : ''}">
         
         <!-- Medal Badge Pill -->
-        <div style="display: inline-block; background: ${isFirst ? 'linear-gradient(135deg, #f59e0b, #d97706)' : color}; color: ${isFirst ? '#0f172a' : '#ffffff'}; padding: ${isFirst ? '4px 16px' : '3px 12px'}; border-radius: 20px; font-weight: 900; font-size: ${isFirst ? '12.5px' : '11px'}; margin-bottom: 8px; letter-spacing: 0.5px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
+        <div style="display: inline-block; background: ${isFirst ? 'linear-gradient(135deg, #FF7F50, #FF7F50)' : color}; color: ${isFirst ? '#2D493B' : '#ffffff'}; padding: ${isFirst ? '4px 16px' : '3px 12px'}; border-radius: 20px; font-weight: 900; font-size: ${isFirst ? '12.5px' : '11px'}; margin-bottom: 8px; letter-spacing: 0.5px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
           ${medal} ${label}
         </div>
 
@@ -818,18 +818,18 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
           ${sName}
         </div>
 
-        ${sMobile ? `<div style="font-size: 10.5px; color: #94a3b8; font-family: monospace; margin-top: 3px; display: flex; align-items: center; justify-content: center; gap: 4px;">
-          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block; vertical-align: middle;">
+        ${sMobile ? `<div style="font-size: 10.5px; color: #2D493B; font-family: monospace; margin-top: 3px; display: flex; align-items: center; justify-content: center; gap: 4px;">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#FF7F50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block; vertical-align: middle;">
             <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
             <line x1="12" y1="18" x2="12.01" y2="18"></line>
           </svg>
-          <span style="color: #94a3b8; font-weight: 700;">${sMobile}</span>
+          <span style="color: #2D493B; font-weight: 700;">${sMobile}</span>
         </div>` : ''}
 
         <!-- ⏱️ Test Finish Time & Duration Badge -->
         ${(timeInfo.durationStr || timeInfo.finishTimeStr) ? `
-          <div style="margin-top: 5px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.3); padding: 2px 8px; border-radius: 8px; font-size: 10.5px; color: #38bdf8; font-weight: 800;">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block; vertical-align: middle;">
+          <div style="margin-top: 5px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.3); padding: 2px 8px; border-radius: 8px; font-size: 10.5px; color: #FF7F50; font-weight: 800;">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#FF7F50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block; vertical-align: middle;">
               <circle cx="12" cy="12" r="10"></circle>
               <polyline points="12 6 12 12 16 14"></polyline>
             </svg>
@@ -839,10 +839,10 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
 
         <!-- Score & Percentage Badge -->
         <div style="margin-top: 8px; display: inline-flex; align-items: center; gap: 8px; background: rgba(0,0,0,0.65); padding: 4px 12px; border-radius: 12px; border: 1.5px solid ${isFirst ? 'rgba(245,158,11,0.55)' : 'rgba(255,255,255,0.15)'}; box-shadow: 0 4px 14px rgba(0,0,0,0.5);">
-          <span style="font-weight: 900; font-size: ${isFirst ? '17px' : '14.5px'}; color: #4ade80; text-shadow: 0 0 10px rgba(74,222,128,0.4);">
-            ${score} ${total > 0 ? `<span style="font-size: 11px; color: #94a3b8; font-weight: 700;">/ ${total}</span>` : ''}
+          <span style="font-weight: 900; font-size: ${isFirst ? '17px' : '14.5px'}; color: #FF7F50; text-shadow: 0 0 10px rgba(74,222,128,0.4);">
+            ${score} ${total > 0 ? `<span style="font-size: 11px; color: #2D493B; font-weight: 700;">/ ${total}</span>` : ''}
           </span>
-          <span style="background: linear-gradient(135deg, #1d4ed8, #2563eb); color: #ffffff; padding: 2px 8px; border-radius: 6px; font-weight: 900; font-size: 11.5px; box-shadow: 0 2px 6px rgba(29,78,216,0.4);">
+          <span style="background: linear-gradient(135deg, #2D493B, #2D493B); color: #ffffff; padding: 2px 8px; border-radius: 6px; font-weight: 900; font-size: 11.5px; box-shadow: 0 2px 6px rgba(29,78,216,0.4);">
             ${pct}%
           </span>
         </div>
@@ -866,7 +866,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
         
         <div style="display: flex; align-items: center; gap: 10px;">
           <!-- Rank Pill -->
-          <div style="font-weight: 900; font-size: 12px; color: #38bdf8; width: 32px; height: 32px; background: rgba(56,189,248,0.12); border: 1.5px solid rgba(56,189,248,0.35); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+          <div style="font-weight: 900; font-size: 12px; color: #FF7F50; width: 32px; height: 32px; background: rgba(56,189,248,0.12); border: 1.5px solid rgba(56,189,248,0.35); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
             #${rankNum}
           </div>
 
@@ -877,16 +877,16 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
           <div style="text-align: left;">
             <div style="font-weight: 800; font-size: 13.5px; color: #ffffff;">${sName}</div>
             <div style="display: flex; align-items: center; gap: 8px; margin-top: 1px;">
-              ${sMobile ? `<span style="font-size: 9.5px; color: #94a3b8; font-family: monospace; display: flex; align-items: center; gap: 2px;">
-                <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block;">
+              ${sMobile ? `<span style="font-size: 9.5px; color: #2D493B; font-family: monospace; display: flex; align-items: center; gap: 2px;">
+                <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#FF7F50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block;">
                   <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
                   <line x1="12" y1="18" x2="12.01" y2="18"></line>
                 </svg>
                 ${sMobile}
               </span>` : ''}
               ${(timeInfo.durationStr || timeInfo.finishTimeStr) ? `
-                <span style="font-size: 9.5px; color: #38bdf8; font-weight: 700; display: flex; align-items: center; gap: 2px;">
-                  <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block;">
+                <span style="font-size: 9.5px; color: #FF7F50; font-weight: 700; display: flex; align-items: center; gap: 2px;">
+                  <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#FF7F50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block;">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
@@ -899,10 +899,10 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
 
         <!-- Score & Percentage -->
         <div style="display: flex; align-items: center; gap: 10px;">
-          <span style="font-weight: 900; font-size: 14.5px; color: #4ade80;">
-            ${score} ${total > 0 ? `<span style="font-size: 10.5px; color: #94a3b8;">/ ${total}</span>` : ''}
+          <span style="font-weight: 900; font-size: 14.5px; color: #FF7F50;">
+            ${score} ${total > 0 ? `<span style="font-size: 10.5px; color: #2D493B;">/ ${total}</span>` : ''}
           </span>
-          <span style="font-size: 11px; color: #93c5fd; background: rgba(37,99,235,0.25); padding: 2px 8px; border-radius: 6px; font-weight: 800;">
+          <span style="font-size: 11px; color: #FF7F50; background: rgba(37,99,235,0.25); padding: 2px 8px; border-radius: 6px; font-weight: 800;">
             ${pct}%
           </span>
         </div>
@@ -924,7 +924,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
       font-family: 'Hind Vadodara', -apple-system, sans-serif;
       margin: 0;
       padding: 6px;
-      background: #060913;
+      background: #2D493B;
       color: #ffffff;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
@@ -935,35 +935,35 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
   </style>
 </head>
 <body>
-  <div class="no-print" style="position: fixed; top: 10px; right: 14px; z-index: 9999; display: flex; gap: 10px; background: #0f172a; padding: 8px 16px; border-radius: 10px; border: 1px solid #38bdf8; box-shadow: 0 10px 30px rgba(0,0,0,0.8);">
-    <button onclick="window.print()" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); color: white; border: none; padding: 8px 18px; border-radius: 8px; font-weight: 900; font-size: 13px; cursor: pointer;">
+  <div class="no-print" style="position: fixed; top: 10px; right: 14px; z-index: 9999; display: flex; gap: 10px; background: #2D493B; padding: 8px 16px; border-radius: 10px; border: 1px solid #FF7F50; box-shadow: 0 10px 30px rgba(0,0,0,0.8);">
+    <button onclick="window.print()" style="background: linear-gradient(135deg, #2D493B, #2D493B); color: white; border: none; padding: 8px 18px; border-radius: 8px; font-weight: 900; font-size: 13px; cursor: pointer;">
       🖨️ પ્રિન્ટ / સેવ (Save High-Res Poster)
     </button>
   </div>
 
-  <div style="border: 2.5px solid #f59e0b; border-radius: 20px; padding: 20px; background: radial-gradient(130% 120% at 50% 0%, #1e3a8a 0%, #0f172a 55%, #050811 100%); box-shadow: 0 0 40px rgba(245,158,11,0.25), inset 0 0 20px rgba(245,158,11,0.1); min-height: 97vh; display: flex; flex-direction: column; justify-content: space-between;">
+  <div style="border: 2.5px solid #FF7F50; border-radius: 20px; padding: 20px; background: radial-gradient(130% 120% at 50% 0%, #2D493B 0%, #2D493B 55%, #2D493B 100%); box-shadow: 0 0 40px rgba(245,158,11,0.25), inset 0 0 20px rgba(245,158,11,0.1); min-height: 97vh; display: flex; flex-direction: column; justify-content: space-between;">
     
     <!-- Top Header -->
     <div style="text-align: center; border-bottom: 1.5px solid rgba(245,158,11,0.3); padding-bottom: 12px;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-        <span style="color: #fbbf24; font-size: 12px; font-weight: 800;">⚜️ ત્રિનેત્ર સ્પેશિયલ મેરિટ ⚜️</span>
-        <span style="color: #60a5fa; font-weight: 900; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px;">OFFICIAL MERIT POSTER</span>
-        <span style="color: #fbbf24; font-size: 12px; font-weight: 800;">⚜️ TET-2 સ્પેશિયલ ⚜️</span>
+        <span style="color: #FF7F50; font-size: 12px; font-weight: 800;">⚜️ ત્રિનેત્ર સ્પેશિયલ મેરિટ ⚜️</span>
+        <span style="color: #FF7F50; font-weight: 900; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px;">OFFICIAL MERIT POSTER</span>
+        <span style="color: #FF7F50; font-size: 12px; font-weight: 800;">⚜️ TET-2 સ્પેશિયલ ⚜️</span>
       </div>
 
       <h1 style="color: #ffffff; margin: 2px 0 0; font-size: 26px; font-weight: 900; letter-spacing: 0.5px; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">
         ${academy}
       </h1>
 
-      <div style="font-size: 15px; font-weight: 900; color: #38bdf8; margin-top: 4px;">
+      <div style="font-size: 15px; font-weight: 900; color: #FF7F50; margin-top: 4px;">
         📝 કસોટી: ${testTitle} ${metaTotal > 0 ? `(કુલ ગુણ: ${metaTotal})` : ''}
       </div>
 
-      <div style="display: inline-block; background: linear-gradient(135deg,#f59e0b,#b45309); color: #0f172a; padding: 3px 18px; border-radius: 20px; font-weight: 900; font-size: 13px; margin-top: 6px; box-shadow: 0 4px 14px rgba(245,158,11,0.4);">
+      <div style="display: inline-block; background: linear-gradient(135deg,#FF7F50,#2D493B); color: #2D493B; padding: 3px 18px; border-radius: 20px; font-weight: 900; font-size: 13px; margin-top: 6px; box-shadow: 0 4px 14px rgba(245,158,11,0.4);">
         👑 ટોચના ૧૦ વિજેતાઓ (TOP 10 RANKERS)
       </div>
 
-      <div style="color: #94a3b8; font-size: 11px; margin-top: 4px;">
+      <div style="color: #2D493B; font-size: 11px; margin-top: 4px;">
         📅 કસોટી તારીખ: ${dateStr} • 👨‍🏫 માર્ગદર્શક: ${teacher}
       </div>
     </div>
@@ -971,19 +971,19 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
     <!-- 🏆 3D WINNERS PODIUM (TOP 3 SPOTLIGHT STAGE) -->
     <div style="margin: 12px 0 12px;">
       <div style="display: flex; gap: 14px; align-items: flex-end; justify-content: center; max-width: 700px; margin: 0 auto;">
-        ${renderPodiumCard(top2, 2, '🥈', '૨જો રેન્ક', '#cbd5e1', 'rgba(148,163,184,0.35)', 96)}
-        ${renderPodiumCard(top1, 1, '🥇', '૧મો રેન્ક (Topper)', '#f59e0b', 'rgba(245,158,11,0.55)', 114)}
-        ${renderPodiumCard(top3, 3, '🥉', '૩જો રેન્ક', '#ea580c', 'rgba(234,88,12,0.35)', 96)}
+        ${renderPodiumCard(top2, 2, '🥈', '૨જો રેન્ક', '#F3EADB', 'rgba(148,163,184,0.35)', 96)}
+        ${renderPodiumCard(top1, 1, '🥇', '૧મો રેન્ક (Topper)', '#FF7F50', 'rgba(245,158,11,0.55)', 114)}
+        ${renderPodiumCard(top3, 3, '🥉', '૩જો રેન્ક', '#FF7F50', 'rgba(234,88,12,0.35)', 96)}
       </div>
     </div>
 
     <!-- 📜 RANK 4 TO 10 LIST -->
     <div style="margin-bottom: 8px;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; padding: 0 4px;">
-        <span style="font-size: 11.5px; font-weight: 900; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.5px;">
+        <span style="font-size: 11.5px; font-weight: 900; color: #FF7F50; text-transform: uppercase; letter-spacing: 0.5px;">
           🎖️ મેરિટ ક્રમ ૪ થી ૧૦ (Rank 4 to 10 Achievers)
         </span>
-        <span style="font-size: 10.5px; color: #94a3b8;">
+        <span style="font-size: 10.5px; color: #2D493B;">
           ફોટો / ડીજિટલ બેજ સાથે
         </span>
       </div>
@@ -993,26 +993,26 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
     <!-- Bottom Motivational Strip & Verified Seal -->
     <div style="border-top: 1.5px solid rgba(245,158,11,0.3); padding-top: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
       <div>
-        <div style="color: #fbbf24; font-weight: 900; font-size: 12px;">"મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી!"</div>
-        <div style="color: #94a3b8; font-size: 10.5px; margin-top: 1px;">સફળતા પ્રાપ્ત કરનાર તમામ વિદ્યાર્થીઓને ખૂબ ખૂબ અભિનંદન 💐</div>
+        <div style="color: #FF7F50; font-weight: 900; font-size: 12px;">"મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી!"</div>
+        <div style="color: #2D493B; font-size: 10.5px; margin-top: 1px;">સફળતા પ્રાપ્ત કરનાર તમામ વિદ્યાર્થીઓને ખૂબ ખૂબ અભિનંદન 💐</div>
       </div>
 
       <!-- Verified Seal -->
-      <div style="background: rgba(245,158,11,0.12); border: 1.5px solid #f59e0b; padding: 4px 12px; border-radius: 8px; text-align: center;">
-        <div style="font-size: 10.5px; font-weight: 900; color: #fbbf24; letter-spacing: 1px;">
+      <div style="background: rgba(245,158,11,0.12); border: 1.5px solid #FF7F50; padding: 4px 12px; border-radius: 8px; text-align: center;">
+        <div style="font-size: 10.5px; font-weight: 900; color: #FF7F50; letter-spacing: 1px;">
           ★ VERIFIED MERIT ★
         </div>
-        <div style="font-size: 9px; color: #cbd5e1;">ત્રિનેત્ર સત્તાવાર પરિણામ</div>
+        <div style="font-size: 9px; color: #F3EADB;">ત્રિનેત્ર સત્તાવાર પરિણામ</div>
       </div>
 
       <div style="text-align: right;">
-        <div style="color: #38bdf8; font-weight: 900; font-size: 12px; display: flex; align-items: center; gap: 4px;">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block;">
+        <div style="color: #FF7F50; font-weight: 900; font-size: 12px; display: flex; align-items: center; gap: 4px;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF7F50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block;">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
           </svg>
           <span>હેલ્પલાઇન: ${helpline}</span>
         </div>
-        <div style="color: #64748b; font-size: 10px; font-family: monospace;">www.trinetraonline.in</div>
+        <div style="color: #2D493B; font-size: 10px; font-family: monospace;">www.trinetraonline.in</div>
       </div>
     </div>
 
@@ -1522,7 +1522,7 @@ export default function Top10ScorecardExportModal({
     <div style={{
       position: 'fixed',
       inset: 0,
-      background: 'rgba(15, 23, 42, 0.85)',
+      background: 'rgba(0, 0, 0, 0.85)',
       backdropFilter: 'blur(10px)',
       zIndex: 999999,
       display: 'flex',
@@ -1531,7 +1531,7 @@ export default function Top10ScorecardExportModal({
       padding: 16
     }}>
       <div className="animate-fade-in" style={{
-        background: 'radial-gradient(120% 120% at 50% 0%, rgba(30, 58, 138, 0.6) 0%, rgba(15, 23, 42, 0.98) 100%)',
+        background: 'radial-gradient(120% 120% at 50% 0%, rgba(30, 58, 138, 0.6) 0%, rgba(0, 0, 0, 0.98) 100%)',
         border: '1.5px solid rgba(245, 158, 11, 0.45)',
         borderRadius: 22,
         padding: '24px',
@@ -1557,7 +1557,7 @@ export default function Top10ScorecardExportModal({
                   style={{
                     background: 'rgba(255,255,255,0.08)',
                     border: '1px solid rgba(255,255,255,0.15)',
-                    color: '#cbd5e1',
+                    color: '#F3EADB',
                     borderRadius: 10,
                     padding: '6px 12px',
                     fontSize: '0.8rem',
@@ -1577,7 +1577,7 @@ export default function Top10ScorecardExportModal({
                   <h2 style={{ color: 'white', fontWeight: 900, fontSize: '1.1rem', margin: 0, display: 'flex', alignItems: 'center', gap: 8 }}>
                     📸 વિદ્યાર્થીઓના ફોટા અપલોડ કરો
                   </h2>
-                  <p style={{ color: '#fbbf24', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 700 }}>
+                  <p style={{ color: '#FF7F50', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 700 }}>
                     {currentTestMeta.testName} • WhatsApp & નોટિસ બોર્ડ પોસ્ટર સેટઅપ
                   </p>
                 </div>
@@ -1587,7 +1587,7 @@ export default function Top10ScorecardExportModal({
                 onClick={onClose}
                 style={{
                   background: 'rgba(255,255,255,0.08)',
-                  border: 'none', color: '#cbd5e1',
+                  border: 'none', color: '#F3EADB',
                   width: 32, height: 32, borderRadius: 10,
                   fontSize: '1.1rem', cursor: 'pointer',
                   display: 'flex', alignItems: 'center', justifyContent: 'center'
@@ -1608,15 +1608,15 @@ export default function Top10ScorecardExportModal({
               alignItems: 'center',
               gap: 10
             }}>
-              <Sparkles size={20} color="#fbbf24" style={{ flexShrink: 0 }} />
-              <div style={{ fontSize: '0.75rem', color: '#fef3c7', lineHeight: 1.4 }}>
+              <Sparkles size={20} color="#FF7F50" style={{ flexShrink: 0 }} />
+              <div style={{ fontSize: '0.75rem', color: '#F3EADB', lineHeight: 1.4 }}>
                 <strong>પોસ્ટર સુવિધા:</strong> અહીંથી વિદ્યાર્થીઓનો ફોટો અપલોડ કરી શકો છો. તે WhatsApp પોસ્ટરમાં રિયલ ફોટો તરીકે 3D પોડિયમ પર દેખાશે. જો કોઈ વિદ્યાર્થીનો ફોટો ન હોય તો આપમેળે રોયલ ગોલ્ડન બેજ ડિસ્પ્લે થશે.
               </div>
             </div>
 
             {/* Top 3 Podium Winners Cards */}
             <div style={{ marginBottom: 18 }}>
-              <div style={{ fontSize: '0.78rem', fontWeight: 900, color: '#fbbf24', textTransform: 'uppercase', marginBottom: 10, letterSpacing: '0.5px' }}>
+              <div style={{ fontSize: '0.78rem', fontWeight: 900, color: '#FF7F50', textTransform: 'uppercase', marginBottom: 10, letterSpacing: '0.5px' }}>
                 🏆 ટોપ ૩ વિજેતાઓ (3D Podium Rankers):
               </div>
 
@@ -1631,12 +1631,12 @@ export default function Top10ScorecardExportModal({
                   const score = Number(s.mcqScore ?? s.score ?? s.marks ?? 0);
                   const isRank1 = rankNum === 1;
                   const isRank2 = rankNum === 2;
-                  const borderColor = isRank1 ? '#f59e0b' : isRank2 ? '#94a3b8' : '#ea580c';
+                  const borderColor = isRank1 ? '#FF7F50' : isRank2 ? '#2D493B' : '#FF7F50';
                   const bgGrad = isRank1 
-                    ? 'linear-gradient(135deg, rgba(245,158,11,0.2) 0%, rgba(15,23,42,0.92) 100%)' 
+                    ? 'linear-gradient(135deg, rgba(245,158,11,0.2) 0%, rgba(0, 0, 0,0.92) 100%)' 
                     : isRank2 
-                      ? 'linear-gradient(135deg, rgba(148,163,184,0.16) 0%, rgba(15,23,42,0.92) 100%)' 
-                      : 'linear-gradient(135deg, rgba(234,88,12,0.16) 0%, rgba(15,23,42,0.92) 100%)';
+                      ? 'linear-gradient(135deg, rgba(148,163,184,0.16) 0%, rgba(0, 0, 0,0.92) 100%)' 
+                      : 'linear-gradient(135deg, rgba(234,88,12,0.16) 0%, rgba(0, 0, 0,0.92) 100%)';
                   const medal = isRank1 ? '🥇 ૧મો રેન્ક' : isRank2 ? '🥈 ૨જો રેન્ક' : '🥉 ૩જો રેન્ક';
 
                   return (
@@ -1677,7 +1677,7 @@ export default function Top10ScorecardExportModal({
                         ) : (
                           <div style={{
                             width: '100%', height: '100%', borderRadius: isRank1 ? 14 : 12,
-                            background: isRank1 ? 'linear-gradient(135deg, #d97706, #78350f)' : 'linear-gradient(135deg, #1e3a8a, #0f172a)',
+                            background: isRank1 ? 'linear-gradient(135deg, #FF7F50, #2D493B)' : 'linear-gradient(135deg, #2D493B, #2D493B)',
                             border: `3px solid ${borderColor}`,
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             color: 'white', fontWeight: 900, fontSize: isRank1 ? '1.8rem' : '1.5rem',
@@ -1687,7 +1687,7 @@ export default function Top10ScorecardExportModal({
                           </div>
                         )}
                         {photo && (
-                          <span style={{ position: 'absolute', bottom: -2, right: -2, background: '#059669', color: 'white', borderRadius: '50%', width: 22, height: 22, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 900, border: '2px solid #0f172a', boxShadow: '0 2px 6px rgba(0,0,0,0.5)' }}>
+                          <span style={{ position: 'absolute', bottom: -2, right: -2, background: '#FF7F50', color: 'white', borderRadius: '50%', width: 22, height: 22, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 900, border: '2px solid #2D493B', boxShadow: '0 2px 6px rgba(0,0,0,0.5)' }}>
                             ✓
                           </span>
                         )}
@@ -1696,7 +1696,7 @@ export default function Top10ScorecardExportModal({
                       <div style={{ color: 'white', fontWeight: 900, fontSize: '0.84rem', maxWidth: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {sName}
                       </div>
-                      <div style={{ color: '#93c5fd', fontSize: '0.72rem', fontWeight: 800, marginBottom: 2 }}>
+                      <div style={{ color: '#FF7F50', fontSize: '0.72rem', fontWeight: 800, marginBottom: 2 }}>
                         {score} ગુણ
                       </div>
                       {(() => {
@@ -1705,7 +1705,7 @@ export default function Top10ScorecardExportModal({
                         const secs = d % 60;
                         const timeStr = d > 0 ? (mins > 0 ? `${mins}m ${secs}s` : `${secs}s`) : '';
                         return timeStr ? (
-                          <div style={{ color: '#38bdf8', fontSize: '0.68rem', fontWeight: 700, marginBottom: 8, display: 'flex', alignItems: 'center', gap: 3 }}>
+                          <div style={{ color: '#FF7F50', fontSize: '0.68rem', fontWeight: 700, marginBottom: 8, display: 'flex', alignItems: 'center', gap: 3 }}>
                             ⏱️ {timeStr}
                           </div>
                         ) : <div style={{ height: 6 }} />;
@@ -1714,7 +1714,7 @@ export default function Top10ScorecardExportModal({
                       {/* Upload & Remove buttons */}
                       <div style={{ display: 'flex', gap: 6, width: '100%', justifyContent: 'center' }}>
                         <label style={{
-                          background: isRank1 ? 'linear-gradient(135deg, #d97706, #b45309)' : 'rgba(255,255,255,0.1)',
+                          background: isRank1 ? 'linear-gradient(135deg, #FF7F50, #2D493B)' : 'rgba(255,255,255,0.1)',
                           border: isRank1 ? 'none' : '1px solid rgba(255,255,255,0.2)',
                           color: 'white',
                           fontSize: '0.7rem',
@@ -1746,7 +1746,7 @@ export default function Top10ScorecardExportModal({
                             style={{
                               background: 'rgba(239, 68, 68, 0.15)',
                               border: '1px solid rgba(239, 68, 68, 0.4)',
-                              color: '#f87171',
+                              color: '#FF7F50',
                               borderRadius: 8,
                               padding: '6px 9px',
                               cursor: 'pointer',
@@ -1769,7 +1769,7 @@ export default function Top10ScorecardExportModal({
             {/* Rank 4 to 10 Achievers List */}
             {currentTop10.length > 3 && (
               <div style={{ marginBottom: 18 }}>
-                <div style={{ fontSize: '0.76rem', fontWeight: 900, color: '#38bdf8', textTransform: 'uppercase', marginBottom: 8, letterSpacing: '0.5px' }}>
+                <div style={{ fontSize: '0.76rem', fontWeight: 900, color: '#FF7F50', textTransform: 'uppercase', marginBottom: 8, letterSpacing: '0.5px' }}>
                   🎖️ રેન્ક ૪ થી ૧૦ વિદ્યાર્થીઓ (વૈકલ્પિક ફોટો):
                 </div>
 
@@ -1783,7 +1783,7 @@ export default function Top10ScorecardExportModal({
 
                     return (
                       <div key={key} style={{
-                        background: 'rgba(15, 23, 42, 0.65)',
+                        background: 'rgba(0, 0, 0, 0.65)',
                         border: '1px solid rgba(255,255,255,0.09)',
                         borderRadius: 10,
                         padding: '8px 12px',
@@ -1794,7 +1794,7 @@ export default function Top10ScorecardExportModal({
                       }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}>
                           <span style={{
-                            background: 'rgba(56,189,248,0.15)', color: '#38bdf8',
+                            background: 'rgba(56,189,248,0.15)', color: '#FF7F50',
                             fontSize: '0.7rem', fontWeight: 900, width: 22, height: 22,
                             borderRadius: '50%', display: 'flex', alignItems: 'center',
                             justifyContent: 'center', flexShrink: 0
@@ -1808,12 +1808,12 @@ export default function Top10ScorecardExportModal({
                               <img
                                 src={photo}
                                 alt={sName}
-                                style={{ width: '100%', height: '100%', borderRadius: 8, objectFit: 'cover', objectPosition: 'center top', border: '1.5px solid #38bdf8' }}
+                                style={{ width: '100%', height: '100%', borderRadius: 8, objectFit: 'cover', objectPosition: 'center top', border: '1.5px solid #FF7F50' }}
                               />
                             ) : (
                               <div style={{
                                 width: '100%', height: '100%', borderRadius: 8,
-                                background: 'linear-gradient(135deg, #1e3a8a, #0f172a)',
+                                background: 'linear-gradient(135deg, #2D493B, #2D493B)',
                                 border: '1.5px solid rgba(255,255,255,0.2)',
                                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                                 color: 'white', fontWeight: 800, fontSize: '0.8rem'
@@ -1827,13 +1827,13 @@ export default function Top10ScorecardExportModal({
                             <div style={{ color: 'white', fontWeight: 800, fontSize: '0.78rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                               {sName}
                             </div>
-                            <div style={{ color: '#94a3b8', fontSize: '0.68rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                            <div style={{ color: '#2D493B', fontSize: '0.68rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                               <span>{score} ગુણ</span>
                               {(() => {
                                 const d = s.duration || s.timeTaken || s.timeSpentSeconds || 0;
                                 const mins = Math.floor(d / 60);
                                 const secs = d % 60;
-                                return d > 0 ? <span style={{ color: '#38bdf8' }}>• ⏱️ {mins > 0 ? `${mins}m ${secs}s` : `${secs}s`}</span> : null;
+                                return d > 0 ? <span style={{ color: '#FF7F50' }}>• ⏱️ {mins > 0 ? `${mins}m ${secs}s` : `${secs}s`}</span> : null;
                               })()}
                             </div>
                           </div>
@@ -1844,7 +1844,7 @@ export default function Top10ScorecardExportModal({
                           <label style={{
                             background: photo ? 'rgba(5, 150, 105, 0.25)' : 'rgba(255,255,255,0.08)',
                             border: photo ? '1px solid rgba(5, 150, 105, 0.45)' : '1px solid rgba(255,255,255,0.15)',
-                            color: photo ? '#6ee7b7' : '#cbd5e1',
+                            color: photo ? '#F3EADB' : '#F3EADB',
                             fontSize: '0.66rem',
                             fontWeight: 800,
                             padding: '4px 8px',
@@ -1873,7 +1873,7 @@ export default function Top10ScorecardExportModal({
                             style={{
                               background: 'rgba(239, 68, 68, 0.15)',
                               border: '1px solid rgba(239, 68, 68, 0.3)',
-                              color: '#f87171',
+                              color: '#FF7F50',
                               borderRadius: 6,
                               padding: '4px 6px',
                               cursor: 'pointer',
@@ -1909,7 +1909,7 @@ export default function Top10ScorecardExportModal({
               style={{
                 background: 'transparent',
                 border: '1px solid rgba(255,255,255,0.15)',
-                color: '#94a3b8',
+                color: '#2D493B',
                 padding: '9px 14px',
                 borderRadius: 10,
                 fontSize: '0.78rem',
@@ -1927,7 +1927,7 @@ export default function Top10ScorecardExportModal({
                 style={{
                   background: 'rgba(255,255,255,0.06)',
                   border: '1px solid rgba(255,255,255,0.15)',
-                  color: '#cbd5e1',
+                  color: '#F3EADB',
                   padding: '9px 14px',
                   borderRadius: 10,
                   fontSize: '0.78rem',
@@ -1942,9 +1942,9 @@ export default function Top10ScorecardExportModal({
                 onClick={() => handleDownloadPoster(true)}
                 disabled={downloading}
                 style={{
-                  background: 'linear-gradient(135deg, #f59e0b, #b45309)',
+                  background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                   border: 'none',
-                  color: '#0f172a',
+                  color: '#2D493B',
                   padding: '9px 20px',
                   borderRadius: 10,
                   fontSize: '0.84rem',
@@ -1956,7 +1956,7 @@ export default function Top10ScorecardExportModal({
                   gap: 8
                 }}
               >
-                <Printer size={16} color="#0f172a" />
+                <Printer size={16} color="#2D493B" />
                 {downloading ? 'જનરેટ થઈ રહ્યું છે...' : '🖨️ ફોટા સાથે પોસ્ટર બનાવો (PDF)'}
               </button>
             </div>
@@ -1974,18 +1974,18 @@ export default function Top10ScorecardExportModal({
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <div style={{
                 width: 44, height: 44, borderRadius: 14,
-                background: 'linear-gradient(135deg, #d97706, #b45309)',
+                background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 boxShadow: '0 0 16px rgba(245,158,11,0.4)',
                 border: '1px solid rgba(255,255,255,0.2)'
               }}>
-                <Trophy size={22} color="#fef08a" />
+                <Trophy size={22} color="#F3EADB" />
               </div>
               <div>
                 <h2 style={{ color: 'white', fontWeight: 900, fontSize: '1.15rem', margin: 0 }}>
                   Top 10 સ્કોરકાર્ડ & મેરિટ એક્સપોર્ટ
                 </h2>
-                <p style={{ color: '#94a3b8', fontSize: '0.74rem', margin: '3px 0 0', fontWeight: 600 }}>
+                <p style={{ color: '#2D493B', fontSize: '0.74rem', margin: '3px 0 0', fontWeight: 600 }}>
                   ટેસ્ટ વાઇઝ અથવા ઓવરઓલ ૧૦ વિદ્યાર્થીઓના રિપોર્ટ ડાઉનલોડ કરો
                 </p>
               </div>
@@ -1995,7 +1995,7 @@ export default function Top10ScorecardExportModal({
               onClick={onClose}
               style={{
                 background: 'rgba(255,255,255,0.08)',
-                border: 'none', color: '#cbd5e1',
+                border: 'none', color: '#F3EADB',
                 width: 32, height: 32, borderRadius: 10,
                 fontSize: '1.1rem', cursor: 'pointer',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
@@ -2008,17 +2008,17 @@ export default function Top10ScorecardExportModal({
 
           {/* ── Test-Wise Dropdown Selector ── */}
           <div style={{
-            background: 'rgba(15, 23, 42, 0.75)',
+            background: 'rgba(0, 0, 0, 0.75)',
             border: '1.5px solid rgba(56, 189, 248, 0.4)',
             borderRadius: 14,
             padding: '12px 14px',
             marginBottom: 16
           }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-              <label style={{ color: '#38bdf8', fontSize: '0.78rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <label style={{ color: '#FF7F50', fontSize: '0.78rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
                 <Filter size={14} /> કસોટી પસંદ કરો (Select Test-Wise):
               </label>
-              <span style={{ color: '#94a3b8', fontSize: '0.7rem' }}>
+              <span style={{ color: '#2D493B', fontSize: '0.7rem' }}>
                 {testOptions.length - 1} કસોટીઓ ઉપલબ્ધ
               </span>
             </div>
@@ -2028,7 +2028,7 @@ export default function Top10ScorecardExportModal({
               onChange={e => setSelectedKey(e.target.value)}
               style={{
                 width: '100%',
-                background: '#090e1a',
+                background: '#2D493B',
                 border: '1px solid rgba(56, 189, 248, 0.3)',
                 borderRadius: 10,
                 padding: '10px 12px',
@@ -2040,7 +2040,7 @@ export default function Top10ScorecardExportModal({
               }}
             >
               {testOptions.map(opt => (
-                <option key={opt.key} value={opt.key} style={{ background: '#090e1a', color: '#ffffff' }}>
+                <option key={opt.key} value={opt.key} style={{ background: '#2D493B', color: '#ffffff' }}>
                   {opt.label}
                 </option>
               ))}
@@ -2056,16 +2056,16 @@ export default function Top10ScorecardExportModal({
             marginBottom: 18
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-              <span style={{ color: '#fbbf24', fontSize: '0.76rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <span style={{ color: '#FF7F50', fontSize: '0.76rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
                 <Crown size={14} /> પસંદ કરેલ: {currentTestMeta.testName}
               </span>
-              <span style={{ color: '#93c5fd', fontSize: '0.72rem', fontWeight: 800 }}>
+              <span style={{ color: '#FF7F50', fontSize: '0.72rem', fontWeight: 800 }}>
                 {currentTop10.length} વિદ્યાર્થીઓ
               </span>
             </div>
 
             {currentTop10.length === 0 ? (
-              <div style={{ color: '#94a3b8', fontSize: '0.76rem', textAlign: 'center', padding: '10px 0' }}>
+              <div style={{ color: '#2D493B', fontSize: '0.76rem', textAlign: 'center', padding: '10px 0' }}>
                 આ કસોટીમાં હજુ કોઈ સબમિશન ઉપલબ્ધ નથી
               </div>
             ) : (
@@ -2076,14 +2076,14 @@ export default function Top10ScorecardExportModal({
                     border: idx === 0 ? '1px solid rgba(245,158,11,0.4)' : '1px solid rgba(255,255,255,0.1)',
                     padding: '4px 10px', borderRadius: 8,
                     fontSize: '0.72rem', fontWeight: 800,
-                    color: idx === 0 ? '#fef08a' : '#e2e8f0',
+                    color: idx === 0 ? '#F3EADB' : '#F3EADB',
                     whiteSpace: 'nowrap'
                   }}>
                     #{idx + 1} {s.student?.name || 'વિદ્યાર્થી'} ({Number(s.mcqScore ?? s.score ?? s.marks ?? 0)} ગુણ)
                   </div>
                 ))}
                 {currentTop10.length > 5 && (
-                  <div style={{ color: '#94a3b8', fontSize: '0.72rem', display: 'flex', alignItems: 'center', whiteSpace: 'nowrap' }}>
+                  <div style={{ color: '#2D493B', fontSize: '0.72rem', display: 'flex', alignItems: 'center', whiteSpace: 'nowrap' }}>
                     +{currentTop10.length - 5} વધુ...
                   </div>
                 )}
@@ -2093,7 +2093,7 @@ export default function Top10ScorecardExportModal({
 
           {/* ── TEACHER NAME & SIGNATURE EDITING FEATURE ── */}
           <div style={{
-            background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%)',
+            background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.45) 0%, rgba(0, 0, 0, 0.9) 100%)',
             border: '1.5px solid rgba(245, 158, 11, 0.45)',
             borderRadius: 16,
             padding: '12px 16px',
@@ -2102,15 +2102,15 @@ export default function Top10ScorecardExportModal({
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(245, 158, 11, 0.2)', border: '1px solid #f59e0b', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Edit3 size={18} color="#fbbf24" />
+                <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(245, 158, 11, 0.2)', border: '1px solid #FF7F50', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <Edit3 size={18} color="#FF7F50" />
                 </div>
                 <div>
-                  <div style={{ color: '#fef3c7', fontWeight: 900, fontSize: '0.86rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <div style={{ color: '#F3EADB', fontWeight: 900, fontSize: '0.86rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                     <span>શિક્ષક સ્પેશિયલ: નામ & સહીઓ એડિટ કરો</span>
-                    <span style={{ background: '#059669', color: '#ffffff', fontSize: '0.62rem', padding: '1px 6px', borderRadius: 4, fontWeight: 900 }}>નવું</span>
+                    <span style={{ background: '#FF7F50', color: '#000000', fontSize: '0.62rem', padding: '1px 6px', borderRadius: 4, fontWeight: 900 }}>નવું</span>
                   </div>
-                  <div style={{ color: '#94a3b8', fontSize: '0.71rem' }}>
+                  <div style={{ color: '#2D493B', fontSize: '0.71rem' }}>
                     વિદ્યાર્થીઓના નામ સુધારો, ફોટો અપલોડ કરો અથવા કન્વીનર/આચાર્યનું નામ બદલો
                   </div>
                 </div>
@@ -2119,9 +2119,9 @@ export default function Top10ScorecardExportModal({
                 type="button"
                 onClick={() => setShowEditNamesPanel(!showEditNamesPanel)}
                 style={{
-                  background: showEditNamesPanel ? 'rgba(239, 68, 68, 0.25)' : 'linear-gradient(135deg, #f59e0b, #d97706)',
-                  border: showEditNamesPanel ? '1px solid #f87171' : 'none',
-                  color: showEditNamesPanel ? '#f87171' : '#0f172a',
+                  background: showEditNamesPanel ? 'rgba(239, 68, 68, 0.25)' : 'linear-gradient(135deg, #FF7F50, #FF7F50)',
+                  border: showEditNamesPanel ? '1px solid #FF7F50' : 'none',
+                  color: showEditNamesPanel ? '#FF7F50' : '#2D493B',
                   padding: '7px 14px',
                   borderRadius: 9,
                   fontSize: '0.78rem',
@@ -2142,12 +2142,12 @@ export default function Top10ScorecardExportModal({
               <div style={{ marginTop: 14, paddingTop: 14, borderTop: '1px solid rgba(255,255,255,0.1)' }}>
                 {/* Signatures Edit Row */}
                 <div style={{ marginBottom: 14, background: 'rgba(0,0,0,0.3)', padding: '10px 12px', borderRadius: 10, border: '1px solid rgba(255,255,255,0.06)' }}>
-                  <div style={{ fontSize: '0.74rem', color: '#fbbf24', fontWeight: 900, textTransform: 'uppercase', marginBottom: 8, letterSpacing: '0.5px' }}>
+                  <div style={{ fontSize: '0.74rem', color: '#FF7F50', fontWeight: 900, textTransform: 'uppercase', marginBottom: 8, letterSpacing: '0.5px' }}>
                     🖋️ પ્રમાણપત્ર પર સત્તાવાર સહીઓ (Authority Signatures):
                   </div>
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 10 }}>
                     <div>
-                      <label style={{ display: 'block', color: '#cbd5e1', fontSize: '0.7rem', fontWeight: 700, marginBottom: 3 }}>
+                      <label style={{ display: 'block', color: '#F3EADB', fontSize: '0.7rem', fontWeight: 700, marginBottom: 3 }}>
                         પરીક્ષા કન્વીનર નામ:
                       </label>
                       <input
@@ -2157,7 +2157,7 @@ export default function Top10ScorecardExportModal({
                         placeholder="Dixit Ramani"
                         style={{
                           width: '100%',
-                          background: '#090e1a',
+                          background: '#2D493B',
                           border: '1px solid rgba(56, 189, 248, 0.4)',
                           borderRadius: 8,
                           padding: '7px 10px',
@@ -2169,7 +2169,7 @@ export default function Top10ScorecardExportModal({
                       />
                     </div>
                     <div>
-                      <label style={{ display: 'block', color: '#cbd5e1', fontSize: '0.7rem', fontWeight: 700, marginBottom: 3 }}>
+                      <label style={{ display: 'block', color: '#F3EADB', fontSize: '0.7rem', fontWeight: 700, marginBottom: 3 }}>
                         આચાર્યશ્રી / સંચાલક નામ:
                       </label>
                       <input
@@ -2179,7 +2179,7 @@ export default function Top10ScorecardExportModal({
                         placeholder="Sunil Sir"
                         style={{
                           width: '100%',
-                          background: '#090e1a',
+                          background: '#2D493B',
                           border: '1px solid rgba(56, 189, 248, 0.4)',
                           borderRadius: 8,
                           padding: '7px 10px',
@@ -2196,7 +2196,7 @@ export default function Top10ScorecardExportModal({
                 {/* Top 10 Student Names Editor List */}
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-                    <div style={{ fontSize: '0.74rem', color: '#38bdf8', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                    <div style={{ fontSize: '0.74rem', color: '#FF7F50', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
                       🎓 ટોપ ૧૦ વિદ્યાર્થીઓના નામ સુધારો (સર્ટિફિકેટ & લિસ્ટ માટે):
                     </div>
                     {Object.keys(customStudentNames).length > 0 && (
@@ -2206,7 +2206,7 @@ export default function Top10ScorecardExportModal({
                         style={{
                           background: 'transparent',
                           border: 'none',
-                          color: '#f87171',
+                          color: '#FF7F50',
                           fontSize: '0.68rem',
                           fontWeight: 800,
                           cursor: 'pointer'
@@ -2227,7 +2227,7 @@ export default function Top10ScorecardExportModal({
 
                       return (
                         <div key={key} style={{
-                          background: 'rgba(15, 23, 42, 0.75)',
+                          background: 'rgba(0, 0, 0, 0.75)',
                           border: '1px solid rgba(255,255,255,0.08)',
                           borderRadius: 10,
                           padding: '7px 10px',
@@ -2236,8 +2236,8 @@ export default function Top10ScorecardExportModal({
                           gap: 8
                         }}>
                           <span style={{
-                            background: rankNum === 1 ? '#f59e0b' : rankNum === 2 ? '#94a3b8' : rankNum === 3 ? '#ea580c' : '#1e3a8a',
-                            color: rankNum <= 3 ? '#0f172a' : '#ffffff',
+                            background: rankNum === 1 ? '#FF7F50' : rankNum === 2 ? '#2D493B' : rankNum === 3 ? '#FF7F50' : '#2D493B',
+                            color: rankNum <= 3 ? '#2D493B' : '#ffffff',
                             fontSize: '0.68rem',
                             fontWeight: 900,
                             width: 22,
@@ -2259,7 +2259,7 @@ export default function Top10ScorecardExportModal({
                               placeholder="વિદ્યાર્થીનું નામ દાખલ કરો"
                               style={{
                                 width: '100%',
-                                background: '#090e1a',
+                                background: '#2D493B',
                                 border: '1px solid rgba(255,255,255,0.15)',
                                 borderRadius: 6,
                                 padding: '5px 8px',
@@ -2269,8 +2269,8 @@ export default function Top10ScorecardExportModal({
                                 outline: 'none'
                               }}
                             />
-                            <div style={{ fontSize: '0.65rem', color: '#94a3b8', marginTop: 2 }}>
-                              {score} ગુણ {customStudentNames[key] && <span style={{ color: '#34d399' }}>• એડિટ થયેલ</span>}
+                            <div style={{ fontSize: '0.65rem', color: '#2D493B', marginTop: 2 }}>
+                              {score} ગુણ {customStudentNames[key] && <span style={{ color: '#FF7F50' }}>• એડિટ થયેલ</span>}
                             </div>
                           </div>
 
@@ -2278,7 +2278,7 @@ export default function Top10ScorecardExportModal({
                           <label style={{
                             background: photo ? 'rgba(5, 150, 105, 0.25)' : 'rgba(255,255,255,0.08)',
                             border: photo ? '1px solid rgba(5, 150, 105, 0.45)' : '1px solid rgba(255,255,255,0.15)',
-                            color: photo ? '#6ee7b7' : '#cbd5e1',
+                            color: photo ? '#F3EADB' : '#F3EADB',
                             fontSize: '0.64rem',
                             fontWeight: 800,
                             padding: '5px 7px',
@@ -2319,7 +2319,7 @@ export default function Top10ScorecardExportModal({
               onClick={handleDownloadBooklet}
               disabled={downloading || currentTop10.length === 0}
               style={{
-                background: 'linear-gradient(135deg, rgba(14,165,233,0.18) 0%, rgba(30,58,138,0.32) 50%, rgba(15,23,42,0.96) 100%)',
+                background: 'linear-gradient(135deg, rgba(14,165,233,0.18) 0%, rgba(30,58,138,0.32) 50%, rgba(0, 0, 0,0.96) 100%)',
                 border: '1.5px solid rgba(56,189,248,0.55)',
                 borderRadius: 18,
                 padding: '16px 18px',
@@ -2337,7 +2337,7 @@ export default function Top10ScorecardExportModal({
               onMouseEnter={e => {
                 if (currentTop10.length > 0) {
                   e.currentTarget.style.transform = 'translateY(-2px)';
-                  e.currentTarget.style.borderColor = '#38bdf8';
+                  e.currentTarget.style.borderColor = '#FF7F50';
                   e.currentTarget.style.boxShadow = '0 10px 30px rgba(14,165,233,0.3), inset 0 1px 0 rgba(255,255,255,0.2)';
                 }
               }}
@@ -2350,7 +2350,7 @@ export default function Top10ScorecardExportModal({
               {/* Subtle Top Accent Highlight */}
               <div style={{
                 position: 'absolute', top: 0, left: 0, right: 0, height: '2px',
-                background: 'linear-gradient(90deg, transparent, #38bdf8, #818cf8, transparent)'
+                background: 'linear-gradient(90deg, transparent, #FF7F50, #FF7F50, transparent)'
               }} />
 
               {/* 3D Stacked Booklet Graphic Icon */}
@@ -2370,8 +2370,8 @@ export default function Top10ScorecardExportModal({
                 {/* Front page */}
                 <div style={{
                   position: 'absolute', width: 38, height: 42, top: 4, left: 0,
-                  background: 'linear-gradient(135deg, #0284c7 0%, #1e3a8a 100%)',
-                  border: '1.5px solid #38bdf8', borderRadius: 9,
+                  background: 'linear-gradient(135deg, #FF7F50 0%, #2D493B 100%)',
+                  border: '1.5px solid #FF7F50', borderRadius: 9,
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
                   color: 'white', boxShadow: '0 4px 14px rgba(2,132,199,0.5)'
                 }}>
@@ -2387,14 +2387,14 @@ export default function Top10ScorecardExportModal({
                   </span>
                   <div style={{ display: 'flex', gap: 5 }}>
                     <span style={{
-                      background: 'rgba(56,189,248,0.22)', color: '#38bdf8',
+                      background: 'rgba(56,189,248,0.22)', color: '#FF7F50',
                       border: '1px solid rgba(56,189,248,0.45)',
                       fontSize: '0.64rem', padding: '2px 8px', borderRadius: 6, fontWeight: 900
                     }}>
                       📑 સત્તાવાર ૧૧ પેજ
                     </span>
                     <span style={{
-                      background: 'rgba(52,211,153,0.18)', color: '#34d399',
+                      background: 'rgba(52,211,153,0.18)', color: '#FF7F50',
                       border: '1px solid rgba(52,211,153,0.35)',
                       fontSize: '0.64rem', padding: '2px 7px', borderRadius: 6, fontWeight: 900
                     }}>
@@ -2403,27 +2403,27 @@ export default function Top10ScorecardExportModal({
                   </div>
                 </div>
 
-                <p style={{ color: '#cbd5e1', fontSize: '0.75rem', margin: '4px 0 5px', lineHeight: 1.45 }}>
-                  <strong style={{ color: '#38bdf8' }}>પેજ ૧:</strong> સંપૂર્ણ મેરિટ સમરી • <strong style={{ color: '#fbbf24' }}>પેજ ૨ થી ૧૧:</strong> દરેક ટોપર વિદ્યાર્થીનું વ્યક્તિગત સ્કોરકાર્ડ
+                <p style={{ color: '#F3EADB', fontSize: '0.75rem', margin: '4px 0 5px', lineHeight: 1.45 }}>
+                  <strong style={{ color: '#FF7F50' }}>પેજ ૧:</strong> સંપૂર્ણ મેરિટ સમરી • <strong style={{ color: '#FF7F50' }}>પેજ ૨ થી ૧૧:</strong> દરેક ટોપર વિદ્યાર્થીનું વ્યક્તિગત સ્કોરકાર્ડ
                 </p>
 
                 {/* Feature Micro-Badges */}
-                <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 6, fontSize: '0.66rem', color: '#94a3b8' }}>
+                <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 6, fontSize: '0.66rem', color: '#2D493B' }}>
                   <span style={{ background: 'rgba(255,255,255,0.06)', padding: '2px 6px', borderRadius: 4, display: 'inline-flex', alignItems: 'center', gap: 3 }}>
-                    <CheckCircle size={10} color="#38bdf8" /> સત્તાવાર મોહર & સહી
+                    <CheckCircle size={10} color="#FF7F50" /> સત્તાવાર મોહર & સહી
                   </span>
                   <span style={{ background: 'rgba(255,255,255,0.06)', padding: '2px 6px', borderRadius: 4, display: 'inline-flex', alignItems: 'center', gap: 3 }}>
-                    <CheckCircle size={10} color="#34d399" /> કસોટી સમયગાળો
+                    <CheckCircle size={10} color="#FF7F50" /> કસોટી સમયગાળો
                   </span>
                   <span style={{ background: 'rgba(255,255,255,0.06)', padding: '2px 6px', borderRadius: 4, display: 'inline-flex', alignItems: 'center', gap: 3 }}>
-                    <CheckCircle size={10} color="#fbbf24" /> વેરિફિકેશન QR કોડ
+                    <CheckCircle size={10} color="#FF7F50" /> વેરિફિકેશન QR કોડ
                   </span>
                 </div>
               </div>
 
               {/* Right CTA Button */}
               <div style={{
-                background: 'linear-gradient(135deg, #0284c7, #2563eb)',
+                background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                 padding: '9px 13px', borderRadius: 10,
                 display: 'flex', alignItems: 'center', gap: 6,
                 color: '#ffffff', fontWeight: 800, fontSize: '0.78rem',
@@ -2441,7 +2441,7 @@ export default function Top10ScorecardExportModal({
               onClick={() => setShowPhotoStep(true)}
               disabled={downloading || currentTop10.length === 0}
               style={{
-                background: 'linear-gradient(135deg, rgba(217,119,6,0.25) 0%, rgba(15,23,42,0.9) 100%)',
+                background: 'linear-gradient(135deg, rgba(217,119,6,0.25) 0%, rgba(0, 0, 0,0.9) 100%)',
                 border: '1.5px solid rgba(245,158,11,0.45)',
                 borderRadius: 16,
                 padding: '16px',
@@ -2459,27 +2459,27 @@ export default function Top10ScorecardExportModal({
             >
               <div style={{
                 width: 44, height: 44, borderRadius: 12,
-                background: 'linear-gradient(135deg, #d97706, #b45309)',
+                background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 color: 'white', flexShrink: 0,
                 boxShadow: '0 0 12px rgba(245,158,11,0.4)'
               }}>
-                <Award size={22} color="#fef08a" />
+                <Award size={22} color="#F3EADB" />
               </div>
               <div style={{ flex: 1 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                   <span style={{ color: 'white', fontWeight: 900, fontSize: '0.94rem' }}>
                     ૨. સિંગલ-પેજ નોટિસ બોર્ડ & WhatsApp પોસ્ટર PDF
                   </span>
-                  <span style={{ background: 'rgba(245,158,11,0.2)', color: '#fbbf24', fontSize: '0.64rem', padding: '2px 8px', borderRadius: 6, fontWeight: 900 }}>
+                  <span style={{ background: 'rgba(245,158,11,0.2)', color: '#FF7F50', fontSize: '0.64rem', padding: '2px 8px', borderRadius: 6, fontWeight: 900 }}>
                     📸 ફોટો અપલોડ & 3D પોડિયમ
                   </span>
                 </div>
-                <p style={{ color: '#94a3b8', fontSize: '0.74rem', margin: '4px 0 0', lineHeight: 1.4 }}>
+                <p style={{ color: '#2D493B', fontSize: '0.74rem', margin: '4px 0 0', lineHeight: 1.4 }}>
                   વિદ્યાર્થીઓના ફોટા અપલોડ કરો અને WhatsApp સ્ટેટસ/ગ્રૂપ માટે 3D પોડિયમ પોસ્ટર બનાવો
                 </p>
               </div>
-              <Camera size={18} color="#fbbf24" />
+              <Camera size={18} color="#FF7F50" />
             </button>
 
             {/* Option 3: Excel Spreadsheet */}
@@ -2487,7 +2487,7 @@ export default function Top10ScorecardExportModal({
               onClick={handleDownloadExcel}
               disabled={currentTop10.length === 0}
               style={{
-                background: 'linear-gradient(135deg, rgba(5,150,105,0.25) 0%, rgba(15,23,42,0.9) 100%)',
+                background: 'linear-gradient(135deg, rgba(5,150,105,0.25) 0%, rgba(0, 0, 0,0.9) 100%)',
                 border: '1.5px solid rgba(52,211,153,0.45)',
                 borderRadius: 16,
                 padding: '16px',
@@ -2505,7 +2505,7 @@ export default function Top10ScorecardExportModal({
             >
               <div style={{
                 width: 44, height: 44, borderRadius: 12,
-                background: 'linear-gradient(135deg, #059669, #047857)',
+                background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 color: 'white', flexShrink: 0,
                 boxShadow: '0 0 12px rgba(52,211,153,0.4)'
@@ -2517,21 +2517,21 @@ export default function Top10ScorecardExportModal({
                   <span style={{ color: 'white', fontWeight: 900, fontSize: '0.94rem' }}>
                     ૩. એક્સેલ સ્પ્રેડશીટ ડાઉનલોડ (.xlsx)
                   </span>
-                  <span style={{ background: 'rgba(52,211,153,0.2)', color: '#6ee7b7', fontSize: '0.64rem', padding: '2px 8px', borderRadius: 6, fontWeight: 900 }}>
+                  <span style={{ background: 'rgba(52,211,153,0.2)', color: '#F3EADB', fontSize: '0.64rem', padding: '2px 8px', borderRadius: 6, fontWeight: 900 }}>
                     Excel ડેટા
                   </span>
                 </div>
-                <p style={{ color: '#94a3b8', fontSize: '0.74rem', margin: '4px 0 0', lineHeight: 1.4 }}>
+                <p style={{ color: '#2D493B', fontSize: '0.74rem', margin: '4px 0 0', lineHeight: 1.4 }}>
                   ૧ ક્લિકમાં તમામ ટોપ ૧૦ વિદ્યાર્થીઓના નામ, મોબાઈલ, ગુણ અને ગ્રેડ સાથે એક્સેલ ફાઈલ
                 </p>
               </div>
-              <Download size={18} color="#6ee7b7" />
+              <Download size={18} color="#F3EADB" />
             </button>
 
           </div>
 
           {/* Footer info note */}
-          <div style={{ marginTop: 18, textAlign: 'center', color: '#64748b', fontSize: '0.7rem' }}>
+          <div style={{ marginTop: 18, textAlign: 'center', color: '#2D493B', fontSize: '0.7rem' }}>
             🔒 સુરક્ષિત એક્સપોર્ટ • ત્રિનેત્ર ઓનલાઇન એકેડેમી પોર્ટલ • સહાયતા: {teacherProfile.phone || '8200405300'}
           </div>
         </div>

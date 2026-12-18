@@ -519,19 +519,19 @@ export function formatQuestionStructure(text) {
       const headerParts = tableLines[0].split('|').map(s => s.trim());
       const rows = tableLines.slice(1).map(tl => tl.split('|').map(s => s.trim()));
 
-      const tableHtml = `<div class="jodka-box" style="width:100%;max-width:100%;box-sizing:border-box;margin:10px 0 14px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#ffffff;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
-  <div class="jodka-header-row" style="display:flex;width:100%;background:linear-gradient(180deg,#f8fafc 0%,#edf2f7 100%);border-bottom:1.5px solid #cbd5e1;font-weight:800;font-size:0.80rem;color:#1e3a8a;line-height:1.35;box-sizing:border-box;">
-    <div style="width:58%;padding:7px 8px;border-right:1.5px solid #cbd5e1;box-sizing:border-box;word-break:break-word;">${headerParts[0] || 'કોલમ I'}</div>
+      const tableHtml = `<div class="jodka-box" style="width:100%;max-width:100%;box-sizing:border-box;margin:10px 0 14px 0;border:1.5px solid #F3EADB;border-radius:10px;background:#ffffff;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+  <div class="jodka-header-row" style="display:flex;width:100%;background:linear-gradient(180deg,#F3EADB 0%,#F3EADB 100%);border-bottom:1.5px solid #F3EADB;font-weight:800;font-size:0.80rem;color:#2D493B;line-height:1.35;box-sizing:border-box;">
+    <div style="width:58%;padding:7px 8px;border-right:1.5px solid #F3EADB;box-sizing:border-box;word-break:break-word;">${headerParts[0] || 'કોલમ I'}</div>
     <div style="width:42%;padding:7px 8px;box-sizing:border-box;word-break:break-word;">${headerParts[1] || 'કોલમ II'}</div>
   </div>
   ${rows.map((r, i) => {
-    const c1 = (r[0] || '').replace(/^(\([A-Za-z0-9]+\))\s*/, '<strong style="color:#2563eb;margin-right:4px;">$1</strong> ');
-    const c2 = (r[1] || '').replace(/^(\([A-Za-z0-9૧-૯]+\))\s*/, '<strong style="color:#059669;margin-right:4px;">$1</strong> ');
+    const c1 = (r[0] || '').replace(/^(\([A-Za-z0-9]+\))\s*/, '<strong style="color:#2D493B;margin-right:4px;">$1</strong> ');
+    const c2 = (r[1] || '').replace(/^(\([A-Za-z0-9૧-૯]+\))\s*/, '<strong style="color:#FF7F50;margin-right:4px;">$1</strong> ');
     const isLast = i === rows.length - 1;
     return `
-  <div class="jodka-data-row" style="display:flex;width:100%;border-bottom:${isLast ? 'none' : '1px solid #e2e8f0'};background:${i % 2 === 0 ? '#ffffff' : '#f8fafc'};font-size:0.82rem;line-height:1.4;box-sizing:border-box;">
-    <div style="width:58%;padding:7px 8px;border-right:1.5px solid #e2e8f0;font-weight:600;color:#1e293b;box-sizing:border-box;word-break:break-word;">${c1}</div>
-    <div style="width:42%;padding:7px 8px;font-weight:600;color:#1e293b;box-sizing:border-box;word-break:break-word;">${c2}</div>
+  <div class="jodka-data-row" style="display:flex;width:100%;border-bottom:${isLast ? 'none' : '1px solid #F3EADB'};background:${i % 2 === 0 ? '#ffffff' : '#F3EADB'};font-size:0.82rem;line-height:1.4;box-sizing:border-box;">
+    <div style="width:58%;padding:7px 8px;border-right:1.5px solid #F3EADB;font-weight:600;color:#2D493B;box-sizing:border-box;word-break:break-word;">${c1}</div>
+    <div style="width:42%;padding:7px 8px;font-weight:600;color:#2D493B;box-sizing:border-box;word-break:break-word;">${c2}</div>
   </div>`;
   }).join('')}
 </div>`;

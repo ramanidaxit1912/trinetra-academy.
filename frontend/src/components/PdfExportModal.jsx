@@ -37,7 +37,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     * { box-sizing: border-box; }
     body {
       font-family: 'Hind Vadodara', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      color: #0f172a;
+      color: #2D493B;
       margin: 0;
       padding: 10px 16px;
       font-size: 13.5px;
@@ -71,7 +71,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     .watermark-text {
       font-size: 26px;
       font-weight: 900;
-      color: #1e3a8a;
+      color: #2D493B;
       letter-spacing: 4px;
       white-space: nowrap;
       text-transform: uppercase;
@@ -79,11 +79,11 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     }
 
     .header-box {
-      border: 2px solid #1e3a8a;
+      border: 2px solid #2D493B;
       border-radius: 12px;
       padding: 12px 16px;
       margin-bottom: 14px;
-      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      background: linear-gradient(180deg, #F3EADB 0%, #ffffff 100%);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -95,7 +95,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       width: 64px;
       height: 64px;
       border-radius: 50%;
-      border: 2px solid #1e3a8a;
+      border: 2px solid #2D493B;
       padding: 2px;
       background: #ffffff;
       box-shadow: 0 4px 10px rgba(30,58,138,0.15);
@@ -118,7 +118,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     .academy-title {
       font-size: 21px;
       font-weight: 900;
-      color: #1e3a8a;
+      color: #2D493B;
       letter-spacing: 0.3px;
       margin: 0 0 2px 0;
       line-height: 1.2;
@@ -126,27 +126,27 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     .academy-tagline {
       font-size: 11.5px;
       font-weight: 700;
-      color: #d97706;
+      color: #FF7F50;
       margin-bottom: 3px;
     }
     .teacher-sub {
       font-size: 11px;
-      color: #475569;
+      color: #2D493B;
       font-weight: 600;
     }
     .header-right {
       text-align: right;
       flex-shrink: 0;
-      border-left: 1px dashed #cbd5e1;
+      border-left: 1px dashed #F3EADB;
       padding-left: 12px;
       font-size: 11px;
     }
     .helpline-badge {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
+      background: #F3EADB;
+      border: 1px solid #F3EADB;
       padding: 4px 8px;
       border-radius: 6px;
-      color: #1e40af;
+      color: #2D493B;
       font-weight: 800;
       margin-bottom: 3px;
     }
@@ -155,8 +155,8 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      background: #f8fafc;
-      border: 1.5px solid #cbd5e1;
+      background: #F3EADB;
+      border: 1.5px solid #F3EADB;
       padding: 8px 12px;
       border-radius: 8px;
       margin-bottom: 12px;
@@ -166,7 +166,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       z-index: 1;
     }
     .student-info {
-      border: 1.5px dashed #94a3b8;
+      border: 1.5px dashed #2D493B;
       border-radius: 8px;
       padding: 8px 14px;
       margin-bottom: 14px;
@@ -174,7 +174,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       justify-content: space-between;
       align-items: center;
       font-size: 12px;
-      background: #fafafa;
+      background: #F3EADB;
       position: relative;
       z-index: 1;
     }
@@ -183,11 +183,11 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       page-break-inside: avoid;
       break-inside: avoid;
       background: #ffffff;
-      border: 1.5px solid #cbd5e1;
-      border-left: 4.5px solid #1e3a8a;
+      border: 1.5px solid #F3EADB;
+      border-left: 4.5px solid #2D493B;
       border-radius: 8px;
       padding: 11px 15px;
-      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
       position: static;
       overflow: visible;
       box-sizing: border-box;
@@ -199,7 +199,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       margin-bottom: 8px;
     }
     .q-badge {
-      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      background: linear-gradient(135deg, #2D493B, #2D493B);
       color: #ffffff;
       font-size: 11.5px;
       font-weight: 900;
@@ -211,34 +211,34 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       gap: 4px;
     }
     .q-type-badge {
-      background: #f1f5f9;
-      color: #475569;
+      background: #F3EADB;
+      color: #2D493B;
       font-size: 10px;
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 6px;
-      border: 1px solid #cbd5e1;
+      border: 1px solid #F3EADB;
     }
     .q-marks-badge {
-      background: #ecfdf5;
-      color: #047857;
+      background: #F3EADB;
+      color: #2D493B;
       font-size: 10.5px;
       font-weight: 800;
       padding: 2px 8px;
       border-radius: 12px;
-      border: 1px solid #a7f3d0;
+      border: 1px solid #F3EADB;
     }
     .q-neg-badge {
-      background: #fef2f2;
-      color: #b91c1c;
+      background: #F3EADB;
+      color: #2D493B;
       font-size: 10px;
       font-weight: 800;
       padding: 2px 6px;
       border-radius: 10px;
-      border: 1px solid #fecaca;
+      border: 1px solid #F3EADB;
     }
     .q-text {
-      color: #0f172a;
+      color: #2D493B;
       font-weight: 700;
       margin-bottom: 12px;
       font-size: 13.5px;
@@ -262,9 +262,9 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       gap: 10px;
       padding: 8px 12px;
       border-radius: 8px;
-      background: #f8fafc;
-      border: 1.5px solid #e2e8f0;
-      color: #334155;
+      background: #F3EADB;
+      border: 1.5px solid #F3EADB;
+      color: #2D493B;
       font-size: 12.5px;
       min-height: 38px;
       box-sizing: border-box;
@@ -278,8 +278,8 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       width: 22px;
       height: 22px;
       border-radius: 50%;
-      background: #e2e8f0;
-      color: #1e293b;
+      background: #F3EADB;
+      color: #2D493B;
       font-weight: 900;
       font-size: 11px;
       flex-shrink: 0;
@@ -293,17 +293,17 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       line-height: 1.45;
     }
     .mcq-opt.correct-opt {
-      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%) !important;
-      border: 1.5px solid #22c55e !important;
-      color: #14532d !important;
+      background: linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%) !important;
+      border: 1.5px solid #FF7F50 !important;
+      color: #2D493B !important;
       font-weight: 800;
     }
     .mcq-opt.correct-opt .opt-circle-badge {
-      background: #15803d !important;
+      background: #2D493B !important;
       color: #ffffff !important;
     }
     .correct-tag {
-      background: #15803d;
+      background: #2D493B;
       color: #ffffff;
       font-size: 9.5px;
       font-weight: 900;
@@ -316,13 +316,13 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     }
     .solution-box {
       margin-top: 10px;
-      background: #f0f9ff;
-      border: 1.5px solid #bae6fd;
-      border-left: 5px solid #0284c7;
+      background: #F3EADB;
+      border: 1.5px solid #F3EADB;
+      border-left: 5px solid #FF7F50;
       padding: 10px 14px;
       border-radius: 8px;
       font-size: 12px;
-      color: #0f172a;
+      color: #2D493B;
       box-sizing: border-box;
       break-inside: auto;
       page-break-inside: auto;
@@ -332,13 +332,13 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       align-items: center;
       gap: 6px;
       font-weight: 900;
-      color: #0369a1;
+      color: #2D493B;
       font-size: 11.5px;
       margin-bottom: 5px;
     }
     .solution-text {
       line-height: 1.6;
-      color: #1e293b;
+      color: #2D493B;
       white-space: pre-wrap;
       word-break: break-word;
       overflow-wrap: break-word;
@@ -355,9 +355,9 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       align-items: flex-start;
       gap: 8px;
       padding: 6px 10px;
-      background: #f8fafc;
-      border: 1.5px solid #e2e8f0;
-      border-left: 4px solid #2563eb;
+      background: #F3EADB;
+      border: 1.5px solid #F3EADB;
+      border-left: 4px solid #2D493B;
       border-radius: 6px;
       font-size: 13px;
       line-height: 1.5;
@@ -365,20 +365,20 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       break-inside: avoid;
     }
     .statement-badge {
-      background: #dbeafe;
-      color: #1e40af;
+      background: #F3EADB;
+      color: #2D493B;
       font-weight: 800;
       font-size: 12px;
       padding: 1px 7px;
       border-radius: 4px;
-      border: 1px solid #bfdbfe;
+      border: 1px solid #F3EADB;
       white-space: nowrap;
       flex-shrink: 0;
       margin-top: 1px;
     }
     .statement-text {
       flex: 1;
-      color: #1e293b;
+      color: #2D493B;
       font-weight: 600;
       word-break: break-word;
       overflow-wrap: break-word;
@@ -386,7 +386,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     .jodka-box {
       width: 100% !important;
       margin: 8px 0 12px 0 !important;
-      border: 1.5px solid #cbd5e1 !important;
+      border: 1.5px solid #F3EADB !important;
       border-radius: 8px !important;
       background: #ffffff !important;
       overflow: visible !important;
@@ -395,11 +395,11 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     }
     .jodka-header-row {
       display: flex !important;
-      background: #f1f5f9 !important;
-      border-bottom: 1.5px solid #cbd5e1 !important;
+      background: #F3EADB !important;
+      border-bottom: 1.5px solid #F3EADB !important;
       font-weight: 800 !important;
       font-size: 12px !important;
-      color: #1e3a8a !important;
+      color: #2D493B !important;
     }
     .jodka-data-row {
       display: flex !important;
@@ -412,7 +412,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       margin-top: 8px;
     }
     .desc-line {
-      border-bottom: 1px solid #cbd5e1;
+      border-bottom: 1px solid #F3EADB;
       height: 24px;
       margin-bottom: 6px;
     }
@@ -420,7 +420,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       position: fixed;
       top: 14px;
       right: 14px;
-      background: rgba(15, 23, 42, 0.95);
+      background: rgba(0, 0, 0, 0.95);
       backdrop-filter: blur(12px);
       border: 1.5px solid rgba(56, 189, 248, 0.4);
       color: white;
@@ -434,7 +434,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       font-family: inherit;
     }
     .print-btn {
-      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      background: linear-gradient(135deg, #2D493B, #FF7F50);
       color: white;
       border: none;
       padding: 9px 18px;
@@ -450,13 +450,13 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       gap: 6px;
     }
     .print-btn:hover {
-      background: linear-gradient(135deg, #1d4ed8, #0284c7);
+      background: linear-gradient(135deg, #2D493B, #FF7F50);
       transform: translateY(-1px);
       box-shadow: 0 6px 18px rgba(37,99,235,0.6);
     }
     .close-btn {
       background: rgba(255,255,255,0.08);
-      color: #cbd5e1;
+      color: #F3EADB;
       border: 1px solid rgba(255,255,255,0.18);
       padding: 8px 14px;
       border-radius: 9px;
@@ -469,7 +469,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     .close-btn:hover {
       background: rgba(239, 68, 68, 0.2);
       border-color: rgba(239, 68, 68, 0.4);
-      color: #fca5a5;
+      color: #FF7F50;
     }
     @media (max-width: 640px) {
       .no-print-bar {
@@ -498,16 +498,16 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
         position: static !important;
         overflow: visible !important;
         margin-bottom: 12px !important;
-        border: 1.5px solid #cbd5e1 !important;
-        border-left: 4.5px solid #1e3a8a !important;
+        border: 1.5px solid #F3EADB !important;
+        border-left: 4.5px solid #2D493B !important;
       }
       .solution-box {
         break-inside: auto !important;
         page-break-inside: auto !important;
         box-shadow: none !important;
         position: static !important;
-        border: 1.5px solid #bae6fd !important;
-        border-left: 5px solid #0284c7 !important;
+        border: 1.5px solid #F3EADB !important;
+        border-left: 5px solid #FF7F50 !important;
       }
       .mcq-grid {
         break-inside: avoid !important;
@@ -552,7 +552,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
       <span style="font-size: 16px;">📄</span>
       <div>
         <div style="font-weight: 800; font-size: 13px; color: #ffffff;">કસોટી PDF પ્રિન્ટ તૈયાર છે</div>
-        <div style="font-size: 10px; color: #94a3b8;">પ્રિન્ટ કરવા અથવા સેવ કરવા માટે બટન દબાવો</div>
+        <div style="font-size: 10px; color: #2D493B;">પ્રિન્ટ કરવા અથવા સેવ કરવા માટે બટન દબાવો</div>
       </div>
     </div>
     <button class="print-btn" onclick="window.print()">🖨️ Download PDF / Print</button>
@@ -571,14 +571,14 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     </div>
     <div class="header-right">
       <div class="helpline-badge">📞 ${helpline}</div>
-      <div style="color: #64748b; font-size: 10px;">🌐 www.trinetraonline.in</div>
+      <div style="color: #2D493B; font-size: 10px;">🌐 www.trinetraonline.in</div>
     </div>
   </div>
 
   <!-- Meta Bar -->
   <div class="meta-bar">
     <div>📚 વિષય: <strong>${test.subject}</strong></div>
-    <div>🏷️ ટેસ્ટ કોડ: <strong style="font-family: monospace; color: #1e3a8a;">${test.testCode}</strong></div>
+    <div>🏷️ ટેસ્ટ કોડ: <strong style="font-family: monospace; color: #2D493B;">${test.testCode}</strong></div>
     <div>🎯 પ્રકાર: <strong>${testTypeLabel}</strong></div>
     <div>⏱️ સમય: <strong>${test.timeLimit} મિનિટ</strong></div>
     <div>💯 કુલ ગુણ: <strong>${test.totalMarks}</strong></div>
@@ -614,7 +614,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
           <div class="q-text">${formatQuestionText(q.text)}</div>
           ${(q.image || q.imageUrl) ? `
             <div style="margin: 8px 0 12px 0; text-align: center;">
-              <img src="${q.image || q.imageUrl}" style="max-height: 180px; max-width: 90%; border-radius: 6px; border: 1px solid #cbd5e1;" />
+              <img src="${q.image || q.imageUrl}" style="max-height: 180px; max-width: 90%; border-radius: 6px; border: 1px solid #F3EADB;" />
             </div>
           ` : ''}
           ${q.type === 'mcq' ? (() => {
@@ -642,7 +642,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
                 }).join('')}
               </div>
               ${(includeSolutions && correctOpt) ? `
-                <div style="margin-top: 8px; padding: 4px 10px; background: #f0fdf4; border: 1px solid #86efac; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; color: #166534; font-weight: 800;">
+                <div style="margin-top: 8px; padding: 4px 10px; background: #F3EADB; border: 1px solid #F3EADB; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; color: #2D493B; font-weight: 800;">
                   <span>🎯 સાચો વિકલ્પ: <strong>(${correctOpt})</strong></span>
                 </div>
               ` : ''}
@@ -685,20 +685,20 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     <!-- ══════════════════════════════════════════════════════════
          OFFICIAL ANSWER KEY SHEET / ઉત્તરવહી
     ══════════════════════════════════════════════════════════ -->
-    <div style="margin-top: 22px; page-break-inside: avoid; border: 2.5px solid #1e3a8a; border-radius: 12px; padding: 14px 18px; background: #ffffff; box-shadow: 0 4px 12px rgba(30,58,138,0.08);">
-      <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px;">
+    <div style="margin-top: 22px; page-break-inside: avoid; border: 2.5px solid #2D493B; border-radius: 12px; padding: 14px 18px; background: #ffffff; box-shadow: 0 4px 12px rgba(30,58,138,0.08);">
+      <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #F3EADB; padding-bottom: 8px; margin-bottom: 12px;">
         <div style="display: flex; align-items: center; gap: 8px;">
           <span style="font-size: 18px;">📝</span>
           <div>
-            <div style="font-size: 14px; font-weight: 900; color: #1e3a8a; letter-spacing: 0.2px;">
+            <div style="font-size: 14px; font-weight: 900; color: #2D493B; letter-spacing: 0.2px;">
               અધિકૃત ઉત્તરવહી (Official Answer Key)
             </div>
-            <div style="font-size: 9.5px; color: #64748b;">
+            <div style="font-size: 9.5px; color: #2D493B;">
               ${test.testName || 'કસોટી'} • કુલ પ્રશ્નો: ${(test.questions || []).length}
             </div>
           </div>
         </div>
-        <div style="background: #15803d; color: #ffffff; font-size: 10px; font-weight: 900; padding: 3px 8px; border-radius: 6px;">
+        <div style="background: #2D493B; color: #ffffff; font-size: 10px; font-weight: 900; padding: 3px 8px; border-radius: 6px;">
           ✓ ALL CORRECT KEYS
         </div>
       </div>
@@ -709,9 +709,9 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
           if (aKey.startsWith('OPTION')) aKey = aKey.replace('OPTION', '').trim();
           if (aKey.startsWith('(') && aKey.endsWith(')')) aKey = aKey.slice(1, -1).trim();
           return `
-            <div style="display: flex; justify-content: space-between; align-items: center; padding: 5px 8px; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 6px; font-size: 11px;">
-              <span style="color: #475569; font-weight: 800;">Q${idx + 1}</span>
-              <span style="color: #15803d; font-weight: 900; background: #dcfce7; border: 1px solid #86efac; padding: 1px 6px; border-radius: 4px; min-width: 18px; text-align: center;">${aKey}</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; padding: 5px 8px; background: #F3EADB; border: 1.5px solid #F3EADB; border-radius: 6px; font-size: 11px;">
+              <span style="color: #2D493B; font-weight: 800;">Q${idx + 1}</span>
+              <span style="color: #2D493B; font-weight: 900; background: #F3EADB; border: 1px solid #F3EADB; padding: 1px 6px; border-radius: 4px; min-width: 18px; text-align: center;">${aKey}</span>
             </div>
           `;
         }).join('')}
@@ -720,7 +720,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
   ` : ''}
 
   <!-- Intermediate Footer -->
-  <div style="margin-top: 20px; border-top: 1.5px solid #cbd5e1; padding-top: 10px; text-align: center; font-size: 11px; color: #64748b; page-break-inside: avoid;">
+  <div style="margin-top: 20px; border-top: 1.5px solid #F3EADB; padding-top: 10px; text-align: center; font-size: 11px; color: #2D493B; page-break-inside: avoid;">
     ${academy} • TET-1 / TET-2 / TAT-S / TAT-HS / HTAT સ્પર્ધાત્મક પરીક્ષા પ્રશ્નપત્ર • સંપર્ક: ${helpline}
   </div>
 
@@ -731,25 +731,25 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     <div class="brochure-page" style="page-break-before: always; break-before: page; page-break-inside: avoid; break-inside: avoid; margin-top: 14px; position: relative; z-index: 2; background: #ffffff; box-sizing: border-box;">
       
       <!-- 👑 ROYAL NAVY-GOLD OUTER CERTIFIED BROCHURE FRAME 👑 -->
-      <div style="border: 3px solid #1e3a8a; outline: 2px solid #d97706; outline-offset: 4px; border-radius: 14px; padding: 14px 18px; background: #ffffff; box-sizing: border-box; position: relative;">
+      <div style="border: 3px solid #2D493B; outline: 2px solid #FF7F50; outline-offset: 4px; border-radius: 14px; padding: 14px 18px; background: #ffffff; box-sizing: border-box; position: relative;">
         
         <!-- Royal Header -->
-        <div style="text-align: center; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px;">
+        <div style="text-align: center; border-bottom: 2px solid #F3EADB; padding-bottom: 8px; margin-bottom: 12px;">
           <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 3px;">
-            <div style="width: 38px; height: 38px; border-radius: 50%; border: 2px solid #d97706; overflow: hidden; background: white; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 3px 8px rgba(217,119,6,0.25);">
+            <div style="width: 38px; height: 38px; border-radius: 50%; border: 2px solid #FF7F50; overflow: hidden; background: white; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 3px 8px rgba(217,119,6,0.25);">
               <img src="${logoUrl}" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.src='https://ui-avatars.com/api/?name=TA&background=1e3a8a&color=fff'" alt="Logo" />
             </div>
             <div>
-              <div style="font-size: 18px; font-weight: 900; color: #1e3a8a; letter-spacing: 0.2px;">
+              <div style="font-size: 18px; font-weight: 900; color: #2D493B; letter-spacing: 0.2px;">
                 ${academy}
               </div>
             </div>
           </div>
-          <div style="font-size: 11.5px; font-weight: 800; color: #d97706; letter-spacing: 0.5px;">
+          <div style="font-size: 11.5px; font-weight: 800; color: #FF7F50; letter-spacing: 0.5px;">
             🌟 વિશેષ ટેસ્ટ સિરીઝ, લાઈવ બેચ & સ્પેશિયલ કોર્સ બ્રોશર 🌟
           </div>
-          <div style="font-size: 10px; color: #475569; margin-top: 2px;">
-            📞 WhatsApp / Call: <strong style="color: #1e3a8a; font-size: 11px;">${helpline}</strong> &nbsp;|&nbsp; 🌐 <strong style="color: #2563eb;">www.trinetraonline.in</strong>
+          <div style="font-size: 10px; color: #2D493B; margin-top: 2px;">
+            📞 WhatsApp / Call: <strong style="color: #2D493B; font-size: 11px;">${helpline}</strong> &nbsp;|&nbsp; 🌐 <strong style="color: #2D493B;">www.trinetraonline.in</strong>
           </div>
         </div>
 
@@ -764,18 +764,18 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
             return `
               <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; page-break-inside: avoid; break-inside: avoid;">
                 ${fullImg ? `
-                  <div style="position: relative; border-radius: 10px; overflow: hidden; border: 2px solid #1e3a8a; box-shadow: 0 6px 18px rgba(30,58,138,0.15); background: #ffffff; max-width: ${isSingle ? '380px' : '100%'};">
+                  <div style="position: relative; border-radius: 10px; overflow: hidden; border: 2px solid #2D493B; box-shadow: 0 6px 18px rgba(30,58,138,0.15); background: #ffffff; max-width: ${isSingle ? '380px' : '100%'};">
                     <img src="${fullImg}" style="max-height: ${posterMaxHeight}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; margin: 0 auto;" alt="${p.title || 'Course Poster'}" />
                   </div>
                   ${(p.price || p.couponCode || p.badge) ? `
                     <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 6px; flex-wrap: wrap;">
-                      ${p.price ? `<span style="background: #15803d; color: #ffffff; font-weight: 900; font-size: 11px; padding: 2px 8px; border-radius: 4px;">${p.price.startsWith('₹') ? p.price : `₹${p.price}`}</span>` : ''}
-                      ${p.couponCode ? `<span style="background: #1e3a8a; color: #ffffff; font-weight: 900; font-size: 10px; padding: 2px 7px; border-radius: 4px; font-family: monospace;">🎟️ કૂપન: ${p.couponCode}</span>` : ''}
-                      ${p.badge ? `<span style="background: #d97706; color: #ffffff; font-weight: 800; font-size: 10px; padding: 2px 6px; border-radius: 4px;">${p.badge}</span>` : ''}
+                      ${p.price ? `<span style="background: #2D493B; color: #ffffff; font-weight: 900; font-size: 11px; padding: 2px 8px; border-radius: 4px;">${p.price.startsWith('₹') ? p.price : `₹${p.price}`}</span>` : ''}
+                      ${p.couponCode ? `<span style="background: #2D493B; color: #ffffff; font-weight: 900; font-size: 10px; padding: 2px 7px; border-radius: 4px; font-family: monospace;">🎟️ કૂપન: ${p.couponCode}</span>` : ''}
+                      ${p.badge ? `<span style="background: #FF7F50; color: #000000; font-weight: 800; font-size: 10px; padding: 2px 6px; border-radius: 4px;">${p.badge}</span>` : ''}
                     </div>
                   ` : ''}
                 ` : `
-                  <div style="color: #64748b; font-size: 13px; font-weight: 800; padding: 24px; text-align: center; border: 2px dashed #cbd5e1; border-radius: 10px; width: 100%;">
+                  <div style="color: #2D493B; font-size: 13px; font-weight: 800; padding: 24px; text-align: center; border: 2px dashed #F3EADB; border-radius: 10px; width: 100%;">
                     ${p.title || 'સ્પેશિયલ કોર્સ POSTER'}
                   </div>
                 `}
@@ -800,12 +800,12 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
         <style>
           @keyframes greenArrowPulse {
             0%, 100% {
-              filter: drop-shadow(0 0 4px #059669) drop-shadow(0 0 10px #10b981);
+              filter: drop-shadow(0 0 4px #FF7F50) drop-shadow(0 0 10px #FF7F50);
               transform: scale(0.96);
               opacity: 0.82;
             }
             50% {
-              filter: drop-shadow(0 0 16px #6ee7b7) drop-shadow(0 0 28px #00ff87) drop-shadow(0 0 40px #22c55e);
+              filter: drop-shadow(0 0 16px #F3EADB) drop-shadow(0 0 28px #F3EADB) drop-shadow(0 0 40px #FF7F50);
               transform: scale(1.05);
               opacity: 1;
             }
@@ -820,10 +820,10 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
 
           /* Responsive Flex Layout */
           .vip-banner-container {
-            border: 2.5px solid #22c55e;
-            outline: 2px solid #1e3a8a;
+            border: 2.5px solid #FF7F50;
+            outline: 2px solid #2D493B;
             border-radius: 14px;
-            background: linear-gradient(135deg, #070d1a 0%, #0f1f4b 50%, #070d1a 100%);
+            background: linear-gradient(135deg, #2D493B 0%, #2D493B 50%, #2D493B 100%);
             overflow: hidden;
             margin-bottom: 12px;
             box-shadow: 0 8px 26px rgba(0,0,0,0.4), 0 0 16px rgba(34,197,94,0.35);
@@ -865,8 +865,8 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
           }
 
           .vip-phone-frame {
-            border: 3px solid #0f172a;
-            outline: 1.5px solid #22c55e;
+            border: 3px solid #2D493B;
+            outline: 1.5px solid #FF7F50;
             border-radius: 14px;
             width: 66px;
             height: 106px;
@@ -887,7 +887,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
             border-radius: 10px;
             text-align: center;
             box-shadow: 0 4px 14px rgba(0,0,0,0.3);
-            border: 2px solid #22c55e;
+            border: 2px solid #FF7F50;
             flex-shrink: 0;
           }
 
@@ -952,16 +952,16 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
               
               <!-- Top Row: Badge & Main Title -->
               <div class="vip-header-title-row" style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
-                <span style="background: linear-gradient(135deg, #15803d, #22c55e); color: #ffffff; font-size: 8.5px; font-weight: 900; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 6px rgba(34,197,94,0.4);">⭐ OFFICIAL APP</span>
-                <span style="color: #4ade80; font-size: 13.5px; font-weight: 900; letter-spacing: 0.2px; text-shadow: 0 2px 8px rgba(74,222,128,0.3);">📲 ત્રિનેત્ર એકેડેમી Android App</span>
-                <span style="color: #fbbf24; font-size: 9.5px; font-weight: 800;">(⭐⭐⭐⭐⭐ 4.9★ • 10K+ Students)</span>
+                <span style="background: linear-gradient(135deg, #2D493B, #FF7F50); color: #ffffff; font-size: 8.5px; font-weight: 900; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 6px rgba(34,197,94,0.4);">⭐ OFFICIAL APP</span>
+                <span style="color: #FF7F50; font-size: 13.5px; font-weight: 900; letter-spacing: 0.2px; text-shadow: 0 2px 8px rgba(74,222,128,0.3);">📲 ત્રિનેત્ર એકેડેમી Android App</span>
+                <span style="color: #FF7F50; font-size: 9.5px; font-weight: 800;">(⭐⭐⭐⭐⭐ 4.9★ • 10K+ Students)</span>
               </div>
 
               <!-- Subtitle & 3 Highlights Chips -->
               <div class="vip-chips-row" style="display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 1px;">
-                <span style="background: rgba(34,197,94,0.18); border: 1px solid #22c55e; color: #86efac; font-size: 8px; font-weight: 800; padding: 2px 6px; border-radius: 12px;">✓ લાઈવ & રેકોર્ડેડ ક્લાસ</span>
-                <span style="background: rgba(56,189,248,0.18); border: 1px solid #38bdf8; color: #7dd3fc; font-size: 8px; font-weight: 800; padding: 2px 6px; border-radius: 12px;">✓ ૫૦૦૦+ પ્રશ્નો મોક ટેસ્ટ</span>
-                <span style="background: rgba(245,158,11,0.18); border: 1px solid #f59e0b; color: #fde68a; font-size: 8px; font-weight: 800; padding: 2px 6px; border-radius: 12px;">✓ PDF મટીરીયલ</span>
+                <span style="background: rgba(34,197,94,0.18); border: 1px solid #FF7F50; color: #F3EADB; font-size: 8px; font-weight: 800; padding: 2px 6px; border-radius: 12px;">✓ લાઈવ & રેકોર્ડેડ ક્લાસ</span>
+                <span style="background: rgba(56,189,248,0.18); border: 1px solid #FF7F50; color: #FF7F50; font-size: 8px; font-weight: 800; padding: 2px 6px; border-radius: 12px;">✓ ૫૦૦૦+ પ્રશ્નો મોક ટેસ્ટ</span>
+                <span style="background: rgba(245,158,11,0.18); border: 1px solid #FF7F50; color: #F3EADB; font-size: 8px; font-weight: 800; padding: 2px 6px; border-radius: 12px;">✓ PDF મટીરીયલ</span>
               </div>
 
               <!-- Google Play Strip (Clickable) -->
@@ -970,19 +970,19 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
                   
                   <div style="display: flex; align-items: center; gap: 7px;">
                     <div style="background: #ffffff; border-radius: 4px; padding: 2px 5px; display: flex; align-items: center; gap: 3px;">
-                      <span style="font-size: 11px; color: #2563eb;">▶</span>
+                      <span style="font-size: 11px; color: #2D493B;">▶</span>
                       <div style="text-align: left; line-height: 1;">
-                        <div style="font-size: 5.5px; font-weight: 800; color: #64748b; text-transform: uppercase;">GET IT ON</div>
-                        <div style="font-size: 8.5px; font-weight: 900; color: #0f172a;">Google Play</div>
+                        <div style="font-size: 5.5px; font-weight: 800; color: #2D493B; text-transform: uppercase;">GET IT ON</div>
+                        <div style="font-size: 8.5px; font-weight: 900; color: #2D493B;">Google Play</div>
                       </div>
                     </div>
 
                     <div style="color: #ffffff; font-size: 10px; font-weight: 800;">
-                      Trinetra online <span style="color: #38bdf8;">Download Our App</span>
+                      Trinetra online <span style="color: #FF7F50;">Download Our App</span>
                     </div>
                   </div>
 
-                  <div style="font-size: 8.5px; color: #4ade80; font-weight: 800; text-decoration: underline;">
+                  <div style="font-size: 8.5px; color: #FF7F50; font-weight: 800; text-decoration: underline;">
                     play.google.com ➔
                   </div>
                 </div>
@@ -1005,31 +1005,31 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
                 <div class="vip-phone-frame">
                   
                   <!-- Phone Top Speaker Notch -->
-                  <div style="width: 18px; height: 2.5px; background: #0f172a; border-radius: 2px; margin: 0 auto;"></div>
+                  <div style="width: 18px; height: 2.5px; background: #2D493B; border-radius: 2px; margin: 0 auto;"></div>
 
                   <!-- Screen Body -->
                   <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center;">
-                    <div style="font-size: 7px; font-weight: 900; color: #b91c1c; line-height: 1.05; margin-bottom: 2px;">
+                    <div style="font-size: 7px; font-weight: 900; color: #2D493B; line-height: 1.05; margin-bottom: 2px;">
                       Download<br/>Our App
                     </div>
 
                     <!-- Academy Circular Logo -->
-                    <div style="width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid #22c55e; overflow: hidden; margin: 1px auto; background: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(34,197,94,0.25);">
+                    <div style="width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid #FF7F50; overflow: hidden; margin: 1px auto; background: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(34,197,94,0.25);">
                       <img src="https://www.trinetraonline.in/images/logo.jpg" style="width: 100%; height: 100%; object-fit: contain;" alt="Logo" />
                     </div>
 
-                    <div style="font-size: 5.8px; font-weight: 900; color: #1e3a8a; margin-top: 1px;">
+                    <div style="font-size: 5.8px; font-weight: 900; color: #2D493B; margin-top: 1px;">
                       Trinetra Online
                     </div>
                   </div>
 
                   <!-- Bottom Download Button Inside Screen -->
-                  <div style="background: #004d40; border: 1px solid #22c55e; color: #ffffff; font-size: 5.5px; font-weight: 900; padding: 1.5px 2px; border-radius: 6px; margin: 0 auto; width: 92%; display: flex; align-items: center; justify-content: center; gap: 2px; box-shadow: 0 1px 3px rgba(0,0,0,0.2);">
+                  <div style="background: #2D493B; border: 1px solid #FF7F50; color: #ffffff; font-size: 5.5px; font-weight: 900; padding: 1.5px 2px; border-radius: 6px; margin: 0 auto; width: 92%; display: flex; align-items: center; justify-content: center; gap: 2px; box-shadow: 0 1px 3px rgba(0,0,0,0.2);">
                     <span>⬇</span> DOWNLOAD
                   </div>
 
                   <!-- Bottom Home Bar -->
-                  <div style="width: 14px; height: 2px; background: #cbd5e1; border-radius: 2px; margin: 2px auto 0 auto;"></div>
+                  <div style="width: 14px; height: 2px; background: #F3EADB; border-radius: 2px; margin: 2px auto 0 auto;"></div>
 
                 </div>
               </a>
@@ -1038,7 +1038,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
               <a href="https://play.google.com/store/apps/details?id=co.bolton.unhnx" target="_blank" rel="noreferrer" title="QR Code પર ક્લિક કરીને સીધું એપ પેજ ખોલો" style="text-decoration: none; display: block; cursor: pointer; flex-shrink: 0;">
                 <div class="vip-qr-frame">
                   <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADIAQMAAACXljzdAAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB2klEQVRYhc2YMbLCMAxExaRI6SNwlFyMiZPJxXyUHCFlCg/6u1Jg4PfYchPQSyEsa7VGpNFKinXIcORTMj8/5e6hZmQRhKfhuKkuqVQkdbdQBLKqbge+z4xMeuC5qQYiiGTdkX1NegYjUuWm+yMh8v/39CRe7ZqeVmXV9fw+B78ndvBx3uYRuZWaQD67pCe5FhpBhPvG59fqSJg1alhtZ5V96tlHIPwkPGfUN1T93a8RSGZfFtM3ppqWEb/Csu5PuIPib1RWXU1TpCFBRKli88ieYG571hKC8Jwha9sn9IKpP0LX1OxNWEP055PKWhAZMQX4ZgCi1NoJ2mFVxxsjZGSSCERurLaYrg2stuqeLetmJFNcoRCc29YJyDUVU4reBJPo7cUwv1lTUNPe7gQaAvWi3znZEwM1d3ipS2cCv7MP10THZPqodgBy9cLhR8+8f/Vq9ycLNWPy+wjvJ9AQ8Vnfjtitg288mNNM9VcJQVhTLe53UEvzjZzjAYgv1DSbw6e/9r4NQN7+mhpC7cCE3+jJIhDfSfpE6wFoL4aEtiTr5b3M73BSMVfzFFGIqX1mtrM5/VCEN0r+J5DsRnmpf2/iLgNjnRNK7LkkjUG8F14aYtOgitQIpNH6A7FlJoNzUKO3AAAAAElFTkSuQmCC" class="vip-qr-img" alt="App QR Code" />
-                  <div style="font-size: 6.5px; font-weight: 900; color: #1e3a8a; margin-top: 2px; white-space: nowrap;">📷 SCAN TO INSTALL</div>
+                  <div style="font-size: 6.5px; font-weight: 900; color: #2D493B; margin-top: 2px; white-space: nowrap;">📷 SCAN TO INSTALL</div>
                 </div>
               </a>
 
@@ -1048,11 +1048,11 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
         </div>
   
         <!-- Compact Footer -->
-        <div style="padding-top: 6px; border-top: 1.5px solid #e2e8f0; text-align: center;">
-          <div style="font-size: 11px; font-weight: 900; color: #1e3a8a;">
+        <div style="padding-top: 6px; border-top: 1.5px solid #F3EADB; text-align: center;">
+          <div style="font-size: 11px; font-weight: 900; color: #2D493B;">
             🎯 ${slogan}
           </div>
-          <div style="font-size: 9px; color: #64748b; margin-top: 1px;">
+          <div style="font-size: 9px; color: #2D493B; margin-top: 1px;">
             સરકારી શિક્ષક ભરતી પરીક્ષા માર્ગદર્શન કેન્દ્ર • Helpline: ${helpline}
           </div>
         </div>
@@ -1249,7 +1249,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
       padding: '16px'
     }}>
       <div style={{
-        background: '#0f172a',
+        background: '#2D493B',
         border: '1.5px solid rgba(59,130,246,0.35)',
         borderRadius: 20,
         maxWidth: 720,
@@ -1267,12 +1267,12 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          background: 'linear-gradient(135deg, rgba(30,58,138,0.5), rgba(15,23,42,0.8))'
+          background: 'linear-gradient(135deg, rgba(30,58,138,0.5), rgba(0, 0, 0,0.8))'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
             <div style={{
               width: 44, height: 44, borderRadius: 12,
-              background: 'linear-gradient(135deg,#2563eb,#38bdf8)',
+              background: 'linear-gradient(135deg,#2D493B,#FF7F50)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               boxShadow: '0 0 16px rgba(37,99,235,0.5)'
             }}>
@@ -1282,12 +1282,12 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
               <h2 style={{ color: 'white', fontWeight: 900, fontSize: '1.15rem', margin: 0, lineHeight: 1.2 }}>
                 📑 કસોટી PDF પ્રિન્ટ & માર્કેટિંગ બ્રોશર
               </h2>
-              <p style={{ color: '#94a3b8', fontSize: '0.78rem', margin: '3px 0 0' }}>
-                ટેસ્ટ: <strong style={{ color: '#60a5fa' }}>{testData.testName}</strong> ({testData.questions?.length || 0} પ્રશ્નો)
+              <p style={{ color: '#2D493B', fontSize: '0.78rem', margin: '3px 0 0' }}>
+                ટેસ્ટ: <strong style={{ color: '#FF7F50' }}>{testData.testName}</strong> ({testData.questions?.length || 0} પ્રશ્નો)
               </p>
             </div>
           </div>
-          <button onClick={onClose} style={{ background: 'rgba(255,255,255,0.08)', border: 'none', color: '#94a3b8', width: 34, height: 34, borderRadius: 10, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          <button onClick={onClose} style={{ background: 'rgba(255,255,255,0.08)', border: 'none', color: '#2D493B', width: 34, height: 34, borderRadius: 10, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <X size={18} />
           </button>
         </div>
@@ -1306,8 +1306,8 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
             alignItems: 'center',
             gap: 12
           }}>
-            <Sparkles size={24} color="#fbbf24" style={{ flexShrink: 0 }} />
-            <div style={{ fontSize: '0.82rem', color: '#fef3c7', lineHeight: 1.4 }}>
+            <Sparkles size={24} color="#FF7F50" style={{ flexShrink: 0 }} />
+            <div style={{ fontSize: '0.82rem', color: '#F3EADB', lineHeight: 1.4 }}>
               <strong>HD લોગો & સ્માર્ટ ૨x૨ બ્રોશર:</strong> ત્રિનેત્ર એકેડેમીનો HD લોગો, વોટરમાર્ક અને પસંદ કરેલા પોસ્ટર્સ કૂપન કોડ સાથે PDF માં ઓટોમેટિક જોડાશે!
             </div>
           </div>
@@ -1338,7 +1338,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: 6,
-                    background: 'linear-gradient(135deg, #0284c7, #2563eb)',
+                    background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                     border: '1px solid rgba(56, 189, 248, 0.5)',
                     color: '#ffffff',
                     padding: '5px 12px',
@@ -1354,17 +1354,17 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                   <UploadCloud size={14} />
                   <span>📁 PC માંથી અપલોડ</span>
                 </button>
-                <button type="button" onClick={selectAll} style={{ background: 'rgba(59,130,246,0.15)', border: '1px solid rgba(59,130,246,0.3)', color: '#93c5fd', padding: '5px 10px', borderRadius: 8, fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}>
+                <button type="button" onClick={selectAll} style={{ background: 'rgba(59,130,246,0.15)', border: '1px solid rgba(59,130,246,0.3)', color: '#FF7F50', padding: '5px 10px', borderRadius: 8, fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}>
                   ✓ બધા પસંદ કરો
                 </button>
-                <button type="button" onClick={clearAll} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)', color: '#94a3b8', padding: '5px 10px', borderRadius: 8, fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}>
+                <button type="button" onClick={clearAll} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)', color: '#2D493B', padding: '5px 10px', borderRadius: 8, fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}>
                   ✕ કોઈ નહીં
                 </button>
               </div>
             </div>
 
             {loading ? (
-              <div style={{ textAlign: 'center', padding: '24px', color: '#94a3b8', fontSize: '0.85rem' }}>
+              <div style={{ textAlign: 'center', padding: '24px', color: '#2D493B', fontSize: '0.85rem' }}>
                 ⏳ પોસ્ટર્સ લોડ થઈ રહ્યા છે...
               </div>
             ) : marketingList.length === 0 ? (
@@ -1373,7 +1373,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                 style={{
                   textAlign: 'center',
                   padding: '24px 18px',
-                  background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.22), rgba(15, 23, 42, 0.5))',
+                  background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.22), rgba(0, 0, 0, 0.5))',
                   border: '2px dashed rgba(56, 189, 248, 0.45)',
                   borderRadius: 14,
                   cursor: 'pointer',
@@ -1391,12 +1391,12 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                   justifyContent: 'center',
                   margin: '0 auto 10px auto'
                 }}>
-                  <UploadCloud size={24} color="#38bdf8" />
+                  <UploadCloud size={24} color="#FF7F50" />
                 </div>
                 <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.92rem', marginBottom: 4 }}>
                   તમારા PC અથવા મોબાઈલમાંથી પોસ્ટર અપલોડ કરો
                 </div>
-                <div style={{ color: '#94a3b8', fontSize: '0.78rem', marginBottom: 12, maxWidth: 440, margin: '0 auto 12px auto', lineHeight: 1.4 }}>
+                <div style={{ color: '#2D493B', fontSize: '0.78rem', marginBottom: 12, maxWidth: 440, margin: '0 auto 12px auto', lineHeight: 1.4 }}>
                   હાલ કોઈ પોસ્ટર્સ નથી. તમારા ડિવાઇસમાંથી સીધા ૧ થી ૪ પોસ્ટર ફોટો (JPG, PNG, WebP) પસંદ કરો — તે આપોઆપ ટેસ્ટ PDF ના અંતે જોડાઈ જશે.
                 </div>
                 <button
@@ -1405,7 +1405,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: 7,
-                    background: 'linear-gradient(135deg, #0284c7, #2563eb)',
+                    background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
                     border: 'none',
                     color: 'white',
                     padding: '8px 18px',
@@ -1433,7 +1433,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                       onClick={() => togglePoster(m.id)}
                       style={{
                         background: isChecked ? 'rgba(37,99,235,0.14)' : 'rgba(255,255,255,0.03)',
-                        border: isChecked ? '1.5px solid #3b82f6' : '1px solid rgba(255,255,255,0.08)',
+                        border: isChecked ? '1.5px solid #FF7F50' : '1px solid rgba(255,255,255,0.08)',
                         borderRadius: 12,
                         padding: '10px 12px',
                         cursor: 'pointer',
@@ -1446,7 +1446,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                       {/* Checkbox Box */}
                       <div style={{
                         width: 22, height: 22, borderRadius: 6,
-                        background: isChecked ? '#2563eb' : 'rgba(255,255,255,0.08)',
+                        background: isChecked ? '#2D493B' : 'rgba(255,255,255,0.08)',
                         border: isChecked ? 'none' : '1.5px solid rgba(255,255,255,0.3)',
                         display: 'flex', alignItems: 'center', justifyContent: 'center',
                         flexShrink: 0
@@ -1466,7 +1466,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                         {fullImg ? (
                           <img src={fullImg} style={{ width: '100%', height: '100%', objectFit: 'cover' }} alt="Poster" />
                         ) : (
-                          <ImageIcon size={20} color="#64748b" />
+                          <ImageIcon size={20} color="#2D493B" />
                         )}
                       </div>
 
@@ -1476,16 +1476,16 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                           {m.title}
                         </div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginTop: 2, flexWrap: 'wrap' }}>
-                          <span style={{ color: '#4ade80', fontSize: '0.76rem', fontWeight: 900 }}>
+                          <span style={{ color: '#FF7F50', fontSize: '0.76rem', fontWeight: 900 }}>
                             {m.price ? (m.price.startsWith('₹') ? m.price : `₹${m.price}`) : 'સ્પેશિયલ ઑફર'}
                           </span>
                           {m.isLocal && (
-                            <span style={{ background: 'rgba(14,165,233,0.2)', border: '1px solid rgba(56,189,248,0.4)', color: '#38bdf8', fontSize: '0.66rem', fontWeight: 800, padding: '1px 6px', borderRadius: 4 }}>
+                            <span style={{ background: 'rgba(14,165,233,0.2)', border: '1px solid rgba(56,189,248,0.4)', color: '#FF7F50', fontSize: '0.66rem', fontWeight: 800, padding: '1px 6px', borderRadius: 4 }}>
                               💻 PC ફાઇલ
                             </span>
                           )}
                           {m.couponCode && (
-                            <span style={{ background: 'rgba(59,130,246,0.2)', color: '#93c5fd', fontSize: '0.68rem', fontWeight: 800, padding: '1px 6px', borderRadius: 4, fontFamily: 'monospace' }}>
+                            <span style={{ background: 'rgba(59,130,246,0.2)', color: '#FF7F50', fontSize: '0.68rem', fontWeight: 800, padding: '1px 6px', borderRadius: 4, fontFamily: 'monospace' }}>
                               🎟️ {m.couponCode}
                             </span>
                           )}
@@ -1504,7 +1504,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                           style={{
                             background: 'rgba(239, 68, 68, 0.15)',
                             border: '1px solid rgba(239, 68, 68, 0.35)',
-                            color: '#f87171',
+                            color: '#FF7F50',
                             width: 28,
                             height: 28,
                             borderRadius: 6,
@@ -1529,7 +1529,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                   onClick={() => fileInputRef.current?.click()}
                   style={{
                     border: '1.5px dashed rgba(56, 189, 248, 0.35)',
-                    background: 'rgba(15, 23, 42, 0.4)',
+                    background: 'rgba(0, 0, 0, 0.4)',
                     borderRadius: 12,
                     padding: '10px 14px',
                     cursor: 'pointer',
@@ -1537,7 +1537,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: 8,
-                    color: '#38bdf8',
+                    color: '#FF7F50',
                     fontSize: '0.82rem',
                     fontWeight: 800,
                     minHeight: 68,
@@ -1577,13 +1577,13 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
                 type="checkbox"
                 checked={includeSolutions}
                 onChange={e => setIncludeSolutions(e.target.checked)}
-                style={{ width: 18, height: 18, accentColor: '#16a34a', cursor: 'pointer' }}
+                style={{ width: 18, height: 18, accentColor: '#FF7F50', cursor: 'pointer' }}
               />
               <div>
-                <div style={{ color: includeSolutions ? '#4ade80' : 'white', fontWeight: 800, fontSize: '0.86rem' }}>
+                <div style={{ color: includeSolutions ? '#FF7F50' : 'white', fontWeight: 800, fontSize: '0.86rem' }}>
                   ✅ સાચા જવાબો & ઉત્તરવહી (Answer Key) સાથે પ્રિન્ટ કરો
                 </div>
-                <div style={{ color: '#94a3b8', fontSize: '0.72rem', marginTop: 2 }}>
+                <div style={{ color: '#2D493B', fontSize: '0.72rem', marginTop: 2 }}>
                   દરેક પ્રશ્નનો સાચો ઉત્તર, સમજૂતી અને અંતે Official Answer Key Grid પેપરમાં સામેલ થશે
                 </div>
               </div>
@@ -1591,7 +1591,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
 
             {/* Custom Helpline */}
             <div>
-              <label style={{ display: 'block', color: '#94a3b8', fontSize: '0.72rem', fontWeight: 700, marginBottom: 4 }}>
+              <label style={{ display: 'block', color: '#2D493B', fontSize: '0.72rem', fontWeight: 700, marginBottom: 4 }}>
                 📞 WhatsApp હેલ્પલાઇન નંબર (PDF ફૂટરમાં)
               </label>
               <input
@@ -1610,15 +1610,15 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
         <div style={{
           padding: '14px 22px',
           borderTop: '1px solid rgba(255,255,255,0.08)',
-          background: 'rgba(15,23,42,0.9)',
+          background: 'rgba(0, 0, 0,0.9)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
           gap: 12
         }}>
-          <div style={{ color: '#94a3b8', fontSize: '0.78rem' }}>
+          <div style={{ color: '#2D493B', fontSize: '0.78rem' }}>
             {selectedPosterIds.size > 0 ? (
-              <span style={{ color: '#4ade80', fontWeight: 700 }}>
+              <span style={{ color: '#FF7F50', fontWeight: 700 }}>
                 ✓ {selectedPosterIds.size} પોસ્ટર્સ ૨x૨ બ્રોશર તરીકે જોડાશે
               </span>
             ) : (
@@ -1633,7 +1633,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
               style={{
                 background: 'rgba(255,255,255,0.08)',
                 border: '1px solid rgba(255,255,255,0.15)',
-                color: '#cbd5e1',
+                color: '#F3EADB',
                 padding: '9px 18px',
                 borderRadius: 10,
                 fontWeight: 700,
@@ -1648,7 +1648,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
               type="button"
               onClick={handleGenerate}
               style={{
-                background: 'linear-gradient(135deg,#2563eb,#38bdf8)',
+                background: 'linear-gradient(135deg,#2D493B,#FF7F50)',
                 color: 'white',
                 border: 'none',
                 padding: '9px 22px',

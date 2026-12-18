@@ -16,20 +16,20 @@ export default function QuestionPalette({ total, currentIndex, answers, question
   return (
     <div className="card" style={{ padding: 16, position: 'sticky', top: 80 }}>
       <div style={{ marginBottom: 14 }}>
-        <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#f8fafc', marginBottom: 8 }}>
+        <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#F3EADB', marginBottom: 8 }}>
           📋 Question Palette
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', fontSize: '0.75rem' }}>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#014751', display: 'inline-block' }} />
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#2D493B', display: 'inline-block' }} />
             Current
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#00a865', display: 'inline-block' }} />
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#FF7F50', display: 'inline-block' }} />
             Answered
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#014751', border: '1px solid #445d65', display: 'inline-block' }} />
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#2D493B', border: '1px solid #2D493B', display: 'inline-block' }} />
             Pending
           </span>
         </div>
@@ -53,14 +53,14 @@ export default function QuestionPalette({ total, currentIndex, answers, question
       </div>
 
       {/* Summary */}
-      <div style={{ borderTop: '1px solid #014751', paddingTop: 12 }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#586e85', marginBottom: 4 }}>
+      <div style={{ borderTop: '1px solid #2D493B', paddingTop: 12 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#2D493B', marginBottom: 4 }}>
           <span>✅ Answered</span>
-          <strong style={{ color: '#00a865' }}>{answeredCount}</strong>
+          <strong style={{ color: '#FF7F50' }}>{answeredCount}</strong>
         </div>
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#586e85' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#2D493B' }}>
           <span>⬜ Pending</span>
-          <strong style={{ color: '#ef4444' }}>{total - answeredCount}</strong>
+          <strong style={{ color: '#FF7F50' }}>{total - answeredCount}</strong>
         </div>
       </div>
     </div>

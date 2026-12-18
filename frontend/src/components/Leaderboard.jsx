@@ -17,39 +17,39 @@ function getSubjectIcon(subject = '') {
 }
 
 const SUBJECT_COLORS = [
-  { bg: '#eff6ff', border: '#014751', text: '#1e40af', badge: '#014751' },
-  { bg: '#f0fdf4', border: '#bbf7d0', text: '#166534', badge: '#00a865' },
-  { bg: '#fef3c7', border: '#014751', text: '#014751', badge: '#014751' },
-  { bg: '#fdf4ff', border: '#014751', text: '#6b21a8', badge: '#006b7b' },
-  { bg: '#fff1f2', border: '#fecdd3', text: '#9f1239', badge: '#e11d48' },
-  { bg: '#ecfdf5', border: '#a7f3d0', text: '#065f46', badge: '#00a865' },
+  { bg: '#F3EADB', border: '#2D493B', text: '#2D493B', badge: '#2D493B' },
+  { bg: '#F3EADB', border: '#F3EADB', text: '#2D493B', badge: '#FF7F50' },
+  { bg: '#F3EADB', border: '#2D493B', text: '#2D493B', badge: '#2D493B' },
+  { bg: '#F3EADB', border: '#2D493B', text: '#2D493B', badge: '#2D493B' },
+  { bg: '#F3EADB', border: '#F3EADB', text: '#2D493B', badge: '#2D493B' },
+  { bg: '#F3EADB', border: '#F3EADB', text: '#2D493B', badge: '#FF7F50' },
 ];
 
 function getRankStyle(rank) {
   if (rank === 1) return {
-    bg: 'linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%)',
-    border: '#00d37f',
+    bg: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)',
+    border: '#FF7F50',
     medal: '👑 🥇',
     title: '૧મો રેન્ક (Gold Topper)',
     shadow: '0 6px 18px rgba(245,158,11,0.25)'
   };
   if (rank === 2) return {
-    bg: 'linear-gradient(135deg, #014751 0%, #014751 100%)',
-    border: '#445d65',
+    bg: 'linear-gradient(135deg, #2D493B 0%, #2D493B 100%)',
+    border: '#2D493B',
     medal: '🥈',
     title: '૨જો રેન્ક (Silver)',
     shadow: '0 4px 14px rgba(148,163,184,0.2)'
   };
   if (rank === 3) return {
-    bg: 'linear-gradient(135deg, #ffeeb4 0%, #fff9e4 100%)',
-    border: '#ea580c',
+    bg: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)',
+    border: '#FF7F50',
     medal: '🥉',
     title: '૩જો રેન્ક (Bronze)',
     shadow: '0 4px 14px rgba(234,88,12,0.2)'
   };
   return {
     bg: '#ffffff',
-    border: '#014751',
+    border: '#2D493B',
     medal: `#${rank}`,
     title: `રેન્ક ${rank}`,
     shadow: '0 1px 3px rgba(0,0,0,0.03)'
@@ -58,167 +58,167 @@ function getRankStyle(rank) {
 
 function getRankTierMeta(rank) {
   if (rank === 1) return {
-    badgeBg: 'linear-gradient(135deg, #00d37f, #014751)',
+    badgeBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#00d37f',
-    border: '#014751',
-    bg: 'linear-gradient(135deg, #fffdf5 0%, #fef9c3 100%)',
-    avatarBg: 'linear-gradient(135deg, #014751, #014751)',
+    borderLeft: '#FF7F50',
+    border: '#2D493B',
+    bg: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '🥇 ગોલ્ડ ટોપર',
-    tierPillBg: '#fef3c7',
-    tierPillText: '#014751',
-    tierPillBorder: '#014751',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#2D493B',
     shadow: '0 4px 16px rgba(245, 158, 11, 0.22)',
     icon: '👑'
   };
   if (rank === 2) return {
-    badgeBg: 'linear-gradient(135deg, #445d65, #586e85)',
+    badgeBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#445d65',
-    border: '#014751',
-    bg: 'linear-gradient(135deg, #014751 0%, #014751 100%)',
-    avatarBg: 'linear-gradient(135deg, #445d65, #586e85)',
+    borderLeft: '#2D493B',
+    border: '#2D493B',
+    bg: 'linear-gradient(135deg, #2D493B 0%, #2D493B 100%)',
+    avatarBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '🥈 સિલ્વર રનર',
-    tierPillBg: '#014751',
-    tierPillText: '#334155',
-    tierPillBorder: '#014751',
+    tierPillBg: '#2D493B',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#2D493B',
     shadow: '0 4px 14px rgba(100, 116, 139, 0.16)',
     icon: '🥈'
   };
   if (rank === 3) return {
-    badgeBg: 'linear-gradient(135deg, #ea580c, #c2410c)',
+    badgeBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#ea580c',
-    border: '#fed7aa',
-    bg: 'linear-gradient(135deg, #ffeeb4 0%, #fff9e4 100%)',
-    avatarBg: 'linear-gradient(135deg, #fb923c, #ea580c)',
+    borderLeft: '#FF7F50',
+    border: '#F3EADB',
+    bg: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
     avatarColor: '#ffffff',
     tierLabel: '🥉 બ્રોન્ઝ એચીવર',
-    tierPillBg: '#fff9e4',
-    tierPillText: '#014751',
-    tierPillBorder: '#fed7aa',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#F3EADB',
     shadow: '0 4px 14px rgba(234, 88, 12, 0.16)',
     icon: '🥉'
   };
   if (rank === 4) return {
-    badgeBg: 'linear-gradient(135deg, #014751, #014751)',
+    badgeBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#014751',
-    border: '#c7d2fe',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #f5f7ff 100%)',
-    avatarBg: 'linear-gradient(135deg, #818cf8, #014751)',
+    borderLeft: '#2D493B',
+    border: '#F3EADB',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '💎 Top 5 Elite',
-    tierPillBg: '#eef2ff',
-    tierPillText: '#4338ca',
-    tierPillBorder: '#c7d2fe',
-    shadow: '0 3px 12px rgba(1, 71, 81, 0.12)',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#F3EADB',
+    shadow: '0 3px 12px rgba(45, 73, 59, 0.12)',
     icon: '💎'
   };
   if (rank === 5) return {
-    badgeBg: 'linear-gradient(135deg, #014751, #014751)',
+    badgeBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#014751',
-    border: '#014751',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #faf8ff 100%)',
-    avatarBg: 'linear-gradient(135deg, #a78bfa, #014751)',
+    borderLeft: '#2D493B',
+    border: '#2D493B',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '💎 Top 5 Elite',
-    tierPillBg: '#f5f3ff',
-    tierPillText: '#014751',
-    tierPillBorder: '#014751',
-    shadow: '0 3px 12px rgba(1, 71, 81, 0.12)',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#2D493B',
+    shadow: '0 3px 12px rgba(45, 73, 59, 0.12)',
     icon: '💎'
   };
   if (rank === 6) return {
-    badgeBg: 'linear-gradient(135deg, #00a865, #014751)',
+    badgeBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#00a865',
-    border: '#a5f3fc',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%)',
-    avatarBg: 'linear-gradient(135deg, #22d3ee, #014751)',
+    borderLeft: '#FF7F50',
+    border: '#F3EADB',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '⭐ Top 10 Star',
-    tierPillBg: '#ecfeff',
-    tierPillText: '#0e7490',
-    tierPillBorder: '#a5f3fc',
-    shadow: '0 3px 10px rgba(0, 211, 127, 0.1)',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#F3EADB',
+    shadow: '0 3px 10px rgba(255, 127, 80, 0.1)',
     icon: '⭐'
   };
   if (rank === 7) return {
-    badgeBg: 'linear-gradient(135deg, #014751, #014751)',
+    badgeBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#014751',
-    border: '#014751',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%)',
-    avatarBg: 'linear-gradient(135deg, #014751, #014751)',
+    borderLeft: '#2D493B',
+    border: '#2D493B',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '⭐ Top 10 Star',
-    tierPillBg: '#f0f9ff',
-    tierPillText: '#014751',
-    tierPillBorder: '#014751',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#2D493B',
     shadow: '0 3px 10px rgba(2, 132, 199, 0.1)',
     icon: '⭐'
   };
   if (rank === 8) return {
-    badgeBg: 'linear-gradient(135deg, #00d37f, #00a865)',
+    badgeBg: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
     badgeText: '#ffffff',
-    borderLeft: '#00d37f',
-    border: '#a7f3d0',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%)',
-    avatarBg: 'linear-gradient(135deg, #014751, #00a865)',
+    borderLeft: '#FF7F50',
+    border: '#F3EADB',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #2D493B, #FF7F50)',
     avatarColor: '#ffffff',
     tierLabel: '⭐ Top 10 Star',
-    tierPillBg: '#ecfdf5',
-    tierPillText: '#014751',
-    tierPillBorder: '#a7f3d0',
-    shadow: '0 3px 10px rgba(0, 211, 127, 0.1)',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#F3EADB',
+    shadow: '0 3px 10px rgba(255, 127, 80, 0.1)',
     icon: '⭐'
   };
   if (rank === 9) return {
-    badgeBg: 'linear-gradient(135deg, #f97316, #ea580c)',
+    badgeBg: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
     badgeText: '#ffffff',
-    borderLeft: '#f97316',
-    border: '#fed7aa',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #fffbf5 100%)',
-    avatarBg: 'linear-gradient(135deg, #fb923c, #ea580c)',
+    borderLeft: '#FF7F50',
+    border: '#F3EADB',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
     avatarColor: '#ffffff',
     tierLabel: '⭐ Top 10 Star',
-    tierPillBg: '#ffeeb4',
-    tierPillText: '#c2410c',
-    tierPillBorder: '#fed7aa',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#F3EADB',
     shadow: '0 3px 10px rgba(249, 115, 22, 0.1)',
     icon: '⭐'
   };
   if (rank === 10) return {
-    badgeBg: 'linear-gradient(135deg, #014751, #db2777)',
+    badgeBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#014751',
-    border: '#fbcfe8',
-    bg: 'linear-gradient(135deg, #ffffff 0%, #fff7fb 100%)',
-    avatarBg: 'linear-gradient(135deg, #f472b6, #db2777)',
+    borderLeft: '#2D493B',
+    border: '#F3EADB',
+    bg: 'linear-gradient(135deg, #ffffff 0%, #F3EADB 100%)',
+    avatarBg: 'linear-gradient(135deg, #FF7F50, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '⭐ Top 10 Star',
-    tierPillBg: '#fdf2f8',
-    tierPillText: '#be185d',
-    tierPillBorder: '#fbcfe8',
+    tierPillBg: '#F3EADB',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#F3EADB',
     shadow: '0 3px 10px rgba(236, 72, 153, 0.1)',
     icon: '⭐'
   };
   return {
-    badgeBg: 'linear-gradient(135deg, #586e85, #425e6a)',
+    badgeBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     badgeText: '#ffffff',
-    borderLeft: '#586e85',
-    border: '#014751',
+    borderLeft: '#2D493B',
+    border: '#2D493B',
     bg: '#ffffff',
-    avatarBg: 'linear-gradient(135deg, #445d65, #586e85)',
+    avatarBg: 'linear-gradient(135deg, #2D493B, #2D493B)',
     avatarColor: '#ffffff',
     tierLabel: '🎯 સ્પર્ધક',
-    tierPillBg: '#014751',
-    tierPillText: '#425e6a',
-    tierPillBorder: '#014751',
+    tierPillBg: '#2D493B',
+    tierPillText: '#2D493B',
+    tierPillBorder: '#2D493B',
     shadow: '0 2px 8px rgba(0,0,0,0.04)',
     icon: '🎯'
   };
@@ -246,19 +246,19 @@ export function LeaderboardUI({
 
   if (loading) {
     return (
-      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'white', borderRadius: 20, border: '1px solid #014751', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
+      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'white', borderRadius: 20, border: '1px solid #2D493B', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
         <div style={{ fontSize: '2.5rem', marginBottom: 12, animation: 'pulse 1.5s infinite' }}>⏳</div>
-        <p style={{ color: '#014751', fontWeight: 800, fontSize: '1rem', margin: 0 }}>Leaderboard લોડ થઈ રહ્યું છે...</p>
+        <p style={{ color: '#2D493B', fontWeight: 800, fontSize: '1rem', margin: 0 }}>Leaderboard લોડ થઈ રહ્યું છે...</p>
       </div>
     );
   }
 
   if (tests.length === 0) {
     return (
-      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'white', borderRadius: 20, border: '1.5px solid #014751', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
+      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'white', borderRadius: 20, border: '1.5px solid #2D493B', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
         <div style={{ fontSize: '3rem', marginBottom: 12 }}>📭</div>
-        <h3 style={{ color: '#f8fafc', fontWeight: 900, margin: '0 0 6px' }}>કોઈ કસોટીનું પરિણામ ઉપલબ્ધ નથી</h3>
-        <p className="gu-text" style={{ color: '#586e85', fontWeight: 600, fontSize: '0.92rem', margin: 0 }}>
+        <h3 style={{ color: '#F3EADB', fontWeight: 900, margin: '0 0 6px' }}>કોઈ કસોટીનું પરિણામ ઉપલબ્ધ નથી</h3>
+        <p className="gu-text" style={{ color: '#2D493B', fontWeight: 600, fontSize: '0.92rem', margin: 0 }}>
           વિદ્યાર્થીઓ કસોટી આપશે એટલે ટોચના રેન્કર્સનું લિસ્ટ અહીં ચમકશે!
         </p>
       </div>
@@ -364,9 +364,9 @@ export function LeaderboardUI({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       
       {/* ── 🌟 1. HORIZONTAL SCROLLABLE TEST FILTER PILLS (MOBILE PRO CAROUSEL) ── */}
-      <div style={{ background: 'white', padding: '14px 16px', borderRadius: 18, border: '1px solid #014751', boxShadow: '0 4px 16px rgba(0,0,0,0.03)' }}>
+      <div style={{ background: 'white', padding: '14px 16px', borderRadius: 18, border: '1px solid #2D493B', boxShadow: '0 4px 16px rgba(0,0,0,0.03)' }}>
         <div style={{
-          fontSize: '0.74rem', fontWeight: 800, color: '#586e85',
+          fontSize: '0.74rem', fontWeight: 800, color: '#2D493B',
           textTransform: 'uppercase', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6
         }}>
           <span>🎯</span> કસોટી પસંદ કરો ({tests.length} ઉપલબ્ધ):
@@ -394,16 +394,16 @@ export function LeaderboardUI({
                   gap: 8,
                   padding: '9px 16px',
                   borderRadius: 24,
-                  border: isActive ? `2px solid ${color.badge}` : '1.5px solid #014751',
-                  background: isActive ? 'linear-gradient(135deg, #f8fafc 0%, #014751 100%)' : '#014751',
-                  color: isActive ? '#ffffff' : '#334155',
+                  border: isActive ? `2px solid ${color.badge}` : '1.5px solid #2D493B',
+                  background: isActive ? 'linear-gradient(135deg, #F3EADB 0%, #2D493B 100%)' : '#2D493B',
+                  color: isActive ? '#ffffff' : '#2D493B',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
                   flexShrink: 0,
                   fontWeight: isActive ? 900 : 700,
                   fontSize: '0.84rem',
                   transition: 'all 0.2s ease',
-                  boxShadow: isActive ? '0 4px 16px rgba(1, 71, 81,0.35)' : 'none',
+                  boxShadow: isActive ? '0 4px 16px rgba(45, 73, 59,0.35)' : 'none',
                   fontFamily: 'Hind Vadodara, sans-serif'
                 }}
               >
@@ -411,9 +411,9 @@ export function LeaderboardUI({
                 <span>{t.testName}</span>
                 {t.isLocked ? (
                   <span style={{
-                    background: '#fef3c7',
-                    color: '#014751',
-                    border: '1px solid #014751',
+                    background: '#F3EADB',
+                    color: '#2D493B',
+                    border: '1px solid #2D493B',
                     fontSize: '0.66rem', fontWeight: 900,
                     padding: '2px 6px', borderRadius: 12,
                     display: 'inline-flex', alignItems: 'center', gap: 3
@@ -422,8 +422,8 @@ export function LeaderboardUI({
                   </span>
                 ) : (
                   <span style={{
-                    background: isActive ? '#014751' : '#014751',
-                    color: isActive ? '#f8fafc' : '#425e6a',
+                    background: isActive ? '#2D493B' : '#2D493B',
+                    color: isActive ? '#F3EADB' : '#2D493B',
                     fontSize: '0.68rem', fontWeight: 900,
                     padding: '2px 7px', borderRadius: 12
                   }}>
@@ -444,39 +444,39 @@ export function LeaderboardUI({
             
             {/* VIP Test Header */}
             <div style={{
-              background: 'linear-gradient(135deg, #f8fafc 0%, #f8fafc 50%, #014751 100%)',
+              background: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 50%, #2D493B 100%)',
               borderRadius: 16,
               padding: '12px 16px',
               color: 'white',
               display: 'flex',
               alignItems: 'center',
               gap: 12,
-              boxShadow: '0 4px 16px rgba(15,23,42,0.25)',
-              border: '1px solid rgba(17, 24, 39, 0.12)',
+              boxShadow: '0 4px 16px rgba(0, 0, 0,0.25)',
+              border: '1px solid rgba(0, 0, 0, 0.12)',
               position: 'relative',
               overflow: 'hidden'
             }}>
               <div style={{
                 width: 42, height: 42, borderRadius: 12,
-                background: 'linear-gradient(135deg, #014751, #014751)',
+                background: 'linear-gradient(135deg, #2D493B, #2D493B)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontSize: '1.4rem', boxShadow: '0 4px 12px rgba(1, 71, 81,0.3)',
+                fontSize: '1.4rem', boxShadow: '0 4px 12px rgba(45, 73, 59,0.3)',
                 flexShrink: 0
               }}>
                 {icon}
               </div>
               <div style={{ minWidth: 0, flex: 1 }}>
-                <h3 style={{ margin: '0 0 2px 0', fontSize: 'clamp(0.95rem, 3vw, 1.15rem)', fontWeight: 900, color: '#014751', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                <h3 style={{ margin: '0 0 2px 0', fontSize: 'clamp(0.95rem, 3vw, 1.15rem)', fontWeight: 900, color: '#2D493B', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                   {activeData.testName} {activeData.isLocked ? '🔒' : ''}
                 </h3>
-                <div style={{ color: '#014751', fontSize: '0.74rem', fontWeight: 700, display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
+                <div style={{ color: '#2D493B', fontSize: '0.74rem', fontWeight: 700, display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
                   <span>📚 {activeData.subject}</span>
                   <span style={{ opacity: 0.6 }}>•</span>
                   <span>👥 {activeData.participants} વિદ્યાર્થીઓ</span>
                   {activeData.isLocked ? (
                     <>
                       <span style={{ opacity: 0.6 }}>•</span>
-                      <span style={{ color: '#014751' }}>🔒 શિડ્યુલ સમય બાદ જાહેર થશે</span>
+                      <span style={{ color: '#2D493B' }}>🔒 શિડ્યુલ સમય બાદ જાહેર થશે</span>
                     </>
                   ) : (
                     <>
@@ -491,26 +491,26 @@ export function LeaderboardUI({
             {/* If test leaderboard is locked */}
             {activeData.isLocked ? (
               <div style={{
-                textAlign: 'center', padding: '36px 20px', background: 'linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%)',
-                borderRadius: 18, border: '2px solid #00d37f', boxShadow: '0 4px 20px rgba(245,158,11,0.15)'
+                textAlign: 'center', padding: '36px 20px', background: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)',
+                borderRadius: 18, border: '2px solid #FF7F50', boxShadow: '0 4px 20px rgba(245,158,11,0.15)'
               }}>
                 <div style={{ fontSize: '3rem', marginBottom: 10 }}>⏳ 🔒</div>
-                <h4 style={{ color: '#014751', fontWeight: 900, margin: '0 0 6px', fontSize: '1.15rem' }}>
+                <h4 style={{ color: '#2D493B', fontWeight: 900, margin: '0 0 6px', fontSize: '1.15rem' }}>
                   લીડરબોર્ડ નિયત સમયે જાહેર થશે!
                 </h4>
-                <p style={{ color: '#78350f', fontSize: '0.88rem', margin: '0 0 16px', lineHeight: 1.5, maxWidth: 500, marginLeft: 'auto', marginRight: 'auto' }}>
+                <p style={{ color: '#2D493B', fontSize: '0.88rem', margin: '0 0 16px', lineHeight: 1.5, maxWidth: 500, marginLeft: 'auto', marginRight: 'auto' }}>
                   કસોટીમાં ચોરી અટકાવવા માટે તમામ વિદ્યાર્થીઓનું પરિણામ, આન્સર કી અને ટોપર્સ લીડરબોર્ડ નિયત સમયે એકસાથે જાહેર કરવામાં આવશે.
                 </p>
                 {activeData.resultsPublishAt && (
                   <div style={{
                     display: 'inline-block',
                     background: '#ffffff',
-                    border: '1.5px dashed #00d37f',
+                    border: '1.5px dashed #FF7F50',
                     borderRadius: 12,
                     padding: '8px 18px',
                     fontSize: '0.88rem',
                     fontWeight: 800,
-                    color: '#014751'
+                    color: '#2D493B'
                   }}>
                     📅 જાહેર થવાનો સમય:{' '}
                     {(() => {
@@ -526,10 +526,10 @@ export function LeaderboardUI({
                 )}
               </div>
             ) : leaders.length === 0 ? (
-              <div style={{ textAlign: 'center', padding: 34, background: 'white', borderRadius: 16, border: '1.5px solid #014751' }}>
+              <div style={{ textAlign: 'center', padding: 34, background: 'white', borderRadius: 16, border: '1.5px solid #2D493B' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>📝</div>
-                <h4 style={{ color: '#f8fafc', fontWeight: 900, margin: '0 0 4px' }}>હજુ કોઈ પરિણામ નથી</h4>
-                <p style={{ color: '#586e85', fontSize: '0.84rem', margin: 0 }}>આ ટેસ્ટ આપનાર પ્રથમ વિદ્યાર્થી બનો!</p>
+                <h4 style={{ color: '#F3EADB', fontWeight: 900, margin: '0 0 4px' }}>હજુ કોઈ પરિણામ નથી</h4>
+                <p style={{ color: '#2D493B', fontSize: '0.84rem', margin: 0 }}>આ ટેસ્ટ આપનાર પ્રથમ વિદ્યાર્થી બનો!</p>
               </div>
             ) : (
               <>
@@ -543,8 +543,8 @@ export function LeaderboardUI({
                     50% { box-shadow: 0 0 32px rgba(245, 158, 11, 0.7); }
                   }
                   @keyframes userHighlightPulse {
-                    0%, 100% { box-shadow: 0 0 15px rgba(1, 71, 81, 0.35), 0 4px 16px rgba(1, 71, 81, 0.15); border-color: #014751; }
-                    50% { box-shadow: 0 0 28px rgba(1, 71, 81, 0.75), 0 6px 24px rgba(1, 71, 81, 0.35); border-color: #014751; }
+                    0%, 100% { box-shadow: 0 0 15px rgba(45, 73, 59, 0.35), 0 4px 16px rgba(45, 73, 59, 0.15); border-color: #2D493B; }
+                    50% { box-shadow: 0 0 28px rgba(45, 73, 59, 0.75), 0 6px 24px rgba(45, 73, 59, 0.35); border-color: #2D493B; }
                   }
                   .user-spotlight-pulse {
                     animation: userHighlightPulse 2.4s infinite ease-in-out;
@@ -580,17 +580,17 @@ export function LeaderboardUI({
                 {(userLeaderEntry || userSubmissionForTest) && (
                   <div className="user-spotlight-pulse animate-fade-in" style={{
                     background: userLeaderEntry?.rank === 1
-                      ? 'linear-gradient(135deg, #1e1b4b 0%, #312e81 40%, #78350f 100%)'
+                      ? 'linear-gradient(135deg, #2D493B 0%, #2D493B 40%, #2D493B 100%)'
                       : userLeaderEntry?.rank && userLeaderEntry.rank <= 3
-                        ? 'linear-gradient(135deg, #f8fafc 0%, #014751 60%, #1e40af 100%)'
-                        : 'linear-gradient(135deg, #f8fafc 0%, #ffffff 50%, #014751 100%)',
+                        ? 'linear-gradient(135deg, #F3EADB 0%, #2D493B 60%, #2D493B 100%)'
+                        : 'linear-gradient(135deg, #F3EADB 0%, #ffffff 50%, #2D493B 100%)',
                     borderRadius: 18,
                     padding: '16px 18px',
                     border: userLeaderEntry?.rank === 1
-                      ? '2px solid #00d37f'
+                      ? '2px solid #FF7F50'
                       : userLeaderEntry?.rank && userLeaderEntry.rank <= 3
-                        ? '2px solid #014751'
-                        : '2px solid rgba(1, 71, 81, 0.6)',
+                        ? '2px solid #2D493B'
+                        : '2px solid rgba(45, 73, 59, 0.6)',
                     display: 'flex',
                     flexDirection: 'column',
                     gap: 14,
@@ -602,8 +602,8 @@ export function LeaderboardUI({
                     <div style={{
                       position: 'absolute', top: 0, left: 0, right: 0, height: 3,
                       background: userLeaderEntry?.rank === 1
-                        ? 'linear-gradient(90deg, #00d37f, #014751, #00d37f)'
-                        : 'linear-gradient(90deg, #014751, #818cf8, #014751)'
+                        ? 'linear-gradient(90deg, #FF7F50, #2D493B, #FF7F50)'
+                        : 'linear-gradient(90deg, #2D493B, #FF7F50, #2D493B)'
                     }} />
 
                     {/* Top Row: Avatar + Student Info + Status Message */}
@@ -612,11 +612,11 @@ export function LeaderboardUI({
                         <div style={{
                           width: 48, height: 48, borderRadius: '50%',
                           background: userLeaderEntry?.rank === 1
-                            ? 'linear-gradient(135deg, #00d37f, #014751)'
-                            : 'linear-gradient(135deg, #014751, #014751)',
+                            ? 'linear-gradient(135deg, #FF7F50, #2D493B)'
+                            : 'linear-gradient(135deg, #2D493B, #2D493B)',
                           display: 'flex', alignItems: 'center', justifyContent: 'center',
                           fontSize: '1.5rem', fontWeight: 900,
-                          color: userLeaderEntry?.rank === 1 ? '#78350f' : '#ffffff',
+                          color: userLeaderEntry?.rank === 1 ? '#2D493B' : '#ffffff',
                           boxShadow: '0 4px 16px rgba(0,0,0,0.3)',
                           border: '2px solid #ffffff'
                         }}>
@@ -624,10 +624,10 @@ export function LeaderboardUI({
                         </div>
                         <span style={{
                           position: 'absolute', bottom: -3, right: -4,
-                          background: '#00d37f', color: '#014751',
+                          background: '#FF7F50', color: '#2D493B',
                           fontSize: '0.62rem', fontWeight: 900,
                           padding: '1px 5px', borderRadius: 8,
-                          border: '1.5px solid #f8fafc'
+                          border: '1.5px solid #F3EADB'
                         }}>
                           તમે
                         </span>
@@ -636,35 +636,35 @@ export function LeaderboardUI({
                       <div style={{ minWidth: 0, flex: 1 }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                           <span style={{
-                            background: userLeaderEntry?.rank === 1 ? 'rgba(245, 158, 11, 0.25)' : 'rgba(1, 71, 81, 0.2)',
-                            color: userLeaderEntry?.rank === 1 ? '#014751' : '#7dd3fc',
-                            border: userLeaderEntry?.rank === 1 ? '1px solid #00d37f' : '1px solid #014751',
+                            background: userLeaderEntry?.rank === 1 ? 'rgba(245, 158, 11, 0.25)' : 'rgba(45, 73, 59, 0.2)',
+                            color: userLeaderEntry?.rank === 1 ? '#2D493B' : '#FF7F50',
+                            border: userLeaderEntry?.rank === 1 ? '1px solid #FF7F50' : '1px solid #2D493B',
                             fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10
                           }}>
                             🎯 તમારો લાઇવ પર્ફોર્મન્સ
                           </span>
                           {userLeaderEntry && (
                             <span style={{
-                              background: '#00d37f', color: '#014751',
+                              background: '#FF7F50', color: '#2D493B',
                               fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10,
-                              boxShadow: '0 2px 8px rgba(0, 211, 127, 0.4)'
+                              boxShadow: '0 2px 8px rgba(255, 127, 80, 0.4)'
                             }}>
                               🔥 TOP 10 RANKER
                             </span>
                           )}
                         </div>
 
-                        <div style={{ color: '#014751', fontWeight: 900, fontSize: '1.05rem', marginTop: 3 }}>
+                        <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '1.05rem', marginTop: 3 }}>
                           {currentUserName || 'વિદ્યાર્થી'}
                         </div>
 
-                        <div style={{ color: '#445d65', fontSize: '0.78rem', marginTop: 1, lineHeight: 1.35 }}>
+                        <div style={{ color: '#2D493B', fontSize: '0.78rem', marginTop: 1, lineHeight: 1.35 }}>
                           {userLeaderEntry?.rank === 1 ? (
-                            <span style={{ color: '#014751', fontWeight: 800 }}>🏆 અદભુત! તમે સમગ્ર કસોટીમાં ૧લા નંબરના ગોલ્ડ ટોપર છો!</span>
+                            <span style={{ color: '#2D493B', fontWeight: 800 }}>🏆 અદભુત! તમે સમગ્ર કસોટીમાં ૧લા નંબરના ગોલ્ડ ટોપર છો!</span>
                           ) : userLeaderEntry?.rank && userLeaderEntry.rank <= 3 ? (
-                            <span style={{ color: '#014751', fontWeight: 800 }}>🎉 અભિનંદન! તમે 3D પોડિયમ પર ટોપ ૩ વિજેતાઓમાં સામેલ છો!</span>
+                            <span style={{ color: '#2D493B', fontWeight: 800 }}>🎉 અભિનંદન! તમે 3D પોડિયમ પર ટોપ ૩ વિજેતાઓમાં સામેલ છો!</span>
                           ) : userLeaderEntry ? (
-                            <span style={{ color: '#a7f3d0', fontWeight: 800 }}>👏 ઉત્તમ! તમે ટોચના ૧૦ તેજસ્વી રેન્કર્સમાં સ્થાન બનાવ્યું છે!</span>
+                            <span style={{ color: '#F3EADB', fontWeight: 800 }}>👏 ઉત્તમ! તમે ટોચના ૧૦ તેજસ્વી રેન્કર્સમાં સ્થાન બનાવ્યું છે!</span>
                           ) : (
                             <span>કસોટી પૂર્ણ કરી. વધુ મહેનત કરી ટોપ ૧૦ માં સ્થાન મેળવો!</span>
                           )}
@@ -676,12 +676,12 @@ export function LeaderboardUI({
                     <div className="spotlight-stats-grid">
                       {/* Tile 1: તમારો રેન્ક */}
                       <div style={{
-                        background: 'linear-gradient(135deg, rgba(17, 24, 39, 0.06) 0%, rgba(17, 24, 39, 0.06) 100%)',
+                        background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.06) 100%)',
                         border: userLeaderEntry?.rank === 1
                           ? '1.5px solid rgba(245, 158, 11, 0.5)'
                           : userLeaderEntry?.rank && userLeaderEntry.rank <= 3
-                            ? '1.5px solid rgba(1, 71, 81, 0.45)'
-                            : '1.5px solid rgba(17, 24, 39, 0.12)',
+                            ? '1.5px solid rgba(45, 73, 59, 0.45)'
+                            : '1.5px solid rgba(0, 0, 0, 0.12)',
                         borderRadius: 14,
                         padding: '10px 12px',
                         display: 'flex',
@@ -701,7 +701,7 @@ export function LeaderboardUI({
                               ? 'rgba(226, 232, 240, 0.15)'
                               : userLeaderEntry?.rank === 3
                                 ? 'rgba(251, 146, 60, 0.2)'
-                                : 'rgba(1, 71, 81, 0.15)',
+                                : 'rgba(45, 73, 59, 0.15)',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -712,7 +712,7 @@ export function LeaderboardUI({
                         </div>
                         <div style={{ minWidth: 0, flex: 1 }}>
                           <div style={{
-                            color: '#445d65',
+                            color: '#2D493B',
                             fontSize: '0.65rem',
                             fontWeight: 800,
                             textTransform: 'uppercase',
@@ -729,12 +729,12 @@ export function LeaderboardUI({
                             lineHeight: 1.1,
                             marginTop: 1,
                             color: userLeaderEntry?.rank === 1
-                              ? '#014751'
+                              ? '#2D493B'
                               : userLeaderEntry?.rank === 2
-                                ? '#014751'
+                                ? '#2D493B'
                                 : userLeaderEntry?.rank === 3
-                                  ? '#fdba74'
-                                  : '#014751'
+                                  ? '#FF7F50'
+                                  : '#2D493B'
                           }}>
                             {userLeaderEntry ? `#${userLeaderEntry.rank}` : 'પૂર્ણ'}
                           </div>
@@ -745,18 +745,18 @@ export function LeaderboardUI({
                             background: userLeaderEntry?.rank === 1
                               ? 'rgba(245, 158, 11, 0.2)'
                               : userLeaderEntry?.rank && userLeaderEntry.rank <= 3
-                                ? 'rgba(1, 71, 81, 0.18)'
-                                : 'rgba(0, 211, 127, 0.18)',
+                                ? 'rgba(45, 73, 59, 0.18)'
+                                : 'rgba(255, 127, 80, 0.18)',
                             color: userLeaderEntry?.rank === 1
-                              ? '#014751'
+                              ? '#2D493B'
                               : userLeaderEntry?.rank && userLeaderEntry.rank <= 3
-                                ? '#7dd3fc'
-                                : '#014751',
+                                ? '#FF7F50'
+                                : '#2D493B',
                             border: userLeaderEntry?.rank === 1
                               ? '1px solid rgba(245, 158, 11, 0.35)'
                               : userLeaderEntry?.rank && userLeaderEntry.rank <= 3
-                                ? '1px solid rgba(1, 71, 81, 0.35)'
-                                : '1px solid rgba(0, 211, 127, 0.35)',
+                                ? '1px solid rgba(45, 73, 59, 0.35)'
+                                : '1px solid rgba(255, 127, 80, 0.35)',
                             fontSize: '0.62rem',
                             fontWeight: 800,
                             padding: '1px 6px',
@@ -776,7 +776,7 @@ export function LeaderboardUI({
 
                       {/* Tile 2: મેળવેલ ગુણ */}
                       <div style={{
-                        background: 'linear-gradient(135deg, rgba(17, 24, 39, 0.06) 0%, rgba(17, 24, 39, 0.06) 100%)',
+                        background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.06) 100%)',
                         border: '1.5px solid rgba(52, 211, 153, 0.4)',
                         borderRadius: 14,
                         padding: '10px 12px',
@@ -802,7 +802,7 @@ export function LeaderboardUI({
                         </div>
                         <div style={{ minWidth: 0, flex: 1 }}>
                           <div style={{
-                            color: '#445d65',
+                            color: '#2D493B',
                             fontSize: '0.65rem',
                             fontWeight: 800,
                             textTransform: 'uppercase',
@@ -820,10 +820,10 @@ export function LeaderboardUI({
                             marginTop: 1,
                             lineHeight: 1.1
                           }}>
-                            <span style={{ fontSize: '1.35rem', fontWeight: 900, color: '#014751' }}>
+                            <span style={{ fontSize: '1.35rem', fontWeight: 900, color: '#2D493B' }}>
                               {userLeaderEntry ? userLeaderEntry.mcqScore : (userSubmissionForTest?.mcqScore ?? userSubmissionForTest?.score ?? 0)}
                             </span>
-                            <span style={{ fontSize: '0.75rem', color: '#445d65', fontWeight: 700 }}>
+                            <span style={{ fontSize: '0.75rem', color: '#2D493B', fontWeight: 700 }}>
                               /{userLeaderEntry ? userLeaderEntry.totalMCQ : (userSubmissionForTest?.totalMarks || userSubmissionForTest?.totalMCQ || activeData.totalMarks || 100)}
                             </span>
                           </div>
@@ -832,7 +832,7 @@ export function LeaderboardUI({
                             alignItems: 'center',
                             marginTop: 2,
                             background: 'rgba(251, 191, 36, 0.18)',
-                            color: '#014751',
+                            color: '#2D493B',
                             border: '1px solid rgba(251, 191, 36, 0.35)',
                             fontSize: '0.62rem',
                             fontWeight: 800,
@@ -847,8 +847,8 @@ export function LeaderboardUI({
 
                       {/* Tile 3: કસોટી પૂર્ણ સમય & સબમિટ વિગત */}
                       <div className="spotlight-stats-time-tile" style={{
-                        background: 'linear-gradient(135deg, rgba(17, 24, 39, 0.06) 0%, rgba(17, 24, 39, 0.06) 100%)',
-                        border: '1.5px solid rgba(1, 71, 81, 0.45)',
+                        background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.06) 100%)',
+                        border: '1.5px solid rgba(45, 73, 59, 0.45)',
                         borderRadius: 14,
                         padding: '10px 12px',
                         display: 'flex',
@@ -862,7 +862,7 @@ export function LeaderboardUI({
                           width: 38,
                           height: 38,
                           borderRadius: 10,
-                          background: 'rgba(1, 71, 81, 0.18)',
+                          background: 'rgba(45, 73, 59, 0.18)',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -873,7 +873,7 @@ export function LeaderboardUI({
                         </div>
                         <div style={{ minWidth: 0, flex: 1 }}>
                           <div style={{
-                            color: '#445d65',
+                            color: '#2D493B',
                             fontSize: '0.65rem',
                             fontWeight: 800,
                             textTransform: 'uppercase',
@@ -887,7 +887,7 @@ export function LeaderboardUI({
                           <div style={{
                             fontSize: '1.25rem',
                             fontWeight: 900,
-                            color: '#c084fc',
+                            color: '#FF7F50',
                             lineHeight: 1.1,
                             marginTop: 1,
                             whiteSpace: 'nowrap',
@@ -900,9 +900,9 @@ export function LeaderboardUI({
                             display: 'inline-flex',
                             alignItems: 'center',
                             marginTop: 2,
-                            background: 'rgba(1, 71, 81, 0.2)',
-                            color: '#014751',
-                            border: '1px solid rgba(1, 71, 81, 0.35)',
+                            background: 'rgba(45, 73, 59, 0.2)',
+                            color: '#2D493B',
+                            border: '1px solid rgba(45, 73, 59, 0.35)',
                             fontSize: '0.62rem',
                             fontWeight: 800,
                             padding: '1px 6px',
@@ -923,7 +923,7 @@ export function LeaderboardUI({
                   borderRadius: 20,
                   padding: '20px 14px 16px',
                   border: '1.5px solid rgba(245, 158, 11, 0.35)',
-                  boxShadow: '0 20px 50px rgba(0,0,0,0.6), inset 0 1px 0 rgba(17, 24, 39, 0.12)',
+                  boxShadow: '0 20px 50px rgba(0,0,0,0.6), inset 0 1px 0 rgba(0, 0, 0, 0.12)',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
@@ -933,7 +933,7 @@ export function LeaderboardUI({
                   {/* Stage Title Badge */}
                   <div style={{ textAlign: 'center', marginBottom: 18 }}>
                     <span style={{
-                      background: 'linear-gradient(135deg, #00d37f 0%, #ea580c 100%)',
+                      background: 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 100%)',
                       color: 'white', padding: '6px 18px', borderRadius: 20,
                       fontSize: '0.78rem', fontWeight: 900, letterSpacing: '0.3px',
                       boxShadow: '0 4px 14px rgba(245,158,11,0.4)',
@@ -963,11 +963,11 @@ export function LeaderboardUI({
                         flex: '1 1 0%',
                         minWidth: 0,
                         background: 'linear-gradient(180deg, rgba(148,163,184,0.15) 0%, rgba(255, 255, 255, 0.88) 100%)',
-                        border: isStudentMatch(top2) ? '2.5px solid #014751' : '1.5px solid #445d65',
+                        border: isStudentMatch(top2) ? '2.5px solid #2D493B' : '1.5px solid #2D493B',
                         borderRadius: 16,
                         padding: '14px 6px 10px',
                         textAlign: 'center',
-                        boxShadow: isStudentMatch(top2) ? '0 0 20px rgba(1, 71, 81,0.5)' : '0 6px 18px rgba(0,0,0,0.4)',
+                        boxShadow: isStudentMatch(top2) ? '0 0 20px rgba(45, 73, 59,0.5)' : '0 6px 18px rgba(0,0,0,0.4)',
                         position: 'relative',
                         display: 'flex',
                         flexDirection: 'column',
@@ -978,10 +978,10 @@ export function LeaderboardUI({
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
                             width: 44, height: 44, borderRadius: '50%',
-                            background: '#014751', color: '#ffffff',
+                            background: '#2D493B', color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '1.2rem', fontWeight: 900,
-                            border: '2.5px solid #445d65',
+                            border: '2.5px solid #2D493B',
                             boxShadow: '0 4px 12px rgba(148,163,184,0.3)'
                           }}>
                             {(top2.studentName || 'S')[0].toUpperCase()}
@@ -989,10 +989,10 @@ export function LeaderboardUI({
                           {isStudentMatch(top2) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: '#014751', color: 'white',
+                              background: '#2D493B', color: 'white',
                               fontSize: '0.58rem', fontWeight: 900,
                               padding: '1px 5px', borderRadius: 8,
-                              border: '1.5px solid #f8fafc'
+                              border: '1.5px solid #F3EADB'
                             }}>
                               તમે
                             </span>
@@ -1000,10 +1000,10 @@ export function LeaderboardUI({
                         </div>
 
                         {/* Name */}
-                        <div style={{ color: '#014751', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top2.studentName}
                         </div>
-                        <div style={{ color: '#445d65', fontSize: '0.64rem', margin: '2px 0 6px' }}>
+                        <div style={{ color: '#2D493B', fontSize: '0.64rem', margin: '2px 0 6px' }}>
                           📱 {top2.mobile?.slice(0, 5)}****
                         </div>
 
@@ -1012,8 +1012,8 @@ export function LeaderboardUI({
                           width: '100%',
                           minHeight: 124,
                           borderRadius: '10px 10px 4px 4px',
-                          background: 'linear-gradient(180deg, #586e85 0%, #334155 100%)',
-                          border: '1.5px solid #445d65',
+                          background: 'linear-gradient(180deg, #2D493B 0%, #2D493B 100%)',
+                          border: '1.5px solid #2D493B',
                           boxShadow: '0 8px 20px rgba(0,0,0,0.4), inset 0 2px 2px rgba(255,255,255,0.3)',
                           display: 'flex',
                           flexDirection: 'column',
@@ -1024,17 +1024,17 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.5rem', lineHeight: 1 }}>🥈</span>
-                          <span style={{ color: '#014751', fontWeight: 900, fontSize: '0.85rem' }}>૨જો રેન્ક</span>
-                          <span style={{ color: '#014751', fontWeight: 900, fontSize: '0.85rem' }}>
+                          <span style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.85rem' }}>૨જો રેન્ક</span>
+                          <span style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.85rem' }}>
                             {top2.mcqScore}/{top2.totalMCQ}
                           </span>
-                          <span style={{ background: '#334155', color: '#445d65', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8, whiteSpace: 'nowrap' }}>
+                          <span style={{ background: '#2D493B', color: '#FFFFFF', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8, whiteSpace: 'nowrap' }}>
                             SILVER • {top2.percentage}%
                           </span>
                           {getSubmissionTimeInfo(top2).duration && (
                             <span style={{
                               background: 'rgba(255, 255, 255, 0.86)',
-                              color: '#014751',
+                              color: '#2D493B',
                               border: '1px solid rgba(147, 197, 253, 0.4)',
                               fontSize: '0.6rem',
                               fontWeight: 800,
@@ -1061,7 +1061,7 @@ export function LeaderboardUI({
                         flex: '1.15 1 0%',
                         minWidth: 0,
                         background: 'linear-gradient(180deg, rgba(245,158,11,0.2) 0%, rgba(255, 255, 255, 0.88) 100%)',
-                        border: isStudentMatch(top1) ? '3px solid #014751' : '2px solid #00d37f',
+                        border: isStudentMatch(top1) ? '3px solid #2D493B' : '2px solid #FF7F50',
                         borderRadius: 18,
                         padding: '16px 6px 12px',
                         textAlign: 'center',
@@ -1082,8 +1082,8 @@ export function LeaderboardUI({
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
                             width: 52, height: 52, borderRadius: '50%',
-                            background: 'linear-gradient(135deg, #00d37f, #014751)',
-                            color: '#78350f',
+                            background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
+                            color: '#2D493B',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '1.45rem', fontWeight: 900,
                             border: '3px solid #ffffff',
@@ -1094,10 +1094,10 @@ export function LeaderboardUI({
                           {isStudentMatch(top1) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: '#00a865', color: 'white',
+                              background: '#FF7F50', color: 'white',
                               fontSize: '0.6rem', fontWeight: 900,
                               padding: '1px 6px', borderRadius: 8,
-                              border: '1.5px solid #f8fafc'
+                              border: '1.5px solid #F3EADB'
                             }}>
                               તમે
                             </span>
@@ -1105,10 +1105,10 @@ export function LeaderboardUI({
                         </div>
 
                         {/* Name */}
-                        <div style={{ color: '#014751', fontWeight: 900, fontSize: '0.9rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.9rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top1.studentName}
                         </div>
-                        <div style={{ color: '#014751', fontSize: '0.64rem', fontWeight: 700, margin: '2px 0 6px' }}>
+                        <div style={{ color: '#2D493B', fontSize: '0.64rem', fontWeight: 700, margin: '2px 0 6px' }}>
                           📱 {top1.mobile?.slice(0, 5)}****
                         </div>
 
@@ -1117,8 +1117,8 @@ export function LeaderboardUI({
                           width: '100%',
                           minHeight: 156,
                           borderRadius: '12px 12px 4px 4px',
-                          background: 'linear-gradient(180deg, #00d37f 0%, #014751 100%)',
-                          border: '2px solid #014751',
+                          background: 'linear-gradient(180deg, #FF7F50 0%, #2D493B 100%)',
+                          border: '2px solid #2D493B',
                           boxShadow: '0 12px 28px rgba(245,158,11,0.4), inset 0 2px 4px rgba(255,255,255,0.4)',
                           display: 'flex',
                           flexDirection: 'column',
@@ -1129,19 +1129,19 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.9rem', lineHeight: 1 }}>🥇</span>
-                          <span style={{ color: '#014751', fontWeight: 900, fontSize: '0.95rem', textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}>
+                          <span style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.95rem', textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}>
                             ૧મો રેન્ક
                           </span>
-                          <span style={{ color: '#014751', fontWeight: 900, fontSize: '0.95rem' }}>
+                          <span style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.95rem' }}>
                             {top1.mcqScore}/{top1.totalMCQ}
                           </span>
-                          <span style={{ background: '#78350f', color: '#014751', fontSize: '0.64rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10, whiteSpace: 'nowrap' }}>
+                          <span style={{ background: '#2D493B', color: '#FFFFFF', fontSize: '0.64rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10, whiteSpace: 'nowrap' }}>
                             👑 GOLD TOPPER • {top1.percentage}%
                           </span>
                           {getSubmissionTimeInfo(top1).duration && (
                             <span style={{
-                              background: 'rgba(69, 26, 3, 0.8)',
-                              color: '#014751',
+                              background: 'rgba(45, 73, 59, 0.9)',
+                              color: '#FFFFFF',
                               border: '1px solid rgba(254, 240, 138, 0.5)',
                               fontSize: '0.62rem',
                               fontWeight: 900,
@@ -1168,11 +1168,11 @@ export function LeaderboardUI({
                         flex: '1 1 0%',
                         minWidth: 0,
                         background: 'linear-gradient(180deg, rgba(234,88,12,0.15) 0%, rgba(255, 255, 255, 0.88) 100%)',
-                        border: isStudentMatch(top3) ? '2.5px solid #014751' : '1.5px solid #ea580c',
+                        border: isStudentMatch(top3) ? '2.5px solid #2D493B' : '1.5px solid #FF7F50',
                         borderRadius: 16,
                         padding: '14px 6px 10px',
                         textAlign: 'center',
-                        boxShadow: isStudentMatch(top3) ? '0 0 20px rgba(1, 71, 81,0.5)' : '0 6px 18px rgba(0,0,0,0.4)',
+                        boxShadow: isStudentMatch(top3) ? '0 0 20px rgba(45, 73, 59,0.5)' : '0 6px 18px rgba(0,0,0,0.4)',
                         position: 'relative',
                         display: 'flex',
                         flexDirection: 'column',
@@ -1183,10 +1183,10 @@ export function LeaderboardUI({
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
                             width: 44, height: 44, borderRadius: '50%',
-                            background: '#fed7aa', color: '#7c2d12',
+                            background: '#F3EADB', color: '#2D493B',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '1.2rem', fontWeight: 900,
-                            border: '2.5px solid #ea580c',
+                            border: '2.5px solid #FF7F50',
                             boxShadow: '0 4px 12px rgba(234,88,12,0.3)'
                           }}>
                             {(top3.studentName || 'S')[0].toUpperCase()}
@@ -1194,10 +1194,10 @@ export function LeaderboardUI({
                           {isStudentMatch(top3) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: '#014751', color: 'white',
+                              background: '#2D493B', color: 'white',
                               fontSize: '0.58rem', fontWeight: 900,
                               padding: '1px 5px', borderRadius: 8,
-                              border: '1.5px solid #f8fafc'
+                              border: '1.5px solid #F3EADB'
                             }}>
                               તમે
                             </span>
@@ -1205,10 +1205,10 @@ export function LeaderboardUI({
                         </div>
 
                         {/* Name */}
-                        <div style={{ color: '#014751', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top3.studentName}
                         </div>
-                        <div style={{ color: '#445d65', fontSize: '0.64rem', margin: '2px 0 6px' }}>
+                        <div style={{ color: '#2D493B', fontSize: '0.64rem', margin: '2px 0 6px' }}>
                           📱 {top3.mobile?.slice(0, 5)}****
                         </div>
 
@@ -1217,8 +1217,8 @@ export function LeaderboardUI({
                           width: '100%',
                           minHeight: 110,
                           borderRadius: '10px 10px 4px 4px',
-                          background: 'linear-gradient(180deg, #ea580c 0%, #7c2d12 100%)',
-                          border: '1.5px solid #fdba74',
+                          background: 'linear-gradient(180deg, #FF7F50 0%, #2D493B 100%)',
+                          border: '1.5px solid #FF7F50',
                           boxShadow: '0 6px 16px rgba(0,0,0,0.4), inset 0 2px 2px rgba(255,255,255,0.2)',
                           display: 'flex',
                           flexDirection: 'column',
@@ -1229,17 +1229,17 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.4rem', lineHeight: 1 }}>🥉</span>
-                          <span style={{ color: '#014751', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
-                          <span style={{ color: '#fb923c', fontWeight: 900, fontSize: '0.82rem' }}>
+                          <span style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
+                          <span style={{ color: '#FF7F50', fontWeight: 900, fontSize: '0.82rem' }}>
                             {top3.mcqScore}/{top3.totalMCQ}
                           </span>
-                          <span style={{ background: '#7c2d12', color: '#fed7aa', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8, whiteSpace: 'nowrap' }}>
+                          <span style={{ background: '#2D493B', color: '#F3EADB', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8, whiteSpace: 'nowrap' }}>
                             BRONZE • {top3.percentage}%
                           </span>
                           {getSubmissionTimeInfo(top3).duration && (
                             <span style={{
                               background: 'rgba(255, 255, 255, 0.86)',
-                              color: '#fed7aa',
+                              color: '#F3EADB',
                               border: '1px solid rgba(253, 186, 116, 0.4)',
                               fontSize: '0.6rem',
                               fontWeight: 800,
@@ -1272,12 +1272,12 @@ export function LeaderboardUI({
                     padding: '2px 4px',
                     fontSize: '0.78rem',
                     fontWeight: 800,
-                    color: '#586e85'
+                    color: '#2D493B'
                   }}>
                     <span style={{ textTransform: 'uppercase', letterSpacing: '0.3px', display: 'flex', alignItems: 'center', gap: 5 }}>
                       <span>🏆</span> Top 10 લીડરબોર્ડ રેન્કર્સ ({Math.min(10, leaders.length)} વિદ્યાર્થીઓ):
                     </span>
-                    <span style={{ fontSize: '0.72rem', color: '#445d65', fontWeight: 700 }}>
+                    <span style={{ fontSize: '0.72rem', color: '#2D493B', fontWeight: 700 }}>
                       ક્રમ ૪ થી ૧૦ એચીવર્સ ✨
                     </span>
                   </div>
@@ -1299,17 +1299,17 @@ export function LeaderboardUI({
                           justifyContent: 'space-between',
                           padding: isMe ? '12px 16px' : '11px 15px',
                           border: isMe
-                            ? '2px solid #014751'
+                            ? '2px solid #2D493B'
                             : `1px solid ${tier.border}`,
                           borderLeft: isMe
-                            ? '5px solid #014751'
+                            ? '5px solid #2D493B'
                             : `5px solid ${tier.borderLeft}`,
                           background: isMe
-                            ? 'linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%)'
+                            ? 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)'
                             : tier.bg,
                           borderRadius: 14,
                           boxShadow: isMe
-                            ? '0 0 24px rgba(1, 71, 81,0.4), 0 4px 14px rgba(1, 71, 81,0.2)'
+                            ? '0 0 24px rgba(45, 73, 59,0.4), 0 4px 14px rgba(45, 73, 59,0.2)'
                             : tier.shadow,
                           transform: isMe ? 'scale(1.015)' : 'none',
                           gap: 12,
@@ -1323,7 +1323,7 @@ export function LeaderboardUI({
                             width: isMe ? 40 : 36,
                             height: isMe ? 40 : 36,
                             borderRadius: 11,
-                            background: isMe ? 'linear-gradient(135deg, #014751, #014751)' : tier.badgeBg,
+                            background: isMe ? 'linear-gradient(135deg, #2D493B, #2D493B)' : tier.badgeBg,
                             color: '#ffffff',
                             display: 'flex',
                             alignItems: 'center',
@@ -1342,7 +1342,7 @@ export function LeaderboardUI({
                             width: 36,
                             height: 36,
                             borderRadius: '50%',
-                            background: isMe ? 'linear-gradient(135deg, #014751, #014751)' : tier.avatarBg,
+                            background: isMe ? 'linear-gradient(135deg, #2D493B, #2D493B)' : tier.avatarBg,
                             color: '#ffffff',
                             display: 'flex',
                             alignItems: 'center',
@@ -1367,7 +1367,7 @@ export function LeaderboardUI({
                               <span style={{
                                 fontWeight: 900,
                                 fontSize: isMe ? '0.95rem' : '0.89rem',
-                                color: isMe ? '#014751' : '#f8fafc',
+                                color: isMe ? '#2D493B' : '#F3EADB',
                                 overflow: 'hidden',
                                 textOverflow: 'ellipsis',
                                 whiteSpace: 'nowrap'
@@ -1377,13 +1377,13 @@ export function LeaderboardUI({
 
                               {isMe ? (
                                 <span style={{
-                                  background: 'linear-gradient(135deg, #014751, #006b7b)',
+                                  background: 'linear-gradient(135deg, #2D493B, #2D493B)',
                                   color: 'white',
                                   fontSize: '0.64rem',
                                   fontWeight: 900,
                                   padding: '2px 8px',
                                   borderRadius: 12,
-                                  boxShadow: '0 2px 8px rgba(1, 71, 81,0.35)',
+                                  boxShadow: '0 2px 8px rgba(45, 73, 59,0.35)',
                                   display: 'inline-flex',
                                   alignItems: 'center',
                                   gap: 3,
@@ -1414,7 +1414,7 @@ export function LeaderboardUI({
                             <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 3 }}>
                               <span style={{
                                 fontSize: '0.7rem',
-                                color: isMe ? '#014751' : '#586e85',
+                                color: isMe ? '#2D493B' : '#2D493B',
                                 fontWeight: isMe ? 700 : 500,
                                 flexShrink: 0
                               }}>
@@ -1430,7 +1430,7 @@ export function LeaderboardUI({
                               }}>
                                 <div style={{
                                   height: 5,
-                                  background: '#014751',
+                                  background: '#2D493B',
                                   borderRadius: 99,
                                   flex: 1,
                                   overflow: 'hidden'
@@ -1439,10 +1439,10 @@ export function LeaderboardUI({
                                     height: '100%',
                                     width: `${Math.min(100, Math.max(0, leader.percentage || 0))}%`,
                                     background: (leader.percentage || 0) >= 80
-                                      ? 'linear-gradient(90deg, #00d37f, #00a865)'
+                                      ? 'linear-gradient(90deg, #FF7F50, #FF7F50)'
                                       : (leader.percentage || 0) >= 50
-                                        ? 'linear-gradient(90deg, #014751, #006b7b)'
-                                        : 'linear-gradient(90deg, #f87171, #dc2626)',
+                                        ? 'linear-gradient(90deg, #2D493B, #2D493B)'
+                                        : 'linear-gradient(90deg, #FF7F50, #2D493B)',
                                     borderRadius: 99
                                   }} />
                                 </div>
@@ -1456,19 +1456,19 @@ export function LeaderboardUI({
                           <div style={{
                             fontWeight: 900,
                             fontSize: isMe ? '1.05rem' : '0.96rem',
-                            color: isMe ? '#006b7b' : '#f8fafc',
+                            color: isMe ? '#2D493B' : '#F3EADB',
                             letterSpacing: '-0.2px'
                           }}>
-                            {leader.mcqScore} <span style={{ fontSize: '0.78rem', color: '#586e85', fontWeight: 700 }}>/ {leader.totalMCQ}</span>
+                            {leader.mcqScore} <span style={{ fontSize: '0.78rem', color: '#2D493B', fontWeight: 700 }}>/ {leader.totalMCQ}</span>
                           </div>
 
                           <div style={{
                             display: 'inline-flex',
                             alignItems: 'center',
                             gap: 3,
-                            background: leader.percentage >= 80 ? '#e6fcf2' : leader.percentage >= 50 ? '#eff6ff' : '#fee2e2',
-                            color: leader.percentage >= 80 ? '#014751' : leader.percentage >= 50 ? '#1e40af' : '#b91c1c',
-                            border: leader.percentage >= 80 ? '1px solid #bbf7d0' : leader.percentage >= 50 ? '1px solid #014751' : '1px solid #fecaca',
+                            background: leader.percentage >= 80 ? '#F3EADB' : leader.percentage >= 50 ? '#F3EADB' : '#F3EADB',
+                            color: leader.percentage >= 80 ? '#2D493B' : leader.percentage >= 50 ? '#2D493B' : '#2D493B',
+                            border: leader.percentage >= 80 ? '1px solid #F3EADB' : leader.percentage >= 50 ? '1px solid #2D493B' : '1px solid #F3EADB',
                             fontSize: '0.68rem',
                             fontWeight: 900,
                             padding: '1.5px 7px',
@@ -1480,14 +1480,14 @@ export function LeaderboardUI({
                           {timeInfo.duration && (
                             <div style={{
                               fontSize: '0.64rem',
-                              color: isMe ? '#006b7b' : '#586e85',
+                              color: isMe ? '#2D493B' : '#2D493B',
                               fontWeight: 700,
                               display: 'flex',
                               alignItems: 'center',
                               gap: 3,
                               marginTop: 1,
-                              background: '#014751',
-                              border: '1px solid #014751',
+                              background: '#2D493B',
+                              border: '1px solid #2D493B',
                               padding: '1px 5px',
                               borderRadius: 6
                             }}>
@@ -1508,14 +1508,14 @@ export function LeaderboardUI({
                         alignItems: 'center',
                         justifyContent: 'center',
                         gap: 10,
-                        color: '#586e85',
+                        color: '#2D493B',
                         fontSize: '0.74rem',
                         fontWeight: 800,
                         margin: '6px 0 2px'
                       }}>
-                        <div style={{ height: 1, background: '#445d65', flex: 1 }} />
+                        <div style={{ height: 1, background: '#2D493B', flex: 1 }} />
                         <span>••• તમારો ક્રમ (Your Rank Outside Top 10) •••</span>
-                        <div style={{ height: 1, background: '#445d65', flex: 1 }} />
+                        <div style={{ height: 1, background: '#2D493B', flex: 1 }} />
                       </div>
 
                       <div
@@ -1525,11 +1525,11 @@ export function LeaderboardUI({
                           alignItems: 'center',
                           justifyContent: 'space-between',
                           padding: '12px 16px',
-                          border: '2px solid #014751',
-                          borderLeft: '5px solid #014751',
-                          background: 'linear-gradient(135deg, #f0f9ff 0%, #014751 100%)',
+                          border: '2px solid #2D493B',
+                          borderLeft: '5px solid #2D493B',
+                          background: 'linear-gradient(135deg, #F3EADB 0%, #2D493B 100%)',
                           borderRadius: 14,
-                          boxShadow: '0 0 24px rgba(2,132,199,0.3), 0 4px 14px rgba(1, 71, 81,0.15)',
+                          boxShadow: '0 0 24px rgba(2,132,199,0.3), 0 4px 14px rgba(45, 73, 59,0.15)',
                           gap: 12
                         }}
                       >
@@ -1537,7 +1537,7 @@ export function LeaderboardUI({
                         <div style={{ display: 'flex', alignItems: 'center', gap: 11, minWidth: 0, flex: 1 }}>
                           <div style={{
                             width: 40, height: 40, borderRadius: 11,
-                            background: 'linear-gradient(135deg, #014751, #014751)',
+                            background: 'linear-gradient(135deg, #2D493B, #2D493B)',
                             color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '0.88rem',
@@ -1549,7 +1549,7 @@ export function LeaderboardUI({
 
                           <div style={{
                             width: 36, height: 36, borderRadius: '50%',
-                            background: 'linear-gradient(135deg, #014751, #014751)',
+                            background: 'linear-gradient(135deg, #2D493B, #2D493B)',
                             color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '0.88rem', fontWeight: 900, flexShrink: 0,
@@ -1563,12 +1563,12 @@ export function LeaderboardUI({
                             <div style={{
                               fontWeight: 900,
                               fontSize: '0.94rem',
-                              color: '#075985',
+                              color: '#2D493B',
                               display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap'
                             }}>
                               <span>{currentUserName || 'તમે'}</span>
                               <span style={{
-                                background: 'linear-gradient(135deg, #014751, #014751)',
+                                background: 'linear-gradient(135deg, #2D493B, #2D493B)',
                                 color: 'white',
                                 fontSize: '0.64rem', fontWeight: 900,
                                 padding: '2px 8px', borderRadius: 12,
@@ -1579,7 +1579,7 @@ export function LeaderboardUI({
                                 🌟 તમે (તમારો ક્રમ #{myRank || '?'})
                               </span>
                             </div>
-                            <div style={{ fontSize: '0.72rem', color: '#014751', marginTop: 2, fontWeight: 700 }}>
+                            <div style={{ fontSize: '0.72rem', color: '#2D493B', marginTop: 2, fontWeight: 700 }}>
                               કુલ {activeData.participants} વિદ્યાર્થીઓમાંથી • થોડી વધુ પ્રેક્ટિસથી તમે Top 10 માં આવી જશો!
                             </div>
                           </div>
@@ -1587,14 +1587,14 @@ export function LeaderboardUI({
 
                         {/* Score + Percentage + Duration */}
                         <div style={{ textAlign: 'right', flexShrink: 0, display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 2 }}>
-                          <div style={{ fontWeight: 900, fontSize: '1.05rem', color: '#014751' }}>
-                            {myScore !== null ? myScore : 0} <span style={{ fontSize: '0.78rem', color: '#586e85', fontWeight: 700 }}>/ {myTotal}</span>
+                          <div style={{ fontWeight: 900, fontSize: '1.05rem', color: '#2D493B' }}>
+                            {myScore !== null ? myScore : 0} <span style={{ fontSize: '0.78rem', color: '#2D493B', fontWeight: 700 }}>/ {myTotal}</span>
                           </div>
                           <div style={{
                             display: 'inline-block',
-                            background: (myPct || 0) >= 80 ? '#e6fcf2' : (myPct || 0) >= 50 ? '#eff6ff' : '#fee2e2',
-                            color: (myPct || 0) >= 80 ? '#014751' : (myPct || 0) >= 50 ? '#1e40af' : '#b91c1c',
-                            border: (myPct || 0) >= 80 ? '1px solid #bbf7d0' : (myPct || 0) >= 50 ? '1px solid #014751' : '1px solid #fecaca',
+                            background: (myPct || 0) >= 80 ? '#F3EADB' : (myPct || 0) >= 50 ? '#F3EADB' : '#F3EADB',
+                            color: (myPct || 0) >= 80 ? '#2D493B' : (myPct || 0) >= 50 ? '#2D493B' : '#2D493B',
+                            border: (myPct || 0) >= 80 ? '1px solid #F3EADB' : (myPct || 0) >= 50 ? '1px solid #2D493B' : '1px solid #F3EADB',
                             fontSize: '0.68rem', fontWeight: 900,
                             padding: '1.5px 7px', borderRadius: 8
                           }}>
@@ -1603,14 +1603,14 @@ export function LeaderboardUI({
                           {studentTimeInfo.duration && (
                             <div style={{
                               fontSize: '0.64rem',
-                              color: '#014751',
+                              color: '#2D493B',
                               fontWeight: 700,
                               display: 'flex',
                               alignItems: 'center',
                               gap: 3,
                               marginTop: 1,
-                              background: '#014751',
-                              border: '1px solid #014751',
+                              background: '#2D493B',
+                              border: '1px solid #2D493B',
                               padding: '1px 5px',
                               borderRadius: 6
                             }}>
@@ -1653,14 +1653,14 @@ export default function Leaderboard() {
   }, []);
 
   return (
-    <section id="leaderboard" style={{ padding: '50px 16px', background: 'linear-gradient(180deg, #f0f4ff 0%, #ffffff 100%)' }}>
+    <section id="leaderboard" style={{ padding: '50px 16px', background: 'linear-gradient(180deg, #F3EADB 0%, #ffffff 100%)' }}>
       <div style={{ maxWidth: 900, margin: '0 auto' }}>
         <div style={{ textAlign: 'center', marginBottom: 28 }}>
           <div style={{ fontSize: '2rem', marginBottom: 6 }}>🏆</div>
-          <h2 style={{ fontSize: 'clamp(1.3rem, 4vw, 1.8rem)', fontWeight: 900, color: '#f8fafc', marginBottom: 6 }}>
+          <h2 style={{ fontSize: 'clamp(1.3rem, 4vw, 1.8rem)', fontWeight: 900, color: '#F3EADB', marginBottom: 6 }}>
             Test-wise Leaderboard
           </h2>
-          <p className="gu-text" style={{ color: '#586e85', fontSize: '0.9rem' }}>
+          <p className="gu-text" style={{ color: '#2D493B', fontSize: '0.9rem' }}>
             કસોટી પ્રમાણે ટોચના ૧૦ વિદ્યાર્થીઓ (Top 10 Rankers)
           </p>
         </div>
