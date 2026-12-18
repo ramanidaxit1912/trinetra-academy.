@@ -27,9 +27,19 @@ const { initWhatsApp, initWhatsAppSlot, getWhatsAppStatus, logoutWhatsApp, hasSa
 const { prewarmPdfEngine } = require('./services/pdfService');
 const { cleanupOldCloudinaryPdfs } = require('./services/cloudinaryService');
 const { getWhatsAppPortalHtml } = require('./views/whatsappPortal');
+const {
+  globalApiLimiter,
+  uploadLimiter,
+  submissionLimiter,
+  whatsappLimiter,
+  diagnosticLimiter
+} = require('./middleware/rateLimiter');
 
 const app = express();
 const PORT = process.env.PORT || 8085;
+
+// Trust first reverse proxy (Render/Cloudflare) so req.ip is accurate and not spoofable via X-Forwarded-For
+app.set('trust proxy', 1);
 
 // Enable High-Efficiency Data Compression (Saves 85% Bandwidth)
 app.use(compression());
@@ -98,26 +108,27 @@ app.all('/ping', (req, res) => {
 });
 
 // ─── Routes ──────────────────────────────────────────────────
+app.use('/api', globalApiLimiter);
 app.use('/api/auth', authRoutes);
 app.use('/api/questions', questionsRoutes);
-app.use('/api/submissions', submissionsRoutes);
-app.use('/api/upload', uploadRoutes);
+app.use('/api/submissions', submissionLimiter, submissionsRoutes);
+app.use('/api/upload', uploadLimiter, uploadRoutes);
 app.use('/api/teacher', teacherRoutes);
 app.use('/api/materials', materialsRoutes);
 app.use('/api/marketing', marketingRoutes);
 
 // ─── WhatsApp Live UI Portal & Management (5-Slot Multi-WhatsApp Pool) ───
-app.get('/whatsapp', (req, res) => {
+app.get('/whatsapp', whatsappLimiter, (req, res) => {
   initWhatsApp();
   res.send(getWhatsAppPortalHtml());
 });
 
 // ─── WhatsApp Pool API Endpoints ──────────────────────────────
-app.get('/api/whatsapp/status', (req, res) => {
+app.get('/api/whatsapp/status', whatsappLimiter, (req, res) => {
   res.json(getWhatsAppStatus());
 });
 
-app.post('/api/whatsapp/init', async (req, res) => {
+app.post('/api/whatsapp/init', whatsappLimiter, async (req, res) => {
   const slotId = req.body?.slotId ? Number(req.body.slotId) : null;
   if (slotId) {
     await initWhatsAppSlot(slotId);
@@ -127,13 +138,13 @@ app.post('/api/whatsapp/init', async (req, res) => {
   res.json({ success: true, slotId });
 });
 
-app.post('/api/whatsapp/disconnect', async (req, res) => {
+app.post('/api/whatsapp/disconnect', whatsappLimiter, async (req, res) => {
   const slotId = req.body?.slotId ? Number(req.body.slotId) : 1;
   const result = await logoutWhatsApp(slotId);
   res.json(result);
 });
 
-app.post('/api/whatsapp/toggle', async (req, res) => {
+app.post('/api/whatsapp/toggle', whatsappLimiter, async (req, res) => {
   try {
     const enable = req.body?.enable;
     const result = await toggleWhatsApp(enable);
@@ -156,7 +167,7 @@ app.get('/api/health', (req, res) => {
 });
 
 // ─── Disk Usage Diagnostic ────────────────────────────────────
-app.get('/api/disk-usage', async (req, res) => {
+app.get('/api/disk-usage', diagnosticLimiter, async (req, res) => {
   const { execSync } = require('child_process');
   const os = require('os');
   const path = require('path');
@@ -235,7 +246,7 @@ app.get('/api/disk-usage', async (req, res) => {
 });
 
 // ─── Test PDF Diagnostic Route ────────────────────────────────
-app.get('/api/test-pdf', async (req, res) => {
+app.get('/api/test-pdf', diagnosticLimiter, async (req, res) => {
   const diag = {
     platform: process.platform,
     nodeVersion: process.version,

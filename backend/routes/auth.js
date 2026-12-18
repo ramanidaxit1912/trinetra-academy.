@@ -2,6 +2,12 @@ const express = require('express');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const prisma = require('../prismaClient');
+const {
+  getClientIp,
+  otpVerifyIpLimiter,
+  otpVerifyMobileLimiter,
+  teacherAuthLimiter
+} = require('../middleware/rateLimiter');
 
 const router = express.Router();
 
@@ -121,9 +127,10 @@ setInterval(() => {
 // Send OTP to student mobile with strict validation and 60s cooldown
 router.post('/send-otp', async (req, res) => {
   // 🛡️ 1. IP-Based Anti-Spam Gate: Blocks bots before touching DB or WhatsApp
-  const clientIp = req.headers['x-forwarded-for']?.split(',')[0]?.trim() || req.socket.remoteAddress || 'unknown';
+  const clientIp = getClientIp(req);
   const ipCheck = checkIpRateLimit(clientIp);
   if (!ipCheck.allowed) {
+    res.setHeader('Retry-After', String(ipCheck.retryAfterSeconds));
     return res.status(429).json({
       error: `⚠️ ઘણા પ્રયાસો! સુરક્ષા ખાતર આ ઉપકરણ પરથી ૫ મિનિટમાં ૫ થી વધુ OTP મોકલી શકાતા નથી. કૃપા કરીને ${ipCheck.retryAfterSeconds} સેકન્ડ પછી પ્રયત્ન કરો.`
     });
@@ -255,7 +262,7 @@ router.post('/send-otp', async (req, res) => {
 
 // ─── POST /api/auth/verify-otp ────────────────────────────────
 // Verify OTP → create/find student → return JWT
-router.post('/verify-otp', async (req, res) => {
+router.post('/verify-otp', otpVerifyIpLimiter, otpVerifyMobileLimiter, async (req, res) => {
   const { mobile, name, otp } = req.body;
 
   if (!mobile || !otp || !name) {
@@ -454,7 +461,7 @@ const failedAttemptsMap = new Map(); // username -> { count, lockUntil }
 const TEACHER_ADMIN_MOBILE = process.env.TEACHER_ADMIN_MOBILE || '8200405300';
 
 // ─── POST /api/auth/teacher-request-otp (Step 1: Validate Credentials + PIN -> Send 2FA OTP) ──
-router.post('/teacher-request-otp', async (req, res) => {
+router.post('/teacher-request-otp', teacherAuthLimiter, async (req, res) => {
   const { username, password, masterPin } = req.body;
 
   const validUsername = (process.env.TEACHER_USERNAME || 'admin@123').trim();
@@ -551,7 +558,7 @@ router.post('/teacher-request-otp', async (req, res) => {
 });
 
 // ─── POST /api/auth/teacher-verify-otp (Step 2: Verify 2FA OTP -> Grant Access) ──
-router.post('/teacher-verify-otp', async (req, res) => {
+router.post('/teacher-verify-otp', teacherAuthLimiter, async (req, res) => {
   const { username, otp } = req.body;
 
   if (!username || !otp) {
