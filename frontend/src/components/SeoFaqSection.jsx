@@ -84,20 +84,27 @@ export default function SeoFaqSection() {
         </div>
 
         {/* FAQ accordion */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 28 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 12, marginBottom: 28 }}>
           {SEO_FAQS.map((item, idx) => {
             const isOpen = openIdx === idx;
+            const numLabel = String(idx + 1).padStart(2, '0');
             return (
               <div
                 key={idx}
                 style={{
-                  background: '#ffffff',
+                  background: isOpen ? 'rgba(0, 0, 0, 0.58)' : 'rgba(0, 0, 0, 0.42)',
+                  backdropFilter: 'blur(10px)',
+                  WebkitBackdropFilter: 'blur(10px)',
                   border: isOpen
-                    ? '1.5px solid rgba(45, 73, 59, 0.45)'
-                    : '1px solid rgba(0, 0, 0, 0.06)',
-                  borderRadius: 12,
+                    ? '1.5px solid rgba(255, 127, 80, 0.7)'
+                    : '1px solid rgba(243, 234, 219, 0.3)',
+                  borderLeft: isOpen
+                    ? '4px solid #FF7F50'
+                    : '4px solid rgba(243, 234, 219, 0.55)',
+                  borderRadius: 14,
                   overflow: 'hidden',
-                  transition: 'border-color 0.15s',
+                  boxShadow: isOpen ? '0 8px 24px rgba(0, 0, 0, 0.35)' : '0 4px 14px rgba(0, 0, 0, 0.2)',
+                  transition: 'all 0.2s ease',
                 }}
               >
                 <button
@@ -106,42 +113,74 @@ export default function SeoFaqSection() {
                   aria-expanded={isOpen}
                   style={{
                     width: '100%',
-                    padding: '14px 18px',
+                    padding: '15px 18px',
                     background: 'transparent',
                     border: 'none',
-                    color: '#2D493B',
+                    color: '#FFFFFF',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
                     gap: 12,
                     cursor: 'pointer',
                     textAlign: 'left',
-                    fontFamily: 'Hind Vadodara, sans-serif',
-                    fontWeight: 700,
-                    fontSize: 'clamp(0.9rem, 2.6vw, 1rem)',
+                    fontWeight: 800,
+                    fontSize: 'clamp(0.92rem, 2.6vw, 1.02rem)',
                     lineHeight: 1.45,
+                    textShadow: '0 2px 8px rgba(0, 0, 0, 0.85)',
                   }}
                 >
-                  <span>{item.q}</span>
-                  <ChevronDown
-                    size={17}
+                  <span style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                    <span
+                      style={{
+                        background: '#FF7F50',
+                        color: '#000000',
+                        fontWeight: 900,
+                        fontSize: '0.78rem',
+                        padding: '3px 9px',
+                        borderRadius: 8,
+                        flexShrink: 0,
+                        textShadow: 'none',
+                        letterSpacing: '0.5px',
+                      }}
+                    >
+                      {numLabel}
+                    </span>
+                    <span>{item.q}</span>
+                  </span>
+                  <span
                     style={{
+                      width: 28,
+                      height: 28,
+                      borderRadius: '50%',
+                      background: isOpen ? '#FF7F50' : '#F3EADB',
+                      color: isOpen ? '#000000' : '#2D493B',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
                       flexShrink: 0,
-                      color: '#2D493B',
-                      transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                      transition: 'transform 0.15s',
+                      transition: 'all 0.2s ease',
                     }}
-                  />
+                  >
+                    <ChevronDown
+                      size={16}
+                      style={{
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 0.2s ease',
+                      }}
+                    />
+                  </span>
                 </button>
                 {isOpen && (
                   <div
                     className="gu-text"
                     style={{
-                      padding: '12px 18px 16px',
-                      color: '#2D493B',
-                      fontSize: '0.88rem',
+                      padding: '12px 18px 16px 56px',
+                      color: '#F3EADB',
+                      fontSize: '0.9rem',
+                      fontWeight: 500,
                       lineHeight: 1.75,
-                      borderTop: '1px solid rgba(0, 0, 0, 0.06)',
+                      borderTop: '1px solid rgba(243, 234, 219, 0.22)',
+                      textShadow: '0 1px 6px rgba(0, 0, 0, 0.85)',
                     }}
                   >
                     {item.a}
