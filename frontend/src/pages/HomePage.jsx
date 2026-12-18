@@ -902,24 +902,25 @@ function OfferCard({ offer, onZoom }) {
   return (
     <div
       style={{
-        background: 'rgba(0, 0, 0, 0.38)',
-        backdropFilter: 'blur(10px)',
-        WebkitBackdropFilter: 'blur(10px)',
-        border: '1.5px solid rgba(243, 234, 219, 0.35)',
+        background: 'transparent',
+        backdropFilter: 'none',
+        WebkitBackdropFilter: 'none',
+        border: 'none',
         borderRadius: 16,
-        padding: '20px 20px',
+        padding: '16px 12px',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'space-between',
         position: 'relative',
-        boxShadow: '0 8px 28px rgba(0, 0, 0, 0.35)',
-        transition: 'transform 0.2s, box-shadow 0.2s',
+        boxShadow: 'none',
+        textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)',
+        transition: 'transform 0.2s',
         maxWidth: 520,
         width: '100%',
         margin: '0 auto'
       }}
-      onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.boxShadow = '0 16px 36px rgba(245,158,11,0.18)'; }}
-      onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 8px 24px rgba(0,0,0,0.35)'; }}
+      onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; }}
+      onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; }}
     >
       <div>
         {/* Badge & Poster Preview */}
