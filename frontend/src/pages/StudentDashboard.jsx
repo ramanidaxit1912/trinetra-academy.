@@ -1893,7 +1893,7 @@ export default function StudentDashboard() {
   // ─────────────────────────────────────────────────────────────
   if (!user || (!user.mobile && !user.id)) {
     return (
-      <div style={{ minHeight: '100vh', background: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 50%, #ffffff 100%)', display: 'flex', flexDirection: 'column' }}>
+      <div className="student-login-bg" style={{ minHeight: '100dvh', display: 'flex', flexDirection: 'column' }}>
         <Navbar />
 
         <div
@@ -2172,14 +2172,17 @@ export default function StudentDashboard() {
             }}
           >
 
-            {/* 🌟 360° CYBER NEON RUNNING LASER LIGHT BORDER 🌟 */}
-            <div className="cyber-neon-card-wrapper">
+            {/* 🌟 Transparent Form Directly Over Study Room Background 🌟 */}
+            <div style={{ background: 'transparent', border: 'none', boxShadow: 'none' }}>
               <div style={{
                 position: 'relative',
                 zIndex: 1,
-                padding: 'clamp(24px, 4vw, 36px)',
+                padding: 'clamp(16px, 3vw, 24px)',
                 borderRadius: 21,
-                background: '#ffffff'
+                background: 'transparent',
+                border: 'none',
+                boxShadow: 'none',
+                textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)'
               }}>
 
               {/* Logo & Header with Cosmic Shooting Star Stream & Flowing Transition */}
@@ -2260,10 +2263,10 @@ export default function StudentDashboard() {
                   <img src="/trinetra-logo.png" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                 </div>
                 
-                <h2 style={{ fontSize: '1.38rem', fontWeight: 900, color: '#F3EADB', margin: '0 0 4px 0' }}>
+                <h2 style={{ fontSize: '1.45rem', fontWeight: 900, color: '#FFFFFF', margin: '0 0 6px 0', textShadow: '0 2px 12px rgba(0, 0, 0, 0.95)' }}>
                   {isVaultOpening ? '🔓 ACCESS GRANTED: વૉલ્ટ અનલોક થઈ રહ્યું છે...' : authMode === 'login' ? 'વિદ્યાર્થી પ્રવેશ (Student Login)' : '🔐 સુરક્ષિત OTP ચકાસણી'}
                 </h2>
-                <p style={{ color: isVaultOpening ? '#FF7F50' : isThorAnimating ? '#FF7F50' : '#2D493B', fontSize: '0.84rem', margin: 0, fontWeight: 700, transition: 'color 0.2s' }}>
+                <p style={{ color: isVaultOpening ? '#FF7F50' : isThorAnimating ? '#FF7F50' : '#F3EADB', fontSize: '0.86rem', margin: 0, fontWeight: 700, transition: 'color 0.2s', textShadow: '0 2px 10px rgba(0, 0, 0, 0.95)' }}>
                   {isVaultOpening
                     ? '✨ BIOMETRIC VERIFIED: ડેશબોર્ડ ખૂલી રહ્યું છે...'
                     : isThorAnimating
@@ -2277,7 +2280,7 @@ export default function StudentDashboard() {
               {authMode === 'login' ? (
                 <form onSubmit={handleSendOTP}>
                   <div style={{ marginBottom: 16 }}>
-                    <label style={{ fontWeight: 800, fontSize: '0.86rem', color: '#2D493B', display: 'block', marginBottom: 6 }}>
+                    <label style={{ fontWeight: 800, fontSize: '0.88rem', color: '#FFFFFF', display: 'block', marginBottom: 6, textShadow: '0 2px 8px rgba(0, 0, 0, 0.9)' }}>
                       👤 તમારું પૂરું નામ (Full Name) *
                     </label>
                     <input
@@ -2285,17 +2288,17 @@ export default function StudentDashboard() {
                       placeholder="દા.ત. મહેશ પટેલ..."
                       value={name}
                       onChange={e => setName(e.target.value)}
-                      style={{ fontSize: '0.96rem', padding: '12px 14px', borderRadius: 10 }}
+                      style={{ fontSize: '0.96rem', padding: '12px 14px', borderRadius: 10, background: '#FFFFFF', color: '#000000' }}
                       required
                     />
                   </div>
 
                   <div style={{ marginBottom: 20 }}>
-                    <label style={{ fontWeight: 800, fontSize: '0.86rem', color: '#2D493B', display: 'block', marginBottom: 6 }}>
+                    <label style={{ fontWeight: 800, fontSize: '0.88rem', color: '#FFFFFF', display: 'block', marginBottom: 6, textShadow: '0 2px 8px rgba(0, 0, 0, 0.9)' }}>
                       📱 મોબાઈલ નંબર (10 Digits Mobile) *
                     </label>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6, position: 'relative' }}>
-                      <div style={{ background: '#F3EADB', border: '1.8px solid #2D493B', borderRadius: 10, padding: '11px 12px', fontWeight: 800, color: '#2D493B', fontSize: '0.92rem', display: 'flex', alignItems: 'center', gap: 4, flexShrink: 0 }}>
+                      <div style={{ background: '#F3EADB', border: '1.8px solid #2D493B', borderRadius: 10, padding: '11px 12px', fontWeight: 800, color: '#2D493B', fontSize: '0.92rem', display: 'flex', alignItems: 'center', gap: 4, flexShrink: 0, textShadow: 'none' }}>
                         <span>🇮🇳</span> +91
                       </div>
                       <div style={{ position: 'relative', flex: 1 }}>
@@ -2335,7 +2338,7 @@ export default function StudentDashboard() {
                       </div>
                     </div>
                     {mobile.length > 0 && mobile.length === 10 && !validateIndianMobile(mobile).isValid && (
-                      <div style={{ color: '#2D493B', fontSize: '0.78rem', marginTop: 4, fontWeight: 700 }}>
+                      <div style={{ color: '#FF7F50', fontSize: '0.8rem', marginTop: 4, fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
                         ⚠️ {validateIndianMobile(mobile).message}
                       </div>
                     )}
@@ -2415,7 +2418,7 @@ export default function StudentDashboard() {
 
                   {/* 🌟 MODERN 6-BOX SPLIT OTP INPUT WITH RGB BORDER 🌟 */}
                   <div style={{ marginBottom: 20 }}>
-                    <label style={{ fontWeight: 800, fontSize: '0.84rem', color: '#2D493B', display: 'block', marginBottom: 8, textAlign: 'center' }}>
+                    <label style={{ fontWeight: 800, fontSize: '0.86rem', color: '#FFFFFF', display: 'block', marginBottom: 8, textAlign: 'center', textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
                       ૬-અંકનો સુરક્ષિત OTP દાખલ કરો
                     </label>
                     <div className="otp-boxes-container" style={{ display: 'flex', gap: 8, justifyContent: 'center' }}>
@@ -2457,8 +2460,9 @@ export default function StudentDashboard() {
                             fontSize: '1.4rem',
                             fontWeight: 900,
                             borderRadius: 10,
-                            background: otp[index] ? '#F3EADB' : '#2D493B',
-                            color: '#2D493B',
+                            background: otp[index] ? '#F3EADB' : '#FFFFFF',
+                            color: '#000000',
+                            border: '1.5px solid #2D493B',
                             outline: 'none'
                           }}
                         />
@@ -2473,16 +2477,16 @@ export default function StudentDashboard() {
                   </button>
 
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 14, fontSize: '0.86rem' }}>
-                    <button type="button" onClick={() => setAuthMode('login')} style={{ background: 'none', border: 'none', color: '#2D493B', cursor: 'pointer', fontWeight: 700 }}>
+                    <button type="button" onClick={() => setAuthMode('login')} style={{ background: 'none', border: 'none', color: '#F3EADB', cursor: 'pointer', fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
                       ← નંબર બદલો
                     </button>
                     
                     {otpCooldown > 0 ? (
-                      <span style={{ color: '#2D493B', fontWeight: 800, background: '#F3EADB', padding: '3px 8px', borderRadius: 6, fontSize: '0.78rem' }}>
+                      <span style={{ color: '#2D493B', fontWeight: 800, background: '#F3EADB', padding: '3px 8px', borderRadius: 6, fontSize: '0.78rem', textShadow: 'none' }}>
                         ⏱️ {otpCooldown}s પછી Resend
                       </span>
                     ) : (
-                      <button type="button" onClick={handleSendOTP} style={{ background: 'none', border: 'none', color: '#2D493B', cursor: 'pointer', fontWeight: 800 }}>
+                      <button type="button" onClick={handleSendOTP} style={{ background: 'none', border: 'none', color: '#FF7F50', cursor: 'pointer', fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
                         🔄 ફરીથી OTP મોકલો
                       </button>
                     )}
@@ -2491,8 +2495,8 @@ export default function StudentDashboard() {
               )}
 
               {/* 📞 DIRECT WHATSAPP HELPLINE SUPPORT BUTTON 📞 */}
-              <div style={{ marginTop: 22, paddingTop: 16, borderTop: '1px solid #2D493B', textAlign: 'center' }}>
-                <div style={{ fontSize: '0.8rem', color: '#2D493B', marginBottom: 8, fontWeight: 600 }}>
+              <div style={{ marginTop: 22, paddingTop: 16, borderTop: '1px solid rgba(243, 234, 219, 0.35)', textAlign: 'center' }}>
+                <div style={{ fontSize: '0.82rem', color: '#F3EADB', marginBottom: 8, fontWeight: 700, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
                   કોઈ મુશ્કેલી કે પ્રશ્ન છે? સીધો સંપર્ક કરો:
                 </div>
                 <a
@@ -2505,15 +2509,16 @@ export default function StudentDashboard() {
                     justifyContent: 'center',
                     gap: 6,
                     background: '#F3EADB',
-                    border: '1px solid #F3EADB',
+                    border: '1.5px solid #2D493B',
                     color: '#2D493B',
                     padding: '8px 16px',
                     borderRadius: 10,
                     fontSize: '0.82rem',
                     fontWeight: 800,
                     textDecoration: 'none',
+                    textShadow: 'none',
                     transition: 'all 0.2s',
-                    boxShadow: '0 2px 8px rgba(255, 127, 80,0.15)'
+                    boxShadow: '0 2px 8px rgba(0, 0, 0, 0.25)'
                   }}
                 >
                   💬 WhatsApp Support: <strong style={{ color: '#FF7F50' }}>8200405300</strong>
