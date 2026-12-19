@@ -120,12 +120,15 @@ export default function HomePage() {
   const [heroIdx, setHeroIdx] = useState(0);
   const [fadeIn, setFadeIn] = useState(true);
   const aboutDeckRef = useRef(null);
-  const aboutInView = useInView(aboutDeckRef, { once: true, amount: 0.3 });
+  const aboutInView = useInView(aboutDeckRef, { once: false, amount: 0.22 });
   const [aboutSpread, setAboutSpread] = useState(false);
 
   useEffect(() => {
-    if (!aboutInView) return;
-    const t = setTimeout(() => setAboutSpread(true), 420);
+    if (!aboutInView) {
+      setAboutSpread(false);
+      return;
+    }
+    const t = setTimeout(() => setAboutSpread(true), 350);
     return () => clearTimeout(t);
   }, [aboutInView]);
   const [zoomPoster, setZoomPoster] = useState(null);
@@ -680,10 +683,10 @@ export default function HomePage() {
             <motion.div
               key={i}
               className="quick-stat-pill"
-              initial={{ opacity: 0, y: 14 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.3, delay: i * 0.08 }}
+              initial={{ opacity: 0, y: 14, scale: 0.94 }}
+              whileInView={{ opacity: 1, y: 0, scale: 1 }}
+              viewport={{ once: false, amount: 0.2 }}
+              transition={{ duration: 0.32, delay: i * 0.08 }}
               whileHover={{ y: -3, borderColor: s.accent }}
             >
               <div className="quick-stat-num" style={{ color: s.accent }}>{s.num}</div>
@@ -976,10 +979,10 @@ function OfferCard({ offer, onZoom }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.4 }}
+      initial={{ opacity: 0, y: 24, scale: 0.96 }}
+      whileInView={{ opacity: 1, y: 0, scale: 1 }}
+      viewport={{ once: false, amount: 0.15 }}
+      transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
       whileHover={{ y: -4 }}
       style={{
         background: 'transparent',

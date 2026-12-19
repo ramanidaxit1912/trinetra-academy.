@@ -98,9 +98,9 @@ export default function SeoFaqSection() {
             return (
               <motion.div
                 key={idx}
-                initial={{ opacity: 0, y: 12 }}
+                initial={{ opacity: 0, y: 14 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.15 }}
+                viewport={{ once: false, amount: 0.15 }}
                 transition={{ duration: 0.3, delay: idx * 0.06 }}
                 style={{
                   background: isOpen ? 'rgba(21, 21, 23, 0.88)' : 'rgba(21, 21, 23, 0.72)',
