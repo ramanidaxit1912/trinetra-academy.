@@ -282,7 +282,7 @@ export default function EnrolledStudentsManager({ showToast }) {
             height: 44,
             borderRadius: 12,
             background: 'linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(217, 119, 6, 0.35))',
-            border: '1px solid #FF7F50',
+            border: '1px solid #2563eb',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -296,9 +296,9 @@ export default function EnrolledStudentsManager({ showToast }) {
                 🎓 ત્રિનેત્ર એડમિશન સ્ટુડન્ટ્સ (Master Admission Whitelist)
               </h3>
               <span style={{
-                background: 'rgba(255, 127, 80, 0.2)',
-                border: '1px solid #FF7F50',
-                color: '#FF7F50',
+                background: 'rgba(37, 99, 235, 0.2)',
+                border: '1px solid #2563eb',
+                color: '#2563eb',
                 padding: '2px 10px',
                 borderRadius: 20,
                 fontSize: '0.74rem',
@@ -453,7 +453,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                 disabled={addingSingle}
                 style={{
                   height: 36,
-                  background: 'linear-gradient(135deg, #2D493B, #FF7F50)',
+                  background: 'linear-gradient(135deg, #2D493B, #2563eb)',
                   color: 'white',
                   border: 'none',
                   borderRadius: 8,
@@ -519,11 +519,11 @@ export default function EnrolledStudentsManager({ showToast }) {
                 {parsedPreview.rows.slice(0, 8).map((r, i) => (
                   <tr key={i} style={{ borderBottom: '1px solid rgba(0, 0, 0, 0.06)' }}>
                     <td style={{ padding: '4px 8px' }}>{i + 1}</td>
-                    <td style={{ padding: '4px 8px', fontFamily: 'monospace', color: r.isValid ? '#2D493B' : '#FF7F50' }}>{r.mobile || 'ખાલી'}</td>
+                    <td style={{ padding: '4px 8px', fontFamily: 'monospace', color: r.isValid ? '#2D493B' : '#2563eb' }}>{r.mobile || 'ખાલી'}</td>
                     <td style={{ padding: '4px 8px' }}>{r.name}</td>
                     <td style={{ padding: '4px 8px' }}>{r.batch}</td>
                     <td style={{ padding: '4px 8px' }}>
-                      {r.isValid ? <span style={{ color: '#FF7F50' }}>✓ માન્ય</span> : <span style={{ color: '#FF7F50' }}>✗ અમાન્ય</span>}
+                      {r.isValid ? <span style={{ color: '#2563eb' }}>✓ માન્ય</span> : <span style={{ color: '#2563eb' }}>✗ અમાન્ય</span>}
                     </td>
                   </tr>
                 ))}
@@ -555,7 +555,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               onClick={handleConfirmUpload}
               disabled={uploading}
               style={{
-                background: 'linear-gradient(135deg, #2D493B, #FF7F50)',
+                background: 'linear-gradient(135deg, #2D493B, #2563eb)',
                 color: 'white',
                 border: 'none',
                 padding: '8px 20px',
@@ -608,7 +608,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                 height: 36,
                 background: 'rgba(239, 68, 68, 0.12)',
                 border: '1px solid rgba(239, 68, 68, 0.3)',
-                color: '#FF7F50',
+                color: '#2563eb',
                 padding: '0 12px',
                 borderRadius: 8,
                 cursor: 'pointer',
@@ -661,7 +661,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                       <span style={{
                         background: 'rgba(147, 51, 234, 0.15)',
                         border: '1px solid rgba(147, 51, 234, 0.3)',
-                        color: '#FF7F50',
+                        color: '#2563eb',
                         fontSize: '0.72rem',
                         fontWeight: 700,
                         padding: '2px 8px',
@@ -680,7 +680,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                         style={{
                           background: 'rgba(239, 68, 68, 0.12)',
                           border: '1px solid rgba(239, 68, 68, 0.25)',
-                          color: '#FF7F50',
+                          color: '#2563eb',
                           padding: '4px 8px',
                           borderRadius: 6,
                           cursor: 'pointer',

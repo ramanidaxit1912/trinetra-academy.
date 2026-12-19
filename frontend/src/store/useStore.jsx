@@ -202,7 +202,7 @@ export function StoreProvider({ children }) {
               width: 64, height: 64, borderRadius: '50%',
               background: 'rgba(239,68,68,0.15)',
               border: '1.5px solid rgba(239,68,68,0.4)',
-              color: '#FF7F50',
+              color: '#2563eb',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               margin: '0 auto 16px',
               fontSize: '2rem'
@@ -226,7 +226,7 @@ export function StoreProvider({ children }) {
               onClick={handleDismissAlert}
               style={{
                 width: '100%',
-                background: 'linear-gradient(135deg, #2D493B, #FF7F50)',
+                background: 'linear-gradient(135deg, #2D493B, #2563eb)',
                 color: 'white',
                 border: 'none',
                 padding: '12px 20px',

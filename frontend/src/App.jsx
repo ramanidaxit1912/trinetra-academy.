@@ -50,21 +50,21 @@ class ErrorBoundary extends Component {
         <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#2D493B', padding: 20, color: 'white', fontFamily: 'Hind Vadodara, system-ui, sans-serif' }}>
           <div style={{ background: '#2D493B', border: '1.5px solid rgba(239,68,68,0.4)', borderRadius: 16, padding: '32px 24px', maxWidth: 520, width: '100%', textAlign: 'center', boxShadow: '0 25px 50px rgba(0,0,0,0.6)' }}>
             <div style={{ fontSize: 44, marginBottom: 10 }}>⚠️</div>
-            <h2 style={{ fontSize: '1.25rem', fontWeight: 900, margin: '0 0 8px 0', color: '#FF7F50' }}>
+            <h2 style={{ fontSize: '1.25rem', fontWeight: 900, margin: '0 0 8px 0', color: '#2563eb' }}>
               ત્રિનેત્ર એકેડેમી પોર્ટલ - પેજ લોડ ક્ષતિ
             </h2>
             <p style={{ color: '#2D493B', fontSize: '0.86rem', margin: '0 0 14px 0', lineHeight: 1.5 }}>
               બ્રાઉઝર કેશ અથવા અગાઉના સેશનની ક્ષતિ. નીચે આપેલા બટન પર ક્લિક કરીને ફરી લોગિન કરો.
             </p>
             {this.state.error?.message && (
-              <div style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', padding: '8px 12px', borderRadius: 8, fontSize: '0.75rem', color: '#FF7F50', fontFamily: 'monospace', marginBottom: 20, wordBreak: 'break-all' }}>
+              <div style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', padding: '8px 12px', borderRadius: 8, fontSize: '0.75rem', color: '#2563eb', fontFamily: 'monospace', marginBottom: 20, wordBreak: 'break-all' }}>
                 Error: {this.state.error.message}
               </div>
             )}
             <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
               <button
                 onClick={this.handleStudentLoginReset}
-                style={{ background: 'linear-gradient(135deg, #2D493B, #FF7F50)', color: 'white', border: 'none', padding: '10px 22px', borderRadius: 10, fontWeight: 800, cursor: 'pointer', fontSize: '0.88rem', boxShadow: '0 4px 14px rgba(37,99,235,0.4)' }}
+                style={{ background: 'linear-gradient(135deg, #2D493B, #2563eb)', color: 'white', border: 'none', padding: '10px 22px', borderRadius: 10, fontWeight: 800, cursor: 'pointer', fontSize: '0.88rem', boxShadow: '0 4px 14px rgba(37,99,235,0.4)' }}
               >
                 🎓 કેશ ક્લિયર કરી Student Login ખોલો
               </button>

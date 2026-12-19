@@ -995,7 +995,7 @@ export default function ExamEngine({ onFinish }) {
             height: 80,
             borderRadius: '50%',
             background: 'rgba(239, 68, 68, 0.2)',
-            border: '2px solid #FF7F50',
+            border: '2px solid #2563eb',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -1004,7 +1004,7 @@ export default function ExamEngine({ onFinish }) {
           }}>
             🛡️
           </div>
-          <h2 style={{ fontSize: '1.4rem', color: '#FF7F50', fontWeight: 900, margin: '0 0 10px 0' }}>
+          <h2 style={{ fontSize: '1.4rem', color: '#2563eb', fontWeight: 900, margin: '0 0 10px 0' }}>
             સ્ક્રીનશોટ બ્લોક કરેલ છે! (Screenshot Blocked)
           </h2>
           <p style={{ color: '#2D493B', fontSize: '0.95rem', maxWidth: 420, lineHeight: 1.6, margin: 0 }}>
@@ -1034,7 +1034,7 @@ export default function ExamEngine({ onFinish }) {
             height: 84,
             borderRadius: '50%',
             background: 'rgba(239, 68, 68, 0.2)',
-            border: '2px solid #FF7F50',
+            border: '2px solid #2563eb',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -1044,7 +1044,7 @@ export default function ExamEngine({ onFinish }) {
           }}>
             📱
           </div>
-          <h2 style={{ fontSize: '1.35rem', color: '#FF7F50', fontWeight: 900, margin: '0 0 10px 0' }}>
+          <h2 style={{ fontSize: '1.35rem', color: '#2563eb', fontWeight: 900, margin: '0 0 10px 0' }}>
             ⚠️ સ્પ્લિટ-સ્ક્રીન ડિટેક્ટ થઈ છે! (Split-Screen Blocked)
           </h2>
           <p style={{ color: '#2D493B', fontSize: '0.94rem', maxWidth: 440, lineHeight: 1.6, margin: '0 0 16px 0' }}>
@@ -1055,7 +1055,7 @@ export default function ExamEngine({ onFinish }) {
             border: '1px solid rgba(239, 68, 68, 0.3)',
             borderRadius: 12,
             padding: '12px 18px',
-            color: '#FF7F50',
+            color: '#2563eb',
             fontSize: '0.88rem',
             fontWeight: 700,
             maxWidth: 400
@@ -1121,7 +1121,7 @@ export default function ExamEngine({ onFinish }) {
         {/* 🟢 Reconnected Success Banner */}
         {showReconnectedToast && (
           <div className="animate-fade-in" style={{
-            background: 'linear-gradient(135deg, #2D493B 0%, #FF7F50 100%)',
+            background: 'linear-gradient(135deg, #2D493B 0%, #2563eb 100%)',
             color: '#ffffff',
             padding: '10px 16px',
             borderRadius: 12,
@@ -1131,7 +1131,7 @@ export default function ExamEngine({ onFinish }) {
             display: 'flex',
             alignItems: 'center',
             gap: 10,
-            boxShadow: '0 4px 14px rgba(255, 127, 80,0.3)',
+            boxShadow: '0 4px 14px rgba(37, 99, 235,0.3)',
             border: '1.5px solid #F3EADB'
           }}>
             <span style={{ fontSize: '1.25rem' }}>✅</span>
@@ -1155,7 +1155,7 @@ export default function ExamEngine({ onFinish }) {
             alignItems: 'center',
             gap: 10,
             boxShadow: '0 6px 20px rgba(220,38,38,0.4)',
-            border: '1.5px solid #FF7F50'
+            border: '1.5px solid #2563eb'
           }}>
             <span style={{ fontSize: '1.3rem' }}>🚨</span>
             <div style={{ flex: 1 }}>{securityWarning}</div>
@@ -1263,7 +1263,7 @@ export default function ExamEngine({ onFinish }) {
                     borderRadius: 12,
                     background: securityModal.strike === 2
                       ? 'linear-gradient(135deg, #2D493B, #2D493B)'
-                      : 'linear-gradient(135deg, #2D493B, #FF7F50)',
+                      : 'linear-gradient(135deg, #2D493B, #2563eb)',
                     cursor: 'pointer',
                     boxShadow: '0 4px 14px rgba(0,0,0,0.15)'
                   }}
@@ -1295,7 +1295,7 @@ export default function ExamEngine({ onFinish }) {
               borderRadius: 20,
               textAlign: 'center',
               boxShadow: '0 25px 50px -12px rgba(245, 158, 11, 0.45)',
-              border: '2.5px solid #FF7F50',
+              border: '2.5px solid #2563eb',
               background: '#ffffff'
             }}>
               <div style={{
@@ -1340,7 +1340,7 @@ export default function ExamEngine({ onFinish }) {
               {inactivityWarningSeconds > 0 && (
                 <div style={{
                   background: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)',
-                  border: '2px dashed #FF7F50',
+                  border: '2px dashed #2563eb',
                   borderRadius: 14,
                   padding: '14px 16px',
                   marginBottom: 22,
@@ -1364,9 +1364,9 @@ export default function ExamEngine({ onFinish }) {
                     fontSize: '1.05rem',
                     fontWeight: 900,
                     borderRadius: 12,
-                    background: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
+                    background: 'linear-gradient(135deg, #2563eb, #2563eb)',
                     cursor: 'pointer',
-                    boxShadow: '0 4px 16px rgba(255, 127, 80, 0.4)'
+                    boxShadow: '0 4px 16px rgba(37, 99, 235, 0.4)'
                   }}
                 >
                   ✅ હું હાજર છું — પરીક્ષા ચાલુ રાખો!
@@ -1430,7 +1430,7 @@ export default function ExamEngine({ onFinish }) {
             <div style={{ fontSize: '0.82rem', color: '#F3EADB', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
               <span>પ્રશ્ન <strong style={{ color: '#2D493B', fontSize: '0.94rem' }}>{currentIndex + 1}</strong> / {totalQ}</span>
               <span style={{ color: '#2D493B', fontSize: '0.75rem' }}>•</span>
-              <span style={{ color: '#FF7F50', fontSize: '0.78rem' }}>ઉત્તર આપેલ: <strong>{answeredCount}</strong></span>
+              <span style={{ color: '#2563eb', fontSize: '0.78rem' }}>ઉત્તર આપેલ: <strong>{answeredCount}</strong></span>
             </div>
 
             {/* Badges Row */}
@@ -1458,7 +1458,7 @@ export default function ExamEngine({ onFinish }) {
                 fontWeight: 800,
                 padding: '2px 7px',
                 borderRadius: 10,
-                border: `1px solid ${tabSwitchCount > 0 ? '#FF7F50' : '#F3EADB'}`,
+                border: `1px solid ${tabSwitchCount > 0 ? '#2563eb' : '#F3EADB'}`,
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: 3
@@ -1487,7 +1487,7 @@ export default function ExamEngine({ onFinish }) {
             <div style={{ width: '100%', maxWidth: 160, height: 4.5, background: '#2D493B', borderRadius: 10, marginTop: 6, overflow: 'hidden' }}>
               <div style={{
                 height: '100%',
-                background: 'linear-gradient(90deg,#2D493B,#FF7F50)',
+                background: 'linear-gradient(90deg,#2D493B,#2563eb)',
                 width: `${((currentIndex + 1) / totalQ) * 100}%`,
                 transition: 'width 0.3s ease'
               }} />
@@ -1501,7 +1501,7 @@ export default function ExamEngine({ onFinish }) {
               alignItems: 'center',
               gap: 8,
               background: isWarning ? '#F3EADB' : '#2D493B',
-              border: `1.5px solid ${isWarning ? '#FF7F50' : '#2D493B'}`,
+              border: `1.5px solid ${isWarning ? '#2563eb' : '#2D493B'}`,
               borderRadius: 12,
               padding: '6px 10px',
               flexShrink: 0,
@@ -1512,7 +1512,7 @@ export default function ExamEngine({ onFinish }) {
                   <circle cx="22" cy="22" r="18" fill="none" stroke="#2D493B" strokeWidth="4" />
                   <circle
                     cx="22" cy="22" r="18" fill="none"
-                    stroke={isWarning ? '#FF7F50' : timerPct <= 30 ? '#FF7F50' : '#2D493B'}
+                    stroke={isWarning ? '#2563eb' : timerPct <= 30 ? '#2563eb' : '#2D493B'}
                     strokeWidth="4"
                     strokeDasharray={113.1}
                     strokeDashoffset={113.1 - (113.1 * (timerPct / 100))}
@@ -1520,7 +1520,7 @@ export default function ExamEngine({ onFinish }) {
                     style={{ transition: 'stroke-dashoffset 0.8s ease, stroke 0.3s ease' }}
                   />
                 </svg>
-                <span style={{ position: 'absolute', fontSize: '0.7rem', fontWeight: 900, color: isWarning ? '#FF7F50' : '#F3EADB' }}>
+                <span style={{ position: 'absolute', fontSize: '0.7rem', fontWeight: 900, color: isWarning ? '#2563eb' : '#F3EADB' }}>
                   ⏱️
                 </span>
               </div>
@@ -1624,7 +1624,7 @@ export default function ExamEngine({ onFinish }) {
                   color: '#2D493B',
                   fontSize: '0.74rem',
                   fontWeight: 800,
-                  border: '1px solid #FF7F50'
+                  border: '1px solid #2563eb'
                 }}>
                   ➖ નેગેટિવ: -{currentQ.negativeMarking}
                 </span>
@@ -1839,7 +1839,7 @@ export default function ExamEngine({ onFinish }) {
 
           {/* Descriptive hint */}
           {currentQ?.type === 'descriptive' && (
-            <div style={{ background: '#F3EADB', border: '1px dashed #FF7F50', borderRadius: 10, padding: '14px 16px', color: '#2D493B', fontSize: '0.9rem' }}>
+            <div style={{ background: '#F3EADB', border: '1px dashed #2563eb', borderRadius: 10, padding: '14px 16px', color: '#2D493B', fontSize: '0.9rem' }}>
               📖 <strong>નોટબુક/ઉત્તરપત્ર</strong>માં જવાબ લખો. ટેસ્ટ પૂરો થયા બાદ ફોટો અપલોડ કરો.
             </div>
           )}
@@ -1898,7 +1898,7 @@ export default function ExamEngine({ onFinish }) {
               justifyContent: 'center',
               boxShadow: '0 4px 14px rgba(45, 73, 59,0.3)',
               background: currentIndex >= totalQ - 1
-                ? 'linear-gradient(135deg,#FF7F50,#FF7F50)'
+                ? 'linear-gradient(135deg,#2563eb,#2563eb)'
                 : 'linear-gradient(135deg,#2D493B,#2D493B)'
             }}
             onClick={goNext}
@@ -1983,7 +1983,7 @@ export default function ExamEngine({ onFinish }) {
                 <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#2D493B', display: 'inline-block' }} /> ચાલુ (Current)
               </span>
               <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-                <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#FF7F50', display: 'inline-block' }} /> જવાબ આપેલ ({answeredCount})
+                <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#2563eb', display: 'inline-block' }} /> જવાબ આપેલ ({answeredCount})
               </span>
               <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
                 <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#2D493B', display: 'inline-block' }} /> રિવ્યૂ ({Object.keys(reviewedQuestions).length})
@@ -2103,7 +2103,7 @@ function DesktopPalette({ total, currentIndex, answers, questions, reviewedQuest
           <span style={{ width: 9, height: 9, borderRadius: '50%', background: '#2D493B', flexShrink: 0 }} /> ચાલુ (Current)
         </span>
         <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-          <span style={{ width: 9, height: 9, borderRadius: '50%', background: '#FF7F50', flexShrink: 0 }} /> જવાબ આપેલ
+          <span style={{ width: 9, height: 9, borderRadius: '50%', background: '#2563eb', flexShrink: 0 }} /> જવાબ આપેલ
         </span>
         <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
           <span style={{ width: 9, height: 9, borderRadius: '50%', background: '#2D493B', flexShrink: 0 }} /> રિવ્યૂ (Review)
@@ -2167,7 +2167,7 @@ function DesktopPalette({ total, currentIndex, answers, questions, reviewedQuest
       <div style={{ borderTop: '1px solid #2D493B', paddingTop: 10, display: 'flex', flexDirection: 'column', gap: 4 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: '#2D493B' }}>
           <span>✅ ઉત્તર આપેલ (Answered)</span>
-          <strong style={{ color: '#FF7F50' }}>{answeredCount}</strong>
+          <strong style={{ color: '#2563eb' }}>{answeredCount}</strong>
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: '#2D493B' }}>
           <span>🟣 પુનર્વિચાર (Marked Review)</span>
@@ -2175,7 +2175,7 @@ function DesktopPalette({ total, currentIndex, answers, questions, reviewedQuest
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: '#2D493B' }}>
           <span>⬜ બાકી (Pending)</span>
-          <strong style={{ color: '#FF7F50' }}>{pendingCount}</strong>
+          <strong style={{ color: '#2563eb' }}>{pendingCount}</strong>
         </div>
         {isPerQuestionTimer && lockedCount > 0 && (
           <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: '#2D493B' }}>

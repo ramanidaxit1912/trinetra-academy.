@@ -529,7 +529,7 @@ export default function ExamPage() {
       ].filter(o => o.text || o.img);
 
       return `
-        <div style="margin-bottom:20px;padding:14px 16px;border:2px solid ${isCorrect===true?'#F3EADB':isCorrect===false?'#FF7F50':'#2D493B'};border-radius:10px;background:${isCorrect===true?'#F3EADB':isCorrect===false?'#F3EADB':'#2D493B'};page-break-inside:avoid;">
+        <div style="margin-bottom:20px;padding:14px 16px;border:2px solid ${isCorrect===true?'#F3EADB':isCorrect===false?'#2563eb':'#2D493B'};border-radius:10px;background:${isCorrect===true?'#F3EADB':isCorrect===false?'#F3EADB':'#2D493B'};page-break-inside:avoid;">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;gap:10px;">
             <div style="font-weight:800;font-size:14.5px;color:#F3EADB;flex:1;line-height:1.5;">પ્રશ્ન ${idx+1}: ${qText}</div>
             <span style="font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:14px;background:${isCorrect===true?'#F3EADB':isCorrect===false?'#F3EADB':'#2D493B'};color:${isCorrect===true?'#2D493B':isCorrect===false?'#2D493B':'#2D493B'};white-space:nowrap;flex-shrink:0;">
@@ -550,8 +550,8 @@ export default function ExamPage() {
               const isSel = studentAns === o.key;
               const isTgt = correctOpt === o.key;
               let bg='#ffffff',bdr='1.5px solid #2D493B',kc='#2D493B',badge='';
-              if(isTgt){bg='#F3EADB';bdr='2px solid #FF7F50';kc='#2D493B';badge='&nbsp;<strong style="font-size:11px;color:#2D493B;background:#F3EADB;padding:1px 7px;border-radius:10px;">[🎯 સાચો જવાબ]</strong>';}
-              if(isSel&&isCorrect!==true){bg='#F3EADB';bdr='2px solid #FF7F50';kc='#2D493B';badge='&nbsp;<strong style="font-size:11px;color:#2D493B;background:#F3EADB;padding:1px 7px;border-radius:10px;">[✕ તમે પસંદ કરેલ]</strong>';}
+              if(isTgt){bg='#F3EADB';bdr='2px solid #2563eb';kc='#2D493B';badge='&nbsp;<strong style="font-size:11px;color:#2D493B;background:#F3EADB;padding:1px 7px;border-radius:10px;">[🎯 સાચો જવાબ]</strong>';}
+              if(isSel&&isCorrect!==true){bg='#F3EADB';bdr='2px solid #2563eb';kc='#2D493B';badge='&nbsp;<strong style="font-size:11px;color:#2D493B;background:#F3EADB;padding:1px 7px;border-radius:10px;">[✕ તમે પસંદ કરેલ]</strong>';}
               if(isSel&&isCorrect===true){badge='&nbsp;<strong style="font-size:11px;color:#2D493B;background:#F3EADB;padding:1px 7px;border-radius:10px;">[✓ તમારો સાચો જવાબ]</strong>';}
               return `
                 <div style="display:flex;flex-direction:column;padding:9px 13px;border:${bdr};background:${bg};border-radius:8px;font-size:13.5px;color:#ffffff;gap:6px;">
@@ -662,7 +662,7 @@ export default function ExamPage() {
                     style={{
                       paddingRight: form.mobile.length === 10 ? 40 : 12,
                       border: form.mobile.length === 10
-                        ? validateIndianMobile(form.mobile).isValid ? '2px solid #FF7F50' : '2px solid #FF7F50'
+                        ? validateIndianMobile(form.mobile).isValid ? '2px solid #2563eb' : '2px solid #2563eb'
                         : undefined,
                       background: form.mobile.length === 10
                         ? validateIndianMobile(form.mobile).isValid ? '#F3EADB' : '#F3EADB'
@@ -671,7 +671,7 @@ export default function ExamPage() {
                     required
                   />
                   {form.mobile.length === 10 && validateIndianMobile(form.mobile).isValid && (
-                    <span style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', color: '#FF7F50', fontWeight: 900, fontSize: '1.1rem' }}>
+                    <span style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', color: '#2563eb', fontWeight: 900, fontSize: '1.1rem' }}>
                       ✓
                     </span>
                   )}
@@ -684,13 +684,13 @@ export default function ExamPage() {
               </div>
               {error && (
                 <div style={{ marginBottom: 14 }}>
-                  <p style={{ color: '#FF7F50', fontSize: '0.88rem', margin: '0 0 10px 0', fontWeight: 600 }}>{error}</p>
+                  <p style={{ color: '#2563eb', fontSize: '0.88rem', margin: '0 0 10px 0', fontWeight: 600 }}>{error}</p>
                   {(error.includes('મર્યાદા') || error.includes('Master PIN') || error.includes('શિક્ષક')) && (
                     <button
                       type="button"
                       onClick={() => setStep(STEPS.OTP)}
                       style={{
-                        background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
+                        background: 'linear-gradient(135deg, #2563eb, #2D493B)',
                         border: 'none',
                         color: 'white',
                         padding: '10px 14px',
@@ -731,7 +731,7 @@ export default function ExamPage() {
             {devOtp && (
               <div style={{ 
                 background: 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)', 
-                border: '2px dashed #FF7F50', 
+                border: '2px dashed #2563eb', 
                 borderRadius: 12, 
                 padding: '12px 14px', 
                 marginBottom: 18, 
@@ -755,7 +755,7 @@ export default function ExamPage() {
                 style={{ textAlign: 'center', fontSize: '1.4rem', letterSpacing: '0.3em', marginBottom: 16 }}
                 required
               />
-              {error && <p style={{ color: '#FF7F50', fontSize: '0.88rem', marginBottom: 12 }}>{error}</p>}
+              {error && <p style={{ color: '#2563eb', fontSize: '0.88rem', marginBottom: 12 }}>{error}</p>}
               <button type="submit" className="btn-primary" style={{ width: '100%', justifyContent: 'center' }} disabled={loading}>
                 {loading ? '⏳ Verifying...' : '✅ Verify & ટેસ્ટ શરૂ'}
               </button>
@@ -984,7 +984,7 @@ export default function ExamPage() {
                   padding: '16px 14px',
                   borderRadius: 14,
                   border: '1.5px solid #F3EADB',
-                  boxShadow: '0 6px 18px rgba(255, 127, 80, 0.12)',
+                  boxShadow: '0 6px 18px rgba(37, 99, 235, 0.12)',
                   display: 'flex',
                   alignItems: 'center',
                   gap: 12,
@@ -996,14 +996,14 @@ export default function ExamPage() {
                     width: 44,
                     height: 44,
                     borderRadius: 12,
-                    background: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
+                    background: 'linear-gradient(135deg, #2563eb, #2563eb)',
                     color: '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     fontSize: '1.35rem',
                     flexShrink: 0,
-                    boxShadow: '0 4px 12px rgba(255, 127, 80, 0.3)'
+                    boxShadow: '0 4px 12px rgba(37, 99, 235, 0.3)'
                   }}>
                     🎯
                   </div>
@@ -1018,7 +1018,7 @@ export default function ExamPage() {
                       display: 'inline-flex',
                       alignItems: 'center',
                       marginTop: 3,
-                      background: 'rgba(255, 127, 80, 0.14)',
+                      background: 'rgba(37, 99, 235, 0.14)',
                       color: '#2D493B',
                       fontSize: '0.64rem',
                       fontWeight: 800,
@@ -1049,7 +1049,7 @@ export default function ExamPage() {
                       width: 44,
                       height: 44,
                       borderRadius: 12,
-                      background: 'linear-gradient(135deg, #2D493B, #FF7F50)',
+                      background: 'linear-gradient(135deg, #2D493B, #2563eb)',
                       color: '#ffffff',
                       display: 'flex',
                       alignItems: 'center',
@@ -1088,15 +1088,15 @@ export default function ExamPage() {
               {/* ⚡ RESUME PREVIOUS UNFINISHED TEST BANNER ⚡ */}
               {resumableSession && (
                 <div className="card animate-fade-in" style={{
-                  background: 'linear-gradient(135deg, rgba(30,58,138,0.06), rgba(255, 127, 80,0.12))',
-                  border: '2px solid #FF7F50',
+                  background: 'linear-gradient(135deg, rgba(30,58,138,0.06), rgba(37, 99, 235,0.12))',
+                  border: '2px solid #2563eb',
                   borderRadius: 14,
                   padding: '18px 20px',
                   marginBottom: 22,
-                  boxShadow: '0 6px 20px rgba(255, 127, 80,0.15)'
+                  boxShadow: '0 6px 20px rgba(37, 99, 235,0.15)'
                 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8, flexWrap: 'wrap' }}>
-                    <div style={{ width: 44, height: 44, borderRadius: 12, background: '#FF7F50', color: '#000000', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', flexShrink: 0 }}>
+                    <div style={{ width: 44, height: 44, borderRadius: 12, background: '#2563eb', color: '#000000', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', flexShrink: 0 }}>
                       ⚡
                     </div>
                     <div>
@@ -1118,14 +1118,14 @@ export default function ExamPage() {
                       }}
                       className="btn-primary"
                       style={{
-                        background: 'linear-gradient(135deg,#FF7F50,#FF7F50)',
+                        background: 'linear-gradient(135deg,#2563eb,#2563eb)',
                         padding: '11px 22px',
                         fontSize: '0.95rem',
                         fontWeight: 900,
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 6,
-                        boxShadow: '0 4px 16px rgba(255, 127, 80,0.35)',
+                        boxShadow: '0 4px 16px rgba(37, 99, 235,0.35)',
                         cursor: 'pointer'
                       }}
                     >
@@ -1149,7 +1149,7 @@ export default function ExamPage() {
                       }}
                       style={{
                         background: '#F3EADB',
-                        border: '1.5px solid #FF7F50',
+                        border: '1.5px solid #2563eb',
                         color: '#2D493B',
                         padding: '11px 16px',
                         borderRadius: 10,
@@ -1181,7 +1181,7 @@ export default function ExamPage() {
                         📌 આ કસોટી માટેના ચોક્કસ નિયમો & માર્ગદર્શિકા:
                       </h4>
                       {hasOptionE ? (
-                        <span style={{ background: '#F3EADB', color: '#2D493B', border: '1px solid #FF7F50', padding: '3px 10px', borderRadius: 12, fontSize: '0.72rem', fontWeight: 900 }}>
+                        <span style={{ background: '#F3EADB', color: '#2D493B', border: '1px solid #2563eb', padding: '3px 10px', borderRadius: 12, fontSize: '0.72rem', fontWeight: 900 }}>
                           🎯 TAT ૫-ઓપ્શન પદ્ધતિ
                         </span>
                       ) : (
@@ -1221,7 +1221,7 @@ export default function ExamPage() {
 
                       {/* Rule 3: Negative Marking */}
                       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <span style={{ color: hasNeg ? '#2D493B' : '#FF7F50', fontWeight: 900 }}>{ruleNum++}.</span>
+                        <span style={{ color: hasNeg ? '#2D493B' : '#2563eb', fontWeight: 900 }}>{ruleNum++}.</span>
                         <span>
                           <strong>નેગેટિવ માર્કિંગ (Negative Marking):</strong>{' '}
                           {hasNeg ? (
@@ -1295,7 +1295,7 @@ export default function ExamPage() {
                   onClick={handleStartExamAfterRules}
                   disabled={!agreeRules}
                   className="btn-primary"
-                  style={{ flex: 1, justifyContent: 'center', padding: '14px 20px', fontSize: '1.05rem', background: agreeRules ? 'linear-gradient(135deg,#FF7F50,#FF7F50)' : '#2D493B', cursor: agreeRules ? 'pointer' : 'not-allowed', boxShadow: agreeRules ? '0 4px 16px rgba(255, 127, 80,0.3)' : 'none' }}>
+                  style={{ flex: 1, justifyContent: 'center', padding: '14px 20px', fontSize: '1.05rem', background: agreeRules ? 'linear-gradient(135deg,#2563eb,#2563eb)' : '#2D493B', cursor: agreeRules ? 'pointer' : 'not-allowed', boxShadow: agreeRules ? '0 4px 16px rgba(37, 99, 235,0.3)' : 'none' }}>
                   🚀 હવે કસોટી શરૂ કરો (Start Exam Now) →
                 </button>
               </div>
@@ -1316,7 +1316,7 @@ export default function ExamPage() {
             <h2 className="gu-text" style={{ fontWeight: 800, color: '#2D493B', fontSize: '1.3rem' }}>
               ટેસ્ટ પૂરો! શ્રેષ્ઠ પ્રયાસ!
             </h2>
-            <p className="gu-text" style={{ color: '#FF7F50', marginTop: 6 }}>
+            <p className="gu-text" style={{ color: '#2563eb', marginTop: 6 }}>
               {questions.filter(q => q.type === 'descriptive').length > 0
                 ? 'Descriptive questions ના જવાબ ની ફોટો upload કરો.'
                 : 'MCQ answers save થઈ ગઈ. Submit કરો!'}
@@ -1329,7 +1329,7 @@ export default function ExamPage() {
             </div>
           )}
 
-          {error && <p style={{ color: '#FF7F50', fontWeight: 600, marginBottom: 12, textAlign: 'center' }}>{error}</p>}
+          {error && <p style={{ color: '#2563eb', fontWeight: 600, marginBottom: 12, textAlign: 'center' }}>{error}</p>}
 
           <button className="btn-primary" style={{ width: '100%', justifyContent: 'center', fontSize: '1.05rem', padding: '14px' }} onClick={handleFinalSubmit} disabled={loading}>
             {loading ? '⏳ Submitting...' : '🏁 Final Submit →'}
@@ -1346,7 +1346,7 @@ export default function ExamPage() {
       {submitSuccess && (
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(255, 255, 255, 0.86)', backdropFilter: 'blur(8px)', zIndex: 1000, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }}>
           <div className="card animate-fade-in" style={{ maxWidth: 440, width: '100%', background: 'white', borderRadius: 20, padding: '32px 24px', textAlign: 'center', boxShadow: '0 20px 50px rgba(0,0,0,0.3)', border: '2px solid #F3EADB' }}>
-            <div style={{ width: 72, height: 72, borderRadius: '50%', background: 'linear-gradient(135deg,#FF7F50,#FF7F50)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2.5rem', margin: '0 auto 16px', boxShadow: '0 8px 24px rgba(255, 127, 80,0.35)' }}>
+            <div style={{ width: 72, height: 72, borderRadius: '50%', background: 'linear-gradient(135deg,#2563eb,#2563eb)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2.5rem', margin: '0 auto 16px', boxShadow: '0 8px 24px rgba(37, 99, 235,0.35)' }}>
               ✓
             </div>
             <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#2D493B', margin: '0 0 8px' }}>
@@ -1362,7 +1362,7 @@ export default function ExamPage() {
 
             {/* PDF Download Button */}
             <button onClick={handleDownloadExamPDF}
-              style={{ width: '100%', justifyContent: 'center', padding: '13px', fontSize: '1rem', background: 'linear-gradient(135deg,#2D493B,#FF7F50)', color: 'white', border: 'none', borderRadius: 12, fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 8, marginBottom: 10, boxShadow: '0 4px 16px rgba(255, 127, 80,0.3)' }}>
+              style={{ width: '100%', justifyContent: 'center', padding: '13px', fontSize: '1rem', background: 'linear-gradient(135deg,#2D493B,#2563eb)', color: 'white', border: 'none', borderRadius: 12, fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 8, marginBottom: 10, boxShadow: '0 4px 16px rgba(37, 99, 235,0.3)' }}>
               📄 પ્રશ્ન-જવાબ PDF ડાઉનલોડ કરો
             </button>
 
@@ -1386,7 +1386,7 @@ export default function ExamPage() {
             padding: '32px 24px',
             textAlign: 'center',
             boxShadow: '0 25px 60px rgba(79,70,229,0.4), 0 0 40px rgba(129,140,248,0.25)',
-            border: '2px solid #FF7F50',
+            border: '2px solid #2563eb',
             color: '#2D493B'
           }}>
             <div style={{
@@ -1406,7 +1406,7 @@ export default function ExamPage() {
 
             <span style={{
               background: 'rgba(239,68,68,0.2)',
-              color: '#FF7F50',
+              color: '#2563eb',
               border: '1px solid rgba(239,68,68,0.4)',
               fontSize: '0.76rem',
               fontWeight: 900,
@@ -1424,7 +1424,7 @@ export default function ExamPage() {
 
             <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 12, padding: '12px 14px', marginBottom: 16, border: '1px solid rgba(0, 0, 0, 0.12)' }}>
               <div style={{ color: '#2D493B', fontSize: '0.74rem', fontWeight: 700 }}>કસોટીનું નામ:</div>
-              <div style={{ color: '#FF7F50', fontSize: '0.98rem', fontWeight: 900, marginTop: 2 }}>{enrolledLockModal.testName}</div>
+              <div style={{ color: '#2563eb', fontSize: '0.98rem', fontWeight: 900, marginTop: 2 }}>{enrolledLockModal.testName}</div>
             </div>
 
             <p style={{ color: '#2D493B', fontSize: '0.88rem', lineHeight: 1.6, margin: '0 0 24px' }}>
@@ -1456,7 +1456,7 @@ export default function ExamPage() {
                 rel="noreferrer"
                 style={{
                   flex: 1.5,
-                  background: 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 100%)',
+                  background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                   color: 'white',
                   textDecoration: 'none',
                   padding: '13px',
@@ -1467,7 +1467,7 @@ export default function ExamPage() {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: 8,
-                  boxShadow: '0 4px 16px rgba(255, 127, 80,0.4)'
+                  boxShadow: '0 4px 16px rgba(37, 99, 235,0.4)'
                 }}>
                 💬 WhatsApp પર સંપર્ક કરો
               </a>

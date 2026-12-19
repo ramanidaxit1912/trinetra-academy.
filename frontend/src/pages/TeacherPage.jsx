@@ -178,7 +178,7 @@ export default function TeacherPage() {
           borderRadius: 24,
           border: 'none',
           boxShadow: isVaultOpening
-            ? '0 0 80px rgba(255, 127, 80, 0.8), 0 0 120px rgba(234, 179, 8, 0.5)'
+            ? '0 0 80px rgba(37, 99, 235, 0.8), 0 0 120px rgba(234, 179, 8, 0.5)'
             : 'none',
           textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)',
           position: 'relative',
@@ -198,7 +198,7 @@ export default function TeacherPage() {
               background: '#ffffff',
               padding: 6,
               overflow: 'hidden',
-              boxShadow: isVaultOpening ? '0 0 50px #FF7F50' : undefined
+              boxShadow: isVaultOpening ? '0 0 50px #2563eb' : undefined
             }}
           >
             <div className="teacher-shield-ring" />
@@ -220,7 +220,7 @@ export default function TeacherPage() {
             {isVaultOpening ? '🔓 ACCESS GRANTED: વૉલ્ટ અનલોક થઈ રહ્યું છે...' : 'ત્રિનેત્ર સુરક્ષિત એડમિન પોર્ટલ'}
           </h2>
           
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: isVaultOpening ? '#FF7F50' : '#F3EADB', color: isVaultOpening ? '#000000' : '#2D493B', border: '1.5px solid #2D493B', padding: '4px 14px', borderRadius: 20, fontSize: '0.76rem', fontWeight: 800, marginTop: 8, textShadow: 'none' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: isVaultOpening ? '#2563eb' : '#F3EADB', color: isVaultOpening ? '#000000' : '#2D493B', border: '1.5px solid #2D493B', padding: '4px 14px', borderRadius: 20, fontSize: '0.76rem', fontWeight: 800, marginTop: 8, textShadow: 'none' }}>
             <ShieldCheck size={14} color={isVaultOpening ? '#000000' : '#2D493B'} />
             {isVaultOpening ? '🌟 BIOMETRIC SUCCESSFUL' : step === 'credentials' ? 'સ્ટેપ ૧: Credentials & Master PIN' : 'સ્ટેપ ૨: 2FA એડમિન OTP ઓથેન્ટિકેશન'}
           </div>
@@ -233,7 +233,7 @@ export default function TeacherPage() {
             {/* 1. Username */}
             <div style={{ marginBottom: 16 }}>
               <label style={{ fontWeight: 800, fontSize: '0.84rem', color: '#FFFFFF', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
-                <User size={14} color="#FF7F50" /> એડમિન યુઝરનેમ (Username) *
+                <User size={14} color="#2563eb" /> એડમિન યુઝરનેમ (Username) *
               </label>
               <input
                 className="input-dark"
@@ -255,7 +255,7 @@ export default function TeacherPage() {
             {/* 2. Password */}
             <div style={{ marginBottom: 18 }}>
               <label style={{ fontWeight: 800, fontSize: '0.84rem', color: '#FFFFFF', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
-                <Lock size={14} color="#FF7F50" /> ગુપ્ત પાસવર્ડ (Password) *
+                <Lock size={14} color="#2563eb" /> ગુપ્ત પાસવર્ડ (Password) *
               </label>
               <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
                 <input
@@ -300,7 +300,7 @@ export default function TeacherPage() {
             <div style={{ marginBottom: 22 }}>
               <label style={{ fontWeight: 800, fontSize: '0.84rem', color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
                 <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <Key size={14} color="#FF7F50" /> ૬-અંકનો સિક્રેટ Master PIN *
+                  <Key size={14} color="#2563eb" /> ૬-અંકનો સિક્રેટ Master PIN *
                 </span>
               </label>
 
@@ -352,7 +352,7 @@ export default function TeacherPage() {
             {error && (
               <div style={{
                 background: 'rgba(239, 68, 68, 0.15)',
-                color: '#FF7F50',
+                color: '#2563eb',
                 padding: '11px 14px',
                 borderRadius: 12,
                 fontSize: '0.86rem',
@@ -404,7 +404,7 @@ export default function TeacherPage() {
             
             <div style={{
               background: 'rgba(0, 0, 0, 0.35)',
-              border: '1px solid rgba(255, 127, 80, 0.45)',
+              border: '1px solid rgba(37, 99, 235, 0.45)',
               borderRadius: 14,
               padding: '14px',
               marginBottom: 18,
@@ -412,10 +412,10 @@ export default function TeacherPage() {
               color: '#FFFFFF'
             }}>
               <div style={{ fontSize: '0.9rem', fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
-                <Fingerprint size={18} color="#FF7F50" /> 2FA બાયોમેટ્રિક ઓથેન્ટિકેશન
+                <Fingerprint size={18} color="#2563eb" /> 2FA બાયોમેટ્રિક ઓથેન્ટિકેશન
               </div>
               <div style={{ fontSize: '0.82rem', color: '#F3EADB', marginTop: 4 }}>
-                ડિરેક્ટર મોબાઈલ <strong style={{ color: '#FF7F50' }}>{adminMobile}</strong> પર OTP મોકલાયો છે.
+                ડિરેક્ટર મોબાઈલ <strong style={{ color: '#2563eb' }}>{adminMobile}</strong> પર OTP મોકલાયો છે.
               </div>
             </div>
 
@@ -439,7 +439,7 @@ export default function TeacherPage() {
             {/* Visual OTP Input Pods */}
             <div style={{ marginBottom: 20 }}>
               <label style={{ fontWeight: 800, fontSize: '0.84rem', color: '#FFFFFF', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
-                <Smartphone size={14} color="#FF7F50" /> ૬-અંકનો 2FA Security OTP દાખલ કરો *
+                <Smartphone size={14} color="#2563eb" /> ૬-અંકનો 2FA Security OTP દાખલ કરો *
               </label>
 
               <div style={{ position: 'relative', marginBottom: 10 }}>
@@ -459,9 +459,9 @@ export default function TeacherPage() {
                         key={idx}
                         className={`pin-pod-box ${isActive ? 'active' : ''} ${isFilled ? 'filled' : ''}`}
                         style={{
-                          borderColor: isFilled ? '#FF7F50' : isActive ? '#2D493B' : 'rgba(0, 0, 0, 0.12)',
-                          color: isFilled ? '#FF7F50' : 'white',
-                          background: isFilled ? 'rgba(255, 127, 80, 0.15)' : undefined
+                          borderColor: isFilled ? '#2563eb' : isActive ? '#2D493B' : 'rgba(0, 0, 0, 0.12)',
+                          color: isFilled ? '#2563eb' : 'white',
+                          background: isFilled ? 'rgba(37, 99, 235, 0.15)' : undefined
                         }}
                       >
                         {isFilled ? digit : isActive ? '│' : ''}
@@ -495,7 +495,7 @@ export default function TeacherPage() {
             {error && (
               <div style={{
                 background: 'rgba(239, 68, 68, 0.15)',
-                color: '#FF7F50',
+                color: '#2563eb',
                 padding: '11px 14px',
                 borderRadius: 12,
                 fontSize: '0.86rem',
@@ -522,7 +522,7 @@ export default function TeacherPage() {
                 fontWeight: 900,
                 borderRadius: 14,
                 color: '#000000',
-                background: '#FF7F50',
+                background: '#2563eb',
                 border: '1.5px solid #2D493B',
                 boxShadow: '0 8px 25px rgba(0, 0, 0, 0.35)',
                 textShadow: 'none',
@@ -552,7 +552,7 @@ export default function TeacherPage() {
                 <button
                   type="button"
                   onClick={handleRequestOTP}
-                  style={{ background: 'none', border: 'none', color: '#FF7F50', cursor: 'pointer', fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}
+                  style={{ background: 'none', border: 'none', color: '#2563eb', cursor: 'pointer', fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}
                 >
                   🔄 ફરીથી 2FA OTP મોકલો
                 </button>

@@ -152,7 +152,7 @@ export default function ScorecardPage() {
         <div style={{ maxWidth: 540, margin: '60px auto', padding: '0 20px', textAlign: 'center' }}>
           <div style={{ background: '#ffffff', border: '1px solid rgba(239,68,68,0.3)', borderRadius: 20, padding: 32 }}>
             <div style={{ fontSize: '3rem', marginBottom: 12 }}>⚠️</div>
-            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#FF7F50', marginBottom: 10 }}>
+            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#2563eb', marginBottom: 10 }}>
               પરિણામ મળ્યું નથી
             </h2>
             <p style={{ color: '#2D493B', fontSize: '0.9rem', marginBottom: 24, lineHeight: 1.6 }}>
@@ -317,8 +317,8 @@ export default function ScorecardPage() {
 
       <style>{`
         @keyframes pulseGlow {
-          0%, 100% { box-shadow: 0 4px 18px rgba(255, 127, 80, 0.4); transform: translateY(0); }
-          50% { box-shadow: 0 8px 28px rgba(255, 127, 80, 0.65); transform: translateY(-1.5px); }
+          0%, 100% { box-shadow: 0 4px 18px rgba(37, 99, 235, 0.4); transform: translateY(0); }
+          50% { box-shadow: 0 8px 28px rgba(37, 99, 235, 0.65); transform: translateY(-1.5px); }
         }
         @keyframes shimmerSlide {
           0% { transform: translateX(-150%); }
@@ -488,16 +488,16 @@ export default function ScorecardPage() {
                   fontWeight: 800,
                   padding: '2px 8px',
                   borderRadius: 20,
-                  background: isPassing ? 'rgba(255, 127, 80,0.2)' : 'rgba(239,68,68,0.2)',
-                  color: isPassing ? '#2D493B' : '#FF7F50',
-                  border: `1px solid ${isPassing ? '#FF7F50' : '#FF7F50'}`
+                  background: isPassing ? 'rgba(37, 99, 235,0.2)' : 'rgba(239,68,68,0.2)',
+                  color: isPassing ? '#2D493B' : '#2563eb',
+                  border: `1px solid ${isPassing ? '#2563eb' : '#2563eb'}`
                 }}
               >
                 {isPassing ? '✓ ઉત્તીર્ણ (Pass)' : 'પ્રયાસ જરૂરી'}
               </span>
             </div>
             <div style={{ fontSize: '0.84rem', color: '#2D493B' }}>
-              વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#2D493B' : '#FF7F50', fontSize: '0.96rem' }}>{score}/{totalMarks} ({pct}%)</strong>
+              વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#2D493B' : '#2563eb', fontSize: '0.96rem' }}>{score}/{totalMarks} ({pct}%)</strong>
             </div>
           </div>
 
@@ -536,8 +536,8 @@ export default function ScorecardPage() {
               style={{
                 minHeight: 46,
                 background: downloadingPdf
-                  ? 'linear-gradient(135deg, #FF7F50 0%, #2D493B 100%)'
-                  : 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 55%, #2D493B 100%)',
+                  ? 'linear-gradient(135deg, #2563eb 0%, #2D493B 100%)'
+                  : 'linear-gradient(135deg, #2563eb 0%, #2563eb 55%, #2D493B 100%)',
                 border: '1.5px solid rgba(52, 211, 153, 0.45)',
                 color: '#ffffff',
                 padding: '8px 14px',
@@ -549,7 +549,7 @@ export default function ScorecardPage() {
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: 8,
-                boxShadow: '0 6px 22px rgba(255, 127, 80, 0.5)'
+                boxShadow: '0 6px 22px rgba(37, 99, 235, 0.5)'
               }}
             >
               {downloadingPdf ? (
@@ -599,7 +599,7 @@ export default function ScorecardPage() {
                   {submission.testName || 'કસોટી'}
                 </h3>
                 <p style={{ color: '#2D493B', fontSize: '0.84rem', margin: 0 }}>
-                  વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#2D493B' : '#FF7F50' }}>{score}/{totalMarks} ({pct}%)</strong>
+                  વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#2D493B' : '#2563eb' }}>{score}/{totalMarks} ({pct}%)</strong>
                 </p>
               </div>
 
@@ -641,7 +641,7 @@ export default function ScorecardPage() {
                 const isCorrect = item.isCorrect;
                 const isSkipped = item.isSkipped;
 
-                const statusColor = isCorrect ? '#FF7F50' : isSkipped ? '#FF7F50' : '#FF7F50';
+                const statusColor = isCorrect ? '#2563eb' : isSkipped ? '#2563eb' : '#2563eb';
                 const statusBadge = isCorrect ? '✓ સાચો જવાબ' : isSkipped ? '⏭️ છોડેલો પ્રશ્ન' : '✗ ખોટો જવાબ';
 
                 return (
@@ -649,7 +649,7 @@ export default function ScorecardPage() {
                     key={q.id || idx}
                     style={{
                       background: 'rgba(255, 255, 255, 0.86)',
-                      border: `1.5px solid ${isCorrect ? 'rgba(255, 127, 80,0.3)' : isSkipped ? 'rgba(245,158,11,0.3)' : 'rgba(239,68,68,0.3)'}`,
+                      border: `1.5px solid ${isCorrect ? 'rgba(37, 99, 235,0.3)' : isSkipped ? 'rgba(245,158,11,0.3)' : 'rgba(239,68,68,0.3)'}`,
                       borderRadius: 16,
                       padding: '16px 18px',
                       position: 'relative'
@@ -689,13 +689,13 @@ export default function ScorecardPage() {
                         let optColor = '#2D493B';
 
                         if (isCorrectChoice) {
-                          optBg = 'rgba(255, 127, 80,0.18)';
-                          optBorder = '#FF7F50';
+                          optBg = 'rgba(37, 99, 235,0.18)';
+                          optBorder = '#2563eb';
                           optColor = '#2D493B';
                         } else if (isStudentChoice && !isCorrect) {
                           optBg = 'rgba(239,68,68,0.18)';
-                          optBorder = '#FF7F50';
-                          optColor = '#FF7F50';
+                          optBorder = '#2563eb';
+                          optColor = '#2563eb';
                         }
 
                         return (
@@ -717,7 +717,7 @@ export default function ScorecardPage() {
                             <span style={{ fontWeight: 800, minWidth: 20 }}>({optKey})</span>
                             <span style={{ flex: 1 }}>{formatMathText(optText || (optKey === 'E' ? 'Not Attempted' : ''))}</span>
                             {isCorrectChoice && <span style={{ color: '#2D493B', fontWeight: 900 }}>✓ સાચો</span>}
-                            {isStudentChoice && !isCorrectChoice && <span style={{ color: '#FF7F50', fontWeight: 900 }}>✗ તમારો જવાબ</span>}
+                            {isStudentChoice && !isCorrectChoice && <span style={{ color: '#2563eb', fontWeight: 900 }}>✗ તમારો જવાબ</span>}
                           </div>
                         );
                       })}

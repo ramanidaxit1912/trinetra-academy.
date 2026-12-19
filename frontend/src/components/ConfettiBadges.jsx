@@ -12,7 +12,7 @@ export function ConfettiCanvas({ duration = 3500 }) {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
-    const colors = ['#2D493B', '#2D493B', '#2D493B', '#FF7F50', '#2D493B', '#2D493B'];
+    const colors = ['#2D493B', '#2D493B', '#2D493B', '#2563eb', '#2D493B', '#2D493B'];
     const particleCount = 75;
     const particles = [];
 
@@ -102,7 +102,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🥇',
       title: 'સુવર્ણ ટોપર (Gold Topper)',
       desc: '૮૫%+ શાનદાર સ્કોર પ્રાપ્ત કર્યો!',
-      grad: 'linear-gradient(135deg,#FF7F50,#2D493B)',
+      grad: 'linear-gradient(135deg,#2563eb,#2D493B)',
       border: '#2D493B',
       bg: '#F3EADB',
       color: '#2D493B'
@@ -139,7 +139,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
       icon: '🎯',
       title: 'ચોકસાઈ ચેમ્પિયન (90%+ Accuracy)',
       desc: 'અચૂક અને સચોટ જવાબો!',
-      grad: 'linear-gradient(135deg,#FF7F50,#2D493B)',
+      grad: 'linear-gradient(135deg,#2563eb,#2D493B)',
       border: '#F3EADB',
       bg: '#F3EADB',
       color: '#2D493B'

@@ -60,7 +60,7 @@ export default function ResultPage() {
               {loading ? '⏳' : '🔍'}
             </button>
           </form>
-          {error && <p style={{ color: '#FF7F50', marginTop: 12, fontWeight: 600, fontSize: '0.9rem' }}>{error}</p>}
+          {error && <p style={{ color: '#2563eb', marginTop: 12, fontWeight: 600, fontSize: '0.9rem' }}>{error}</p>}
         </div>
 
         {searched && submissions.length === 0 && (

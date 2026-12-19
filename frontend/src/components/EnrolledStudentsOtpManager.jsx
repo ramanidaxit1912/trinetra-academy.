@@ -278,15 +278,15 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         </div>
 
         <div style={{
-          background: 'linear-gradient(135deg, rgba(255, 127, 80, 0.1) 0%, rgba(255, 255, 255, 0.78) 100%)',
-          border: '1.5px solid rgba(255, 127, 80, 0.4)',
+          background: 'linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(255, 255, 255, 0.78) 100%)',
+          border: '1.5px solid rgba(37, 99, 235, 0.4)',
           borderRadius: 14,
           padding: '14px 16px',
-          boxShadow: '0 4px 14px rgba(255, 127, 80, 0.2)'
+          boxShadow: '0 4px 14px rgba(37, 99, 235, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
             <span style={{ color: '#2D493B', fontSize: '0.76rem', fontWeight: 800 }}>લૉગિન થયેલા (Active)</span>
-            <UserCheck size={18} color="#FF7F50" />
+            <UserCheck size={18} color="#2563eb" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#2D493B' }}>{loggedInCount}</div>
           <div style={{ color: '#2D493B', fontSize: '0.7rem' }}>એકાઉન્ટ બનાવી સક્રિય થયા</div>
@@ -301,7 +301,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
             <span style={{ color: '#2D493B', fontSize: '0.76rem', fontWeight: 800 }}>પ્રથમ લૉગિન બાકી</span>
-            <UserX size={18} color="#FF7F50" />
+            <UserX size={18} color="#2563eb" />
           </div>
           <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#2D493B' }}>{pendingCount}</div>
           <div style={{ color: '#2D493B', fontSize: '0.7rem' }}>હજુ સુધી લૉગિન નથી કર્યું</div>
@@ -315,10 +315,10 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
           boxShadow: '0 4px 14px rgba(45, 73, 59, 0.2)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-            <span style={{ color: '#FF7F50', fontSize: '0.76rem', fontWeight: 800 }}>લાઇવ / સક્રિય OTPs</span>
-            <KeyRound size={18} color="#FF7F50" />
+            <span style={{ color: '#2563eb', fontSize: '0.76rem', fontWeight: 800 }}>લાઇવ / સક્રિય OTPs</span>
+            <KeyRound size={18} color="#2563eb" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#FF7F50' }}>{activeOtpCount}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#2563eb' }}>{activeOtpCount}</div>
           <div style={{ color: '#2D493B', fontSize: '0.7rem' }}>હાલમાં માન્ય OTP કોડ્સ</div>
         </div>
       </div>
@@ -420,7 +420,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
               height: 38,
               padding: '0 16px',
               borderRadius: 10,
-              background: 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 100%)',
+              background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
               border: '1px solid rgba(255, 255, 255, 0.2)',
               color: '#ffffff',
               fontSize: '0.82rem',
@@ -429,7 +429,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
               display: 'inline-flex',
               alignItems: 'center',
               gap: 6,
-              boxShadow: '0 4px 12px rgba(255, 127, 80, 0.3)',
+              boxShadow: '0 4px 12px rgba(37, 99, 235, 0.3)',
               fontFamily: 'Hind Vadodara, sans-serif'
             }}
           >
@@ -525,7 +525,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             style={{
                               background: 'transparent',
                               border: 'none',
-                              color: copiedMobile === s.mobile ? '#FF7F50' : '#2D493B',
+                              color: copiedMobile === s.mobile ? '#2563eb' : '#2D493B',
                               cursor: 'pointer',
                               padding: 4,
                               display: 'inline-flex',
@@ -553,7 +553,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                                   : s.latestOtp.used
                                   ? '1px solid rgba(148, 163, 184, 0.3)'
                                   : '1px solid rgba(239, 68, 68, 0.4)',
-                                color: hasActiveOtp ? '#ffffff' : s.latestOtp.used ? '#2D493B' : '#FF7F50',
+                                color: hasActiveOtp ? '#ffffff' : s.latestOtp.used ? '#2D493B' : '#2563eb',
                                 fontSize: '1.05rem',
                                 fontWeight: 900,
                                 fontFamily: 'monospace',
@@ -576,9 +576,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                                   સક્રિય (Active)
                                 </span>
                               ) : s.latestOtp.used ? (
-                                <span style={{ color: '#FF7F50', fontWeight: 700 }}>✓ વપરાયેલ (Used)</span>
+                                <span style={{ color: '#2563eb', fontWeight: 700 }}>✓ વપરાયેલ (Used)</span>
                               ) : (
-                                <span style={{ color: '#FF7F50', fontWeight: 700 }}>⏰ સમય સમાપ્ત (Expired)</span>
+                                <span style={{ color: '#2563eb', fontWeight: 700 }}>⏰ સમય સમાપ્ત (Expired)</span>
                               )}
                               <span>•</span>
                               <span>{new Date(s.latestOtp.createdAt).toLocaleTimeString('gu-IN', { hour: '2-digit', minute: '2-digit' })}</span>
@@ -608,7 +608,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                                 marginTop: 3,
                                 background: 'rgba(234, 88, 12, 0.2)',
                                 border: '1px solid rgba(234, 88, 12, 0.4)',
-                                color: '#FF7F50',
+                                color: '#2563eb',
                                 fontSize: '0.68rem',
                                 fontWeight: 800,
                                 padding: '1px 6px',
@@ -674,9 +674,9 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             disabled={!s.isRegistered || actionLoadingId === `session_${s.id}`}
                             title={s.isRegistered ? "સિંગલ ડિવાઇસ લૉગિન અનલોક કરો" : "વિદ્યાર્થી હજુ રજીસ્ટર્ડ નથી"}
                             style={{
-                              background: s.isRegistered ? 'rgba(255, 127, 80, 0.12)' : 'rgba(0, 0, 0, 0.06)',
-                              border: s.isRegistered ? '1px solid rgba(255, 127, 80, 0.3)' : '1px solid rgba(0, 0, 0, 0.06)',
-                              color: s.isRegistered ? '#FF7F50' : '#2D493B',
+                              background: s.isRegistered ? 'rgba(37, 99, 235, 0.12)' : 'rgba(0, 0, 0, 0.06)',
+                              border: s.isRegistered ? '1px solid rgba(37, 99, 235, 0.3)' : '1px solid rgba(0, 0, 0, 0.06)',
+                              color: s.isRegistered ? '#2563eb' : '#2D493B',
                               padding: '6px 10px',
                               borderRadius: 8,
                               fontSize: '0.74rem',
@@ -699,8 +699,8 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                             title="SMS/WhatsApp મોડું થાય તો Master PIN (191219) એક્સેસ આપો"
                             style={{
                               background: isMasterAllowed ? 'rgba(234, 88, 12, 0.25)' : 'rgba(0, 0, 0, 0.06)',
-                              border: isMasterAllowed ? '1px solid #FF7F50' : '1px solid rgba(0, 0, 0, 0.12)',
-                              color: isMasterAllowed ? '#FF7F50' : '#2D493B',
+                              border: isMasterAllowed ? '1px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.12)',
+                              color: isMasterAllowed ? '#2563eb' : '#2D493B',
                               padding: '6px 10px',
                               borderRadius: 8,
                               fontSize: '0.74rem',

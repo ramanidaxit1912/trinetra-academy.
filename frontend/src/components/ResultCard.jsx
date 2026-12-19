@@ -33,10 +33,10 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
   const avgTimePerQ = answeredQuestions.length > 0 ? (totalTimeSpent / answeredQuestions.length) : 0;
 
   const getGrade = (pct) => {
-    if (pct >= 90) return { label: 'A+ Outstanding!', color: '#FF7F50' };
+    if (pct >= 90) return { label: 'A+ Outstanding!', color: '#2563eb' };
     if (pct >= 75) return { label: 'A Very Good!', color: '#2D493B' };
     if (pct >= 60) return { label: 'B Pass!', color: '#2D493B' };
-    return { label: 'C Need Improvement', color: '#FF7F50' };
+    return { label: 'C Need Improvement', color: '#2563eb' };
   };
 
   const grade = percentage != null ? getGrade(percentage) : null;
@@ -48,14 +48,14 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
       {isPassing && <ConfettiCanvas duration={4000} />}
 
       {/* Score Banner */}
-      <div className="card" style={{ padding: '32px 24px', textAlign: 'center', marginBottom: 20, background: isPassing ? 'linear-gradient(135deg,#F3EADB,#F3EADB)' : 'linear-gradient(135deg,#F3EADB,#F3EADB)', border: isPassing ? '2px solid #2D493B' : '2px solid #FF7F50' }}>
+      <div className="card" style={{ padding: '32px 24px', textAlign: 'center', marginBottom: 20, background: isPassing ? 'linear-gradient(135deg,#F3EADB,#F3EADB)' : 'linear-gradient(135deg,#F3EADB,#F3EADB)', border: isPassing ? '2px solid #2D493B' : '2px solid #2563eb' }}>
         <div style={{ fontSize: '3.5rem', marginBottom: 8 }}>
           {isPassing ? '🎉' : '📖'}
         </div>
 
         {percentage != null ? (
           <>
-            <div style={{ fontSize: '3rem', fontWeight: 900, color: isPassing ? '#FF7F50' : '#FF7F50', lineHeight: 1.2, marginBottom: 4 }}>
+            <div style={{ fontSize: '3rem', fontWeight: 900, color: isPassing ? '#2563eb' : '#2563eb', lineHeight: 1.2, marginBottom: 4 }}>
               {mcqScore} / {totalMCQ}
             </div>
             <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#F3EADB', marginBottom: 8 }}>
@@ -135,7 +135,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                 <div key={q.id} style={{
                   padding: '14px 16px', borderRadius: 12,
                   background: isCorrect ? '#F3EADB' : isWrong ? '#F3EADB' : '#2D493B',
-                  border: `1.5px solid ${isCorrect ? '#F3EADB' : isWrong ? '#FF7F50' : '#2D493B'}`
+                  border: `1.5px solid ${isCorrect ? '#F3EADB' : isWrong ? '#2563eb' : '#2D493B'}`
                 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10, marginBottom: 10 }}>
                     <div className="gu-text" style={{ fontSize: '0.92rem', fontWeight: 800, color: '#F3EADB', flex: 1 }}>
@@ -179,7 +179,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
                           badge = <span style={{ color: '#2D493B', fontWeight: 800, fontSize: '0.75rem', marginLeft: 6 }}>[✓ તમારો સાચો જવાબ]</span>;
                         } else {
                           bg = '#F3EADB';
-                          bdr = '#FF7F50';
+                          bdr = '#2563eb';
                           badge = <span style={{ color: '#2D493B', fontWeight: 800, fontSize: '0.75rem', marginLeft: 6 }}>[✕ તમે પસંદ કરેલ]</span>;
                         }
                       }
@@ -215,7 +215,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
         <div className="card" style={{ padding: 20, marginBottom: 20, background: '#F3EADB', border: '1px solid #2D493B' }}>
           <h3 style={{ fontWeight: 700, color: '#2D493B', marginBottom: 10 }}>📋 Teacher Evaluation</h3>
           <div style={{ fontSize: '1rem' }}>
-            <span style={{ color: '#FF7F50', fontWeight: 700 }}>Marks: {result.teacherMarks}</span>
+            <span style={{ color: '#2563eb', fontWeight: 700 }}>Marks: {result.teacherMarks}</span>
           </div>
           {result.remarks && (
             <p className="gu-text" style={{ color: '#ffffff', marginTop: 8, fontStyle: 'italic' }}>

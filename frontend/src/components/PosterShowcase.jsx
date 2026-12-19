@@ -17,7 +17,7 @@ const POSTERS = [
     desc: 'ચેપ્ટર વાઈઝ ઓનલાઈન MCQ ટેસ્ટ + કૂતૂહલ & પાઠ્યપુસ્તક PDF',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagColor: '#FF7F50',
+    tagColor: '#2563eb',
     features: ['કૂતૂહલ Coverage', 'Chapter-wise Test', 'Full PDF Material'],
     wa: 'I want TET-2 Science Test Series Rs.149',
   },
@@ -78,7 +78,7 @@ export default function PosterShowcase({ onPosterClick }) {
             >
               
               {p.badge && (
-                <div style={{ position: 'absolute', top: 12, left: 12, background: '#FF7F50', color: '#000000', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
+                <div style={{ position: 'absolute', top: 12, left: 12, background: '#2563eb', color: '#000000', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
                   {p.badge}
                 </div>
               )}
@@ -103,7 +103,7 @@ export default function PosterShowcase({ onPosterClick }) {
                   <ul style={{ listStyle: 'none', marginBottom: 16, padding: 0 }}>
                     {p.features.map((f, j) => (
                       <li key={j} style={{ color: '#2D493B', fontSize: '0.84rem', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 6 }}>
-                        <span style={{ color: '#FF7F50', fontWeight: 800 }}>✓</span> {f}
+                        <span style={{ color: '#2563eb', fontWeight: 800 }}>✓</span> {f}
                       </li>
                     ))}
                   </ul>
@@ -112,7 +112,7 @@ export default function PosterShowcase({ onPosterClick }) {
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(0, 0, 0, 0.12)' }}>
                     {p.oldPrice && <span style={{ textDecoration: 'line-through', color: '#2D493B', fontSize: '0.92rem' }}>{p.oldPrice}</span>}
-                    <span style={{ fontSize: '1.45rem', fontWeight: 900, color: '#FF7F50' }}>{p.price}</span>
+                    <span style={{ fontSize: '1.45rem', fontWeight: 900, color: '#2563eb' }}>{p.price}</span>
                   </div>
 
                   <a

@@ -90,7 +90,7 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
             </button>
             <button
               className="btn-primary"
-              style={{ background: 'linear-gradient(135deg,#FF7F50,#FF7F50)' }}
+              style={{ background: 'linear-gradient(135deg,#2563eb,#2563eb)' }}
               onClick={() => { if (inputRef.current) { inputRef.current.setAttribute('capture', 'environment'); inputRef.current.click(); } }}
             >
               <Upload size={18} /> File Upload
@@ -110,12 +110,12 @@ export default function PhotoAnswerUpload({ onPhotoReady }) {
             </div>
           )}
           {photoUrl && !uploading && (
-            <div style={{ color: '#FF7F50', fontWeight: 700, marginBottom: 12 }}>
+            <div style={{ color: '#2563eb', fontWeight: 700, marginBottom: 12 }}>
               ✅ ફોટો Upload સફળ!
             </div>
           )}
           {error && (
-            <div style={{ color: '#FF7F50', fontWeight: 600, marginBottom: 12 }}>{error}</div>
+            <div style={{ color: '#2563eb', fontWeight: 600, marginBottom: 12 }}>{error}</div>
           )}
           <button className="btn-danger" onClick={removePhoto} style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
             <Trash2 size={16} /> ફોટો દૂર કરો

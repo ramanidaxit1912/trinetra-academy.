@@ -106,7 +106,7 @@ export default function PragatiPage() {
             <button
               onClick={handleDownloadPdf}
               disabled={downloadingPdf}
-              style={{ background: 'linear-gradient(135deg, #FF7F50, #FF7F50)', border: 'none', color: '#ffffff', padding: '8px 20px', borderRadius: 10, fontSize: '0.88rem', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 6, boxShadow: '0 4px 14px rgba(255, 127, 80,0.35)' }}
+              style={{ background: 'linear-gradient(135deg, #2563eb, #2563eb)', border: 'none', color: '#ffffff', padding: '8px 20px', borderRadius: 10, fontSize: '0.88rem', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 6, boxShadow: '0 4px 14px rgba(37, 99, 235,0.35)' }}
             >
               {downloadingPdf ? '⏳ PDF તૈયાર થઈ રહી છે...' : '📥 Download Pragati PDF'}
             </button>

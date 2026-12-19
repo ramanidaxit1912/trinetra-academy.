@@ -28,7 +28,7 @@ const DEFAULT_CAROUSEL = [
     badge: '50% OFF',
     price: '₹149',
     oldPrice: '₹299',
-    tagColor: '#FF7F50',
+    tagColor: '#2563eb',
     waMessage: 'મને TET-2 વિજ્ઞાન ટેસ્ટ સિરીઝ ₹149 માટે વિગત આપો.',
     linkUrl: '/exam'
   },
@@ -312,7 +312,7 @@ export default function HomePage() {
                 {currentPoster.badge && (
                   <div style={{
                     position: 'absolute', top: 12, left: 12,
-                    background: currentPoster.tagColor || (currentPoster.badge.toUpperCase().includes('BEST') ? '#FF7F50' : '#FF7F50'),
+                    background: currentPoster.tagColor || (currentPoster.badge.toUpperCase().includes('BEST') ? '#2563eb' : '#2563eb'),
                     color: 'white', fontWeight: 900, fontSize: '0.74rem',
                     padding: '4px 11px', borderRadius: 20, zIndex: 3,
                     boxShadow: '0 2px 10px rgba(0,0,0,0.5)',
@@ -459,7 +459,7 @@ export default function HomePage() {
                           {/* Discounted Offer Price */}
                           {currentPoster.price && (
                             <div style={{ display: 'flex', alignItems: 'flex-start', color: '#FFFFFF' }}>
-                              <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#FF7F50', textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>₹</span>
+                              <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#2563eb', textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>₹</span>
                               <span style={{
                                 fontSize: 'clamp(1.45rem, 4.2vw, 1.85rem)',
                                 fontWeight: 900,
@@ -489,7 +489,7 @@ export default function HomePage() {
 
                         {/* Savings Subtext */}
                         {savingsAmount ? (
-                          <div style={{ color: '#FF7F50', fontSize: '0.78rem', fontWeight: 800, marginTop: 3, textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>
+                          <div style={{ color: '#2563eb', fontSize: '0.78rem', fontWeight: 800, marginTop: 3, textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>
                             🎉 તમારી બચત: ₹{savingsAmount}
                           </div>
                         ) : (
@@ -501,7 +501,7 @@ export default function HomePage() {
 
                       {/* Right Flaming Discount Tag */}
                       <div style={{
-                        background: '#FF7F50',
+                        background: '#2563eb',
                         color: '#000000',
                         padding: '6px 14px',
                         borderRadius: 20,
@@ -666,7 +666,7 @@ export default function HomePage() {
           {[
             { num: '500+', label: 'સક્રિય વિદ્યાર્થીઓ', accent: '#00DA92' },
             { num: '1000+', label: 'MCQ પ્રશ્નોત્તરી', accent: '#2563eb' },
-            { num: '4+', label: 'મુખ્ય વિષયો (TET-2)', accent: '#FF7A00' },
+            { num: '4+', label: 'મુખ્ય વિષયો (TET-2)', accent: '#7466F6' },
           ].map((s, i) => (
             <motion.div
               key={i}
@@ -713,7 +713,7 @@ export default function HomePage() {
               { emoji: '🎯', title: 'અમારું લક્ષ્ય (Our Mission)', desc: 'ગુજરાતના ભાવિ સરકારી શિક્ષકોને આધુનિક સ્માર્ટ ટેકનોલોજી દ્વારા પ્રથમ પ્રયાસે સફળ બનાવવા.', accent: '#2563eb' },
               { emoji: '📚', title: 'GCERT / NCERT કવરેજ', desc: 'ધોરણ ૬ થી ૧૨ ના નવા પાઠ્યપુસ્તકો અને શૈક્ષણિક મનોવિજ્ઞાન આધારિત ચેપ્ટર-વાઇઝ MCQ ટેસ્ટ.', accent: '#00DA92' },
               { emoji: '🧠', title: 'SEB પરીક્ષા પદ્ધતિ & Opt-E', desc: 'રાજ્ય પરીક્ષા બોર્ડ (SEB) ના નવા નેગેટિવ માર્કિંગ અને ૫-ઓપ્શન (Option E) મુજબ સચોટ પ્રેક્ટિસ.', accent: '#7466F6' },
-              { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.', accent: '#FF7A00' },
+              { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.', accent: '#7466F6' },
             ].map((c, i) => (
               <motion.div
                 key={i}
@@ -752,7 +752,7 @@ export default function HomePage() {
             transition={{ duration: 0.4 }}
             style={{ textAlign: 'center', marginBottom: 32 }}
           >
-            <div style={{ display: 'inline-block', background: '#FF7A00', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 10, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 12px rgba(255, 122, 0, 0.35)' }}>
+            <div style={{ display: 'inline-block', background: '#7466F6', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 10, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 12px rgba(116, 102, 246, 0.35)' }}>
               🔥 ખાસ સમય મર્યાદિત ઑફર્સ
             </div>
             <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 6, textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
@@ -911,7 +911,7 @@ export default function HomePage() {
 function OfferCard({ offer, onZoom }) {
   const {
     badge = '🔥 SPECIAL OFFER',
-    tagColor = '#FF7F50',
+    tagColor = '#2563eb',
     title,
     subtitle,
     description,
@@ -965,13 +965,13 @@ function OfferCard({ offer, onZoom }) {
         {/* Badge & Poster Preview */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
           <span style={{
-            background: '#FF7A00',
+            background: '#7466F6',
             color: '#ffffff',
             fontWeight: 900,
             fontSize: '0.74rem',
             padding: '4px 12px',
             borderRadius: 999,
-            boxShadow: '0 2px 8px rgba(255, 122, 0, 0.35)'
+            boxShadow: '0 2px 8px rgba(116, 102, 246, 0.35)'
           }}>
             {badge}
           </span>
@@ -1046,7 +1046,7 @@ function OfferCard({ offer, onZoom }) {
         </h3>
 
         {subtitle && (
-          <div style={{ color: '#FF7F50', fontSize: '0.84rem', fontWeight: 800, marginBottom: 8 }}>
+          <div style={{ color: '#2563eb', fontSize: '0.84rem', fontWeight: 800, marginBottom: 8 }}>
             {subtitle}
           </div>
         )}
@@ -1061,7 +1061,7 @@ function OfferCard({ offer, onZoom }) {
         {couponCode && (
           <div style={{
             background: '#F3EADB',
-            border: '1.5px dashed #FF7F50',
+            border: '1.5px dashed #2563eb',
             borderRadius: 10,
             padding: '8px 12px',
             marginBottom: 14,
@@ -1071,7 +1071,7 @@ function OfferCard({ offer, onZoom }) {
             gap: 8
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <div style={{ background: '#FF7F50', color: '#000000', width: 28, height: 28, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <div style={{ background: '#2563eb', color: '#000000', width: 28, height: 28, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <Ticket size={16} />
               </div>
               <div>
@@ -1088,7 +1088,7 @@ function OfferCard({ offer, onZoom }) {
               type="button"
               onClick={() => handleCopyCode(couponCode)}
               style={{
-                background: copied ? '#FF7F50' : '#2D493B',
+                background: copied ? '#2563eb' : '#2D493B',
                 color: copied ? '#000000' : '#FFFFFF',
                 border: '1px solid #2D493B',
                 padding: '5px 11px',
@@ -1101,7 +1101,7 @@ function OfferCard({ offer, onZoom }) {
                 gap: 4,
                 fontFamily: 'Hind Vadodara, sans-serif',
                 transition: 'all 0.2s',
-                boxShadow: copied ? '0 2px 8px rgba(255, 127, 80,0.4)' : 'none'
+                boxShadow: copied ? '0 2px 8px rgba(37, 99, 235,0.4)' : 'none'
               }}
               title="કૂપન કોડ કૉપી કરો"
             >

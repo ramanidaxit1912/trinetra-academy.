@@ -238,9 +238,9 @@ export default function Navbar() {
 
             {/* Row 5: Compact WhatsApp Helpline */}
             <a href="https://wa.me/918200405300" target="_blank" rel="noreferrer" style={{
-              background: 'rgba(255, 127, 80, 0.12)',
-              color: '#FF7F50',
-              border: '1.5px solid rgba(255, 127, 80, 0.35)',
+              background: 'rgba(37, 99, 235, 0.12)',
+              color: '#2563eb',
+              border: '1.5px solid rgba(37, 99, 235, 0.35)',
               padding: '9px 12px',
               borderRadius: 10,
               fontWeight: 800,

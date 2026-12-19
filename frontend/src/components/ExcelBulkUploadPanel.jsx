@@ -586,7 +586,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           <button
             onClick={downloadExcelTemplate}
             style={{
-              background: 'linear-gradient(135deg, #FF7F50, #FF7F50)',
+              background: 'linear-gradient(135deg, #2563eb, #2563eb)',
               color: 'white',
               border: 'none',
               padding: '9px 15px',
@@ -597,7 +597,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
               display: 'flex',
               alignItems: 'center',
               gap: 6,
-              boxShadow: '0 4px 14px rgba(255, 127, 80, 0.3)'
+              boxShadow: '0 4px 14px rgba(37, 99, 235, 0.3)'
             }}
           >
             <FileSpreadsheet size={16} /> 📥 સેમ્પલ એક્સેલ (.xlsx)
@@ -712,7 +712,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
             <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#2D493B' }}>કુલ ઓળખાયેલા પ્રશ્નો</div>
             <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#2D493B', marginTop: 4 }}>{parsedRows.length} MCQ</div>
           </div>
-          <div style={{ background: 'rgba(255, 127, 80, 0.15)', border: '1.5px solid rgba(255, 127, 80, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
+          <div style={{ background: 'rgba(37, 99, 235, 0.15)', border: '1.5px solid rgba(37, 99, 235, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
             <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#2D493B' }}>કુલ ગુણ (Total Marks)</div>
             <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#2D493B', marginTop: 4 }}>{totalMarks} ગુણ</div>
           </div>
@@ -957,7 +957,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 style={{
                   width: '100%',
                   background: testMeta.isEnrolledOnly ? 'rgba(79, 70, 229, 0.25)' : 'rgba(255, 255, 255, 0.65)',
-                  border: testMeta.isEnrolledOnly ? '1.5px solid #FF7F50' : '1.5px solid rgba(0, 0, 0, 0.12)',
+                  border: testMeta.isEnrolledOnly ? '1.5px solid #2563eb' : '1.5px solid rgba(0, 0, 0, 0.12)',
                   borderRadius: 10,
                   padding: '10px 14px',
                   color: testMeta.isEnrolledOnly ? '#F3EADB' : 'white',
@@ -1049,7 +1049,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                     style={{
                       background: 'rgba(239, 68, 68, 0.15)',
                       border: '1px solid rgba(239, 68, 68, 0.3)',
-                      color: '#FF7F50',
+                      color: '#2563eb',
                       borderRadius: 8,
                       padding: '4px 8px',
                       cursor: 'pointer',
@@ -1082,9 +1082,9 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                       <div
                         key={o.opt}
                         style={{
-                          background: isCorrect ? 'rgba(255, 127, 80, 0.18)' : 'rgba(0, 0, 0, 0.06)',
-                          border: isCorrect ? '1.5px solid #FF7F50' : '1px solid rgba(0, 0, 0, 0.06)',
-                          color: isCorrect ? '#FF7F50' : '#2D493B',
+                          background: isCorrect ? 'rgba(37, 99, 235, 0.18)' : 'rgba(0, 0, 0, 0.06)',
+                          border: isCorrect ? '1.5px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.06)',
+                          color: isCorrect ? '#2563eb' : '#2D493B',
                           borderRadius: 8,
                           padding: '8px 12px',
                           fontSize: '0.85rem',
@@ -1098,7 +1098,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                           width: 20,
                           height: 20,
                           borderRadius: '50%',
-                          background: isCorrect ? '#FF7F50' : 'rgba(0, 0, 0, 0.12)',
+                          background: isCorrect ? '#2563eb' : 'rgba(0, 0, 0, 0.12)',
                           color: isCorrect ? 'rgba(255, 255, 255, 0.78)' : '#2D493B',
                           display: 'flex',
                           alignItems: 'center',
@@ -1185,7 +1185,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
               onClick={() => handleSaveTest(true)}
               disabled={isUploading}
               style={{
-                background: 'linear-gradient(135deg, #FF7F50 0%, #FF7F50 100%)',
+                background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                 color: 'white',
                 border: 'none',
                 padding: '11px 24px',
@@ -1193,7 +1193,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 fontWeight: 900,
                 fontSize: '0.92rem',
                 cursor: isUploading ? 'not-allowed' : 'pointer',
-                boxShadow: '0 4px 16px rgba(255, 127, 80, 0.4)',
+                boxShadow: '0 4px 16px rgba(37, 99, 235, 0.4)',
                 display: 'flex',
                 alignItems: 'center',
                 gap: 8,
@@ -1213,7 +1213,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 <div style={{
                   width: `${(uploadProgress.current / uploadProgress.total) * 100}%`,
                   height: '100%',
-                  background: 'linear-gradient(90deg, #2D493B, #FF7F50)',
+                  background: 'linear-gradient(90deg, #2D493B, #2563eb)',
                   transition: 'width 0.2s ease'
                 }} />
               </div>

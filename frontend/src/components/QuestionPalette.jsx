@@ -25,7 +25,7 @@ export default function QuestionPalette({ total, currentIndex, answers, question
             Current
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#FF7F50', display: 'inline-block' }} />
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: '#2563eb', display: 'inline-block' }} />
             Answered
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
@@ -56,11 +56,11 @@ export default function QuestionPalette({ total, currentIndex, answers, question
       <div style={{ borderTop: '1px solid #2D493B', paddingTop: 12 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#2D493B', marginBottom: 4 }}>
           <span>✅ Answered</span>
-          <strong style={{ color: '#FF7F50' }}>{answeredCount}</strong>
+          <strong style={{ color: '#2563eb' }}>{answeredCount}</strong>
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#2D493B' }}>
           <span>⬜ Pending</span>
-          <strong style={{ color: '#FF7F50' }}>{total - answeredCount}</strong>
+          <strong style={{ color: '#2563eb' }}>{total - answeredCount}</strong>
         </div>
       </div>
     </div>

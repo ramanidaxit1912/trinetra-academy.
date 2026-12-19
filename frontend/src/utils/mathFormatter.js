@@ -526,7 +526,7 @@ export function formatQuestionStructure(text) {
   </div>
   ${rows.map((r, i) => {
     const c1 = (r[0] || '').replace(/^(\([A-Za-z0-9]+\))\s*/, '<strong style="color:#2D493B;margin-right:4px;">$1</strong> ');
-    const c2 = (r[1] || '').replace(/^(\([A-Za-z0-9૧-૯]+\))\s*/, '<strong style="color:#FF7F50;margin-right:4px;">$1</strong> ');
+    const c2 = (r[1] || '').replace(/^(\([A-Za-z0-9૧-૯]+\))\s*/, '<strong style="color:#2563eb;margin-right:4px;">$1</strong> ');
     const isLast = i === rows.length - 1;
     return `
   <div class="jodka-data-row" style="display:flex;width:100%;border-bottom:${isLast ? 'none' : '1px solid #F3EADB'};background:${i % 2 === 0 ? '#ffffff' : '#F3EADB'};font-size:0.82rem;line-height:1.4;box-sizing:border-box;">
