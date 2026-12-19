@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { motion, useInView } from 'motion/react';
 import Navbar from '../components/Navbar';
 import SeoFaqSection from '../components/SeoFaqSection';
 import { getMarketingItems, getImageSrc } from '../services/api';
@@ -119,6 +119,15 @@ export default function HomePage() {
   const [offersList, setOffersList] = useState(getInitialOffers);
   const [heroIdx, setHeroIdx] = useState(0);
   const [fadeIn, setFadeIn] = useState(true);
+  const aboutDeckRef = useRef(null);
+  const aboutInView = useInView(aboutDeckRef, { once: true, amount: 0.3 });
+  const [aboutSpread, setAboutSpread] = useState(false);
+
+  useEffect(() => {
+    if (!aboutInView) return;
+    const t = setTimeout(() => setAboutSpread(true), 420);
+    return () => clearTimeout(t);
+  }, [aboutInView]);
   const [zoomPoster, setZoomPoster] = useState(null);
 
   // Background Preload carousel images for instantaneous rendering
@@ -707,37 +716,66 @@ export default function HomePage() {
             </p>
           </motion.div>
 
-          {/* Info Cards */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: 18, marginBottom: 32 }}>
+          {/* Info Cards (Card-Deck Stack -> Fan-Out Spring Animation on Scroll) */}
+          <div
+            ref={aboutDeckRef}
+            onClick={() => setAboutSpread(true)}
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))',
+              gap: 18,
+              marginBottom: 32,
+              position: 'relative'
+            }}
+          >
             {[
               { emoji: '🎯', title: 'અમારું લક્ષ્ય (Our Mission)', desc: 'ગુજરાતના ભાવિ સરકારી શિક્ષકોને આધુનિક સ્માર્ટ ટેકનોલોજી દ્વારા પ્રથમ પ્રયાસે સફળ બનાવવા.', accent: '#2563eb' },
               { emoji: '📚', title: 'GCERT / NCERT કવરેજ', desc: 'ધોરણ ૬ થી ૧૨ ના નવા પાઠ્યપુસ્તકો અને શૈક્ષણિક મનોવિજ્ઞાન આધારિત ચેપ્ટર-વાઇઝ MCQ ટેસ્ટ.', accent: '#00DA92' },
               { emoji: '🧠', title: 'SEB પરીક્ષા પદ્ધતિ & Opt-E', desc: 'રાજ્ય પરીક્ષા બોર્ડ (SEB) ના નવા નેગેટિવ માર્કિંગ અને ૫-ઓપ્શન (Option E) મુજબ સચોટ પ્રેક્ટિસ.', accent: '#7466F6' },
-              { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.', accent: '#7466F6' },
-            ].map((c, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.35, delay: i * 0.08 }}
-                whileHover={{ y: -5, borderColor: c.accent }}
-                style={{
-                  background: '#ffffff',
-                  border: '1px solid #e5e5e5',
-                  borderTop: `3px solid ${c.accent}`,
-                  padding: '22px 18px',
-                  borderRadius: 12,
-                  textAlign: 'center',
-                  boxShadow: '0 8px 24px rgba(0,0,0,0.18)',
-                  cursor: 'default'
-                }}
-              >
-                <div className="dashboard-icon-badge" style={{ width: 46, height: 46, borderRadius: 10, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', marginBottom: 12 }}>{c.emoji}</div>
-                <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1rem', color: '#171717', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
-                <p className="gu-text" style={{ color: '#525252', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
-              </motion.div>
-            ))}
+              { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.', accent: '#2563eb' },
+            ].map((c, i) => {
+              const isDesktop = typeof window !== 'undefined' ? window.innerWidth >= 768 : true;
+              // When stacked (!aboutSpread): all 4 cards sit at center behind Card 0
+              const stackedX = isDesktop ? `${(1.5 - i) * 104}%` : 0;
+              const stackedY = isDesktop ? i * 5 : i * -18;
+              const stackedRotate = i === 0 ? 0 : (i % 2 === 0 ? -3.5 : 3.5);
+              const stackedScale = 1 - i * 0.04;
+
+              return (
+                <motion.div
+                  key={i}
+                  initial={false}
+                  animate={
+                    aboutSpread
+                      ? { x: 0, y: 0, rotate: 0, scale: 1, opacity: 1 }
+                      : { x: stackedX, y: stackedY, rotate: stackedRotate, scale: stackedScale, opacity: i === 0 ? 1 : 0.92 }
+                  }
+                  transition={{
+                    type: 'spring',
+                    stiffness: 170,
+                    damping: 20,
+                    delay: aboutSpread ? i * 0.07 : 0
+                  }}
+                  whileHover={{ y: -6, borderColor: c.accent }}
+                  style={{
+                    background: '#ffffff',
+                    border: '1px solid #e5e5e5',
+                    borderTop: `3px solid ${c.accent}`,
+                    padding: '22px 18px',
+                    borderRadius: 12,
+                    textAlign: 'center',
+                    boxShadow: aboutSpread ? '0 8px 24px rgba(0,0,0,0.18)' : '0 14px 36px rgba(0,0,0,0.3)',
+                    cursor: 'default',
+                    position: 'relative',
+                    zIndex: aboutSpread ? 1 : 4 - i
+                  }}
+                >
+                  <div className="dashboard-icon-badge" style={{ width: 46, height: 46, borderRadius: 10, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', marginBottom: 12 }}>{c.emoji}</div>
+                  <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1rem', color: '#171717', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
+                  <p className="gu-text" style={{ color: '#525252', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
+                </motion.div>
+              );
+            })}
           </div>
         </div>
       </section>
