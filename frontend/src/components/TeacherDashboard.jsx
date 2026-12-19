@@ -546,22 +546,22 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
     <div style={{
       maxWidth: 420,
       margin: '14px auto',
-      background: 'rgba(248, 250, 252, 0.82)',
-      border: duplicateMatch !== null ? '2px solid rgba(239,68,68,0.7)' : '2px solid rgba(45, 73, 59,0.45)',
-      borderRadius: 22,
+      background: '#ffffff',
+      border: duplicateMatch !== null ? '1.5px solid #E10B05' : '1px solid #e5e5e5',
+      borderRadius: 16,
       overflow: 'hidden',
-      boxShadow: duplicateMatch !== null ? '0 12px 36px rgba(239,68,68,0.35)' : '0 12px 36px rgba(0,0,0,0.65), 0 0 0 1px rgba(0, 0, 0, 0.06)',
-      fontFamily: 'Hind Vadodara, sans-serif'
+      boxShadow: duplicateMatch !== null ? '0 10px 28px rgba(225, 11, 5, 0.22)' : '0 10px 28px rgba(0, 0, 0, 0.14)',
+      fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif'
     }}>
       {/* ⚠️ Duplicate Question Alert Banner */}
       {duplicateMatch !== null && (
         <div style={{
-          background: 'linear-gradient(135deg, #2D493B, #2D493B)',
-          color: '#F3EADB',
+          background: 'rgba(225, 11, 5, 0.12)',
+          color: '#E10B05',
           padding: '8px 14px',
           fontSize: '0.74rem',
           fontWeight: 800,
-          borderBottom: '1.5px solid #2563eb',
+          borderBottom: '1px solid rgba(225, 11, 5, 0.25)',
           display: 'flex',
           alignItems: 'center',
           gap: 6
@@ -572,19 +572,19 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
 
       {/* 📱 Phone Top Notch & Status Bar */}
       <div style={{
-        background: 'rgba(248, 250, 252, 0.82)',
+        background: '#151517',
         padding: '6px 14px',
         display: 'flex',
         justifyContent: 'space-between',
         alignItems: 'center',
-        borderBottom: '1px solid rgba(0, 0, 0, 0.06)',
+        borderBottom: '1px solid #26262a',
         fontSize: '0.68rem',
-        color: '#2D493B',
+        color: '#ffffff',
         fontWeight: 700
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <span>9:41</span>
-          <span style={{ color: '#2D493B' }}>• Trinetra Mobile</span>
+          <span style={{ color: '#9e9e9e' }}>• Trinetra Mobile</span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <span>📶 5G</span>
@@ -594,18 +594,19 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
 
       {/* 📱 Header Bar */}
       <div style={{
-        background: 'linear-gradient(135deg, rgba(45, 73, 59, 0.1), rgba(255, 255, 255, 0.78))',
+        background: '#fafafa',
         padding: '8px 14px',
         display: 'flex',
         justifyContent: 'space-between',
         alignItems: 'center',
-        borderBottom: '1px solid rgba(45, 73, 59,0.2)'
+        borderBottom: '1px solid #e5e5e5'
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{
-            background: 'linear-gradient(135deg, #F3EADB, #F3EADB)',
-            color: '#2D493B',
-            fontWeight: 900,
+            background: '#eff6ff',
+            color: '#2563eb',
+            border: '1px solid #bfdbfe',
+            fontWeight: 800,
             fontSize: '0.72rem',
             padding: '2px 8px',
             borderRadius: 6
@@ -613,18 +614,18 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
             📱 વિદ્યાર્થી સ્ક્રીન પ્રિવ્યૂ
           </span>
           {qData.subject && (
-            <span style={{ fontSize: '0.72rem', color: '#2D493B', fontWeight: 700 }}>
+            <span style={{ fontSize: '0.72rem', color: '#525252', fontWeight: 700 }}>
               {qData.subject}
             </span>
           )}
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-          <span style={{ background: 'rgba(37, 99, 235,0.18)', color: '#2563eb', fontSize: '0.68rem', fontWeight: 800, padding: '2px 6px', borderRadius: 4, border: '1px solid rgba(37, 99, 235,0.3)' }}>
+          <span style={{ background: 'rgba(0, 218, 146, 0.14)', color: '#059669', fontSize: '0.68rem', fontWeight: 800, padding: '2px 6px', borderRadius: 4, border: '1px solid rgba(0, 218, 146, 0.35)' }}>
             +{qData.marks || 1}
           </span>
           {Number(qData.negativeMarking) > 0 && (
-            <span style={{ background: 'rgba(239,68,68,0.18)', color: '#2D493B', fontSize: '0.68rem', fontWeight: 800, padding: '2px 6px', borderRadius: 4, border: '1px solid rgba(239,68,68,0.3)' }}>
+            <span style={{ background: 'rgba(225, 11, 5, 0.12)', color: '#E10B05', fontSize: '0.68rem', fontWeight: 800, padding: '2px 6px', borderRadius: 4, border: '1px solid rgba(225, 11, 5, 0.3)' }}>
               -{qData.negativeMarking}
             </span>
           )}
@@ -632,12 +633,12 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
       </div>
 
       {/* 📱 Question Content Box */}
-      <div style={{ padding: '14px', background: 'rgba(255, 255, 255, 0.78)' }}>
+      <div style={{ padding: '14px', background: '#ffffff' }}>
         {/* Question Text */}
         {qData.text?.trim() && (
           <div
             style={{
-              color: '#2D493B',
+              color: '#171717',
               fontSize: '0.94rem',
               fontWeight: 600,
               lineHeight: 1.6,
@@ -658,8 +659,8 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
                 maxWidth: '100%',
                 maxHeight: 180,
                 borderRadius: 8,
-                border: '1px solid rgba(0, 0, 0, 0.12)',
-                background: '#000000'
+                border: '1px solid #e5e5e5',
+                background: '#fafafa'
               }}
             />
           </div>
@@ -679,8 +680,8 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
                 <div
                   key={opt}
                   style={{
-                    background: isCorrect ? 'rgba(37, 99, 235,0.15)' : (isE ? 'rgba(100,116,139,0.08)' : 'rgba(0, 0, 0, 0.06)'),
-                    border: `1.5px solid ${isCorrect ? '#2563eb' : (isE ? 'rgba(100,116,139,0.3)' : 'rgba(0, 0, 0, 0.12)')}`,
+                    background: isCorrect ? '#eff6ff' : (isE ? '#fafafa' : '#ffffff'),
+                    border: `1.5px solid ${isCorrect ? '#2563eb' : '#e5e5e5'}`,
                     borderRadius: 10,
                     padding: '9px 12px',
                     display: 'flex',
@@ -693,31 +694,32 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
                     width: 26,
                     height: 26,
                     borderRadius: '50%',
-                    background: isCorrect ? '#2563eb' : 'rgba(0, 0, 0, 0.12)',
-                    color: isCorrect ? '#2D493B' : '#2D493B',
+                    background: isCorrect ? '#2563eb' : '#f5f5f5',
+                    color: isCorrect ? '#ffffff' : '#171717',
+                    border: isCorrect ? 'none' : '1px solid #e5e5e5',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    fontWeight: 900,
+                    fontWeight: 800,
                     fontSize: '0.78rem',
                     flexShrink: 0
                   }}>
                     {opt}
                   </span>
 
-                  <div style={{ flex: 1, color: isCorrect ? '#2D493B' : '#2D493B', fontSize: '0.88rem', fontWeight: isCorrect ? 700 : 500, lineHeight: 1.45 }}>
+                  <div style={{ flex: 1, color: '#171717', fontSize: '0.88rem', fontWeight: isCorrect ? 700 : 500, lineHeight: 1.45 }}>
                     {optVal && <span dangerouslySetInnerHTML={{ __html: formatMathText(optVal) }} />}
                     {optImg && <img src={optImg} alt="" style={{ maxHeight: 60, marginTop: 4, borderRadius: 4 }} />}
                   </div>
 
                   {isCorrect && (
                     <span style={{
-                      background: '#2563eb',
-                      color: '#2D493B',
-                      fontWeight: 900,
+                      background: '#00DA92',
+                      color: '#000000',
+                      fontWeight: 800,
                       fontSize: '0.66rem',
                       padding: '2px 8px',
-                      borderRadius: 10,
+                      borderRadius: 999,
                       flexShrink: 0
                     }}>
                       ✓ સાચો જવાબ
@@ -733,14 +735,14 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
         {qData.explanation?.trim() && (
           <div style={{
             marginTop: 12,
-            background: 'rgba(45, 73, 59,0.08)',
-            border: '1px dashed rgba(45, 73, 59,0.35)',
+            background: '#eff6ff',
+            border: '1px dashed #bfdbfe',
             borderRadius: 8,
             padding: '8px 10px',
             fontSize: '0.78rem',
-            color: '#2563eb'
+            color: '#171717'
           }}>
-            <strong style={{ color: '#2D493B' }}>💡 સમજૂતી (Solution): </strong>
+            <strong style={{ color: '#2563eb' }}>💡 સમજૂતી (Solution): </strong>
             <span dangerouslySetInnerHTML={{ __html: formatMathText(qData.explanation) }} />
           </div>
         )}
@@ -748,19 +750,19 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
 
       {/* Edit Trigger Button if provided */}
       {onEdit && (
-        <div style={{ padding: '8px 14px', background: 'rgba(248, 250, 252, 0.82)', borderTop: '1px solid rgba(0, 0, 0, 0.06)', textAlign: 'center' }}>
+        <div style={{ padding: '8px 14px', background: '#fafafa', borderTop: '1px solid #e5e5e5', textAlign: 'center' }}>
           <button
             type="button"
             onClick={onEdit}
             style={{
               width: '100%',
-              background: 'linear-gradient(135deg, #2563eb, #2D493B)',
+              background: '#2563eb',
               color: '#ffffff',
               border: 'none',
               borderRadius: 8,
-              padding: '7px 12px',
+              padding: '8px 12px',
               fontSize: '0.8rem',
-              fontWeight: 800,
+              fontWeight: 700,
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
@@ -1529,7 +1531,6 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
     { label: 'Today Tests',    key: 'today',    grad: 'stat-grad-green',  emoji: '📅', badge: '🔥 આજે સક્રિય', tab: 'history'  },
     { label: 'Question Bank',  key: 'questions',grad: 'stat-grad-orange', emoji: '❓', badge: '📚 વિષયવાર સંગ્રહ', tab: 'generate' },
     { label: 'Avg Score',      key: 'avg',      grad: 'stat-grad-cyan',   emoji: '📊', badge: '⭐ સરેરાશ સ્કોર', tab: 'history'  },
-    { label: 'Grade Pending',  key: 'pending',  grad: 'stat-grad-red',    emoji: '⏳', badge: stats.pending > 0 ? '⚠️ ચેક કરો' : '✅ ક્લીયર', tab: 'answers' },
   ];
 
   const recentSubs = subs.slice(0, 5);
@@ -5670,13 +5671,13 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
             width: '100%',
             maxHeight: '92vh',
             overflowY: 'auto',
-            background: 'rgba(248, 250, 252, 0.82)',
-            borderRadius: 22,
-            border: '2px solid #2D493B',
+            background: '#151517',
+            borderRadius: 16,
+            border: '1px solid #26262a',
             padding: '16px',
             position: 'relative',
-            boxShadow: '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 30px rgba(45, 73, 59,0.25)',
-            color: '#2D493B',
+            boxShadow: '0 25px 60px -15px rgba(0,0,0,0.9)',
+            color: '#ffffff',
             transform: 'none',
             filter: 'none'
           }}>
@@ -5686,16 +5687,16 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
               justifyContent: 'space-between',
               alignItems: 'center',
               marginBottom: 12,
-              borderBottom: '1px solid rgba(0, 0, 0, 0.12)',
+              borderBottom: '1px solid #26262a',
               paddingBottom: 10
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                 <span style={{ fontSize: '1.2rem' }}>📱</span>
                 <div>
-                  <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.96rem', lineHeight: 1.2 }}>
+                  <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.96rem', lineHeight: 1.2 }}>
                     વિદ્યાર્થી મોબાઇલ સ્ક્રીન પ્રિવ્યૂ
                   </div>
-                  <div style={{ color: '#2D493B', fontSize: '0.7rem', fontWeight: 600 }}>
+                  <div style={{ color: '#9e9e9e', fontSize: '0.7rem', fontWeight: 600 }}>
                     વિદ્યાર્થીના ફોનમાં આ પ્રશ્ન આ રીતે જ દેખાશે
                   </div>
                 </div>
@@ -5704,12 +5705,12 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 type="button"
                 onClick={() => setPhonePreviewQ(null)}
                 style={{
-                  background: 'rgba(0, 0, 0, 0.06)',
-                  border: '1px solid rgba(0, 0, 0, 0.12)',
-                  color: '#2D493B',
+                  background: '#202020',
+                  border: '1px solid #26262a',
+                  color: '#ffffff',
                   width: 32,
                   height: 32,
-                  borderRadius: '50%',
+                  borderRadius: 8,
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
@@ -5743,19 +5744,18 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 }}
                 style={{
                   flex: 1,
-                  background: 'linear-gradient(135deg, #2563eb, #2D493B)',
+                  background: '#2563eb',
                   color: '#ffffff',
                   border: 'none',
                   padding: '11px',
-                  borderRadius: 10,
-                  fontWeight: 900,
-                  fontSize: '0.88rem',
+                  borderRadius: 8,
+                  fontWeight: 700,
+                  fontSize: '0.86rem',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  gap: 6,
-                  boxShadow: '0 4px 14px rgba(245,158,11,0.35)'
+                  gap: 6
                 }}
               >
                 <Edit3 size={16} /> ✏️ જો કંઈ ખોટું હોય તો અહીંથી એડિટ કરો
@@ -5764,11 +5764,11 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 type="button"
                 onClick={() => setPhonePreviewQ(null)}
                 style={{
-                  background: 'rgba(0, 0, 0, 0.06)',
-                  color: '#2D493B',
-                  border: '1px solid rgba(0, 0, 0, 0.12)',
+                  background: '#202020',
+                  color: '#ffffff',
+                  border: '1px solid #26262a',
                   padding: '11px 16px',
-                  borderRadius: 10,
+                  borderRadius: 8,
                   fontWeight: 700,
                   fontSize: '0.85rem',
                   cursor: 'pointer'
