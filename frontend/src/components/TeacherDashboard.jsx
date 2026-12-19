@@ -634,13 +634,17 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
 
       {/* 📱 Question Content Box */}
       <div style={{ padding: '14px', background: '#ffffff' }}>
-        {/* Question Text */}
+        {/* Question Text (Distinct Question Styling) */}
         {qData.text?.trim() && (
           <div
             style={{
-              color: '#171717',
+              color: '#0f172a',
+              background: '#f8fafc',
+              borderLeft: '3px solid #2563eb',
+              padding: '10px 12px',
+              borderRadius: '0 8px 8px 0',
               fontSize: '0.94rem',
-              fontWeight: 600,
+              fontWeight: 700,
               lineHeight: 1.6,
               marginBottom: 12,
               wordBreak: 'break-word'
@@ -666,7 +670,7 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
           </div>
         )}
 
-        {/* 📱 Mobile Student Option Cards (Vertically Stacked) */}
+        {/* 📱 Mobile Student Option Cards (Distinct Colors per Option) */}
         {qData.type === 'mcq' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             {options.map(opt => {
@@ -675,13 +679,15 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
               if (!optVal && !optImg) return null;
               const isCorrect = qData.correctOpt === opt;
               const isE = opt === 'E';
+              const optBadgeColors = { A: '#2563eb', B: '#7466F6', C: '#0891b2', D: '#059669', E: '#64748b' };
+              const badgeColor = optBadgeColors[opt] || '#2563eb';
 
               return (
                 <div
                   key={opt}
                   style={{
-                    background: isCorrect ? '#eff6ff' : (isE ? '#fafafa' : '#ffffff'),
-                    border: `1.5px solid ${isCorrect ? '#2563eb' : '#e5e5e5'}`,
+                    background: isCorrect ? 'rgba(0, 218, 146, 0.12)' : (isE ? '#fafafa' : '#ffffff'),
+                    border: `1.5px solid ${isCorrect ? '#00DA92' : '#e5e5e5'}`,
                     borderRadius: 10,
                     padding: '9px 12px',
                     display: 'flex',
@@ -694,9 +700,8 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
                     width: 26,
                     height: 26,
                     borderRadius: '50%',
-                    background: isCorrect ? '#2563eb' : '#f5f5f5',
-                    color: isCorrect ? '#ffffff' : '#171717',
-                    border: isCorrect ? 'none' : '1px solid #e5e5e5',
+                    background: isCorrect ? '#00DA92' : badgeColor,
+                    color: isCorrect ? '#000000' : '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -707,7 +712,7 @@ export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
                     {opt}
                   </span>
 
-                  <div style={{ flex: 1, color: '#171717', fontSize: '0.88rem', fontWeight: isCorrect ? 700 : 500, lineHeight: 1.45 }}>
+                  <div style={{ flex: 1, color: isCorrect ? '#065f46' : '#334155', fontSize: '0.88rem', fontWeight: isCorrect ? 700 : 500, lineHeight: 1.45 }}>
                     {optVal && <span dangerouslySetInnerHTML={{ __html: formatMathText(optVal) }} />}
                     {optImg && <img src={optImg} alt="" style={{ maxHeight: 60, marginTop: 4, borderRadius: 4 }} />}
                   </div>
@@ -5671,13 +5676,13 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
             width: '100%',
             maxHeight: '92vh',
             overflowY: 'auto',
-            background: '#151517',
+            background: '#ffffff',
             borderRadius: 16,
-            border: '1px solid #26262a',
+            border: '1px solid #e5e5e5',
             padding: '16px',
             position: 'relative',
-            boxShadow: '0 25px 60px -15px rgba(0,0,0,0.9)',
-            color: '#ffffff',
+            boxShadow: '0 25px 60px -15px rgba(0,0,0,0.45)',
+            color: '#171717',
             transform: 'none',
             filter: 'none'
           }}>
@@ -5687,16 +5692,16 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
               justifyContent: 'space-between',
               alignItems: 'center',
               marginBottom: 12,
-              borderBottom: '1px solid #26262a',
+              borderBottom: '1px solid #e5e5e5',
               paddingBottom: 10
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                 <span style={{ fontSize: '1.2rem' }}>📱</span>
                 <div>
-                  <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.96rem', lineHeight: 1.2 }}>
+                  <div style={{ color: '#171717', fontWeight: 800, fontSize: '0.96rem', lineHeight: 1.2 }}>
                     વિદ્યાર્થી મોબાઇલ સ્ક્રીન પ્રિવ્યૂ
                   </div>
-                  <div style={{ color: '#9e9e9e', fontSize: '0.7rem', fontWeight: 600 }}>
+                  <div style={{ color: '#737373', fontSize: '0.7rem', fontWeight: 600 }}>
                     વિદ્યાર્થીના ફોનમાં આ પ્રશ્ન આ રીતે જ દેખાશે
                   </div>
                 </div>
@@ -5705,9 +5710,9 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 type="button"
                 onClick={() => setPhonePreviewQ(null)}
                 style={{
-                  background: '#202020',
-                  border: '1px solid #26262a',
-                  color: '#ffffff',
+                  background: '#f5f5f5',
+                  border: '1px solid #e5e5e5',
+                  color: '#171717',
                   width: 32,
                   height: 32,
                   borderRadius: 8,
@@ -5764,9 +5769,9 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 type="button"
                 onClick={() => setPhonePreviewQ(null)}
                 style={{
-                  background: '#202020',
-                  color: '#ffffff',
-                  border: '1px solid #26262a',
+                  background: '#f5f5f5',
+                  color: '#171717',
+                  border: '1px solid #e5e5e5',
                   padding: '11px 16px',
                   borderRadius: 8,
                   fontWeight: 700,

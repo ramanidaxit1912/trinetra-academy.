@@ -1691,13 +1691,17 @@ export default function ExamEngine({ onFinish }) {
             </div>
           </div>
 
-          {/* Question Text with Math & Science LaTeX Engine */}
+          {/* Question Text with Math & Science LaTeX Engine (Distinct Question Card) */}
           <div
             className="gu-text"
             style={{
-              fontSize: '1.1rem',
+              fontSize: '1.08rem',
               fontWeight: 700,
-              color: '#F3EADB',
+              color: '#0f172a',
+              background: '#f8fafc',
+              borderLeft: '4px solid #2563eb',
+              padding: '12px 14px',
+              borderRadius: '0 10px 10px 0',
               lineHeight: 1.75,
               marginBottom: 16
             }}
@@ -1717,13 +1721,13 @@ export default function ExamEngine({ onFinish }) {
                   src={qImg}
                   alt="Question diagram"
                   onError={(e) => { e.target.style.display = 'none'; }}
-                  style={{ maxHeight: 220, maxWidth: '100%', borderRadius: 10, border: '1.5px solid #2D493B', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}
+                  style={{ maxHeight: 220, maxWidth: '100%', borderRadius: 10, border: '1px solid #e5e5e5', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}
                 />
               </div>
             );
           })()}
 
-          {/* MCQ Options with Anti-Cheating Shuffling and Realistic OMR Bubble Darkening FX */}
+          {/* MCQ Options with Anti-Cheating Shuffling and Distinct Capitalio Colors */}
           {currentQ?.type === 'mcq' && (() => {
             const shuffledOptions = getPersistentShuffledOptions(
               currentQ,
@@ -1733,15 +1737,17 @@ export default function ExamEngine({ onFinish }) {
               activeSubject,
               true
             );
+            const optBadgeColors = { A: '#2563eb', B: '#7466F6', C: '#0891b2', D: '#059669', E: '#64748b' };
 
             return (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                 {shuffledOptions.map((optItem) => {
                   const { displayKey, origKey, rawOpt, rawImg, isOptionE } = optItem;
                   const optImg = rawImg || (isImg(rawOpt) ? extractImgSrc(rawOpt) : '');
                   const optText = isImg(rawOpt) ? '' : rawOpt;
                   if (!optText && !optImg) return null;
                   const isSelected = currentAns.selectedOpt === origKey;
+                  const badgeBg = isSelected ? '#2563eb' : (optBadgeColors[displayKey] || '#2563eb');
 
                   return (
                     <button
@@ -1752,13 +1758,13 @@ export default function ExamEngine({ onFinish }) {
                         position: 'relative',
                         overflow: 'hidden',
                         border: isSelected
-                          ? (isOptionE ? '2px solid #2D493B' : '2px solid #2D493B')
-                          : (isOptionE ? '1.5px dashed #2D493B' : '1.5px solid #2D493B'),
+                          ? '2px solid #2563eb'
+                          : (isOptionE ? '1.5px dashed #cbd5e1' : '1.5px solid #e2e8f0'),
                         background: isSelected
-                          ? (isOptionE ? 'linear-gradient(135deg, #2D493B 0%, #2D493B 100%)' : 'linear-gradient(135deg, #F3EADB 0%, #F3EADB 100%)')
-                          : (isOptionE ? '#2D493B' : '#ffffff'),
+                          ? '#eff6ff'
+                          : (isOptionE ? '#f8fafc' : '#ffffff'),
                         boxShadow: isSelected
-                          ? (isOptionE ? '0 4px 14px rgba(100,116,139,0.18)' : '0 4px 14px rgba(45, 73, 59,0.18)')
+                          ? '0 4px 14px rgba(37, 99, 235, 0.16)'
                           : '0 1px 3px rgba(0,0,0,0.03)',
                         transition: 'all 0.18s ease'
                       }}
@@ -1776,9 +1782,9 @@ export default function ExamEngine({ onFinish }) {
                           fontSize: '0.92rem',
                           fontWeight: 900,
                           flexShrink: 0,
-                          background: isSelected ? undefined : '#2D493B',
-                          color: isSelected ? undefined : (isOptionE ? '#2D493B' : '#ffffff'),
-                          border: isSelected ? undefined : '1.5px solid #2D493B'
+                          background: badgeBg,
+                          color: '#ffffff',
+                          border: 'none'
                         }}
                       >
                         {displayKey}
@@ -1788,8 +1794,8 @@ export default function ExamEngine({ onFinish }) {
                           <div
                             className="gu-text"
                             style={{
-                              color: isSelected ? '#F3EADB' : (isOptionE ? '#2D493B' : '#ffffff'),
-                              fontWeight: isSelected ? 800 : (isOptionE ? 600 : 500),
+                              color: isSelected ? '#1d4ed8' : '#334155',
+                              fontWeight: isSelected ? 700 : 500,
                               lineHeight: 1.45,
                               fontSize: '0.94rem'
                             }}
@@ -1797,7 +1803,7 @@ export default function ExamEngine({ onFinish }) {
                           />
                         )}
                         {isOptionE && (
-                          <div style={{ fontSize: '0.68rem', color: '#2D493B', marginTop: 2, fontWeight: 700 }}>
+                          <div style={{ fontSize: '0.68rem', color: '#64748b', marginTop: 2, fontWeight: 700 }}>
                             ℹ️ આ વિકલ્પ પસંદ કરવાથી નેગેટિવ માર્કિંગ થશે નહીં (0 ગુણ).
                           </div>
                         )}
