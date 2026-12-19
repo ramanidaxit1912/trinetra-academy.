@@ -68,34 +68,34 @@ export default function Navbar() {
             {NAV_LINKS.map((nav) => {
               const active = isActive(nav.to);
 
-              /* Student Portal → Primary gradient button */
+              /* Student Portal → Capitalio Primary Blue button */
               if (nav.to === '/student') {
                 return (
                   <Link key={nav.to} to={nav.to} style={{
-                    background: 'linear-gradient(135deg, #2D493B 0%, #2D493B 100%)',
-                    color: 'white',
-                    border: '1.5px solid rgba(255,255,255,0.2)',
-                    padding: '8px 16px', borderRadius: 10,
+                    background: '#2563eb',
+                    color: '#ffffff',
+                    border: '1px solid rgba(255,255,255,0.2)',
+                    padding: '8px 16px', borderRadius: 8,
                     fontWeight: 800, textDecoration: 'none',
                     fontSize: '0.88rem', whiteSpace: 'nowrap',
                     display: 'flex', alignItems: 'center', gap: 6,
-                    boxShadow: '0 3px 12px rgba(45, 73, 59,0.4)'
+                    boxShadow: '0 3px 12px rgba(37, 99, 235, 0.35)'
                   }}>
                     {nav.label}
                   </Link>
                 );
               }
 
-              /* Teacher Login → Cream pill button */
+              /* Teacher Login → Capitalio Clean White/Dark pill button */
               if (nav.to === '/teacher') {
                 return (
                   <Link key={nav.to} to={nav.to} style={{
-                    background: '#F3EADB',
-                    color: '#2D493B',
-                    padding: '8px 16px', borderRadius: 10,
+                    background: '#ffffff',
+                    color: '#171717',
+                    padding: '8px 16px', borderRadius: 8,
                     fontWeight: 800, textDecoration: 'none',
                     fontSize: '0.88rem', whiteSpace: 'nowrap',
-                    border: '1.5px solid #2D493B'
+                    border: '1px solid #e5e5e5'
                   }}>
                     {nav.label}
                   </Link>
@@ -109,8 +109,8 @@ export default function Navbar() {
                   fontWeight: 800,
                   color: '#FFFFFF',
                   textDecoration: 'none', fontSize: '0.88rem',
-                  background: active ? 'rgba(255, 127, 80, 0.28)' : 'transparent',
-                  border: active ? '1px solid #FF7F50' : '1px solid transparent',
+                  background: active ? 'rgba(37, 99, 235, 0.28)' : 'transparent',
+                  border: active ? '1px solid #2563eb' : '1px solid transparent',
                   textShadow: '0 2px 8px rgba(0,0,0,0.85)',
                   whiteSpace: 'nowrap',
                   transition: 'all 0.18s ease',

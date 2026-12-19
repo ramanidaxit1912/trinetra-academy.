@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'motion/react';
 import Navbar from '../components/Navbar';
 import SeoFaqSection from '../components/SeoFaqSection';
 import { getMarketingItems, getImageSrc } from '../services/api';
@@ -212,19 +213,29 @@ export default function HomePage() {
         }}>
 
           {/* Left Text / CTA Content */}
-          <div style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'transparent', padding: '10px 4px', textShadow: '0 2px 12px rgba(0, 0, 0, 0.85)' }}>
-            <div style={{
-              display: 'inline-flex', alignItems: 'center', gap: 6,
-              background: '#F3EADB',
-              color: '#2D493B',
-              fontWeight: 900, fontSize: '0.82rem',
-              padding: '6px 14px', borderRadius: 20, marginBottom: 16,
-              border: '1.5px solid #2D493B',
-              boxShadow: '0 4px 14px rgba(0,0,0,0.4)',
-              textShadow: 'none'
-            }}>
+          <motion.div
+            initial={{ opacity: 0, x: -24 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+            style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'transparent', padding: '10px 4px', textShadow: '0 2px 12px rgba(0, 0, 0, 0.85)' }}
+          >
+            <motion.div
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.35, delay: 0.08 }}
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: 6,
+                background: '#2563eb',
+                color: '#ffffff',
+                fontWeight: 800, fontSize: '0.8rem',
+                padding: '6px 14px', borderRadius: 999, marginBottom: 16,
+                border: '1px solid rgba(255,255,255,0.2)',
+                boxShadow: '0 4px 14px rgba(37, 99, 235, 0.35)',
+                textShadow: 'none'
+              }}
+            >
               <Sparkles size={14} /> Trinetra Online Academy — શિક્ષક ભરતી સ્પેશિયલ
-            </div>
+            </motion.div>
 
             <h1 style={{
               fontSize: 'clamp(1.42rem, 5.2vw, 2.4rem)',
@@ -235,13 +246,13 @@ export default function HomePage() {
               letterSpacing: '-0.2px'
             }}>
               <div>મહેનત તમારી, માર્ગદર્શન અમારું</div>
-              <div style={{ color: '#FF7F50', textShadow: '0 2px 12px rgba(0,0,0,0.9)', marginTop: 4, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              <div style={{ color: '#00DA92', textShadow: '0 2px 12px rgba(0,0,0,0.9)', marginTop: 4, display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                 <span>✨ સફળતા તમારી! 🏆</span>
               </div>
             </h1>
 
             <p className="gu-text" style={{
-              color: '#F3EADB', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
+              color: '#f5f5f5', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
               fontWeight: 600,
               marginBottom: 18, lineHeight: 1.65, maxWidth: 540
             }}>
@@ -250,22 +261,26 @@ export default function HomePage() {
 
             {/* Micro Highlights Glass Badges */}
             <div style={{ display: 'flex', gap: 7, marginTop: 12, marginBottom: 18, flexWrap: 'wrap' }}>
-              <span style={{ background: '#2D493B', border: '1.5px solid #FF7F50', color: '#F3EADB', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+              <motion.span whileHover={{ y: -2 }} style={{ background: '#2563eb', border: '1px solid rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.76rem', fontWeight: 800, padding: '4px 11px', borderRadius: 999, display: 'inline-flex', alignItems: 'center', gap: 5, textShadow: 'none' }}>
                 ✓ TET & TAT ટેસ્ટ સિરીઝ
-              </span>
-              <span style={{ background: '#ffffff', border: '1.5px solid #2D493B', color: '#2D493B', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+              </motion.span>
+              <motion.span whileHover={{ y: -2 }} style={{ background: '#ffffff', border: '1px solid #e5e5e5', color: '#171717', fontSize: '0.76rem', fontWeight: 800, padding: '4px 11px', borderRadius: 999, display: 'inline-flex', alignItems: 'center', gap: 5, textShadow: 'none' }}>
                 ✓ NCERT / GCERT મટીરીયલ
-              </span>
-              <span style={{ background: '#F3EADB', border: '1.5px solid #2D493B', color: '#2D493B', fontSize: '0.76rem', fontWeight: 800, padding: '4px 10px', borderRadius: 20, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+              </motion.span>
+              <motion.span whileHover={{ y: -2 }} style={{ background: '#151517', border: '1px solid #00DA92', color: '#00DA92', fontSize: '0.76rem', fontWeight: 800, padding: '4px 11px', borderRadius: 999, display: 'inline-flex', alignItems: 'center', gap: 5, textShadow: 'none' }}>
                 ✓ ઓલ ગુજરાત લાઈવ રેન્ક
-              </span>
+              </motion.span>
             </div>
 
-
-          </div>
+          </motion.div>
 
           {/* Right Marketing Carousel Container */}
-          <div style={{ flex: '1 1 340px', maxWidth: 420, margin: '0 auto', width: '100%', zIndex: 1 }}>
+          <motion.div
+            initial={{ opacity: 0, x: 24 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.45, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+            style={{ flex: '1 1 340px', maxWidth: 420, margin: '0 auto', width: '100%', zIndex: 1 }}
+          >
             <div style={{
               background: 'transparent',
               borderRadius: 22,
@@ -629,7 +644,7 @@ export default function HomePage() {
                     style={{
                       width: heroIdx === i ? 22 : 6, height: 6,
                       borderRadius: 4, border: 'none', cursor: 'pointer',
-                      background: heroIdx === i ? '#2D493B' : 'rgba(0, 0, 0, 0.22)',
+                      background: heroIdx === i ? '#2563eb' : 'rgba(255, 255, 255, 0.45)',
                       transition: 'width 0.2s ease-out, background 0.2s ease-out', padding: 0
                     }}
                   />
@@ -637,7 +652,7 @@ export default function HomePage() {
               </div>
 
             </div>
-          </div>
+          </motion.div>
 
         </div>
       </section>
@@ -649,14 +664,22 @@ export default function HomePage() {
       }}>
         <div className="quick-stats-grid">
           {[
-            { num: '500+', label: 'સક્રિય વિદ્યાર્થીઓ' },
-            { num: '1000+', label: 'MCQ પ્રશ્નોત્તરી' },
-            { num: '4+', label: 'મુખ્ય વિષયો (TET-2)' },
+            { num: '500+', label: 'સક્રિય વિદ્યાર્થીઓ', accent: '#00DA92' },
+            { num: '1000+', label: 'MCQ પ્રશ્નોત્તરી', accent: '#2563eb' },
+            { num: '4+', label: 'મુખ્ય વિષયો (TET-2)', accent: '#FF7A00' },
           ].map((s, i) => (
-            <div key={i} className="quick-stat-pill">
-              <div className="quick-stat-num">{s.num}</div>
+            <motion.div
+              key={i}
+              className="quick-stat-pill"
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.3, delay: i * 0.08 }}
+              whileHover={{ y: -3, borderColor: s.accent }}
+            >
+              <div className="quick-stat-num" style={{ color: s.accent }}>{s.num}</div>
               <div className="quick-stat-label">{s.label}</div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>
@@ -666,42 +689,54 @@ export default function HomePage() {
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
 
           {/* Heading */}
-          <div style={{ textAlign: 'center', marginBottom: 36 }}>
-            <div style={{ display: 'inline-block', background: '#F3EADB', color: '#2D493B', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 12, border: '1.5px solid #2D493B', boxShadow: '0 4px 14px rgba(0,0,0,0.3)' }}>
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.4 }}
+            style={{ textAlign: 'center', marginBottom: 36 }}
+          >
+            <div style={{ display: 'inline-block', background: '#2563eb', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 12, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 14px rgba(37, 99, 235, 0.35)' }}>
               🏛️ Trinetra Online Academy — શિક્ષક સજ્જતા મંચ
             </div>
             <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2.1rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 12, letterSpacing: '-0.2px', textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
               ત્રિનેત્ર ઓનલાઇન એકેડેમી વિશે
             </h2>
-            <p className="gu-text" style={{ color: '#F3EADB', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8, fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
+            <p className="gu-text" style={{ color: '#f5f5f5', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8, fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
               TET-1, TET-2, TAT (માધ્યમિક & ઉચ્ચતર) અને HMAT પરીક્ષાઓ માટે ગુજરાતનું સર્વશ્રેષ્ઠ અને વિશ્વસનીય સ્માર્ટ ઓનલાઇન મોક ટેસ્ટ & પ્રિપેરેશન પ્લેટફોર્મ.
             </p>
-          </div>
+          </motion.div>
 
           {/* Info Cards */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: 18, marginBottom: 32 }}>
             {[
-              { emoji: '🎯', title: 'અમારું લક્ષ્ય (Our Mission)', desc: 'ગુજરાતના ભાવિ સરકારી શિક્ષકોને આધુનિક સ્માર્ટ ટેકનોલોજી દ્વારા પ્રથમ પ્રયાસે સફળ બનાવવા.' },
-              { emoji: '📚', title: 'GCERT / NCERT કવરેજ', desc: 'ધોરણ ૬ થી ૧૨ ના નવા પાઠ્યપુસ્તકો અને શૈક્ષણિક મનોવિજ્ઞાન આધારિત ચેપ્ટર-વાઇઝ MCQ ટેસ્ટ.' },
-              { emoji: '🧠', title: 'SEB પરીક્ષા પદ્ધતિ & Opt-E', desc: 'રાજ્ય પરીક્ષા બોર્ડ (SEB) ના નવા નેગેટિવ માર્કિંગ અને ૫-ઓપ્શન (Option E) મુજબ સચોટ પ્રેક્ટિસ.' },
-              { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.' },
+              { emoji: '🎯', title: 'અમારું લક્ષ્ય (Our Mission)', desc: 'ગુજરાતના ભાવિ સરકારી શિક્ષકોને આધુનિક સ્માર્ટ ટેકનોલોજી દ્વારા પ્રથમ પ્રયાસે સફળ બનાવવા.', accent: '#2563eb' },
+              { emoji: '📚', title: 'GCERT / NCERT કવરેજ', desc: 'ધોરણ ૬ થી ૧૨ ના નવા પાઠ્યપુસ્તકો અને શૈક્ષણિક મનોવિજ્ઞાન આધારિત ચેપ્ટર-વાઇઝ MCQ ટેસ્ટ.', accent: '#00DA92' },
+              { emoji: '🧠', title: 'SEB પરીક્ષા પદ્ધતિ & Opt-E', desc: 'રાજ્ય પરીક્ષા બોર્ડ (SEB) ના નવા નેગેટિવ માર્કિંગ અને ૫-ઓપ્શન (Option E) મુજબ સચોટ પ્રેક્ટિસ.', accent: '#7466F6' },
+              { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.', accent: '#FF7A00' },
             ].map((c, i) => (
-              <div key={i} style={{
-                background: 'linear-gradient(145deg, #ffffff 0%, #F3EADB 100%)',
-                border: '1.5px solid rgba(0, 0, 0, 0.06)',
-                padding: '24px 20px',
-                borderRadius: 16,
-                textAlign: 'center',
-                boxShadow: '0 8px 24px rgba(0,0,0,0.3)',
-                transition: 'transform 0.2s, border-color 0.2s'
-              }}
-              onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.borderColor = 'rgba(45, 73, 59,0.5)'; }}
-              onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.borderColor = 'rgba(0, 0, 0, 0.06)'; }}
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.35, delay: i * 0.08 }}
+                whileHover={{ y: -5, borderColor: c.accent }}
+                style={{
+                  background: '#ffffff',
+                  border: '1px solid #e5e5e5',
+                  borderTop: `3px solid ${c.accent}`,
+                  padding: '22px 18px',
+                  borderRadius: 12,
+                  textAlign: 'center',
+                  boxShadow: '0 8px 24px rgba(0,0,0,0.18)',
+                  cursor: 'default'
+                }}
               >
-                <div style={{ fontSize: '2.2rem', marginBottom: 12 }}>{c.emoji}</div>
-                <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1rem', color: '#2D493B', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
-                <p className="gu-text" style={{ color: '#2D493B', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
-              </div>
+                <div className="dashboard-icon-badge" style={{ width: 46, height: 46, borderRadius: 10, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', marginBottom: 12 }}>{c.emoji}</div>
+                <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1rem', color: '#171717', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
+                <p className="gu-text" style={{ color: '#525252', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
+              </motion.div>
             ))}
           </div>
         </div>
@@ -710,17 +745,23 @@ export default function HomePage() {
       {/* ── Dynamic Dhamaka Offers Section ── */}
       <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: 32 }}>
-            <div style={{ display: 'inline-block', background: '#FF7F50', color: '#000000', fontWeight: 900, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 20, marginBottom: 10, border: '1.5px solid #2D493B', boxShadow: '0 4px 12px rgba(0,0,0,0.3)' }}>
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.4 }}
+            style={{ textAlign: 'center', marginBottom: 32 }}
+          >
+            <div style={{ display: 'inline-block', background: '#FF7A00', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 10, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 12px rgba(255, 122, 0, 0.35)' }}>
               🔥 ખાસ સમય મર્યાદિત ઑફર્સ
             </div>
             <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 6, textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
               ધમાકા ઑફર્સ (Dhamaka Offers)
             </h2>
-            <p className="gu-text" style={{ color: '#F3EADB', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)', fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
+            <p className="gu-text" style={{ color: '#f5f5f5', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)', fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
               TET-2 અને સ્પર્ધાત્મક પરીક્ષાની તૈયારી માટે ખાસ ડિસ્કાઉન્ટ પેકેજ & કૂપન કોડ્સ
             </p>
-          </div>
+          </motion.div>
 
           <div style={{
             display: 'grid',
@@ -809,54 +850,57 @@ export default function HomePage() {
       <footer id="contact" style={{
         background: 'transparent', color: '#FFFFFF',
         textAlign: 'center', padding: '28px 16px 36px',
-        borderTop: '1px solid rgba(243, 234, 219, 0.35)',
+        borderTop: '1px solid rgba(255, 255, 255, 0.2)',
         textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)'
       }}>
         <div style={{ marginBottom: 6, color: '#FFFFFF', fontWeight: 800, fontSize: 'clamp(0.95rem,3vw,1.15rem)' }}>
           🎓 Trinetra Online Academy
         </div>
-        <div style={{ fontSize: 'clamp(0.85rem,3vw,0.95rem)', color: '#F3EADB', fontWeight: 700, marginBottom: 12 }}>
-          📞 WhatsApp / Helpline: <strong style={{ color: '#FF7F50' }}>8200405300</strong>
+        <div style={{ fontSize: 'clamp(0.85rem,3vw,0.95rem)', color: '#f5f5f5', fontWeight: 700, marginBottom: 12 }}>
+          📞 WhatsApp / Helpline: <strong style={{ color: '#00DA92' }}>8200405300</strong>
         </div>
 
         {/* 🌐 Social Links Strip */}
         <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 10, flexWrap: 'wrap', marginBottom: 14 }}>
-          <a
+          <motion.a
+            whileHover={{ y: -2, scale: 1.04 }}
             href="https://t.me/Trinetra_Online"
             target="_blank"
             rel="noreferrer"
             style={{
-              background: '#2D493B', color: 'white', padding: '6px 14px', borderRadius: 20,
+              background: '#2563eb', color: 'white', padding: '6px 14px', borderRadius: 999,
               fontSize: '0.8rem', fontWeight: 800, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
-              boxShadow: '0 2px 8px rgba(2,132,199,0.3)'
+              boxShadow: '0 2px 10px rgba(37, 99, 235, 0.35)'
             }}>
             ✈ Telegram
-          </a>
-          <a
+          </motion.a>
+          <motion.a
+            whileHover={{ y: -2, scale: 1.04 }}
             href="https://youtube.com/@trinetra_academy100?si=o40zQ7nNp8bMptcU"
             target="_blank"
             rel="noreferrer"
             style={{
-              background: '#2D493B', color: 'white', padding: '6px 14px', borderRadius: 20,
+              background: '#E10B05', color: 'white', padding: '6px 14px', borderRadius: 999,
               fontSize: '0.8rem', fontWeight: 800, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
-              boxShadow: '0 2px 8px rgba(220,38,38,0.3)'
+              boxShadow: '0 2px 10px rgba(225, 11, 5, 0.35)'
             }}>
             ▶ YouTube
-          </a>
-          <a
+          </motion.a>
+          <motion.a
+            whileHover={{ y: -2, scale: 1.04 }}
             href="https://www.instagram.com/trinetra_online_academy?igsh=d2JqYmE4eWNsNmts"
             target="_blank"
             rel="noreferrer"
             style={{
-              background: 'linear-gradient(135deg, #2D493B, #2D493B)', color: 'white', padding: '6px 14px', borderRadius: 20,
+              background: '#7466F6', color: 'white', padding: '6px 14px', borderRadius: 999,
               fontSize: '0.8rem', fontWeight: 800, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
-              boxShadow: '0 2px 8px rgba(236,72,153,0.3)'
+              boxShadow: '0 2px 10px rgba(116, 102, 246, 0.35)'
             }}>
             📷 Instagram
-          </a>
+          </motion.a>
         </div>
 
-        <div style={{ fontSize: 'clamp(0.72rem,2.5vw,0.8rem)', color: '#F3EADB', fontWeight: 600 }}>
+        <div style={{ fontSize: 'clamp(0.72rem,2.5vw,0.8rem)', color: '#e5e5e5', fontWeight: 600 }}>
           © 2026 Trinetra Online Academy. All rights reserved.
         </div>
       </footer>
@@ -893,7 +937,12 @@ function OfferCard({ offer, onZoom }) {
     : `નમસ્તે Trinetra Academy, મને ${title} ઑફર માટે વિગત આપો.`;
 
   return (
-    <div
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      transition={{ duration: 0.4 }}
+      whileHover={{ y: -4 }}
       style={{
         background: 'transparent',
         backdropFilter: 'none',
@@ -907,31 +956,28 @@ function OfferCard({ offer, onZoom }) {
         position: 'relative',
         boxShadow: 'none',
         textShadow: '0 2px 10px rgba(0, 0, 0, 0.9)',
-        transition: 'transform 0.2s',
         maxWidth: 520,
         width: '100%',
         margin: '0 auto'
       }}
-      onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; }}
-      onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; }}
     >
       <div>
         {/* Badge & Poster Preview */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
           <span style={{
-            background: '#FF7F50',
-            color: '#000000',
+            background: '#FF7A00',
+            color: '#ffffff',
             fontWeight: 900,
             fontSize: '0.74rem',
             padding: '4px 12px',
-            borderRadius: 20,
-            boxShadow: '0 2px 8px rgba(0,0,0,0.3)'
+            borderRadius: 999,
+            boxShadow: '0 2px 8px rgba(255, 122, 0, 0.35)'
           }}>
             {badge}
           </span>
 
           {imageUrl && (
-            <span style={{ color: '#F3EADB', fontSize: '0.75rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
+            <span style={{ color: '#f5f5f5', fontSize: '0.75rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4 }}>
               🔍 ઝૂમ માટે ક્લિક કરો
             </span>
           )}
@@ -1074,13 +1120,13 @@ function OfferCard({ offer, onZoom }) {
 
         {/* Pricing */}
         {price && (
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(243, 234, 219, 0.35)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(255, 255, 255, 0.25)' }}>
             {oldPrice && (
-              <span style={{ textDecoration: 'line-through', color: '#F3EADB', fontSize: '1rem', fontWeight: 700 }}>
+              <span style={{ textDecoration: 'line-through', color: '#d4d4d8', fontSize: '1rem', fontWeight: 700 }}>
                 {oldPrice}
               </span>
             )}
-            <span style={{ fontSize: '1.55rem', fontWeight: 900, color: '#FF7F50' }}>
+            <span style={{ fontSize: '1.55rem', fontWeight: 900, color: '#00DA92' }}>
               {price}
             </span>
           </div>
@@ -1092,7 +1138,7 @@ function OfferCard({ offer, onZoom }) {
           target="_blank"
           rel="noreferrer"
           style={{
-            background: '#2D493B',
+            background: '#2563eb',
             color: '#FFFFFF',
             width: '100%',
             justifyContent: 'center',
@@ -1102,16 +1148,16 @@ function OfferCard({ offer, onZoom }) {
             gap: 8,
             padding: '12px 0',
             borderRadius: 10,
-            fontWeight: 900,
+            fontWeight: 800,
             fontSize: '0.92rem',
-            boxShadow: '0 4px 16px rgba(0, 0, 0, 0.35)',
-            border: '1px solid rgba(243, 234, 219, 0.4)'
+            boxShadow: '0 4px 16px rgba(37, 99, 235, 0.35)',
+            border: '1px solid rgba(255, 255, 255, 0.2)'
           }}
         >
           📱 એપ્લિકેશન પર મેળવો →
         </a>
       </div>
-    </div>
+    </motion.div>
   );
 }
 

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
 
 export const SEO_FAQS = [
@@ -36,20 +37,26 @@ export default function SeoFaqSection() {
       <div style={{ maxWidth: 960, margin: '0 auto' }}>
 
         {/* Section header */}
-        <div style={{ textAlign: 'center', marginBottom: 28 }}>
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.4 }}
+          style={{ textAlign: 'center', marginBottom: 28 }}
+        >
           <span
             style={{
               display: 'inline-block',
-              background: '#F3EADB',
-              color: '#2D493B',
+              background: '#2563eb',
+              color: '#ffffff',
               fontWeight: 800,
               fontSize: '0.76rem',
               letterSpacing: '0.4px',
               padding: '5px 14px',
-              borderRadius: 20,
+              borderRadius: 999,
               marginBottom: 12,
-              border: '1.5px solid #2D493B',
-              boxShadow: '0 4px 12px rgba(0,0,0,0.3)'
+              border: '1px solid rgba(255,255,255,0.2)',
+              boxShadow: '0 4px 12px rgba(37, 99, 235, 0.35)'
             }}
           >
             વારંવાર પૂછાતા પ્રશ્નો
@@ -70,7 +77,7 @@ export default function SeoFaqSection() {
           <p
             className="gu-text"
             style={{
-              color: '#F3EADB',
+              color: '#f5f5f5',
               fontSize: 'clamp(0.84rem, 2.4vw, 0.95rem)',
               fontWeight: 600,
               maxWidth: 680,
@@ -81,7 +88,7 @@ export default function SeoFaqSection() {
           >
             ગુજરાતી વ્યાકરણ, સામાજિક વિજ્ઞાન, ગણિત-વિજ્ઞાન અને શૈક્ષણિક મનોવિજ્ઞાન — 4 વિષય, 1 platform.
           </p>
-        </div>
+        </motion.div>
 
         {/* FAQ accordion */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12, marginBottom: 28 }}>
@@ -89,21 +96,25 @@ export default function SeoFaqSection() {
             const isOpen = openIdx === idx;
             const numLabel = String(idx + 1).padStart(2, '0');
             return (
-              <div
+              <motion.div
                 key={idx}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.3, delay: idx * 0.06 }}
                 style={{
-                  background: isOpen ? 'rgba(0, 0, 0, 0.58)' : 'rgba(0, 0, 0, 0.42)',
+                  background: isOpen ? 'rgba(21, 21, 23, 0.88)' : 'rgba(21, 21, 23, 0.72)',
                   backdropFilter: 'blur(10px)',
                   WebkitBackdropFilter: 'blur(10px)',
                   border: isOpen
-                    ? '1.5px solid rgba(255, 127, 80, 0.7)'
-                    : '1px solid rgba(243, 234, 219, 0.3)',
+                    ? '1.5px solid #2563eb'
+                    : '1px solid rgba(255, 255, 255, 0.18)',
                   borderLeft: isOpen
-                    ? '4px solid #FF7F50'
-                    : '4px solid rgba(243, 234, 219, 0.55)',
-                  borderRadius: 14,
+                    ? '4px solid #2563eb'
+                    : '4px solid rgba(255, 255, 255, 0.3)',
+                  borderRadius: 12,
                   overflow: 'hidden',
-                  boxShadow: isOpen ? '0 8px 24px rgba(0, 0, 0, 0.35)' : '0 4px 14px rgba(0, 0, 0, 0.2)',
+                  boxShadow: isOpen ? '0 8px 24px rgba(0, 0, 0, 0.45)' : '0 4px 14px rgba(0, 0, 0, 0.25)',
                   transition: 'all 0.2s ease',
                 }}
               >
@@ -132,8 +143,8 @@ export default function SeoFaqSection() {
                   <span style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                     <span
                       style={{
-                        background: '#FF7F50',
-                        color: '#000000',
+                        background: '#2563eb',
+                        color: '#ffffff',
                         fontWeight: 900,
                         fontSize: '0.78rem',
                         padding: '3px 9px',
@@ -152,8 +163,8 @@ export default function SeoFaqSection() {
                       width: 28,
                       height: 28,
                       borderRadius: '50%',
-                      background: isOpen ? '#FF7F50' : '#F3EADB',
-                      color: isOpen ? '#000000' : '#2D493B',
+                      background: isOpen ? '#2563eb' : '#ffffff',
+                      color: isOpen ? '#ffffff' : '#171717',
                       display: 'inline-flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -175,18 +186,18 @@ export default function SeoFaqSection() {
                     className="gu-text"
                     style={{
                       padding: '12px 18px 16px 56px',
-                      color: '#F3EADB',
+                      color: '#e5e5e5',
                       fontSize: '0.9rem',
                       fontWeight: 500,
                       lineHeight: 1.75,
-                      borderTop: '1px solid rgba(243, 234, 219, 0.22)',
+                      borderTop: '1px solid rgba(255, 255, 255, 0.14)',
                       textShadow: '0 1px 6px rgba(0, 0, 0, 0.85)',
                     }}
                   >
                     {item.a}
                   </div>
                 )}
-              </div>
+              </motion.div>
             );
           })}
         </div>
@@ -211,15 +222,15 @@ export default function SeoFaqSection() {
               key={lnk.to}
               to={lnk.to}
               style={{
-                background: '#F3EADB',
-                border: '1.5px solid #2D493B',
-                color: '#2D493B',
+                background: '#ffffff',
+                border: '1px solid #e5e5e5',
+                color: '#171717',
                 padding: '7px 14px',
                 borderRadius: 8,
                 fontSize: '0.83rem',
                 fontWeight: 800,
                 textDecoration: 'none',
-                boxShadow: '0 2px 8px rgba(0,0,0,0.25)'
+                boxShadow: '0 2px 8px rgba(0,0,0,0.2)'
               }}
             >
               {lnk.label}
