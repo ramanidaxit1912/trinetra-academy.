@@ -1531,8 +1531,8 @@ export default function Top10ScorecardExportModal({
       padding: 16
     }}>
       <div className="animate-fade-in" style={{
-        background: 'linear-gradient(160deg, #2D493B 0%, #000000 100%)',
-        border: '1.5px solid #FF7F50',
+        background: '#151517',
+        border: '1px solid #26262a',
         borderRadius: 22,
         padding: '24px',
         width: '100%',
@@ -1970,22 +1970,21 @@ export default function Top10ScorecardExportModal({
         ═══════════════════════════════════════════════════════════ */
         <div>
           {/* Header */}
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 16, borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: 14 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 16, borderBottom: '1px solid #26262a', paddingBottom: 14 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <div style={{
-                width: 44, height: 44, borderRadius: 14,
-                background: 'linear-gradient(135deg, #FF7F50, #2D493B)',
+                width: 42, height: 42, borderRadius: 10,
+                background: '#2563eb',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                boxShadow: '0 0 16px rgba(245,158,11,0.4)',
                 border: '1px solid rgba(255,255,255,0.2)'
               }}>
-                <Trophy size={22} color="#F3EADB" />
+                <Trophy size={20} color="#ffffff" />
               </div>
               <div>
-                <h2 style={{ color: 'white', fontWeight: 900, fontSize: '1.15rem', margin: 0 }}>
+                <h2 style={{ color: '#ffffff', fontWeight: 800, fontSize: '1.12rem', margin: 0 }}>
                   Top 10 સ્કોરકાર્ડ & મેરિટ એક્સપોર્ટ
                 </h2>
-                <p style={{ color: '#F3EADB', fontSize: '0.74rem', margin: '3px 0 0', fontWeight: 600 }}>
+                <p style={{ color: '#9e9e9e', fontSize: '0.74rem', margin: '3px 0 0', fontWeight: 600 }}>
                   ટેસ્ટ વાઇઝ અથવા ઓવરઓલ ૧૦ વિદ્યાર્થીઓના રિપોર્ટ ડાઉનલોડ કરો
                 </p>
               </div>
@@ -1994,10 +1993,10 @@ export default function Top10ScorecardExportModal({
             <button
               onClick={onClose}
               style={{
-                background: 'rgba(255,255,255,0.08)',
-                border: 'none', color: '#F3EADB',
-                width: 32, height: 32, borderRadius: 10,
-                fontSize: '1.1rem', cursor: 'pointer',
+                background: '#202020',
+                border: '1px solid #26262a', color: '#ffffff',
+                width: 32, height: 32, borderRadius: 8,
+                fontSize: '1rem', cursor: 'pointer',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 transition: 'all 0.15s ease'
               }}
@@ -2008,17 +2007,17 @@ export default function Top10ScorecardExportModal({
 
           {/* ── Test-Wise Dropdown Selector ── */}
           <div style={{
-            background: 'rgba(0, 0, 0, 0.65)',
-            border: '1.5px solid #FF7F50',
-            borderRadius: 14,
+            background: '#202020',
+            border: '1px solid #26262a',
+            borderRadius: 10,
             padding: '12px 14px',
-            marginBottom: 16
+            marginBottom: 14
           }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-              <label style={{ color: '#FF7F50', fontSize: '0.78rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <label style={{ color: '#2563eb', fontSize: '0.78rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 6 }}>
                 <Filter size={14} /> કસોટી પસંદ કરો (Select Test-Wise):
               </label>
-              <span style={{ color: '#F3EADB', fontSize: '0.7rem', fontWeight: 700 }}>
+              <span style={{ color: '#9e9e9e', fontSize: '0.7rem', fontWeight: 700 }}>
                 {testOptions.length - 1} કસોટીઓ ઉપલબ્ધ
               </span>
             </div>
@@ -2028,19 +2027,19 @@ export default function Top10ScorecardExportModal({
               onChange={e => setSelectedKey(e.target.value)}
               style={{
                 width: '100%',
-                background: '#2D493B',
-                border: '1px solid #F3EADB',
-                borderRadius: 10,
+                background: '#151517',
+                border: '1px solid #26262a',
+                borderRadius: 8,
                 padding: '10px 12px',
                 color: '#ffffff',
-                fontWeight: 800,
-                fontSize: '0.85rem',
+                fontWeight: 700,
+                fontSize: '0.84rem',
                 outline: 'none',
                 cursor: 'pointer'
               }}
             >
               {testOptions.map(opt => (
-                <option key={opt.key} value={opt.key} style={{ background: '#2D493B', color: '#ffffff' }}>
+                <option key={opt.key} value={opt.key} style={{ background: '#151517', color: '#ffffff' }}>
                   {opt.label}
                 </option>
               ))}
@@ -2049,41 +2048,41 @@ export default function Top10ScorecardExportModal({
 
           {/* Student Preview Summary Strip */}
           <div style={{
-            background: 'rgba(255,255,255,0.03)',
-            border: '1px solid rgba(255,255,255,0.08)',
-            borderRadius: 14,
-            padding: '12px 16px',
-            marginBottom: 18
+            background: '#202020',
+            border: '1px solid #26262a',
+            borderRadius: 10,
+            padding: '12px 14px',
+            marginBottom: 16
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-              <span style={{ color: '#FF7F50', fontSize: '0.76rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
-                <Crown size={14} /> પસંદ કરેલ: {currentTestMeta.testName}
+              <span style={{ color: '#ffffff', fontSize: '0.76rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Crown size={14} color="#00DA92" /> પસંદ કરેલ: {currentTestMeta.testName}
               </span>
-              <span style={{ color: '#FF7F50', fontSize: '0.72rem', fontWeight: 800 }}>
+              <span style={{ color: '#00DA92', fontSize: '0.72rem', fontWeight: 800 }}>
                 {currentTop10.length} વિદ્યાર્થીઓ
               </span>
             </div>
 
             {currentTop10.length === 0 ? (
-              <div style={{ color: '#2D493B', fontSize: '0.76rem', textAlign: 'center', padding: '10px 0' }}>
+              <div style={{ color: '#9e9e9e', fontSize: '0.76rem', textAlign: 'center', padding: '10px 0' }}>
                 આ કસોટીમાં હજુ કોઈ સબમિશન ઉપલબ્ધ નથી
               </div>
             ) : (
               <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
                 {currentTop10.slice(0, 5).map((s, idx) => (
                   <div key={idx} style={{
-                    background: idx === 0 ? 'rgba(245,158,11,0.15)' : 'rgba(255,255,255,0.05)',
-                    border: idx === 0 ? '1px solid rgba(245,158,11,0.4)' : '1px solid rgba(255,255,255,0.1)',
+                    background: idx === 0 ? '#2563eb' : '#151517',
+                    border: idx === 0 ? '1px solid #2563eb' : '1px solid #26262a',
                     padding: '4px 10px', borderRadius: 8,
-                    fontSize: '0.72rem', fontWeight: 800,
-                    color: idx === 0 ? '#F3EADB' : '#F3EADB',
+                    fontSize: '0.72rem', fontWeight: 700,
+                    color: '#ffffff',
                     whiteSpace: 'nowrap'
                   }}>
                     #{idx + 1} {s.student?.name || 'વિદ્યાર્થી'} ({Number(s.mcqScore ?? s.score ?? s.marks ?? 0)} ગુણ)
                   </div>
                 ))}
                 {currentTop10.length > 5 && (
-                  <div style={{ color: '#2D493B', fontSize: '0.72rem', display: 'flex', alignItems: 'center', whiteSpace: 'nowrap' }}>
+                  <div style={{ color: '#9e9e9e', fontSize: '0.72rem', display: 'flex', alignItems: 'center', whiteSpace: 'nowrap' }}>
                     +{currentTop10.length - 5} વધુ...
                   </div>
                 )}
@@ -2093,24 +2092,23 @@ export default function Top10ScorecardExportModal({
 
           {/* ── TEACHER NAME & SIGNATURE EDITING FEATURE ── */}
           <div style={{
-            background: 'linear-gradient(135deg, rgba(30, 58, 138, 0.45) 0%, rgba(0, 0, 0, 0.9) 100%)',
-            border: '1.5px solid rgba(245, 158, 11, 0.45)',
-            borderRadius: 16,
-            padding: '12px 16px',
-            marginBottom: 16,
-            boxShadow: '0 4px 18px rgba(0,0,0,0.25)'
+            background: '#202020',
+            border: '1px solid #26262a',
+            borderRadius: 12,
+            padding: '12px 14px',
+            marginBottom: 16
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(245, 158, 11, 0.2)', border: '1px solid #FF7F50', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Edit3 size={18} color="#FF7F50" />
+                <div style={{ width: 34, height: 34, borderRadius: 8, background: 'rgba(37, 99, 235, 0.16)', border: '1px solid rgba(37, 99, 235, 0.4)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <Edit3 size={17} color="#2563eb" />
                 </div>
                 <div>
-                  <div style={{ color: '#F3EADB', fontWeight: 900, fontSize: '0.86rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.86rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                     <span>શિક્ષક સ્પેશિયલ: નામ & સહીઓ એડિટ કરો</span>
-                    <span style={{ background: '#FF7F50', color: '#000000', fontSize: '0.62rem', padding: '1px 6px', borderRadius: 4, fontWeight: 900 }}>નવું</span>
+                    <span style={{ background: '#00DA92', color: '#000000', fontSize: '0.62rem', padding: '1px 6px', borderRadius: 4, fontWeight: 800 }}>નવું</span>
                   </div>
-                  <div style={{ color: '#F3EADB', fontSize: '0.71rem' }}>
+                  <div style={{ color: '#9e9e9e', fontSize: '0.71rem' }}>
                     વિદ્યાર્થીઓના નામ સુધારો, ફોટો અપલોડ કરો અથવા કન્વીનર/આચાર્યનું નામ બદલો
                   </div>
                 </div>
@@ -2119,18 +2117,17 @@ export default function Top10ScorecardExportModal({
                 type="button"
                 onClick={() => setShowEditNamesPanel(!showEditNamesPanel)}
                 style={{
-                  background: showEditNamesPanel ? 'rgba(239, 68, 68, 0.25)' : 'linear-gradient(135deg, #FF7F50, #FF7F50)',
-                  border: showEditNamesPanel ? '1px solid #FF7F50' : 'none',
-                  color: showEditNamesPanel ? '#FF7F50' : '#2D493B',
+                  background: showEditNamesPanel ? 'rgba(225, 11, 5, 0.18)' : '#2563eb',
+                  border: showEditNamesPanel ? '1px solid #E10B05' : '1px solid #2563eb',
+                  color: '#ffffff',
                   padding: '7px 14px',
-                  borderRadius: 9,
+                  borderRadius: 8,
                   fontSize: '0.78rem',
-                  fontWeight: 900,
+                  fontWeight: 700,
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
-                  gap: 6,
-                  boxShadow: showEditNamesPanel ? 'none' : '0 2px 10px rgba(245, 158, 11, 0.35)'
+                  gap: 6
                 }}
               >
                 <Edit3 size={14} />

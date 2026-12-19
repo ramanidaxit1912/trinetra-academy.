@@ -1402,6 +1402,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
   const [currentTime, setCurrentTime] = useState(new Date());
   const [showTop10Modal, setShowTop10Modal] = useState(false);
   const [overrides, setOverrides] = useState([]);
+  const [perfChartMode, setPerfChartMode] = useState('auto'); // 'auto' | '7days' | 'bars' | 'scores'
 
   const handleSendDailyReport = async () => {
     setReportLoading(true);
@@ -1948,36 +1949,121 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
                 <div>
                   <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.96rem', margin: 0, display: 'flex', alignItems: 'center', gap: 8 }}>
-                    <TrendingUp size={16} color="#00DA92" /> સાપ્તાહિક કસોટી પ્રદર્શન (Performance)
+                    <TrendingUp size={16} color="#00DA92" /> કસોટી પ્રદર્શન & ટ્રેન્ડ (Performance)
                   </h3>
                   <p style={{ color: 'var(--cap-muted)', fontSize: '0.74rem', margin: '3px 0 0' }}>
-                    છેલ્લા ૭ દિવસમાં વિદ્યાર્થીઓએ આપેલ કસોટીઓનો ટ્રેન્ડ
+                    {perfChartMode === 'scores' || (perfChartMode === 'auto' && totalWeeklyCount === 0 && subs.length > 0)
+                      ? 'તાજેતરના વિદ્યાર્થી સબમિશનના સ્કોર (%) ટ્રેન્ડ'
+                      : 'છેલ્લા ૭ દિવસમાં વિદ્યાર્થીઓએ આપેલ કસોટીઓનો ટ્રેન્ડ'}
                   </p>
                 </div>
 
-                <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
+                  {/* Chart Mode Switcher */}
+                  <div style={{ display: 'inline-flex', background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', borderRadius: 8, padding: 2, gap: 2 }}>
+                    {[
+                      { id: 'scores', label: '🎯 સ્કોર્સ' },
+                      { id: 'bars',   label: '📊 બાર' },
+                      { id: '7days',  label: '📈 ૭-દિવસ' },
+                    ].map(m => {
+                      const activeMode = perfChartMode === 'auto'
+                        ? (totalWeeklyCount === 0 && subs.length > 0 ? 'scores' : '7days')
+                        : perfChartMode;
+                      const isSel = activeMode === m.id;
+                      return (
+                        <button
+                          key={m.id}
+                          type="button"
+                          onClick={() => setPerfChartMode(m.id)}
+                          style={{
+                            background: isSel ? '#2563eb' : 'transparent',
+                            color: isSel ? '#ffffff' : 'var(--cap-muted)',
+                            border: 'none',
+                            borderRadius: 6,
+                            padding: '4px 9px',
+                            fontSize: '0.7rem',
+                            fontWeight: 700,
+                            cursor: 'pointer'
+                          }}
+                        >
+                          {m.label}
+                        </button>
+                      );
+                    })}
+                  </div>
                   <span style={{ background: 'rgba(0, 218, 146, 0.14)', border: '1px solid rgba(0, 218, 146, 0.35)', color: '#00DA92', fontSize: '0.72rem', fontWeight: 700, padding: '4px 10px', borderRadius: 8 }}>
-                    કુલ: {totalWeeklyCount} ટેસ્ટ
-                  </span>
-                  <span style={{ background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 700, padding: '4px 10px', borderRadius: 8 }}>
-                    સરેરાશ: {(totalWeeklyCount / 7).toFixed(1)} / દિવસ
+                    કુલ: {subs.length} સબમિશન
                   </span>
                 </div>
               </div>
 
-              {/* Capitalio-Style Dotted Grid Area Chart */}
+              {/* Capitalio-Style Multi-Mode Chart (Scores Trend / Bar Chart / 7-Day Area) */}
               {(() => {
+                const resolvedMode = perfChartMode === 'auto'
+                  ? (totalWeeklyCount === 0 && subs.length > 0 ? 'scores' : '7days')
+                  : perfChartMode;
+
+                if (resolvedMode === 'bars') {
+                  const barMax = Math.max(maxDayCount, 1);
+                  return (
+                    <div style={{
+                      borderRadius: 8,
+                      padding: '14px 16px 10px',
+                      backgroundImage: 'radial-gradient(circle, var(--cap-grid-dot) 1px, transparent 1px)',
+                      backgroundSize: '20px 20px',
+                      border: '1px solid var(--cap-border)',
+                      display: 'flex',
+                      alignItems: 'flex-end',
+                      gap: 12,
+                      height: 126
+                    }}>
+                      {last7Days.map((d, idx) => {
+                        const pctH = Math.max(12, Math.round((d.count / barMax) * 100));
+                        return (
+                          <div key={idx} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, height: '100%', justifyContent: 'flex-end' }}>
+                            <span style={{ fontSize: '0.68rem', fontWeight: 700, color: d.isToday ? '#2563eb' : 'var(--cap-muted)' }}>{d.count}</span>
+                            <motion.div
+                              initial={{ height: 0 }}
+                              animate={{ height: `${pctH}%` }}
+                              transition={{ duration: 0.45, delay: idx * 0.04 }}
+                              style={{
+                                width: '100%',
+                                maxWidth: 36,
+                                borderRadius: '6px 6px 3px 3px',
+                                background: d.isToday ? '#2563eb' : d.count > 0 ? '#00DA92' : 'var(--cap-subtle)',
+                                border: '1px solid var(--cap-border)'
+                              }}
+                            />
+                            <span style={{ fontSize: '0.64rem', fontWeight: 700, color: 'var(--cap-muted)' }}>{d.dayName}</span>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  );
+                }
+
                 const W = 700;
-                const H = 135;
+                const H = 126;
                 const padX = 24;
                 const padY = 16;
                 const usableW = W - padX * 2;
                 const usableH = H - padY * 2;
-                const maxVal = Math.max(maxDayCount, 4);
-                const pts = last7Days.map((d, idx) => {
-                  const x = padX + (idx / Math.max(last7Days.length - 1, 1)) * usableW;
-                  const y = padY + usableH - (d.count / maxVal) * usableH;
-                  return { x, y, count: d.count, label: d.dayName };
+
+                const series = resolvedMode === 'scores'
+                  ? (subs.slice(0, 8).reverse().map((s, idx) => {
+                      const total = Number(s.totalMarks) || (s.test?.questionsCount ? Number(s.test.questionsCount) : 50);
+                      const val = total > 0 ? Math.min(100, Math.round((Number(s.score || 0) / total) * 100)) : 0;
+                      return { val, label: s.student?.name?.split(' ')[0] || `#${idx + 1}` };
+                    }))
+                  : last7Days.map(d => ({ val: d.count, label: d.dayName }));
+
+                const safeSeries = series.length >= 2 ? series : [{ val: 0, label: 'Start' }, { val: stats.avg || 0, label: 'Avg' }];
+                const maxVal = resolvedMode === 'scores' ? 100 : Math.max(maxDayCount, 4);
+                const strokeCol = resolvedMode === 'scores' ? '#2563eb' : '#00DA92';
+                const pts = safeSeries.map((d, idx) => {
+                  const x = padX + (idx / Math.max(safeSeries.length - 1, 1)) * usableW;
+                  const y = padY + usableH - (d.val / maxVal) * usableH;
+                  return { x, y, val: d.val, label: d.label };
                 });
                 const linePath = pts.map((p, i) => {
                   if (i === 0) return `M${p.x},${p.y}`;
@@ -1986,7 +2072,8 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                   return `C${cx},${prev.y} ${cx},${p.y} ${p.x},${p.y}`;
                 }).join(' ');
                 const areaPath = `${linePath} L${pts[pts.length - 1].x},${H - padY} L${pts[0].x},${H - padY} Z`;
-                const avgY = padY + usableH - ((totalWeeklyCount / 7) / maxVal) * usableH;
+                const avgVal = safeSeries.reduce((a, b) => a + b.val, 0) / safeSeries.length;
+                const avgY = padY + usableH - (avgVal / maxVal) * usableH;
 
                 return (
                   <div style={{
@@ -1996,32 +2083,29 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                     backgroundSize: '20px 20px',
                     border: '1px solid var(--cap-border)'
                   }}>
-                    <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="135" preserveAspectRatio="none" style={{ display: 'block', overflow: 'visible' }}>
+                    <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="126" preserveAspectRatio="none" style={{ display: 'block', overflow: 'visible' }}>
                       <defs>
                         <linearGradient id="cap-perf-fill" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stopColor="#00DA92" stopOpacity="0.32" />
-                          <stop offset="100%" stopColor="#00DA92" stopOpacity="0" />
+                          <stop offset="0%" stopColor={strokeCol} stopOpacity="0.32" />
+                          <stop offset="100%" stopColor={strokeCol} stopOpacity="0" />
                         </linearGradient>
                       </defs>
-                      {/* Dashed Average Target Line */}
-                      <line x1={padX} y1={avgY} x2={W - padX} y2={avgY} stroke="#2563eb" strokeWidth="1.5" strokeDasharray="5 5" opacity="0.7" />
-                      {/* Area Fill */}
+                      <line x1={padX} y1={avgY} x2={W - padX} y2={avgY} stroke="#7466F6" strokeWidth="1.5" strokeDasharray="5 5" opacity="0.75" />
                       <path d={areaPath} fill="url(#cap-perf-fill)" />
-                      {/* Smooth Emerald Curve */}
                       <motion.path
+                        key={resolvedMode}
                         initial={{ pathLength: 0 }}
                         animate={{ pathLength: 1 }}
-                        transition={{ duration: 1, ease: 'easeOut' }}
+                        transition={{ duration: 0.9, ease: 'easeOut' }}
                         d={linePath}
                         fill="none"
-                        stroke="#00DA92"
+                        stroke={strokeCol}
                         strokeWidth="2.6"
                         strokeLinecap="round"
                       />
-                      {/* Data Dots */}
                       {pts.map((p, idx) => (
                         <g key={idx}>
-                          <circle cx={p.x} cy={p.y} r="4.5" fill="var(--cap-card)" stroke="#00DA92" strokeWidth="2.5" />
+                          <circle cx={p.x} cy={p.y} r="4.5" fill="var(--cap-card)" stroke={strokeCol} strokeWidth="2.5" />
                         </g>
                       ))}
                     </svg>
@@ -2521,35 +2605,38 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
               </button>
             </motion.div>
 
-            {/* BENTO 3 (Half: Span 6): 🕒 Live Student Activity Stream (Recent Tests) */}
-            <div className="glass-card bento-half" style={{
-              padding: 22,
-              borderRadius: 20,
-              background: 'radial-gradient(120% 120% at 50% 0%, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.78) 100%)',
-              border: '1px solid rgba(45, 73, 59, 0.28)',
-              boxShadow: '0 12px 36px rgba(0, 0, 0, 0.55)',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'space-between'
-            }}>
+            {/* BENTO 3 (Half: Span 6 — Capitalio Style): 🕒 Recent Test Activity */}
+            <motion.div
+              className="glass-card bento-half"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.28, delay: 0.24 }}
+              style={{
+                padding: 18,
+                borderRadius: 10,
+                background: 'var(--cap-card)',
+                border: '1px solid var(--cap-border)',
+                boxShadow: '0 1px 2px rgba(0, 0, 0, 0.03)',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'space-between'
+              }}
+            >
               <div>
                 {/* Header */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14, flexWrap: 'wrap', gap: 10 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <div style={{
-                      width: 36, height: 36, borderRadius: 12,
-                      background: 'linear-gradient(135deg, rgba(45, 73, 59,0.25), rgba(45, 73, 59,0.15))',
-                      border: '1px solid rgba(45, 73, 59,0.4)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      boxShadow: '0 0 14px rgba(45, 73, 59,0.2)'
+                    <div className="dashboard-icon-badge" style={{
+                      width: 34, height: 34, borderRadius: 8,
+                      display: 'flex', alignItems: 'center', justifyContent: 'center'
                     }}>
-                      <Clock size={18} color="#2D493B" />
+                      <Clock size={17} color="#ffffff" />
                     </div>
                     <div>
-                      <h3 style={{ color: '#2D493B', fontWeight: 900, fontSize: '1rem', margin: 0, letterSpacing: '-0.01em' }}>
+                      <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.96rem', margin: 0, letterSpacing: '-0.01em' }}>
                         તાજેતરની કસોટી પ્રવૃત્તિ
                       </h3>
-                      <p style={{ color: '#2D493B', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 600 }}>
+                      <p style={{ color: 'var(--cap-muted)', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 500 }}>
                         વિદ્યાર્થીઓ દ્વારા તાજેતરમાં આપેલ પેપર્સ
                       </p>
                     </div>
@@ -2558,9 +2645,9 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                   <button
                     onClick={() => setActiveTab('history')}
                     style={{
-                      color: '#2D493B', background: 'rgba(45, 73, 59,0.14)',
-                      border: '1px solid rgba(45, 73, 59,0.3)', borderRadius: 10,
-                      padding: '5px 12px', cursor: 'pointer', fontWeight: 800, fontSize: '0.76rem',
+                      color: '#2563eb', background: 'var(--cap-primary-soft)',
+                      border: '1px solid var(--cap-primary-border)', borderRadius: 8,
+                      padding: '5px 11px', cursor: 'pointer', fontWeight: 700, fontSize: '0.75rem',
                       display: 'inline-flex', alignItems: 'center', gap: 5
                     }}
                   >
@@ -2570,7 +2657,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
 
                 {/* Submissions Activity Feed */}
                 {recentSubs.length === 0 ? (
-                  <div style={{ textAlign: 'center', padding: '24px 10px', color: '#2D493B', fontSize: '0.84rem' }}>
+                  <div style={{ textAlign: 'center', padding: '24px 10px', color: 'var(--cap-muted)', fontSize: '0.84rem' }}>
                     હજુ કોઈ સબમિશન થયેલ નથી
                   </div>
                 ) : (
@@ -2580,6 +2667,8 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                       const score = Number(s.score) || 0;
                       const pct = total > 0 ? Math.round((score / total) * 100) : null;
                       const sName = s.student?.name || 'વિદ્યાર્થી';
+                      const scoreColor = pct === null ? '#2563eb' : pct >= 60 ? '#00DA92' : pct >= 40 ? '#FF7A00' : '#E10B05';
+                      const scoreBg = pct === null ? 'var(--cap-primary-soft)' : pct >= 60 ? 'rgba(0, 218, 146, 0.14)' : pct >= 40 ? 'rgba(255, 122, 0, 0.14)' : 'rgba(225, 11, 5, 0.14)';
 
                       let timeLabel = 'આજે';
                       if (s.createdAt || s.submittedAt) {
@@ -2591,32 +2680,31 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
 
                       return (
                         <div key={s.id || i} style={{
-                          display: 'flex', alignItems: 'center', gap: 12, padding: '10px 12px',
-                          borderRadius: 14, background: 'rgba(255,255,255,0.025)',
-                          border: '1px solid rgba(0, 0, 0, 0.06)',
+                          display: 'flex', alignItems: 'center', gap: 10, padding: '9px 11px',
+                          borderRadius: 8, background: 'var(--cap-subtle)',
+                          border: '1px solid var(--cap-border)',
                           transition: 'all 0.15s ease'
                         }}>
                           <div style={{
-                            width: 38, height: 38, borderRadius: 12,
-                            background: 'linear-gradient(135deg, #F3EADB, #F3EADB)',
-                            color: '#2D493B', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontWeight: 900, fontSize: '0.95rem', flexShrink: 0,
-                            boxShadow: '0 2px 8px rgba(45, 73, 59,0.3)',
-                            border: '1px solid rgba(255,255,255,0.2)'
+                            width: 34, height: 34, borderRadius: 8,
+                            background: 'var(--cap-card)',
+                            color: 'var(--cap-text)', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                            fontWeight: 800, fontSize: '0.88rem', flexShrink: 0,
+                            border: '1px solid var(--cap-border)'
                           }}>
                             {(sName[0] || 'V').toUpperCase()}
                           </div>
 
                           <div style={{ flex: 1, minWidth: 0 }}>
-                            <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '0.86rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                            <div style={{ color: 'var(--cap-text)', fontWeight: 700, fontSize: '0.84rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                               {sName}
                             </div>
-                            <div style={{ color: '#2D493B', fontSize: '0.72rem', marginTop: 2, display: 'flex', alignItems: 'center', gap: 6 }}>
+                            <div style={{ color: 'var(--cap-muted)', fontSize: '0.7rem', marginTop: 2, display: 'flex', alignItems: 'center', gap: 6 }}>
                               <span>⏱️ {timeLabel}</span>
                               {s.test?.testName && (
                                 <>
                                   <span>•</span>
-                                  <span style={{ color: '#2D493B', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                                  <span style={{ color: 'var(--cap-muted)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                                     {s.test.testName}
                                   </span>
                                 </>
@@ -2625,19 +2713,18 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                           </div>
 
                           <div style={{ textAlign: 'right', flexShrink: 0 }}>
-                            <div style={{ fontWeight: 900, fontSize: '0.9rem', color: pct !== null ? (pct >= 60 ? '#FF7F50' : pct >= 40 ? '#FF7F50' : '#FF7F50') : '#2D493B' }}>
+                            <div style={{ fontWeight: 800, fontSize: '0.88rem', color: scoreColor, fontVariantNumeric: 'tabular-nums' }}>
                               {total > 0 ? `${score}/${total}` : `${score} ગુણ`}
                             </div>
                             <span style={{
                               display: 'inline-block',
-                              fontSize: '0.66rem',
-                              fontWeight: 800,
+                              fontSize: '0.64rem',
+                              fontWeight: 700,
                               padding: '2px 7px',
                               borderRadius: 6,
                               marginTop: 2,
-                              background: pct !== null ? (pct >= 60 ? 'rgba(255, 127, 80,0.15)' : pct >= 40 ? 'rgba(245,158,11,0.15)' : 'rgba(239,68,68,0.15)') : 'rgba(45, 73, 59,0.15)',
-                              color: pct !== null ? (pct >= 60 ? '#FF7F50' : pct >= 40 ? '#FF7F50' : '#FF7F50') : '#2D493B',
-                              border: `1px solid ${pct !== null ? (pct >= 60 ? 'rgba(255, 127, 80,0.3)' : pct >= 40 ? 'rgba(245,158,11,0.3)' : 'rgba(239,68,68,0.3)') : 'rgba(45, 73, 59,0.3)'}`
+                              background: scoreBg,
+                              color: scoreColor
                             }}>
                               {pct !== null ? `${pct}% સ્કોર` : 'સબમિટ થયેલ'}
                             </span>
@@ -2654,126 +2741,137 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 style={{
                   width: '100%',
                   marginTop: 6,
-                  background: 'rgba(45, 73, 59,0.12)',
-                  color: '#2D493B',
-                  border: '1px solid rgba(45, 73, 59,0.3)',
-                  padding: '11px 16px',
-                  borderRadius: 12,
-                  fontWeight: 900,
-                  fontSize: '0.84rem',
+                  background: 'var(--cap-subtle)',
+                  color: 'var(--cap-text)',
+                  border: '1px solid var(--cap-border)',
+                  padding: '10px 14px',
+                  borderRadius: 8,
+                  fontWeight: 700,
+                  fontSize: '0.82rem',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: 8,
-                  fontFamily: 'Hind Vadodara, sans-serif'
+                  fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif'
                 }}
               >
                 📊 તમામ વિદ્યાર્થીઓના સ્કોરકાર્ડ ચકાસો ➔
               </button>
-            </div>
+            </motion.div>
 
-            {/* BENTO 4 (Half: Span 6): 🛡️ Evaluation & Academic Command Center */}
-            <div className="glass-card bento-half" style={{
-              padding: 22,
-              borderRadius: 20,
-              background: stats.pending > 0
-                ? 'radial-gradient(120% 120% at 50% 0%, rgba(220,38,38,0.18) 0%, rgba(255, 255, 255, 0.78) 100%)'
-                : 'radial-gradient(120% 120% at 50% 0%, rgba(255, 127, 80,0.15) 0%, rgba(255, 255, 255, 0.78) 100%)',
-              border: stats.pending > 0 ? '1.5px solid rgba(239,68,68,0.45)' : '1px solid rgba(255, 127, 80,0.35)',
-              boxShadow: '0 12px 36px rgba(0, 0, 0, 0.55)',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'space-between'
-            }}>
+            {/* BENTO 4 (Half: Span 6 — Capitalio Style): 🛡️ Evaluation & Academic Command Center */}
+            <motion.div
+              className="glass-card bento-half"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.28, delay: 0.28 }}
+              style={{
+                padding: 18,
+                borderRadius: 10,
+                background: 'var(--cap-card)',
+                border: '1px solid var(--cap-border)',
+                boxShadow: '0 1px 2px rgba(0, 0, 0, 0.03)',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'space-between'
+              }}
+            >
               <div>
                 {/* Header */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14, flexWrap: 'wrap', gap: 10 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <div style={{
-                      width: 36, height: 36, borderRadius: 12,
-                      background: stats.pending > 0 ? 'rgba(239,68,68,0.2)' : 'rgba(255, 127, 80,0.2)',
-                      border: stats.pending > 0 ? '1px solid rgba(239,68,68,0.4)' : '1px solid rgba(255, 127, 80,0.4)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      boxShadow: stats.pending > 0 ? '0 0 14px rgba(239,68,68,0.3)' : '0 0 14px rgba(255, 127, 80,0.2)'
+                    <div className="dashboard-icon-badge" style={{
+                      width: 34, height: 34, borderRadius: 8,
+                      display: 'flex', alignItems: 'center', justifyContent: 'center'
                     }}>
-                      {stats.pending > 0 ? <AlertCircle size={18} color="#FF7F50" /> : <ShieldCheck size={18} color="#FF7F50" />}
+                      {stats.pending > 0 ? <AlertCircle size={17} color="#FF7A00" /> : <ShieldCheck size={17} color="#00DA92" />}
                     </div>
                     <div>
-                      <h3 style={{ color: '#2D493B', fontWeight: 900, fontSize: '1rem', margin: 0, letterSpacing: '-0.01em' }}>
+                      <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.96rem', margin: 0, letterSpacing: '-0.01em' }}>
                         મૂલ્યાંકન & એકેડેમિક કમાન્ડ
                       </h3>
-                      <p style={{ color: '#2D493B', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 600 }}>
+                      <p style={{ color: 'var(--cap-muted)', fontSize: '0.72rem', margin: '2px 0 0', fontWeight: 500 }}>
                         રીઅલ-ટાઇમ ચેકિંગ & રીઝલ્ટ વિતરણ
                       </p>
                     </div>
                   </div>
 
                   <span style={{
-                    fontSize: '0.72rem', fontWeight: 900,
-                    background: stats.pending > 0 ? 'rgba(239,68,68,0.2)' : 'rgba(255, 127, 80,0.2)',
-                    color: stats.pending > 0 ? '#2D493B' : '#2D493B',
-                    padding: '3px 10px', borderRadius: 8,
-                    border: stats.pending > 0 ? '1px solid rgba(239,68,68,0.4)' : '1px solid rgba(255, 127, 80,0.4)'
+                    fontSize: '0.72rem', fontWeight: 700,
+                    background: stats.pending > 0 ? 'rgba(255, 122, 0, 0.14)' : 'rgba(0, 218, 146, 0.14)',
+                    color: stats.pending > 0 ? '#FF7A00' : '#00DA92',
+                    padding: '4px 10px', borderRadius: 8,
+                    border: stats.pending > 0 ? '1px solid rgba(255, 122, 0, 0.35)' : '1px solid rgba(0, 218, 146, 0.35)'
                   }}>
-                    {stats.pending > 0 ? '● ACTION REQUIRED' : '✓ ૧૦૦% મૂલ્યાંકિત'}
+                    {stats.pending > 0 ? `● ${stats.pending} પેન્ડિંગ` : '✓ ૧૦૦% મૂલ્યાંકિત'}
                   </span>
                 </div>
 
                 {/* Body Content */}
                 {stats.pending > 0 ? (
-                  <div style={{ textAlign: 'center', padding: '16px 10px' }}>
-                    <div style={{
-                      width: 60, height: 60, borderRadius: 18,
-                      background: 'rgba(239,68,68,0.18)',
-                      border: '1.5px solid rgba(239,68,68,0.45)',
+                  <div style={{ textAlign: 'center', padding: '14px 10px' }}>
+                    <div className="dashboard-icon-badge" style={{
+                      width: 52, height: 52, borderRadius: 12,
                       display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      margin: '0 auto 12px',
-                      boxShadow: '0 0 24px rgba(239,68,68,0.35)'
+                      margin: '0 auto 12px'
                     }}>
-                      <Camera size={28} color="#FF7F50" />
+                      <Camera size={24} color="#FF7A00" />
                     </div>
-                    <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '1.05rem', marginBottom: 4 }}>
+                    <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1rem', marginBottom: 4 }}>
                       {stats.pending} ઉત્તરો ચકાસણી માટે પેન્ડિંગ!
                     </div>
-                    <p style={{ color: '#2D493B', fontSize: '0.76rem', margin: '0 0 16px' }}>
+                    <p style={{ color: 'var(--cap-muted)', fontSize: '0.76rem', margin: '0 0 12px' }}>
                       વિદ્યાર્થીઓ પરિણામ અને સ્કોરકાર્ડની રાહ જોઈ રહ્યા છે.
                     </p>
                   </div>
                 ) : (
-                  <div style={{ padding: '6px 0 14px' }}>
-                    <div style={{
-                      width: 58, height: 58, borderRadius: 18,
-                      background: 'linear-gradient(135deg, rgba(255, 127, 80,0.25), rgba(255, 127, 80,0.15))',
-                      border: '1.5px solid rgba(255, 127, 80,0.5)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      margin: '0 auto 12px',
-                      boxShadow: '0 0 24px rgba(255, 127, 80,0.3)'
-                    }}>
-                      <CheckCircle size={30} color="#FF7F50" />
-                    </div>
-                    <div style={{ color: '#2D493B', fontWeight: 900, fontSize: '1.02rem', textAlign: 'center', marginBottom: 3 }}>
-                      તમામ પેપર્સ સફળતાપૂર્વક મૂલ્યાંકિત છે!
-                    </div>
-                    <div style={{ color: '#2D493B', fontSize: '0.76rem', textAlign: 'center', fontWeight: 700, marginBottom: 14 }}>
-                      સિસ્ટમમાં કોઈ પેન્ડિંગ ચેકિંગ કતાર નથી
+                  <div style={{ padding: '4px 0 12px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', borderRadius: 10, background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', marginBottom: 12 }}>
+                      <div style={{
+                        width: 40, height: 40, borderRadius: 10,
+                        background: 'rgba(0, 218, 146, 0.16)',
+                        border: '1px solid rgba(0, 218, 146, 0.35)',
+                        display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0
+                      }}>
+                        <CheckCircle size={20} color="#00DA92" />
+                      </div>
+                      <div>
+                        <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.92rem' }}>
+                          તમામ પેપર્સ સફળતાપૂર્વક મૂલ્યાંકિત છે!
+                        </div>
+                        <div style={{ color: 'var(--cap-muted)', fontSize: '0.72rem', fontWeight: 600, marginTop: 2 }}>
+                          સિસ્ટમમાં કોઈ પેન્ડિંગ ચેકિંગ કતાર નથી
+                        </div>
+                      </div>
                     </div>
 
-                    {/* Smart Metrics 3-Row Strip */}
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginBottom: 12 }}>
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.74rem', color: '#2D493B', background: 'rgba(0, 0, 0, 0.06)', padding: '7px 12px', borderRadius: 10, border: '1px solid rgba(0, 0, 0, 0.06)' }}>
+                    {/* Progress Bar */}
+                    <div style={{ marginBottom: 12 }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', fontWeight: 700, color: 'var(--cap-muted)', marginBottom: 5 }}>
+                        <span>મૂલ્યાંકન પૂર્ણતા</span>
+                        <span style={{ color: '#00DA92' }}>100%</span>
+                      </div>
+                      <div style={{ height: 8, borderRadius: 999, background: 'var(--cap-subtle)', overflow: 'hidden' }}>
+                        <div style={{ width: '100%', height: '100%', background: 'linear-gradient(90deg, #00DA92, #2563eb)', borderRadius: 999 }} />
+                      </div>
+                    </div>
+
+                    {/* Smart Metrics 2-Row Strip */}
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.75rem', color: 'var(--cap-text)', background: 'var(--cap-subtle)', padding: '8px 12px', borderRadius: 8, border: '1px solid var(--cap-border)' }}>
                         <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                          <span style={{ color: '#FF7F50', fontWeight: 900 }}>✓</span>
+                          <span style={{ color: '#00DA92', fontWeight: 900 }}>✓</span>
                           <span>પેન્ડિંગ કસોટીઓ</span>
                         </span>
-                        <strong style={{ color: '#FF7F50' }}>૦ પેન્ડિંગ (Ready)</strong>
+                        <strong style={{ color: '#00DA92' }}>૦ પેન્ડિંગ (Ready)</strong>
                       </div>
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.74rem', color: '#2D493B', background: 'rgba(0, 0, 0, 0.06)', padding: '7px 12px', borderRadius: 10, border: '1px solid rgba(0, 0, 0, 0.06)' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.75rem', color: 'var(--cap-text)', background: 'var(--cap-subtle)', padding: '8px 12px', borderRadius: 8, border: '1px solid var(--cap-border)' }}>
                         <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                          <span style={{ color: '#2D493B', fontWeight: 900 }}>⚡</span>
+                          <span style={{ color: '#2563eb', fontWeight: 900 }}>⚡</span>
                           <span>રીઅલ-ટાઇમ સ્કોરકાર્ડ</span>
                         </span>
-                        <strong style={{ color: '#2D493B' }}>ઓટો-સિન્ક સક્રિય</strong>
+                        <strong style={{ color: '#2563eb' }}>ઓટો-સિન્ક સક્રિય</strong>
                       </div>
                     </div>
                   </div>
@@ -2785,32 +2883,48 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 <button
                   onClick={() => setActiveTab('answers')}
                   style={{
-                    flex: '1 1 180px',
-                    background: stats.pending > 0 ? 'linear-gradient(135deg, #2D493B 0%, #2D493B 100%)' : 'rgba(255, 127, 80,0.15)',
-                    color: stats.pending > 0 ? 'white' : '#2D493B',
-                    border: stats.pending > 0 ? '1px solid rgba(248,113,113,0.45)' : '1px solid rgba(255, 127, 80,0.4)',
-                    padding: '11px 16px',
-                    borderRadius: 12,
-                    fontWeight: 900,
+                    flex: '1 1 160px',
+                    background: '#2563eb',
+                    color: '#ffffff',
+                    border: '1px solid #2563eb',
+                    padding: '10px 14px',
+                    borderRadius: 8,
+                    fontWeight: 700,
                     cursor: 'pointer',
-                    fontSize: '0.84rem',
-                    fontFamily: 'Hind Vadodara, sans-serif',
+                    fontSize: '0.82rem',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: 6,
-                    boxShadow: stats.pending > 0 ? '0 4px 16px rgba(220,38,38,0.45)' : 'none',
-                    transition: 'all 0.18s ease'
+                    fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif'
                   }}
                 >
-                  {stats.pending > 0 ? (
-                    <>📸 હમણાં જ મૂલ્યાંકન કરો ➔</>
-                  ) : (
-                    <>🔍 ઉત્તરવહી રૂમ & સમીક્ષા ➔</>
-                  )}
+                  {stats.pending > 0 ? <>📸 હમણાં જ મૂલ્યાંકન કરો ➔</> : <>🔍 ઉત્તરવહી રૂમ & સમીક્ષા ➔</>}
+                </button>
+                <button
+                  onClick={handleSendDailyReport}
+                  disabled={reportLoading}
+                  style={{
+                    flex: '1 1 160px',
+                    background: 'var(--cap-subtle)',
+                    color: 'var(--cap-text)',
+                    border: '1px solid var(--cap-border)',
+                    padding: '10px 14px',
+                    borderRadius: 8,
+                    fontWeight: 700,
+                    cursor: reportLoading ? 'not-allowed' : 'pointer',
+                    fontSize: '0.82rem',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: 6,
+                    fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif'
+                  }}
+                >
+                  📲 {reportLoading ? 'મોકલાઈ રહ્યું છે...' : 'દૈનિક WhatsApp રિપોર્ટ'}
                 </button>
               </div>
-            </div>
+            </motion.div>
 
           </div>
         </>
