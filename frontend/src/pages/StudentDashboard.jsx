@@ -64,6 +64,7 @@ function validateStudentName(rawName) {
 
 import React, { useState, useEffect, useMemo, Fragment } from 'react';
 import { createPortal } from 'react-dom';
+import { motion, AnimatePresence } from 'motion/react';
 import { useNavigate, Link, useSearchParams } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import { useStore } from '../store/useStore';
@@ -83,7 +84,7 @@ import {
   BookOpen, BarChart2, ArrowRight, RefreshCw, FileText, Image as ImageIcon,
   Check, X, AlertCircle, LogOut, ChevronRight, Download, Sparkles,
   Phone, MessageSquare, HelpCircle, FileCheck, Send, ExternalLink, Bookmark,
-  Search, SlidersHorizontal, TrendingUp, CheckCircle2, Smartphone
+  Search, SlidersHorizontal, TrendingUp, CheckCircle2, Smartphone, Sun, Moon, Trophy, Layers
 } from 'lucide-react';
 
 
@@ -830,6 +831,16 @@ export default function StudentDashboard() {
 
   // Dashboard state
   const [activeTab, setActiveTab]         = useState(() => searchParams.get('tab') || 'live');
+  const [dashTheme, setDashTheme]         = useState(() => {
+    try { return localStorage.getItem('trinetra_dash_theme') || 'dark'; } catch { return 'dark'; }
+  });
+  const toggleDashTheme = () => {
+    setDashTheme(prev => {
+      const next = prev === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('trinetra_dash_theme', next); } catch {}
+      return next;
+    });
+  };
   const [liveTests, setLiveTests]         = useState([]);
   const [submissions, setSubmissions]     = useState([]);
   const [leaderboard, setLeaderboard]     = useState([]);
@@ -2393,10 +2404,10 @@ export default function StudentDashboard() {
 }
 
   // ─────────────────────────────────────────────────────────────
-  // RENDER: FULL LOGGED IN STUDENT DASHBOARD
+  // RENDER: FULL LOGGED IN STUDENT DASHBOARD (CAPITALIO LIGHT/DARK)
   // ─────────────────────────────────────────────────────────────
   return (
-    <div className={showWarpDashboard ? 'dimensional-warp-entry' : ''} style={{ minHeight: '100vh', background: '#2D493B' }}>
+    <div className={`dash-bg student-cap-shell ${dashTheme === 'dark' ? 'dark' : ''} ${showWarpDashboard ? 'dimensional-warp-entry' : ''}`}>
       
       {/* 🔒 Cinematic Student Vault Lockdown & Homepage Transition Overlay */}
       {isLoggingOut && typeof document !== 'undefined' && createPortal(
@@ -2444,120 +2455,202 @@ export default function StudentDashboard() {
         <Navbar />
       </div>
 
-      {/* ── TOP HERO PROFILE HEADER (DESKTOP ONLY - TEACHER DASHBOARD THEME) ── */}
-      <div className="student-hero-banner" style={{ background: 'linear-gradient(135deg,#F3EADB 0%,#F3EADB 40%,#2D493B 75%,#2D493B 100%)', color: 'white', padding: 'clamp(20px,3.5vw,32px) 16px 20px', borderBottom: '1px solid rgba(0, 0, 0, 0.06)', position: 'relative', overflow: 'hidden' }}>
-        {/* Glowing ambient blur circles */}
-        <div style={{ position: 'absolute', width: 220, height: 220, borderRadius: '50%', background: 'rgba(45, 73, 59,0.12)', top: -80, right: -40, filter: 'blur(50px)' }} />
-        <div style={{ position: 'absolute', width: 140, height: 140, borderRadius: '50%', background: 'rgba(245,158,11,0.08)', bottom: -40, left: 80, filter: 'blur(40px)' }} />
-
+      {/* ── CAPITALIO TOP HERO PROFILE HEADER (DESKTOP) ── */}
+      <div className="student-hero-banner" style={{ background: 'var(--cap-bg)', color: 'var(--cap-text)', padding: 'clamp(18px,3vw,26px) 16px 20px', borderBottom: '1px solid var(--cap-border)', position: 'relative', overflow: 'hidden' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto', position: 'relative', zIndex: 1 }}>
           
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16, marginBottom: 20 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16, marginBottom: 18 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-              <div style={{ width: 54, height: 54, borderRadius: 16, background: 'linear-gradient(135deg,#2D493B,#2D493B)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', fontWeight: 900, boxShadow: '0 8px 24px rgba(45, 73, 59,0.4)', border: '2px solid rgba(255,255,255,0.2)' }}>
+              <div style={{ width: 48, height: 48, borderRadius: 12, background: '#2563eb', color: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.35rem', fontWeight: 900, border: '1px solid rgba(255,255,255,0.2)' }}>
                 {String(user?.name || 'S').trim()[0]?.toUpperCase() || 'S'}
               </div>
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                  <h1 style={{ fontSize: 'clamp(1.2rem,2.8vw,1.6rem)', fontWeight: 900, margin: 0, color: '#2D493B' }}>
+                  <h1 style={{ fontSize: 'clamp(1.15rem,2.6vw,1.5rem)', fontWeight: 800, margin: 0, color: 'var(--cap-text)', letterSpacing: '-0.01em' }}>
                     નમસ્તે, {user?.name || 'વિદ્યાર્થી'} 👋
                   </h1>
-                  <span style={{ background: 'rgba(255, 127, 80,0.2)', color: '#F3EADB', border: '1px solid rgba(255, 127, 80,0.35)', fontSize: '0.72rem', fontWeight: 800, padding: '2px 9px', borderRadius: 20 }}>
-                    🎓 Active Student
+                  <span style={{ background: 'rgba(0, 218, 146, 0.14)', color: '#00DA92', border: '1px solid rgba(0, 218, 146, 0.35)', fontSize: '0.7rem', fontWeight: 800, padding: '2px 9px', borderRadius: 999 }}>
+                    ● Active Student
                   </span>
                 </div>
-                <div style={{ color: '#2D493B', fontSize: '0.82rem', marginTop: 3 }}>
+                <div style={{ color: 'var(--cap-muted)', fontSize: '0.8rem', marginTop: 3, fontWeight: 600 }}>
                   📱 {user?.mobile} • ત્રિનેત્ર ઓનલાઈન એકેડેમી TET/TAT પોર્ટલ
                 </div>
               </div>
             </div>
 
-            <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+              <motion.button
+                type="button"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.96 }}
+                onClick={toggleDashTheme}
+                style={{ background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', color: 'var(--cap-text)', padding: '7px 12px', borderRadius: 8, cursor: 'pointer', fontSize: '0.8rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 6 }}
+              >
+                {dashTheme === 'dark' ? <Sun size={14} color="#FF7A00" /> : <Moon size={14} color="#2563eb" />}
+                <span>{dashTheme === 'dark' ? 'Light' : 'Dark'}</span>
+              </motion.button>
               <button onClick={handleRefresh} disabled={refreshing}
-                style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1px solid rgba(0, 0, 0, 0.12)', color: '#2D493B', padding: '8px 14px', borderRadius: 10, cursor: 'pointer', fontSize: '0.82rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 6, backdropFilter: 'blur(8px)' }}>
+                style={{ background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', color: 'var(--cap-text)', padding: '7px 13px', borderRadius: 8, cursor: 'pointer', fontSize: '0.8rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 6 }}>
                 <RefreshCw size={14} className={refreshing ? 'animate-spin' : ''} /> રીફ્રેશ
               </button>
               <button onClick={handleAnimatedLogout}
-                style={{ background: 'rgba(239,68,68,0.18)', border: '1px solid rgba(239,68,68,0.3)', color: '#FF7F50', padding: '8px 14px', borderRadius: 10, cursor: 'pointer', fontSize: '0.82rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 6 }}>
+                style={{ background: '#2563eb', border: '1px solid #2563eb', color: '#ffffff', padding: '7px 14px', borderRadius: 8, cursor: 'pointer', fontSize: '0.8rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 6 }}>
                 <LogOut size={14} /> Logout
               </button>
             </div>
           </div>
 
-          {/* ── 4 KEY PERFORMANCE METRICS (TEACHER DASHBOARD CARDS) ── */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: 10 }}>
+          {/* ── 4 CAPITALIO KPI CARDS WITH SPARKLINES & GRAPHS ── */}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(210px,1fr))', gap: 12 }}>
             {[
-              { label: 'સરેરાશ સ્કોર (Avg. %)', val: `${stats.avgScore}%`, emoji: '🎯', grad: 'linear-gradient(135deg,rgba(45, 73, 59,0.25),rgba(45, 73, 59,0.15))', border: 'rgba(45, 73, 59,0.35)', color: '#2D493B' },
-              { label: 'આપેલી પરીક્ષાઓ (Tests)', val: stats.totalTests, emoji: '📝', grad: 'linear-gradient(135deg,rgba(255, 127, 80,0.25),rgba(5,150,105,0.15))', border: 'rgba(255, 127, 80,0.35)', color: '#2D493B' },
-              { label: 'શ્રેષ્ઠ સ્કોર (Highest)', val: `${stats.highestScore}%`, emoji: '🏆', grad: 'linear-gradient(135deg,rgba(245,158,11,0.25),rgba(217,119,6,0.15))', border: 'rgba(245,158,11,0.35)', color: '#2D493B' },
-              { label: 'કુલ મેળવેલ ગુણ (Marks)', val: stats.totalMarksObtained, emoji: '💯', grad: 'linear-gradient(135deg,rgba(45, 73, 59,0.25),rgba(147,51,234,0.15))', border: 'rgba(45, 73, 59,0.35)', color: '#FF7F50' },
+              { id: 'avg', label: 'સરેરાશ સ્કોર (Avg. %)', val: `${stats.avgScore}%`, sub: 'ઓલ-ટાઈમ સરેરાશ', accent: '#00DA92', icon: <TrendingUp size={15} color="#ffffff" />, type: 'area-up' },
+              { id: 'tests', label: 'આપેલી પરીક્ષાઓ (Tests)', val: stats.totalTests, sub: 'કુલ સબમિશન', accent: '#2563eb', icon: <FileText size={15} color="#ffffff" />, type: 'bars' },
+              { id: 'best', label: 'શ્રેષ્ઠ સ્કોર (Highest)', val: `${stats.highestScore}%`, sub: 'ટોપ પર્ફોર્મન્સ', accent: '#7466F6', icon: <Trophy size={15} color="#ffffff" />, type: 'progress', pct: Math.min(100, Math.max(12, Number(stats.highestScore) || 0)) },
+              { id: 'marks', label: 'કુલ મેળવેલ ગુણ (Marks)', val: stats.totalMarksObtained, sub: 'કુલ સ્કોર પોઈન્ટ્સ', accent: '#FF7A00', icon: <Award size={15} color="#ffffff" />, type: 'area-wave' },
             ].map((m, i) => (
-              <div key={i} style={{ background: m.grad, border: `1px solid ${m.border}`, borderRadius: 14, padding: '14px 16px', backdropFilter: 'blur(8px)' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#2D493B' }}>{m.label}</span>
-                  <span style={{ fontSize: '1.2rem' }}>{m.emoji}</span>
+              <motion.div
+                key={m.id}
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.25, delay: i * 0.05 }}
+                whileHover={{ y: -2, borderColor: '#2563eb' }}
+                style={{
+                  background: 'var(--cap-card)',
+                  border: '1px solid var(--cap-border)',
+                  borderRadius: 10,
+                  padding: '14px 16px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  justifyContent: 'space-between',
+                  minHeight: 132
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <span style={{ fontSize: '0.76rem', fontWeight: 600, color: 'var(--cap-muted)' }}>{m.label}</span>
+                  <div className="dashboard-icon-badge" style={{ width: 28, height: 28, borderRadius: 7, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    {m.icon}
+                  </div>
                 </div>
-                <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#2D493B' }}>{m.val}</div>
-              </div>
+                <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, marginTop: 6 }}>
+                  <div style={{ fontSize: '1.55rem', fontWeight: 800, color: 'var(--cap-text)', fontVariantNumeric: 'tabular-nums' }}>{m.val}</div>
+                  <span style={{ fontSize: '0.68rem', fontWeight: 700, color: m.accent }}>{m.sub}</span>
+                </div>
+                <div style={{ marginTop: 10 }}>
+                  {(m.type === 'area-up' || m.type === 'area-wave') && (
+                    <svg viewBox="0 0 180 36" width="100%" height="36" preserveAspectRatio="none" style={{ display: 'block', overflow: 'visible' }}>
+                      <defs>
+                        <linearGradient id={`stu-kpi-${m.id}`} x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stopColor={m.accent} stopOpacity="0.34" />
+                          <stop offset="100%" stopColor={m.accent} stopOpacity="0" />
+                        </linearGradient>
+                      </defs>
+                      <path
+                        d={m.type === 'area-up' ? 'M0,32 C35,28 65,24 95,18 C130,12 155,6 180,3 L180,36 L0,36 Z' : 'M0,28 C35,22 65,10 95,16 C130,22 155,26 180,14 L180,36 L0,36 Z'}
+                        fill={`url(#stu-kpi-${m.id})`}
+                      />
+                      <motion.path
+                        initial={{ pathLength: 0 }}
+                        animate={{ pathLength: 1 }}
+                        transition={{ duration: 0.85, delay: 0.1 + i * 0.05 }}
+                        d={m.type === 'area-up' ? 'M0,32 C35,28 65,24 95,18 C130,12 155,6 180,3' : 'M0,28 C35,22 65,10 95,16 C130,22 155,26 180,14'}
+                        fill="none"
+                        stroke={m.accent}
+                        strokeWidth="2.2"
+                        strokeLinecap="round"
+                      />
+                    </svg>
+                  )}
+                  {m.type === 'bars' && (
+                    <div style={{ display: 'flex', alignItems: 'flex-end', gap: 5, height: 36 }}>
+                      {[35, 55, 42, 70, 58, 82, 100].map((h, idx) => (
+                        <motion.div
+                          key={idx}
+                          initial={{ height: 0 }}
+                          animate={{ height: `${h}%` }}
+                          transition={{ duration: 0.4, delay: 0.05 * idx }}
+                          style={{
+                            flex: 1,
+                            borderRadius: '3px 3px 1px 1px',
+                            background: idx === 6 ? '#2563eb' : 'rgba(37, 99, 235, 0.28)'
+                          }}
+                        />
+                      ))}
+                    </div>
+                  )}
+                  {m.type === 'progress' && (
+                    <div style={{ paddingTop: 10 }}>
+                      <div style={{ height: 9, borderRadius: 999, background: 'var(--cap-subtle)', overflow: 'hidden' }}>
+                        <motion.div
+                          initial={{ width: 0 }}
+                          animate={{ width: `${m.pct}%` }}
+                          transition={{ duration: 0.8 }}
+                          style={{ height: '100%', borderRadius: 999, background: 'linear-gradient(90deg, #00DA92, #2563eb, #7466F6)' }}
+                        />
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </motion.div>
             ))}
           </div>
 
         </div>
       </div>
 
-      {/* ── COMPACT TOP HEADER (PHONE VIEW ONLY - TEACHER DASHBOARD DARK THEME) ── */}
+      {/* ── COMPACT TOP HEADER (PHONE VIEW ONLY - CAPITALIO LIGHT/DARK) ── */}
       <div className="student-mobile-header">
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-          <div style={{ width: 36, height: 36, borderRadius: 10, background: 'linear-gradient(135deg,#2D493B,#2D493B)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1rem', fontWeight: 900, boxShadow: '0 4px 12px rgba(45, 73, 59,0.4)' }}>
+          <div style={{ width: 34, height: 34, borderRadius: 8, background: '#2563eb', color: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.95rem', fontWeight: 800 }}>
             {String(user?.name || 'S').trim()[0]?.toUpperCase() || 'S'}
           </div>
           <div>
-            <div style={{ fontSize: '0.9rem', fontWeight: 800, color: '#2D493B', lineHeight: 1.2 }}>
+            <div style={{ fontSize: '0.88rem', fontWeight: 800, color: 'var(--cap-text)', lineHeight: 1.2 }}>
               {user?.name || 'વિદ્યાર્થી'}
             </div>
-            <div style={{ fontSize: '0.72rem', color: '#2D493B', fontWeight: 800 }}>
+            <div style={{ fontSize: '0.7rem', color: 'var(--cap-muted)', fontWeight: 700 }}>
               {TABS.find(t => t.id === activeTab)?.icon} {TABS.find(t => t.id === activeTab)?.label}
             </div>
           </div>
         </div>
         <div style={{ display: 'flex', gap: 6 }}>
-          <button onClick={handleRefresh} disabled={refreshing} style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1px solid rgba(0, 0, 0, 0.12)', color: '#2D493B', padding: '6px 10px', borderRadius: 8, fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer' }}>
+          <button onClick={toggleDashTheme} style={{ background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', color: 'var(--cap-text)', padding: '6px 9px', borderRadius: 8, fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center' }}>
+            {dashTheme === 'dark' ? <Sun size={14} color="#FF7A00" /> : <Moon size={14} color="#2563eb" />}
+          </button>
+          <button onClick={handleRefresh} disabled={refreshing} style={{ background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', color: 'var(--cap-text)', padding: '6px 9px', borderRadius: 8, fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer' }}>
             🔄
           </button>
-          <button onClick={handleAnimatedLogout} style={{ background: 'rgba(239,68,68,0.15)', border: '1px solid rgba(239,68,68,0.25)', color: '#FF7F50', padding: '6px 10px', borderRadius: 8, fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer' }}>
+          <button onClick={handleAnimatedLogout} style={{ background: '#2563eb', border: '1px solid #2563eb', color: '#ffffff', padding: '6px 10px', borderRadius: 8, fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer' }}>
             Logout
           </button>
         </div>
       </div>
 
-      {/* ── EXACT USER MATCHING TAB NAVIGATION STRIP (DESKTOP ONLY - TEACHER DARK NAV) ── */}
-      <div className="student-desktop-tabs" style={{ background: '#F3EADB', borderBottom: '1.5px solid rgba(0, 0, 0, 0.12)', position: 'sticky', top: 0, zIndex: 100, boxShadow: '0 6px 24px rgba(0,0,0,0.35)', width: '100%' }}>
-        <div style={{ maxWidth: 1200, margin: '0 auto', padding: '0 12px', display: 'flex', alignItems: 'center', overflowX: 'auto', gap: 6 }}>
+      {/* ── CAPITALIO TAB NAVIGATION STRIP (DESKTOP ONLY) ── */}
+      <div className="student-desktop-tabs" style={{ background: 'var(--cap-bg)', borderBottom: '1px solid var(--cap-border)', position: 'sticky', top: 0, zIndex: 100, width: '100%' }}>
+        <div style={{ maxWidth: 1200, margin: '0 auto', padding: '8px 12px', display: 'flex', alignItems: 'center', overflowX: 'auto', gap: 6 }}>
           {TABS.map(tab => {
             const isActive = activeTab === tab.id;
             return (
               <button key={tab.id} onClick={() => setActiveTab(tab.id)}
-                className={isActive ? 'rgb-glow-tab-active' : ''}
                 style={{
-                  background: isActive
-                    ? 'linear-gradient(#F3EADB, #F3EADB) padding-box, linear-gradient(135deg, #FF7F50 0%, #F3EADB 25%, #FF7F50 50%, #2D493B 75%, #2D493B 100%) border-box'
-                    : 'transparent',
-                  color: isActive ? '#ffffff' : '#2D493B',
-                  border: isActive ? '2px solid transparent' : '2px solid transparent',
-                  borderRadius: 12,
-                  padding: '10px 16px',
-                  fontWeight: isActive ? 900 : 700,
-                  fontSize: '0.92rem',
+                  background: isActive ? 'var(--cap-subtle)' : 'transparent',
+                  color: isActive ? 'var(--cap-text)' : 'var(--cap-muted)',
+                  border: isActive ? '1px solid var(--cap-border)' : '1px solid transparent',
+                  borderBottom: isActive ? '2px solid #2563eb' : '1px solid transparent',
+                  borderRadius: 8,
+                  padding: '8px 14px',
+                  fontWeight: isActive ? 800 : 600,
+                  fontSize: '0.86rem',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
                   display: 'flex',
                   alignItems: 'center',
-                  gap: 8,
-                  transition: 'all 0.2s ease',
-                  boxShadow: isActive ? '0 0 18px rgba(45, 73, 59,0.45), 0 0 10px rgba(255, 127, 80,0.35)' : 'none',
-                  fontFamily: 'Hind Vadodara, sans-serif'
+                  gap: 7,
+                  transition: 'all 0.15s ease',
+                  fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif'
                 }}>
-                <span style={{ fontSize: '1rem' }}>{tab.icon}</span>
+                <span style={{ fontSize: '0.95rem' }}>{tab.icon}</span>
                 <span>{tab.label}</span>
                 {tab.hasBadge && (
                   <span style={{
@@ -2670,14 +2763,14 @@ export default function StudentDashboard() {
                 </div>
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <h2 style={{ fontSize: '1.18rem', fontWeight: 900, color: '#2D493B', margin: 0, letterSpacing: '0.2px' }}>
+                    <h2 style={{ fontSize: '1.15rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0, letterSpacing: '-0.01em' }}>
                       લાઈવ કસોટી કેન્દ્ર (Live Exams)
                     </h2>
-                    <span style={{ background: 'rgba(255, 127, 80,0.2)', border: '1px solid #FF7F50', color: '#F3EADB', fontSize: '0.7rem', fontWeight: 800, padding: '2px 8px', borderRadius: 12 }}>
+                    <span style={{ background: 'rgba(0, 218, 146, 0.14)', border: '1px solid rgba(0, 218, 146, 0.35)', color: '#00DA92', fontSize: '0.7rem', fontWeight: 800, padding: '2px 8px', borderRadius: 999 }}>
                       {liveTests.length} કસોટીઓ સક્રિય
                     </span>
                   </div>
-                  <p style={{ color: '#2D493B', fontSize: '0.78rem', margin: '2px 0 0', fontWeight: 600 }}>
+                  <p style={{ color: 'var(--cap-muted)', fontSize: '0.78rem', margin: '2px 0 0', fontWeight: 600 }}>
                     શિક્ષકે સક્રિય કરેલી પરીક્ષાઓ અહીંથી સીધી આપી શકાય છે
                   </p>
                 </div>
