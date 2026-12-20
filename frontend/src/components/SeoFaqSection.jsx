@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { motion, AnimatePresence } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
 
 export const SEO_FAQS = [
@@ -181,22 +181,32 @@ export default function SeoFaqSection() {
                     />
                   </span>
                 </button>
-                {isOpen && (
-                  <div
-                    className="gu-text"
-                    style={{
-                      padding: '12px 18px 16px 56px',
-                      color: '#e5e5e5',
-                      fontSize: '0.9rem',
-                      fontWeight: 500,
-                      lineHeight: 1.75,
-                      borderTop: '1px solid rgba(255, 255, 255, 0.14)',
-                      textShadow: '0 1px 6px rgba(0, 0, 0, 0.85)',
-                    }}
-                  >
-                    {item.a}
-                  </div>
-                )}
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
+                      style={{ overflow: 'hidden' }}
+                    >
+                      <div
+                        className="gu-text"
+                        style={{
+                          padding: '12px 18px 16px 56px',
+                          color: '#e5e5e5',
+                          fontSize: '0.9rem',
+                          fontWeight: 500,
+                          lineHeight: 1.75,
+                          borderTop: '1px solid rgba(255, 255, 255, 0.14)',
+                          textShadow: '0 1px 6px rgba(0, 0, 0, 0.85)',
+                        }}
+                      >
+                        {item.a}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </motion.div>
             );
           })}

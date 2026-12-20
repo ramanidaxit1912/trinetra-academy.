@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { motion } from 'motion/react';
 import { GraduationCap, Menu, X } from 'lucide-react';
 
 const NAV_LINKS = [
@@ -71,34 +72,39 @@ export default function Navbar() {
               /* Student Portal → Capitalio Primary Blue button */
               if (nav.to === '/student') {
                 return (
-                  <Link key={nav.to} to={nav.to} style={{
-                    background: '#2563eb',
-                    color: '#ffffff',
-                    border: '1px solid rgba(255,255,255,0.2)',
-                    padding: '8px 16px', borderRadius: 8,
-                    fontWeight: 800, textDecoration: 'none',
-                    fontSize: '0.88rem', whiteSpace: 'nowrap',
-                    display: 'flex', alignItems: 'center', gap: 6,
-                    boxShadow: '0 3px 12px rgba(37, 99, 235, 0.35)'
-                  }}>
-                    {nav.label}
-                  </Link>
+                  <motion.div key={nav.to} whileHover={{ y: -2, scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                    <Link to={nav.to} style={{
+                      background: '#2563eb',
+                      color: '#ffffff',
+                      border: '1px solid rgba(255,255,255,0.2)',
+                      padding: '8px 16px', borderRadius: 8,
+                      fontWeight: 800, textDecoration: 'none',
+                      fontSize: '0.88rem', whiteSpace: 'nowrap',
+                      display: 'flex', alignItems: 'center', gap: 6,
+                      boxShadow: '0 3px 12px rgba(37, 99, 235, 0.35)'
+                    }}>
+                      {nav.label}
+                    </Link>
+                  </motion.div>
                 );
               }
 
               /* Teacher Login → Capitalio Clean White/Dark pill button */
               if (nav.to === '/teacher') {
                 return (
-                  <Link key={nav.to} to={nav.to} style={{
-                    background: '#ffffff',
-                    color: '#171717',
-                    padding: '8px 16px', borderRadius: 8,
-                    fontWeight: 800, textDecoration: 'none',
-                    fontSize: '0.88rem', whiteSpace: 'nowrap',
-                    border: '1px solid #e5e5e5'
-                  }}>
-                    {nav.label}
-                  </Link>
+                  <motion.div key={nav.to} whileHover={{ y: -2, scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                    <Link to={nav.to} style={{
+                      background: '#ffffff',
+                      color: '#171717',
+                      padding: '8px 16px', borderRadius: 8,
+                      fontWeight: 800, textDecoration: 'none',
+                      fontSize: '0.88rem', whiteSpace: 'nowrap',
+                      border: '1px solid #e5e5e5',
+                      display: 'inline-block'
+                    }}>
+                      {nav.label}
+                    </Link>
+                  </motion.div>
                 );
               }
 

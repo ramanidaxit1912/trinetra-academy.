@@ -1,6 +1,34 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useInView } from 'motion/react';
+import { motion, AnimatePresence, useInView, useScroll, useSpring } from 'motion/react';
+
+function AnimatedCounter({ target, suffix = '+' }) {
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: false, amount: 0.3 });
+  const [val, setVal] = useState(0);
+
+  useEffect(() => {
+    if (!inView) {
+      setVal(0);
+      return;
+    }
+    let start = 0;
+    const duration = 700;
+    const startTime = performance.now();
+    let raf;
+    const tick = (now) => {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setVal(Math.round(start + (target - start) * eased));
+      if (progress < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [inView, target]);
+
+  return <span ref={ref}>{val}{suffix}</span>;
+}
 import Navbar from '../components/Navbar';
 import SeoFaqSection from '../components/SeoFaqSection';
 import { getMarketingItems, getImageSrc } from '../services/api';
@@ -211,8 +239,25 @@ export default function HomePage() {
     }, 120);
   };
 
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 200, damping: 30, restDelta: 0.001 });
+
   return (
     <div className="home-classroom-bg" style={{ minHeight: '100dvh', overflowX: 'clip' }}>
+      {/* ── Top Modern Scroll Progress Indicator ── */}
+      <motion.div
+        style={{
+          scaleX,
+          transformOrigin: '0%',
+          position: 'fixed',
+          top: 0,
+          left: 0,
+          right: 0,
+          height: 3,
+          background: 'linear-gradient(90deg, #2563eb, #00DA92, #7466F6)',
+          zIndex: 9999
+        }}
+      />
       <Navbar />
 
       {/* ── Hero Section with Dynamic Carousel ── */}
@@ -350,22 +395,27 @@ export default function HomePage() {
                   <Maximize2 size={13} /> Zoom
                 </div>
 
-                <img
-                  key={currentPoster.id || currentPoster.imageUrl || heroIdx}
-                  src={getImageSrc(currentPoster.imageUrl)}
-                  alt={currentPoster.title || 'Marketing Poster'}
-                  loading="eager"
-                  style={{
-                    width: '100%', height: '100%',
-                    objectFit: 'contain',
-                    opacity: fadeIn ? 1 : 0.4,
-                    transition: 'opacity 0.22s ease-in-out',
-                    display: 'block'
-                  }}
-                  onError={(e) => {
-                    e.target.src = '/images/poster_maths.png';
-                  }}
-                />
+                <AnimatePresence mode="wait">
+                  <motion.img
+                    key={currentPoster.id || currentPoster.imageUrl || heroIdx}
+                    src={getImageSrc(currentPoster.imageUrl)}
+                    alt={currentPoster.title || 'Marketing Poster'}
+                    loading="eager"
+                    initial={{ opacity: 0, scale: 0.96, x: 16 }}
+                    animate={{ opacity: 1, scale: 1, x: 0 }}
+                    exit={{ opacity: 0, scale: 0.96, x: -16 }}
+                    transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+                    whileHover={{ scale: 1.02 }}
+                    style={{
+                      width: '100%', height: '100%',
+                      objectFit: 'contain',
+                      display: 'block'
+                    }}
+                    onError={(e) => {
+                      e.target.src = '/images/poster_maths.png';
+                    }}
+                  />
+                </AnimatePresence>
 
                 {/* Left/Right Navigation Arrows */}
                 <button
@@ -676,9 +726,9 @@ export default function HomePage() {
       }}>
         <div className="quick-stats-grid">
           {[
-            { num: '500+', label: 'સક્રિય વિદ્યાર્થીઓ', accent: '#00DA92' },
-            { num: '1000+', label: 'MCQ પ્રશ્નોત્તરી', accent: '#2563eb' },
-            { num: '4+', label: 'મુખ્ય વિષયો (TET-2)', accent: '#7466F6' },
+            { num: 500, suffix: '+', label: 'સક્રિય વિદ્યાર્થીઓ', accent: '#00DA92' },
+            { num: 1000, suffix: '+', label: 'MCQ પ્રશ્નોત્તરી', accent: '#2563eb' },
+            { num: 4, suffix: '+', label: 'મુખ્ય વિષયો (TET-2)', accent: '#7466F6' },
           ].map((s, i) => (
             <motion.div
               key={i}
@@ -689,7 +739,7 @@ export default function HomePage() {
               transition={{ duration: 0.32, delay: i * 0.08 }}
               whileHover={{ y: -3, borderColor: s.accent }}
             >
-              <div className="quick-stat-num" style={{ color: s.accent }}>{s.num}</div>
+              <div className="quick-stat-num" style={{ color: s.accent }}><AnimatedCounter target={s.num} suffix={s.suffix} /></div>
               <div className="quick-stat-label">{s.label}</div>
             </motion.div>
           ))}
