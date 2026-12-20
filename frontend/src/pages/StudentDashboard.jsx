@@ -3141,170 +3141,72 @@ export default function StudentDashboard() {
                 <div style={{ position: 'absolute', bottom: -40, left: -30, width: 130, height: 130, borderRadius: '50%', background: 'radial-gradient(circle, rgba(37, 99, 235,0.2) 0%, transparent 70%)', pointerEvents: 'none' }} />
 
                 {/* Title & Centered Performance Level */}
-                <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: 10, marginBottom: 14, position: 'relative', zIndex: 1 }}>
+                <div className="vip-result-header" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: 10, marginBottom: 14, position: 'relative', zIndex: 1 }}>
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 7 }}>
-                      <span style={{ fontSize: '1.3rem' }}>📜</span>
-                      <h2 style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.01em' }}>
+                      <span style={{ fontSize: '1.15rem' }}>📜</span>
+                      <h2 className="vip-result-title" style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.01em' }}>
                         મારી કસોટીઓ & પરિણામ
                       </h2>
                     </div>
-                    <p style={{ color: 'var(--cap-text)', fontSize: '0.76rem', margin: '2px 0 0', fontWeight: 600 }}>
+                    <p className="vip-result-subtitle" style={{ color: 'var(--cap-text-muted, var(--cap-text))', fontSize: '0.74rem', margin: '2px 0 0', fontWeight: 600 }}>
                       પર્ફોર્મન્સ ટ્રેકિંગ અને વિગતવાર સોલ્યુશન
                     </p>
                   </div>
 
                   {/* Centered Performance Pill */}
-                  <div style={{
-                    background: stats.avgScore >= 80 ? 'linear-gradient(135deg, rgba(37, 99, 235,0.25), rgba(5,150,105,0.15))' : stats.avgScore >= 60 ? 'linear-gradient(135deg, rgba(37, 99, 235,0.25), rgba(37, 99, 235,0.15))' : 'linear-gradient(135deg, rgba(245,158,11,0.25), rgba(217,119,6,0.15))',
-                    border: `1.5px solid ${stats.avgScore >= 80 ? '#2563eb' : stats.avgScore >= 60 ? 'var(--cap-border)' : '#2563eb'}`,
-                    padding: '7px 18px',
-                    borderRadius: 20,
+                  <div className="vip-result-level-pill" style={{
+                    background: stats.avgScore >= 80 ? 'rgba(0, 218, 146, 0.14)' : stats.avgScore >= 60 ? 'rgba(37, 99, 235, 0.12)' : 'rgba(124, 123, 255, 0.14)',
+                    border: `1.5px solid ${stats.avgScore >= 80 ? '#00DA92' : stats.avgScore >= 60 ? '#2563eb' : '#7C7BFF'}`,
+                    padding: '6px 16px',
+                    borderRadius: 18,
                     display: 'inline-flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: 10,
-                    boxShadow: `0 4px 16px ${stats.avgScore >= 80 ? 'rgba(37, 99, 235,0.3)' : stats.avgScore >= 60 ? 'rgba(37, 99, 235,0.3)' : 'rgba(245,158,11,0.3)'}`
+                    gap: 8,
+                    boxShadow: '0 4px 12px rgba(37, 99, 235, 0.12)'
                   }}>
-                    <span style={{ fontSize: '1.3rem' }}>{stats.avgScore >= 80 ? '👑' : stats.avgScore >= 60 ? '🌟' : '🎯'}</span>
+                    <span style={{ fontSize: '1.05rem' }}>{stats.avgScore >= 80 ? '👑' : stats.avgScore >= 60 ? '🌟' : '🎯'}</span>
                     <div style={{ textAlign: 'left' }}>
-                      <div style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em' }}>પરફોર્મન્સ લેવલ</div>
-                      <div style={{ fontSize: '0.92rem', fontWeight: 900, color: stats.avgScore >= 80 ? 'var(--cap-text)' : stats.avgScore >= 60 ? 'var(--cap-text)' : 'var(--cap-text)' }}>
+                      <div style={{ fontSize: '0.58rem', color: 'var(--cap-text)', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em', opacity: 0.8 }}>પરફોર્મન્સ લેવલ</div>
+                      <div style={{ fontSize: '0.82rem', fontWeight: 900, color: 'var(--cap-text)' }}>
                         {stats.avgScore >= 80 ? 'સુવર્ણ ટોપર (Topper)' : stats.avgScore >= 60 ? 'સ્ટાર પરફોર્મર (Star)' : 'પ્રેક્ટિસ મોડ (Need Revision)'}
                       </div>
                     </div>
                   </div>
                 </div>
 
-                {/* 4 VIP Glass Cards with Glowing Circular Rings in One Responsive Grid */}
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 6, position: 'relative', zIndex: 1 }}>
+                {/* 4 VIP Glass Cards with Glowing Circular Rings in One Compact 4-Column Row */}
+                <div className="vip-stats-grid-4" style={{ position: 'relative', zIndex: 1 }}>
                   
-                  {/* 1. Average Score Card with Glowing Cyan Circular Radial Ring */}
+                  {/* 1. Average Score Card */}
                   {(() => {
                     const avgVal = Math.min(100, Math.max(0, stats.avgScore || 0));
                     const r = 21;
                     const circ = 2 * Math.PI * r;
                     const offset = circ - (avgVal / 100) * circ;
                     return (
-                      <div style={{
-                        background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(30, 58, 138, 0.4) 100%)',
+                      <div className="vip-stat-mini-card" style={{
+                        background: 'var(--cap-card-bg, rgba(37, 99, 235, 0.06))',
                         padding: '10px 4px',
                         borderRadius: 14,
-                        border: '1.5px solid rgba(37, 99, 235, 0.35)',
+                        border: '1.5px solid rgba(37, 99, 235, 0.28)',
                         textAlign: 'center',
-                        boxShadow: '0 6px 16px rgba(0,0,0,0.35), 0 0 10px rgba(37, 99, 235, 0.15)',
+                        boxShadow: '0 4px 12px rgba(37, 99, 235, 0.08)',
                         display: 'flex',
                         flexDirection: 'column',
                         alignItems: 'center',
                         justifyContent: 'center',
                         minWidth: 0
                       }}>
-                        <div style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
+                        <div className="vip-stat-label" style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
                           🎯 સરેરાશ
                         </div>
                         
                         {/* Circular Ring */}
-                        <div style={{ position: 'relative', width: 54, height: 54, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                          <svg width="54" height="54" style={{ transform: 'rotate(-90deg)' }}>
-                            <circle cx="27" cy="27" r={r} stroke="rgba(0, 0, 0, 0.06)" strokeWidth="4.5" fill="none" />
-                            <circle
-                              cx="27" cy="27" r={r}
-                              stroke="var(--cap-border)"
-                              strokeWidth="4.5"
-                              strokeDasharray={circ}
-                              strokeDashoffset={offset}
-                              strokeLinecap="round"
-                              fill="none"
-                              style={{ filter: 'drop-shadow(0 0 5px rgba(37, 99, 235, 0.8))', transition: 'stroke-dashoffset 1s ease' }}
-                            />
-                          </svg>
-                          <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span style={{ fontSize: '0.84rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{avgVal}%</span>
-                          </div>
-                        </div>
-
-                        <div style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700 }}>Avg Score</div>
-                      </div>
-                    );
-                  })()}
-
-                  {/* 2. Highest Score Card with Glowing Gold Circular Radial Ring */}
-                  {(() => {
-                    const highVal = Math.min(100, Math.max(0, stats.highestScore || 0));
-                    const r = 21;
-                    const circ = 2 * Math.PI * r;
-                    const offset = circ - (highVal / 100) * circ;
-                    return (
-                      <div style={{
-                        background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(120, 53, 15, 0.4) 100%)',
-                        padding: '10px 4px',
-                        borderRadius: 14,
-                        border: '1.5px solid rgba(251, 191, 36, 0.35)',
-                        textAlign: 'center',
-                        boxShadow: '0 6px 16px rgba(0,0,0,0.35), 0 0 10px rgba(251, 191, 36, 0.15)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        minWidth: 0
-                      }}>
-                        <div style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
-                          🏆 સર્વોચ્ચ
-                        </div>
-                        
-                        {/* Circular Ring */}
-                        <div style={{ position: 'relative', width: 54, height: 54, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                          <svg width="54" height="54" style={{ transform: 'rotate(-90deg)' }}>
-                            <circle cx="27" cy="27" r={r} stroke="rgba(0, 0, 0, 0.06)" strokeWidth="4.5" fill="none" />
-                            <circle
-                              cx="27" cy="27" r={r}
-                              stroke="var(--cap-border)"
-                              strokeWidth="4.5"
-                              strokeDasharray={circ}
-                              strokeDashoffset={offset}
-                              strokeLinecap="round"
-                              fill="none"
-                              style={{ filter: 'drop-shadow(0 0 5px rgba(251, 191, 36, 0.8))', transition: 'stroke-dashoffset 1s ease' }}
-                            />
-                          </svg>
-                          <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span style={{ fontSize: '0.84rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{highVal}%</span>
-                          </div>
-                        </div>
-
-                        <div style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700 }}>Best Mark</div>
-                      </div>
-                    );
-                  })()}
-
-                  {/* 3. Accuracy & Precision Card with Glowing Purple Circular Radial Ring */}
-                  {(() => {
-                    const accVal = Math.min(100, Math.max(0, accuracyMetrics.accuracy || stats.avgScore || 0));
-                    const r = 21;
-                    const circ = 2 * Math.PI * r;
-                    const offset = circ - (accVal / 100) * circ;
-                    return (
-                      <div style={{
-                        background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(109, 40, 217, 0.4) 100%)',
-                        padding: '10px 4px',
-                        borderRadius: 14,
-                        border: '1.5px solid rgba(192, 132, 252, 0.35)',
-                        textAlign: 'center',
-                        boxShadow: '0 6px 16px rgba(0,0,0,0.35), 0 0 10px rgba(192, 132, 252, 0.15)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        minWidth: 0
-                      }}>
-                        <div style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
-                          🎯 ચોકસાઈ
-                        </div>
-                        
-                        {/* Circular Ring */}
-                        <div style={{ position: 'relative', width: 54, height: 54, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                          <svg width="54" height="54" style={{ transform: 'rotate(-90deg)' }}>
-                            <circle cx="27" cy="27" r={r} stroke="rgba(0, 0, 0, 0.06)" strokeWidth="4.5" fill="none" />
+                        <div className="vip-stat-ring-wrap">
+                          <svg viewBox="0 0 54 54" style={{ transform: 'rotate(-90deg)' }}>
+                            <circle cx="27" cy="27" r={r} stroke="rgba(148, 163, 184, 0.22)" strokeWidth="4.5" fill="none" />
                             <circle
                               cx="27" cy="27" r={r}
                               stroke="#2563eb"
@@ -3313,20 +3215,118 @@ export default function StudentDashboard() {
                               strokeDashoffset={offset}
                               strokeLinecap="round"
                               fill="none"
-                              style={{ filter: 'drop-shadow(0 0 5px rgba(192, 132, 252, 0.8))', transition: 'stroke-dashoffset 1s ease' }}
+                              style={{ transition: 'stroke-dashoffset 1s ease' }}
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span style={{ fontSize: '0.84rem', fontWeight: 900, color: '#2563eb', lineHeight: 1 }}>{accVal}%</span>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 900, color: '#2563eb', lineHeight: 1 }}>{avgVal}%</span>
                           </div>
                         </div>
 
-                        <div style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700 }}>Accuracy</div>
+                        <div className="vip-stat-sublabel" style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700, opacity: 0.78 }}>Avg Score</div>
                       </div>
                     );
                   })()}
 
-                  {/* 4. Total Tests Card with Glowing Emerald Circular Radial Ring */}
+                  {/* 2. Highest Score Card */}
+                  {(() => {
+                    const highVal = Math.min(100, Math.max(0, stats.highestScore || 0));
+                    const r = 21;
+                    const circ = 2 * Math.PI * r;
+                    const offset = circ - (highVal / 100) * circ;
+                    return (
+                      <div className="vip-stat-mini-card" style={{
+                        background: 'var(--cap-card-bg, rgba(0, 218, 146, 0.06))',
+                        padding: '10px 4px',
+                        borderRadius: 14,
+                        border: '1.5px solid rgba(0, 218, 146, 0.35)',
+                        textAlign: 'center',
+                        boxShadow: '0 4px 12px rgba(0, 218, 146, 0.08)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        minWidth: 0
+                      }}>
+                        <div className="vip-stat-label" style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
+                          🏆 સર્વોચ્ચ
+                        </div>
+                        
+                        {/* Circular Ring */}
+                        <div className="vip-stat-ring-wrap">
+                          <svg viewBox="0 0 54 54" style={{ transform: 'rotate(-90deg)' }}>
+                            <circle cx="27" cy="27" r={r} stroke="rgba(148, 163, 184, 0.22)" strokeWidth="4.5" fill="none" />
+                            <circle
+                              cx="27" cy="27" r={r}
+                              stroke="#00DA92"
+                              strokeWidth="4.5"
+                              strokeDasharray={circ}
+                              strokeDashoffset={offset}
+                              strokeLinecap="round"
+                              fill="none"
+                              style={{ transition: 'stroke-dashoffset 1s ease' }}
+                            />
+                          </svg>
+                          <div style={{ position: 'absolute', textAlign: 'center' }}>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 900, color: '#059669', lineHeight: 1 }}>{highVal}%</span>
+                          </div>
+                        </div>
+
+                        <div className="vip-stat-sublabel" style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700, opacity: 0.78 }}>Best Mark</div>
+                      </div>
+                    );
+                  })()}
+
+                  {/* 3. Accuracy & Precision Card */}
+                  {(() => {
+                    const accVal = Math.min(100, Math.max(0, accuracyMetrics.accuracy || stats.avgScore || 0));
+                    const r = 21;
+                    const circ = 2 * Math.PI * r;
+                    const offset = circ - (accVal / 100) * circ;
+                    return (
+                      <div className="vip-stat-mini-card" style={{
+                        background: 'var(--cap-card-bg, rgba(124, 123, 255, 0.06))',
+                        padding: '10px 4px',
+                        borderRadius: 14,
+                        border: '1.5px solid rgba(124, 123, 255, 0.35)',
+                        textAlign: 'center',
+                        boxShadow: '0 4px 12px rgba(124, 123, 255, 0.08)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        minWidth: 0
+                      }}>
+                        <div className="vip-stat-label" style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
+                          🎯 ચોકસાઈ
+                        </div>
+                        
+                        {/* Circular Ring */}
+                        <div className="vip-stat-ring-wrap">
+                          <svg viewBox="0 0 54 54" style={{ transform: 'rotate(-90deg)' }}>
+                            <circle cx="27" cy="27" r={r} stroke="rgba(148, 163, 184, 0.22)" strokeWidth="4.5" fill="none" />
+                            <circle
+                              cx="27" cy="27" r={r}
+                              stroke="#7C7BFF"
+                              strokeWidth="4.5"
+                              strokeDasharray={circ}
+                              strokeDashoffset={offset}
+                              strokeLinecap="round"
+                              fill="none"
+                              style={{ transition: 'stroke-dashoffset 1s ease' }}
+                            />
+                          </svg>
+                          <div style={{ position: 'absolute', textAlign: 'center' }}>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 900, color: '#6366f1', lineHeight: 1 }}>{accVal}%</span>
+                          </div>
+                        </div>
+
+                        <div className="vip-stat-sublabel" style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700, opacity: 0.78 }}>Accuracy</div>
+                      </div>
+                    );
+                  })()}
+
+                  {/* 4. Total Tests Card */}
                   {(() => {
                     const testsCount = submissions.length || 0;
                     const targetTests = Math.max(10, testsCount);
@@ -3334,44 +3334,44 @@ export default function StudentDashboard() {
                     const circ = 2 * Math.PI * r;
                     const offset = circ - Math.min(1, (testsCount / targetTests)) * circ;
                     return (
-                      <div style={{
-                        background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(6, 78, 59, 0.4) 100%)',
+                      <div className="vip-stat-mini-card" style={{
+                        background: 'var(--cap-card-bg, rgba(37, 99, 235, 0.06))',
                         padding: '10px 4px',
                         borderRadius: 14,
-                        border: '1.5px solid rgba(52, 211, 153, 0.35)',
+                        border: '1.5px solid rgba(37, 99, 235, 0.28)',
                         textAlign: 'center',
-                        boxShadow: '0 6px 16px rgba(0,0,0,0.35), 0 0 10px rgba(52, 211, 153, 0.15)',
+                        boxShadow: '0 4px 12px rgba(37, 99, 235, 0.08)',
                         display: 'flex',
                         flexDirection: 'column',
                         alignItems: 'center',
                         justifyContent: 'center',
                         minWidth: 0
                       }}>
-                        <div style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
+                        <div className="vip-stat-label" style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', width: '100%' }}>
                           📝 કસોટી
                         </div>
                         
                         {/* Circular Ring */}
-                        <div style={{ position: 'relative', width: 54, height: 54, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                          <svg width="54" height="54" style={{ transform: 'rotate(-90deg)' }}>
-                            <circle cx="27" cy="27" r={r} stroke="rgba(0, 0, 0, 0.06)" strokeWidth="4.5" fill="none" />
+                        <div className="vip-stat-ring-wrap">
+                          <svg viewBox="0 0 54 54" style={{ transform: 'rotate(-90deg)' }}>
+                            <circle cx="27" cy="27" r={r} stroke="rgba(148, 163, 184, 0.22)" strokeWidth="4.5" fill="none" />
                             <circle
                               cx="27" cy="27" r={r}
-                              stroke="var(--cap-border)"
+                              stroke="#2563eb"
                               strokeWidth="4.5"
                               strokeDasharray={circ}
                               strokeDashoffset={testsCount > 0 ? offset : circ}
                               strokeLinecap="round"
                               fill="none"
-                              style={{ filter: 'drop-shadow(0 0 5px rgba(52, 211, 153, 0.8))', transition: 'stroke-dashoffset 1s ease' }}
+                              style={{ transition: 'stroke-dashoffset 1s ease' }}
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span style={{ fontSize: '0.95rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{testsCount}</span>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.84rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{testsCount}</span>
                           </div>
                         </div>
 
-                        <div style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700 }}>Finished</div>
+                        <div className="vip-stat-sublabel" style={{ fontSize: '0.56rem', color: 'var(--cap-text)', marginTop: 4, fontWeight: 700, opacity: 0.78 }}>Finished</div>
                       </div>
                     );
                   })()}

@@ -4742,30 +4742,102 @@ body {
 
 .vip-result-neon-box {
   position: relative !important;
-  border-radius: 22px !important;
+  border-radius: 20px !important;
   padding: 2px !important;
   background: linear-gradient(
     90deg,
     #2563eb 0%,
-    #2563eb 25%,
-    #2D493B 50%,
-    #2D493B 75%,
-    #F3EADB 100%
+    #7C7BFF 33%,
+    #00DA92 66%,
+    #2563eb 100%
   ) !important;
   background-size: 300% 300% !important;
   animation: rgbBorderRotate 4.5s ease infinite !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 0 24px rgba(45, 73, 59, 0.35) !important;
-  margin-bottom: 16px !important;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.14) !important;
+  margin-bottom: 14px !important;
   overflow: hidden !important;
 }
 
 .vip-result-neon-inner {
-  background: linear-gradient(145deg, #F3EADB 0%, #2D493B 50%, #F3EADB 100%) !important;
-  border-radius: 20px !important;
-  padding: 16px 16px !important;
-  color: white !important;
+  background: var(--cap-surface, #ffffff) !important;
+  border-radius: 18px !important;
+  padding: 14px 14px !important;
+  color: var(--cap-text, #0f172a) !important;
   position: relative !important;
   overflow: hidden !important;
+}
+
+.vip-stats-grid-4 {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 8px !important;
+}
+
+.vip-stat-ring-wrap {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vip-stat-ring-wrap svg {
+  width: 48px;
+  height: 48px;
+}
+
+@media (max-width: 640px) {
+  .vip-result-neon-box {
+    border-radius: 16px !important;
+    margin-bottom: 10px !important;
+  }
+  .vip-result-neon-inner {
+    border-radius: 14px !important;
+    padding: 10px 8px !important;
+  }
+  .vip-result-header {
+    gap: 6px !important;
+    margin-bottom: 8px !important;
+  }
+  .vip-result-title {
+    font-size: 0.96rem !important;
+  }
+  .vip-result-subtitle {
+    font-size: 0.66rem !important;
+  }
+  .vip-result-level-pill {
+    padding: 4px 12px !important;
+    border-radius: 14px !important;
+    gap: 6px !important;
+  }
+  .vip-stats-grid-4 {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 5px !important;
+  }
+  .vip-stat-mini-card {
+    padding: 6px 2px !important;
+    border-radius: 11px !important;
+  }
+  .vip-stat-ring-wrap {
+    width: 38px !important;
+    height: 38px !important;
+  }
+  .vip-stat-ring-wrap svg {
+    width: 38px !important;
+    height: 38px !important;
+  }
+  .vip-stat-ring-val {
+    font-size: 0.68rem !important;
+  }
+  .vip-stat-label {
+    font-size: 0.56rem !important;
+    margin-bottom: 2px !important;
+  }
+  .vip-stat-sublabel {
+    font-size: 0.5rem !important;
+    margin-top: 2px !important;
+  }
 }
 
 .btn-shimmer-effect {
