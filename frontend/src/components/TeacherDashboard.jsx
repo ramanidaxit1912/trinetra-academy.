@@ -9,6 +9,7 @@ import Top10ScorecardExportModal from './Top10ScorecardExportModal';
 import ExcelBulkUploadPanel from './ExcelBulkUploadPanel';
 import EnrolledStudentsManager from './EnrolledStudentsManager';
 import EnrolledStudentsOtpManager from './EnrolledStudentsOtpManager';
+import HackerTelemetryWidget from './HackerTelemetryWidget';
 import { downloadHtmlAsPdf, generatePdfBlobFromHtml } from '../utils/pdfDownloader';
 import { Camera, Zap } from 'lucide-react';
 import { useState, useEffect, useRef, useMemo } from 'react';
@@ -1409,7 +1410,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
   const [currentTime, setCurrentTime] = useState(new Date());
   const [showTop10Modal, setShowTop10Modal] = useState(false);
   const [overrides, setOverrides] = useState([]);
-  const [perfChartMode, setPerfChartMode] = useState('auto'); // 'auto' | '7days' | 'bars' | 'scores'
+  const [perfChartMode, setPerfChartMode] = useState('hacker'); // 'hacker' | 'scores' | 'bars' | '7days'
 
   const handleSendDailyReport = async () => {
     setReportLoading(true);
@@ -1958,9 +1959,11 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                     <TrendingUp size={16} color="#00DA92" /> કસોટી પ્રદર્શન & ટ્રેન્ડ (Performance)
                   </h3>
                   <p style={{ color: 'var(--cap-muted)', fontSize: '0.74rem', margin: '3px 0 0' }}>
-                    {perfChartMode === 'scores' || (perfChartMode === 'auto' && totalWeeklyCount === 0 && subs.length > 0)
-                      ? 'તાજેતરના વિદ્યાર્થી સબમિશનના સ્કોર (%) ટ્રેન્ડ'
-                      : 'છેલ્લા ૭ દિવસમાં વિદ્યાર્થીઓએ આપેલ કસોટીઓનો ટ્રેન્ડ'}
+                    {perfChartMode === 'hacker'
+                      ? 'લાઈવ ટેલિમેટ્રી કોડ સ્ટ્રીમ અને ડાયનેમિક પલ્સ ગ્રાફ'
+                      : perfChartMode === 'scores'
+                        ? 'તાજેતરના વિદ્યાર્થી સબમિશનના સ્કોર (%) ટ્રેન્ડ'
+                        : 'છેલ્લા ૭ દિવસમાં વિદ્યાર્થીઓએ આપેલ કસોટીઓનો ટ્રેન્ડ'}
                   </p>
                 </div>
 
@@ -1968,13 +1971,12 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                   {/* Chart Mode Switcher */}
                   <div style={{ display: 'inline-flex', background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', borderRadius: 8, padding: 2, gap: 2 }}>
                     {[
+                      { id: 'hacker', label: '⚡ લાઈવ કોડ' },
                       { id: 'scores', label: '🎯 સ્કોર્સ' },
                       { id: 'bars',   label: '📊 બાર' },
                       { id: '7days',  label: '📈 ૭-દિવસ' },
                     ].map(m => {
-                      const activeMode = perfChartMode === 'auto'
-                        ? (totalWeeklyCount === 0 && subs.length > 0 ? 'scores' : '7days')
-                        : perfChartMode;
+                      const activeMode = perfChartMode === 'auto' ? 'hacker' : perfChartMode;
                       const isSel = activeMode === m.id;
                       return (
                         <button
@@ -2003,11 +2005,13 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                 </div>
               </div>
 
-              {/* Capitalio-Style Multi-Mode Chart (Scores Trend / Bar Chart / 7-Day Area) */}
+              {/* Capitalio-Style Multi-Mode Chart (Hacker Telemetry / Scores Trend / Bar Chart / 7-Day Area) */}
               {(() => {
-                const resolvedMode = perfChartMode === 'auto'
-                  ? (totalWeeklyCount === 0 && subs.length > 0 ? 'scores' : '7days')
-                  : perfChartMode;
+                const resolvedMode = perfChartMode === 'auto' ? 'hacker' : perfChartMode;
+
+                if (resolvedMode === 'hacker') {
+                  return <HackerTelemetryWidget subs={subs} tests={tests} avgScore={stats?.avg || 0} />;
+                }
 
                 if (resolvedMode === 'bars') {
                   const barMax = Math.max(maxDayCount, 1);
