@@ -2456,7 +2456,7 @@ export default function StudentDashboard() {
       </div>
 
       {/* ── CAPITALIO TOP HERO PROFILE HEADER (DESKTOP) ── */}
-      <div className="student-hero-banner" style={{ background: 'var(--cap-bg)', color: 'var(--cap-text)', padding: 'clamp(18px,3vw,26px) 16px 20px', borderBottom: '1px solid var(--cap-border)', position: 'relative', overflow: 'hidden' }}>
+      <div className="student-hero-banner" style={{ background: 'var(--cap-bg)', color: 'var(--cap-text)', padding: 'clamp(18px,3vw,26px) 16px 20px', borderBottom: '1px solid var(--cap-text)', position: 'relative', overflow: 'hidden' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto', position: 'relative', zIndex: 1 }}>
           
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16, marginBottom: 18 }}>
@@ -2699,7 +2699,7 @@ export default function StudentDashboard() {
                 <div>
                   <div style={{ color: '#F3EADB', fontWeight: 900, fontSize: '1rem', display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                     <span>સૂચના: તમારી કસોટીના ગુણ અપડેટ થયા છે!</span>
-                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 900, padding: '2px 8px', borderRadius: 20, border: '1px solid var(--cap-subtle)' }}>
+                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 900, padding: '2px 8px', borderRadius: 20, border: '1px solid var(--cap-text)' }}>
                       ✓ Updated Marks
                     </span>
                   </div>
@@ -3169,7 +3169,7 @@ export default function StudentDashboard() {
                     <span style={{ fontSize: '1.3rem' }}>{stats.avgScore >= 80 ? '👑' : stats.avgScore >= 60 ? '🌟' : '🎯'}</span>
                     <div style={{ textAlign: 'left' }}>
                       <div style={{ fontSize: '0.62rem', color: 'var(--cap-text)', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em' }}>પરફોર્મન્સ લેવલ</div>
-                      <div style={{ fontSize: '0.92rem', fontWeight: 900, color: stats.avgScore >= 80 ? 'var(--cap-border)' : stats.avgScore >= 60 ? 'var(--cap-border)' : 'var(--cap-border)' }}>
+                      <div style={{ fontSize: '0.92rem', fontWeight: 900, color: stats.avgScore >= 80 ? 'var(--cap-text)' : stats.avgScore >= 60 ? 'var(--cap-text)' : 'var(--cap-text)' }}>
                         {stats.avgScore >= 80 ? 'સુવર્ણ ટોપર (Topper)' : stats.avgScore >= 60 ? 'સ્ટાર પરફોર્મર (Star)' : 'પ્રેક્ટિસ મોડ (Need Revision)'}
                       </div>
                     </div>
@@ -3457,7 +3457,7 @@ export default function StudentDashboard() {
                       cursor: 'pointer',
                       border: resultSubjectFilter === 'all' ? '1.5px solid var(--cap-border)' : '1px solid var(--cap-border)',
                       background: resultSubjectFilter === 'all' ? 'var(--cap-border)' : 'var(--cap-border)',
-                      color: resultSubjectFilter === 'all' ? 'white' : 'var(--cap-border)',
+                      color: resultSubjectFilter === 'all' ? 'white' : 'var(--cap-text)',
                       whiteSpace: 'nowrap',
                       transition: 'all 0.15s ease'
                     }}>
@@ -3478,7 +3478,7 @@ export default function StudentDashboard() {
                           cursor: 'pointer',
                           border: isActive ? '1.5px solid var(--cap-border)' : '1px solid var(--cap-border)',
                           background: isActive ? 'var(--cap-border)' : 'var(--cap-border)',
-                          color: isActive ? 'white' : 'var(--cap-border)',
+                          color: isActive ? 'white' : 'var(--cap-text)',
                           whiteSpace: 'nowrap',
                           transition: 'all 0.15s ease'
                         }}>
@@ -3559,7 +3559,7 @@ export default function StudentDashboard() {
                             padding: '2px 8px',
                             borderRadius: 10,
                             background: isTopper ? 'var(--cap-subtle)' : isPass ? 'var(--cap-subtle)' : 'var(--cap-subtle)',
-                            color: isTopper ? 'var(--cap-border)' : isPass ? 'var(--cap-border)' : 'var(--cap-border)',
+                            color: isTopper ? 'var(--cap-text)' : isPass ? 'var(--cap-text)' : 'var(--cap-text)',
                             border: `1px solid ${isTopper ? 'var(--cap-subtle)' : isPass ? 'var(--cap-border)' : '#2563eb'}`
                           }}>
                             {isTopper ? '👑 ઉત્કૃષ્ટ' : isPass ? '🌟 પાસ' : '📖 વધુ મહેનત'}
@@ -3577,7 +3577,7 @@ export default function StudentDashboard() {
                         </h3>
 
                         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
-                          <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', border: '1px solid var(--cap-subtle)', padding: '2px 8px', borderRadius: 6, fontSize: '0.74rem', fontWeight: 800 }}>
+                          <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', border: '1px solid var(--cap-text)', padding: '2px 8px', borderRadius: 6, fontSize: '0.74rem', fontWeight: 800 }}>
                             🟢 {sub.correctCount != null ? sub.correctCount : (sub.mcqScore || 0)} સાચા
                           </span>
                           {sub.totalMCQ > 0 && (
@@ -3591,7 +3591,7 @@ export default function StudentDashboard() {
                             </span>
                           )}
                           {hasPhoto && (
-                            <span style={{ background: isGraded ? 'var(--cap-subtle)' : 'var(--cap-subtle)', color: isGraded ? 'var(--cap-border)' : 'var(--cap-border)', border: `1px solid ${isGraded ? 'var(--cap-border)' : 'var(--cap-border)'}`, padding: '2px 8px', borderRadius: 6, fontSize: '0.74rem', fontWeight: 800 }}>
+                            <span style={{ background: isGraded ? 'var(--cap-subtle)' : 'var(--cap-subtle)', color: isGraded ? 'var(--cap-text)' : 'var(--cap-text)', border: `1px solid ${isGraded ? 'var(--cap-text)' : 'var(--cap-text)'}`, padding: '2px 8px', borderRadius: 6, fontSize: '0.74rem', fontWeight: 800 }}>
                               {isGraded ? `📝 વર્ણાત્મક: +${sub.teacherMarks}` : '⏳ શિક્ષક તપાસણી'}
                             </span>
                           )}
@@ -3615,7 +3615,7 @@ export default function StudentDashboard() {
                         </div>
                         <div style={{ textAlign: 'right' }}>
                           <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 700 }}>પરિણામ સ્થિતિ</div>
-                          <div style={{ fontSize: '0.85rem', fontWeight: 900, color: isPass ? '#2563eb' : 'var(--cap-border)', marginTop: 1 }}>
+                          <div style={{ fontSize: '0.85rem', fontWeight: 900, color: isPass ? '#2563eb' : 'var(--cap-text)', marginTop: 1 }}>
                             {isPass ? '🟢 પાસ (Passed)' : '🔴 વધુ પ્રેક્ટિસ જરૂરી'}
                           </div>
                         </div>
@@ -3836,7 +3836,7 @@ export default function StudentDashboard() {
                         </div>
                       </div>
                     </div>
-                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800, padding: '3px 10px', borderRadius: 20, border: '1px solid var(--cap-border)' }}>
+                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800, padding: '3px 10px', borderRadius: 20, border: '1px solid var(--cap-text)' }}>
                       {testTrendData.length} કસોટીઓ
                     </span>
                   </div>
@@ -4512,7 +4512,7 @@ export default function StudentDashboard() {
                               <span style={{ fontSize: '0.88rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                                 📚 {sub.subject}
                               </span>
-                              <span style={{ fontSize: '0.92rem', fontWeight: 900, color: isHigh ? 'var(--cap-border)' : isMed ? 'var(--cap-border)' : 'var(--cap-border)' }}>
+                              <span style={{ fontSize: '0.92rem', fontWeight: 900, color: isHigh ? 'var(--cap-text)' : isMed ? 'var(--cap-text)' : 'var(--cap-text)' }}>
                                 {sub.pct}% <span style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 600 }}>({sub.totalScore}/{sub.totalMax} ગુણ)</span>
                               </span>
                             </div>
@@ -4955,8 +4955,8 @@ export default function StudentDashboard() {
                     style={{
                       flexShrink: 0,
                       background: materialSubjectFilter === 'ALL' ? '#2563eb' : 'var(--cap-border)',
-                      color: materialSubjectFilter === 'ALL' ? 'white' : 'var(--cap-border)',
-                      borderColor: materialSubjectFilter === 'ALL' ? 'var(--cap-border)' : 'var(--cap-border)',
+                      color: materialSubjectFilter === 'ALL' ? 'white' : 'var(--cap-text)',
+                      borderColor: materialSubjectFilter === 'ALL' ? 'var(--cap-text)' : 'var(--cap-text)',
                       touchAction: 'pan-x pan-y'
                     }}>
                     🌟 તમામ ({displayList.length})
@@ -4972,8 +4972,8 @@ export default function StudentDashboard() {
                         style={{
                           flexShrink: 0,
                           background: isActive ? meta.btnGrad : 'var(--cap-border)',
-                          color: isActive ? 'white' : 'var(--cap-border)',
-                          borderColor: isActive ? meta.accentColor : 'var(--cap-border)',
+                          color: isActive ? 'white' : 'var(--cap-text)',
+                          borderColor: isActive ? meta.accentColor : 'var(--cap-text)',
                           touchAction: 'pan-x pan-y'
                         }}>
                         <span>{meta.icon}</span> {sub}
@@ -5026,7 +5026,7 @@ export default function StudentDashboard() {
                                 <span>{meta.icon}</span> {typeLabel}
                               </span>
                               {mat.tag && (
-                                <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800, padding: '3px 8px', borderRadius: 8, border: '1px solid var(--cap-border)' }}>
+                                <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800, padding: '3px 8px', borderRadius: 8, border: '1px solid var(--cap-text)' }}>
                                   🏷️ {mat.tag}
                                 </span>
                               )}
@@ -5697,7 +5697,7 @@ export default function StudentDashboard() {
                               પ્રશ્ન #{idx + 1} ({q.type === 'mcq' ? 'MCQ' : 'Descriptive'})
                             </span>
                             {item.timeSpent > 0 && (
-                              <span style={{ fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 10, background: item.timeSpent <= 30 ? 'var(--cap-subtle)' : item.timeSpent <= 60 ? 'var(--cap-subtle)' : 'var(--cap-subtle)', color: item.timeSpent <= 30 ? 'var(--cap-border)' : item.timeSpent <= 60 ? 'var(--cap-border)' : 'var(--cap-border)' }}>
+                              <span style={{ fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 10, background: item.timeSpent <= 30 ? 'var(--cap-subtle)' : item.timeSpent <= 60 ? 'var(--cap-subtle)' : 'var(--cap-subtle)', color: item.timeSpent <= 30 ? 'var(--cap-text)' : item.timeSpent <= 60 ? 'var(--cap-text)' : 'var(--cap-text)' }}>
                                 ⏱️ {item.timeSpent}s {item.timeSpent <= 30 ? '⚡' : ''}
                               </span>
                             )}
@@ -5705,11 +5705,11 @@ export default function StudentDashboard() {
 
                           <div>
                             {isCorrect === true ? (
-                              <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: 6, background: 'var(--cap-subtle)', color: 'var(--cap-text)', border: '1px solid var(--cap-subtle)' }}>
+                              <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: 6, background: 'var(--cap-subtle)', color: 'var(--cap-text)', border: '1px solid var(--cap-text)' }}>
                                 ✓ સાચો જવાબ (+{q.marks || 1})
                               </span>
                             ) : isSkipped ? (
-                              <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: 6, background: '#2563eb', color: '#ffffff', border: '1px solid var(--cap-border)' }}>
+                              <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: 6, background: '#2563eb', color: '#ffffff', border: '1px solid var(--cap-text)' }}>
                                 ⏭️ છોડેલો પ્રશ્ન (Skipped / 0 ગુણ)
                               </span>
                             ) : (
@@ -5756,7 +5756,7 @@ export default function StudentDashboard() {
                                   fontSize: '0.85rem',
                                   border: isRight ? '2px solid #2563eb' : (isSelected && !isOptE) ? '2px solid #2563eb' : isSelected && isOptE ? '2px solid var(--cap-border)' : '1px solid var(--cap-border)',
                                   background: isRight ? 'var(--cap-subtle)' : (isSelected && !isOptE) ? 'var(--cap-subtle)' : isSelected && isOptE ? 'var(--cap-subtle)' : 'white',
-                                  color: isRight ? 'var(--cap-border)' : (isSelected && !isOptE) ? 'var(--cap-border)' : isSelected && isOptE ? 'var(--cap-border)' : 'var(--cap-border)',
+                                  color: isRight ? 'var(--cap-text)' : (isSelected && !isOptE) ? 'var(--cap-text)' : isSelected && isOptE ? 'var(--cap-text)' : 'var(--cap-text)',
                                   fontWeight: isRight || isSelected ? 800 : 500,
                                   display: 'flex', flexDirection: 'column', gap: 4
                                 }}>
@@ -5781,7 +5781,7 @@ export default function StudentDashboard() {
 
                         {/* Answer Hint / Explanation */}
                         {q.answerHint && (
-                          <div style={{ fontSize: '0.82rem', color: 'var(--cap-text)', background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', borderRadius: 8, padding: '6px 10px', marginTop: 8 }}>
+                          <div style={{ fontSize: '0.82rem', color: 'var(--cap-text)', background: 'var(--cap-text)', border: '1px solid var(--cap-text)', borderRadius: 8, padding: '6px 10px', marginTop: 8 }}>
                             💡 <strong>સમજૂતી (Explanation):</strong> {q.answerHint}
                           </div>
                         )}

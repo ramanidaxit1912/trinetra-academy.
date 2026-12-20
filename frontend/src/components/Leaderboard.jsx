@@ -305,9 +305,9 @@ export function LeaderboardUI({
                   gap: 8,
                   padding: '9px 16px',
                   borderRadius: 24,
-                  border: isActive ? `2px solid ${color.badge}` : '1.5px solid var(--cap-border, #e5e5e5)',
-                  background: isActive ? '#2563eb' : 'var(--cap-border, #e5e5e5)',
-                  color: isActive ? '#ffffff' : 'var(--cap-border, #e5e5e5)',
+                  border: isActive ? '1.5px solid #2563eb' : '1px solid var(--cap-border, #e5e5e5)',
+                  background: isActive ? '#2563eb' : 'var(--cap-subtle, #f5f5f5)',
+                  color: isActive ? '#ffffff' : 'var(--cap-text, #171717)',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
                   flexShrink: 0,
@@ -333,9 +333,10 @@ export function LeaderboardUI({
                   </span>
                 ) : (
                   <span style={{
-                    background: isActive ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-border, #e5e5e5)',
-                    color: isActive ? 'var(--cap-subtle, #f5f5f5)' : 'var(--cap-border, #e5e5e5)',
-                    fontSize: '0.68rem', fontWeight: 900,
+                    background: isActive ? 'rgba(255, 255, 255, 0.22)' : 'var(--cap-card, #ffffff)',
+                    color: isActive ? '#ffffff' : 'var(--cap-text, #171717)',
+                    border: isActive ? 'none' : '1px solid var(--cap-border, #e5e5e5)',
+                    fontSize: '0.68rem', fontWeight: 800,
                     padding: '2px 7px', borderRadius: 12
                   }}>
                     👥 {t.participants}
@@ -454,8 +455,8 @@ export function LeaderboardUI({
                     50% { box-shadow: 0 0 32px rgba(245, 158, 11, 0.7); }
                   }
                   @keyframes userHighlightPulse {
-                    0%, 100% { box-shadow: 0 0 15px rgba(37, 99, 235, 0.35), 0 4px 16px rgba(37, 99, 235, 0.15); border-color: var(--cap-border, #e5e5e5); }
-                    50% { box-shadow: 0 0 28px rgba(37, 99, 235, 0.75), 0 6px 24px rgba(37, 99, 235, 0.35); border-color: var(--cap-border, #e5e5e5); }
+                    0%, 100% { box-shadow: 0 0 15px rgba(37, 99, 235, 0.35), 0 4px 16px rgba(37, 99, 235, 0.15); border-color: var(--cap-text, #171717); }
+                    50% { box-shadow: 0 0 28px rgba(37, 99, 235, 0.75), 0 6px 24px rgba(37, 99, 235, 0.35); border-color: var(--cap-text, #171717); }
                   }
                   .user-spotlight-pulse {
                     animation: userHighlightPulse 2.4s infinite ease-in-out;
@@ -527,7 +528,7 @@ export function LeaderboardUI({
                             : '#2563eb',
                           display: 'flex', alignItems: 'center', justifyContent: 'center',
                           fontSize: '1.5rem', fontWeight: 900,
-                          color: userLeaderEntry?.rank === 1 ? 'var(--cap-border, #e5e5e5)' : '#ffffff',
+                          color: userLeaderEntry?.rank === 1 ? 'var(--cap-text, #171717)' : '#ffffff',
                           boxShadow: '0 4px 16px rgba(0,0,0,0.3)',
                           border: '2px solid #ffffff'
                         }}>
@@ -548,7 +549,7 @@ export function LeaderboardUI({
                         <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                           <span style={{
                             background: userLeaderEntry?.rank === 1 ? 'rgba(245, 158, 11, 0.25)' : 'rgba(37, 99, 235, 0.2)',
-                            color: userLeaderEntry?.rank === 1 ? 'var(--cap-border, #e5e5e5)' : '#2563eb',
+                            color: userLeaderEntry?.rank === 1 ? 'var(--cap-text, #171717)' : '#2563eb',
                             border: userLeaderEntry?.rank === 1 ? '1px solid #2563eb' : '1px solid var(--cap-border, #e5e5e5)',
                             fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10
                           }}>
@@ -1270,7 +1271,7 @@ export function LeaderboardUI({
                               <span style={{
                                 fontWeight: 900,
                                 fontSize: isMe ? '0.95rem' : '0.89rem',
-                                color: isMe ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-subtle, #f5f5f5)',
+                                color: isMe ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                                 overflow: 'hidden',
                                 textOverflow: 'ellipsis',
                                 whiteSpace: 'nowrap'
@@ -1317,7 +1318,7 @@ export function LeaderboardUI({
                             <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 3 }}>
                               <span style={{
                                 fontSize: '0.7rem',
-                                color: isMe ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-border, #e5e5e5)',
+                                color: isMe ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                                 fontWeight: isMe ? 700 : 500,
                                 flexShrink: 0
                               }}>
@@ -1359,7 +1360,7 @@ export function LeaderboardUI({
                           <div style={{
                             fontWeight: 900,
                             fontSize: isMe ? '1.05rem' : '0.96rem',
-                            color: isMe ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-subtle, #f5f5f5)',
+                            color: isMe ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                             letterSpacing: '-0.2px'
                           }}>
                             {leader.mcqScore} <span style={{ fontSize: '0.78rem', color: 'var(--cap-text, #171717)', fontWeight: 700 }}>/ {leader.totalMCQ}</span>
@@ -1370,7 +1371,7 @@ export function LeaderboardUI({
                             alignItems: 'center',
                             gap: 3,
                             background: leader.percentage >= 80 ? 'var(--cap-subtle, #f5f5f5)' : leader.percentage >= 50 ? 'var(--cap-subtle, #f5f5f5)' : 'var(--cap-subtle, #f5f5f5)',
-                            color: leader.percentage >= 80 ? 'var(--cap-border, #e5e5e5)' : leader.percentage >= 50 ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-border, #e5e5e5)',
+                            color: leader.percentage >= 80 ? 'var(--cap-text, #171717)' : leader.percentage >= 50 ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                             border: leader.percentage >= 80 ? '1px solid var(--cap-subtle, #f5f5f5)' : leader.percentage >= 50 ? '1px solid var(--cap-border, #e5e5e5)' : '1px solid var(--cap-subtle, #f5f5f5)',
                             fontSize: '0.68rem',
                             fontWeight: 900,
@@ -1383,7 +1384,7 @@ export function LeaderboardUI({
                           {timeInfo.duration && (
                             <div style={{
                               fontSize: '0.64rem',
-                              color: isMe ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-border, #e5e5e5)',
+                              color: isMe ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                               fontWeight: 700,
                               display: 'flex',
                               alignItems: 'center',
@@ -1496,7 +1497,7 @@ export function LeaderboardUI({
                           <div style={{
                             display: 'inline-block',
                             background: (myPct || 0) >= 80 ? 'var(--cap-subtle, #f5f5f5)' : (myPct || 0) >= 50 ? 'var(--cap-subtle, #f5f5f5)' : 'var(--cap-subtle, #f5f5f5)',
-                            color: (myPct || 0) >= 80 ? 'var(--cap-border, #e5e5e5)' : (myPct || 0) >= 50 ? 'var(--cap-border, #e5e5e5)' : 'var(--cap-border, #e5e5e5)',
+                            color: (myPct || 0) >= 80 ? 'var(--cap-text, #171717)' : (myPct || 0) >= 50 ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                             border: (myPct || 0) >= 80 ? '1px solid var(--cap-subtle, #f5f5f5)' : (myPct || 0) >= 50 ? '1px solid var(--cap-border, #e5e5e5)' : '1px solid var(--cap-subtle, #f5f5f5)',
                             fontSize: '0.68rem', fontWeight: 900,
                             padding: '1.5px 7px', borderRadius: 8
