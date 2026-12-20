@@ -5,7 +5,7 @@ import { motion } from 'motion/react';
  * Live Hacker-style Code Terminal + Dynamic Telemetry Waveform Chart
  * Continuously ticks with real exam/submission metrics from TeacherDashboard.
  */
-export default function HackerTelemetryWidget({ subs = [], tests = [], avgScore = 0 }) {
+export default function HackerTelemetryWidget({ subs = [], testsCount = 0, avgScore = 0 }) {
   const [tick, setTick] = useState(0);
 
   useEffect(() => {
@@ -31,14 +31,14 @@ export default function HackerTelemetryWidget({ subs = [], tests = [], avgScore 
     });
 
     const sysLines = [
-      { tag: 'SYS ', color: '#00DA92', text: `kernel.init(trinetra_v4) :: nodes=ONLINE | tests=${tests.length}` },
+      { tag: 'SYS ', color: '#00DA92', text: `kernel.init(trinetra_v4) :: nodes=ONLINE | tests=${testsCount}` },
       { tag: 'DB  ', color: '#38bdf8', text: `stream.submissions(${subs.length}) :: avg=${avgScore}% | crc=OK` },
       { tag: 'SEC ', color: '#7466F6', text: `rate_limit.guard() :: status=PROTECTED | tls=1.3` },
       { tag: 'HASH', color: '#00DA92', text: `verify.merit_ledger() :: blocks=${Math.max(1, subs.length)} | sync=12ms` },
     ];
 
     return [...recent, ...sysLines];
-  }, [subs, tests.length, avgScore]);
+  }, [subs, testsCount, avgScore]);
 
   // Visible scrolling 5 lines based on tick
   const visibleLogs = useMemo(() => {
