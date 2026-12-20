@@ -751,6 +751,31 @@ h1, h2, h3, .gu-display {
   --cap-active-shadow: inset 0 0 4px 2px rgba(255, 255, 255, 0.03), 0 0 5px rgba(0, 0, 0, 0.6);
 }
 
+/* Teacher Dashboard Dark Mode: convert green font colors on dark backgrounds to white */
+.dash-bg.dark [style*="color: rgb(0, 218, 146)"],
+.dash-bg.dark [style*="color:rgb(0, 218, 146)"],
+.dash-bg.dark [style*="color: #00DA92"],
+.dash-bg.dark [style*="color: rgb(5, 150, 105)"],
+.dash-bg.dark [style*="color: #059669"],
+.dash-bg.dark [style*="color: rgb(45, 73, 59)"],
+.dash-bg.dark [style*="color: #2D493B"],
+.dash-bg.dark [style*="color: rgb(16, 185, 129)"],
+.dash-bg.dark [style*="color: #10b981"],
+.dash-bg.dark [style*="color: rgb(22, 163, 74)"],
+.dash-bg.dark [style*="color: #16a34a"],
+.dash-bg.dark [style*="color: rgb(21, 128, 61)"],
+.dash-bg.dark [style*="color: #15803d"],
+.dash-bg.dark [style*="color: rgb(34, 197, 94)"],
+.dash-bg.dark [style*="color: #22c55e"],
+.dash-bg.dark [style*="color: rgb(52, 211, 153)"],
+.dash-bg.dark [style*="color: #34d399"],
+.dash-bg.dark [style*="color: rgb(6, 95, 70)"],
+.dash-bg.dark [style*="color: #065f46"],
+.dash-bg.dark [style*="color: rgb(4, 120, 87)"],
+.dash-bg.dark [style*="color: #047857"] {
+  color: #ffffff !important;
+}
+
 .dash-sidebar {
   width: 248px;
   flex-shrink: 0;
