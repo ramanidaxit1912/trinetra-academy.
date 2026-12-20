@@ -415,7 +415,7 @@ export function LeaderboardUI({
                 {activeData.resultsPublishAt && (
                   <div style={{
                     display: 'inline-block',
-                    background: '#ffffff',
+                    background: 'var(--cap-card, #ffffff)',
                     border: '1.5px dashed #2563eb',
                     borderRadius: 12,
                     padding: '8px 18px',
@@ -437,7 +437,7 @@ export function LeaderboardUI({
                 )}
               </div>
             ) : leaders.length === 0 ? (
-              <div style={{ textAlign: 'center', padding: 34, background: 'white', borderRadius: 16, border: '1.5px solid var(--cap-border, #e5e5e5)' }}>
+              <div style={{ textAlign: 'center', padding: 34, background: 'var(--cap-card, #ffffff)', borderRadius: 16, border: '1.5px solid var(--cap-border, #e5e5e5)' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>📝</div>
                 <h4 style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, margin: '0 0 4px' }}>હજુ કોઈ પરિણામ નથી</h4>
                 <p style={{ color: 'var(--cap-text, #171717)', fontSize: '0.84rem', margin: 0 }}>આ ટેસ્ટ આપનાર પ્રથમ વિદ્યાર્થી બનો!</p>
@@ -535,7 +535,7 @@ export function LeaderboardUI({
                         </div>
                         <span style={{
                           position: 'absolute', bottom: -3, right: -4,
-                          background: '#2563eb', color: 'var(--cap-text, #171717)',
+                          background: '#2563eb', color: '#ffffff',
                           fontSize: '0.62rem', fontWeight: 900,
                           padding: '1px 5px', borderRadius: 8,
                           border: '1.5px solid var(--cap-subtle, #f5f5f5)'
@@ -556,7 +556,7 @@ export function LeaderboardUI({
                           </span>
                           {userLeaderEntry && (
                             <span style={{
-                              background: '#2563eb', color: 'var(--cap-text, #171717)',
+                              background: '#2563eb', color: '#ffffff',
                               fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10,
                               boxShadow: '0 2px 8px rgba(37, 99, 235, 0.4)'
                             }}>

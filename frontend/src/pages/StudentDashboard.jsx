@@ -2792,7 +2792,7 @@ export default function StudentDashboard() {
               <div className="card" style={{
                 padding: '40px 20px',
                 textAlign: 'center',
-                background: 'white',
+                background: 'var(--cap-card)',
                 borderRadius: 18,
                 border: '1.5px solid var(--cap-border)',
                 boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
@@ -2931,7 +2931,7 @@ export default function StudentDashboard() {
                                 boxShadow: '0 3px 12px rgba(239, 68, 68, 0.4)',
                                 position: 'relative'
                               }}>
-                                <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#ffffff', display: 'inline-block', animation: 'liveDotGlow 1.2s infinite' }} />
+                                <span style={{ width: 8, height: 8, borderRadius: '50%', background: 'var(--cap-card)', display: 'inline-block', animation: 'liveDotGlow 1.2s infinite' }} />
                                 🔴 LIVE NOW
                               </span>
                             </div>
@@ -3389,7 +3389,7 @@ export default function StudentDashboard() {
             />
 
             {/* 🔍 3. SEARCH & SUBJECT FILTER BAR */}
-            <div className="card" style={{ padding: '14px 16px', marginBottom: 16, background: 'white', border: '1px solid var(--cap-border)' }}>
+            <div className="card" style={{ padding: '14px 16px', marginBottom: 16, background: 'var(--cap-card)', border: '1px solid var(--cap-border)' }}>
               <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap', justifyContent: 'space-between' }}>
                 
                 {/* Search Box */}
@@ -3492,7 +3492,7 @@ export default function StudentDashboard() {
 
             {/* 📇 4. RESULT CARDS LIST (CLEAN, MODERN, LUXURY MOBILE-OPTIMIZED) */}
             {filteredSubmissions.length === 0 ? (
-              <div className="card" style={{ padding: 40, textAlign: 'center', background: 'white' }}>
+              <div className="card" style={{ padding: 40, textAlign: 'center', background: 'var(--cap-card)' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>🔍</div>
                 <h3 style={{ color: 'var(--cap-text)', fontWeight: 800 }}>કોઈ પરિણામ મળ્યું નથી</h3>
                 <p style={{ color: 'var(--cap-text)', fontSize: '0.88rem', marginBottom: 16 }}>
@@ -3764,7 +3764,7 @@ export default function StudentDashboard() {
               </div>
 
               {submissions.length === 0 ? (
-                <div className="card" style={{ padding: 40, textAlign: 'center', background: 'white' }}>
+                <div className="card" style={{ padding: 40, textAlign: 'center', background: 'var(--cap-card)' }}>
                   <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>📊</div>
                   <h3 style={{ color: 'var(--cap-text)', fontWeight: 800 }}>કોઈ ગ્રાફ ડેટા ઉપલબ્ધ નથી</h3>
                   <p style={{ color: 'var(--cap-text)', fontSize: '0.88rem', marginBottom: 16 }}>
@@ -4492,7 +4492,7 @@ export default function StudentDashboard() {
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(320px,1fr))', gap: 18 }}>
                   
                   {/* Left: Subject-wise Vertical Bar Comparison Chart */}
-                  <div className="card" style={{ padding: 22, background: 'white', border: '1px solid var(--cap-border)' }}>
+                  <div className="card" style={{ padding: 22, background: 'var(--cap-card)', border: '1px solid var(--cap-border)' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 16 }}>
                       <span style={{ fontSize: '1.2rem' }}>📊</span>
                       <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0 }}>
@@ -4526,7 +4526,7 @@ export default function StudentDashboard() {
                   </div>
 
                   {/* Right: Accuracy & Overall Performance Gauge */}
-                  <div className="card" style={{ padding: 22, background: 'white', border: '1px solid var(--cap-border)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+                  <div className="card" style={{ padding: 22, background: 'var(--cap-card)', border: '1px solid var(--cap-border)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                     <div>
                       <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 14 }}>
                         <span style={{ fontSize: '1.2rem' }}>🎯</span>
@@ -4907,7 +4907,7 @@ export default function StudentDashboard() {
               </div>
 
               {/* ── Search & Horizontal Carousel Pills ── */}
-              <div className="card" style={{ padding: '12px 14px', marginBottom: 16, background: 'white', border: '1px solid var(--cap-border)', display: 'flex', flexDirection: 'column', gap: 10, boxShadow: '0 2px 10px rgba(0,0,0,0.03)' }}>
+              <div className="card" style={{ padding: '12px 14px', marginBottom: 16, background: 'var(--cap-card)', border: '1px solid var(--cap-border)', display: 'flex', flexDirection: 'column', gap: 10, boxShadow: '0 2px 10px rgba(0,0,0,0.03)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: '#2563eb', padding: '9px 14px', borderRadius: 12, border: '1.5px solid var(--cap-border)' }}>
                   <Search size={17} color="var(--cap-border)" />
                   <input
@@ -4985,7 +4985,7 @@ export default function StudentDashboard() {
 
               {/* Material Cards Grid */}
               {filtered.length === 0 ? (
-                <div className="card" style={{ padding: 40, textAlign: 'center', background: 'white', border: '1px solid var(--cap-border)' }}>
+                <div className="card" style={{ padding: 40, textAlign: 'center', background: 'var(--cap-card)', border: '1px solid var(--cap-border)' }}>
                   <div style={{ fontSize: '2.8rem', marginBottom: 8 }}>🔍</div>
                   <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, marginBottom: 4 }}>કોઈ મટીરીયલ મળ્યું નથી</h3>
                   <p style={{ color: 'var(--cap-text)', fontSize: '0.84rem' }}>સર્ચ રીસેટ કરો અથવા અન્ય વિષય પસંદ કરો.</p>
@@ -5412,7 +5412,7 @@ export default function StudentDashboard() {
                 {/* Support Hours Card */}
                 <div className="card" style={{
                   padding: '16px 18px',
-                  background: 'white',
+                  background: 'var(--cap-card)',
                   border: '1.5px solid var(--cap-border)',
                   borderRadius: 16,
                   boxShadow: '0 4px 16px rgba(0,0,0,0.04)'
@@ -5432,8 +5432,8 @@ export default function StudentDashboard() {
                   </div>
                   
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.8rem' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '6px 10px', background: '#2563eb', borderRadius: 8 }}>
-                      <span style={{ color: '#ffffff', fontWeight: 700 }}>📅 સોમવાર - શનિવાર</span>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '6px 10px', background: 'var(--cap-subtle)', borderRadius: 8 }}>
+                      <span style={{ color: 'var(--cap-text)', fontWeight: 700 }}>📅 સોમવાર - શનિવાર</span>
                       <strong style={{ color: 'var(--cap-text)' }}>સવારે ૯:૦૦ થી રાત્રે ૮:૦૦</strong>
                     </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '6px 10px', background: 'var(--cap-subtle)', borderRadius: 8, border: '1px solid var(--cap-subtle)' }}>
@@ -5451,7 +5451,7 @@ export default function StudentDashboard() {
               {/* Right Column: Ask Doubt Form */}
               <div className="card" style={{
                 padding: '18px 20px',
-                background: 'white',
+                background: 'var(--cap-card)',
                 border: '2px solid var(--cap-border)',
                 borderRadius: 16,
                 boxShadow: '0 6px 20px rgba(37, 99, 235,0.08)'
@@ -5643,7 +5643,7 @@ export default function StudentDashboard() {
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: 8,
-                      background: '#ffffff',
+                      background: 'var(--cap-card)',
                       padding: '10px 18px',
                       borderRadius: 12,
                       border: '1.5px solid var(--cap-border)',
@@ -5809,7 +5809,7 @@ export default function StudentDashboard() {
       ───────────────────────────────────────────────────────────── */}
       {previewPhotoSub && typeof document !== 'undefined' && createPortal(
         <div className="student-modal-backdrop" style={{ zIndex: 10000005 }}>
-          <div className="card animate-fade-in" style={{ width: '100%', maxWidth: 650, background: 'white', borderRadius: 16, overflow: 'hidden', maxHeight: '85vh', display: 'flex', flexDirection: 'column' }}>
+          <div className="card animate-fade-in" style={{ width: '100%', maxWidth: 650, background: 'var(--cap-card)', borderRadius: 16, overflow: 'hidden', maxHeight: '85vh', display: 'flex', flexDirection: 'column' }}>
             <div style={{ padding: '14px 18px', background: 'var(--cap-subtle)', color: 'var(--cap-text)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
               <div style={{ fontWeight: 800, fontSize: '0.95rem' }}>📸 અપલોડ કરેલ ઉત્તરવહી (Answer Sheet)</div>
               <button onClick={() => setPreviewPhotoSub(null)} style={{ background: 'none', border: 'none', color: 'var(--cap-text)', fontSize: '1.2rem', cursor: 'pointer' }}>✕</button>
@@ -5860,7 +5860,7 @@ export default function StudentDashboard() {
                 તમારો ૧૦-આંકડાનો WhatsApp નંબર દાખલ કરો:
               </label>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <div style={{ background: '#ffffff', border: '1.5px solid var(--cap-border)', borderRadius: 10, padding: '10px 12px', fontWeight: 900, color: 'var(--cap-text)', fontSize: '0.92rem' }}>
+                <div style={{ background: 'var(--cap-card)', border: '1.5px solid var(--cap-border)', borderRadius: 10, padding: '10px 12px', fontWeight: 900, color: 'var(--cap-text)', fontSize: '0.92rem' }}>
                   🇮🇳 +91
                 </div>
                 <input

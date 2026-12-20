@@ -893,6 +893,19 @@ h1, h2, h3, .gu-display {
   color: var(--cap-text) !important;
 }
 
+.student-cap-shell input,
+.student-cap-shell select,
+.student-cap-shell textarea {
+  background: var(--cap-subtle) !important;
+  border-color: var(--cap-border) !important;
+  color: var(--cap-text) !important;
+}
+
+.student-cap-shell input::placeholder,
+.student-cap-shell textarea::placeholder {
+  color: var(--cap-muted) !important;
+}
+
 /* ─── Stat Cards (Capitalio Clean KPI Cards) ─── */
 .stat-grad-blue,
 .stat-grad-purple,
