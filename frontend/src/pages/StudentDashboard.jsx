@@ -3149,7 +3149,7 @@ export default function StudentDashboard() {
                         મારી કસોટીઓ & પરિણામ
                       </h2>
                     </div>
-                    <p className="vip-result-subtitle" style={{ color: 'var(--cap-text-muted, var(--cap-text))', fontSize: '0.74rem', margin: '2px 0 0', fontWeight: 600 }}>
+                    <p className="vip-result-subtitle" style={{ color: 'var(--cap-muted, var(--cap-text))', fontSize: '0.74rem', margin: '2px 0 0', fontWeight: 600 }}>
                       પર્ફોર્મન્સ ટ્રેકિંગ અને વિગતવાર સોલ્યુશન
                     </p>
                   </div>
@@ -3187,7 +3187,7 @@ export default function StudentDashboard() {
                     const offset = circ - (avgVal / 100) * circ;
                     return (
                       <div className="vip-stat-mini-card" style={{
-                        background: 'var(--cap-card-bg, rgba(37, 99, 235, 0.06))',
+                        background: 'var(--cap-subtle)',
                         padding: '10px 4px',
                         borderRadius: 14,
                         border: '1.5px solid rgba(37, 99, 235, 0.28)',
@@ -3236,7 +3236,7 @@ export default function StudentDashboard() {
                     const offset = circ - (highVal / 100) * circ;
                     return (
                       <div className="vip-stat-mini-card" style={{
-                        background: 'var(--cap-card-bg, rgba(0, 218, 146, 0.06))',
+                        background: 'var(--cap-subtle)',
                         padding: '10px 4px',
                         borderRadius: 14,
                         border: '1.5px solid rgba(0, 218, 146, 0.35)',
@@ -3285,7 +3285,7 @@ export default function StudentDashboard() {
                     const offset = circ - (accVal / 100) * circ;
                     return (
                       <div className="vip-stat-mini-card" style={{
-                        background: 'var(--cap-card-bg, rgba(124, 123, 255, 0.06))',
+                        background: 'var(--cap-subtle)',
                         padding: '10px 4px',
                         borderRadius: 14,
                         border: '1.5px solid rgba(124, 123, 255, 0.35)',
@@ -3335,7 +3335,7 @@ export default function StudentDashboard() {
                     const offset = circ - Math.min(1, (testsCount / targetTests)) * circ;
                     return (
                       <div className="vip-stat-mini-card" style={{
-                        background: 'var(--cap-card-bg, rgba(37, 99, 235, 0.06))',
+                        background: 'var(--cap-subtle)',
                         padding: '10px 4px',
                         borderRadius: 14,
                         border: '1.5px solid rgba(37, 99, 235, 0.28)',

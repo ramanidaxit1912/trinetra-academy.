@@ -4778,7 +4778,7 @@ body {
 }
 
 .vip-result-neon-inner {
-  background: var(--cap-surface, #ffffff) !important;
+  background: var(--cap-card, #ffffff) !important;
   border-radius: 18px !important;
   padding: 14px 14px !important;
   color: var(--cap-text, #0f172a) !important;
