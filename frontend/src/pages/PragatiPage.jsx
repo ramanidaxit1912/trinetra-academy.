@@ -51,12 +51,12 @@ export default function PragatiPage() {
 
   if (loading) {
     return (
-      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', display: 'flex', flexDirection: 'column' }}>
+      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717', display: 'flex', flexDirection: 'column' }}>
         <Navbar />
         <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <div style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '3rem', marginBottom: 12 }}>📊</div>
-            <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#2D493B' }}>પ્રગતિ રિપોર્ટ લોડ થઈ રહ્યો છે...</h3>
+            <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#171717' }}>પ્રગતિ રિપોર્ટ લોડ થઈ રહ્યો છે...</h3>
           </div>
         </div>
       </div>
@@ -65,18 +65,18 @@ export default function PragatiPage() {
 
   if (!mobile) {
     return (
-      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B' }}>
+      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717' }}>
         <Navbar />
         <div style={{ maxWidth: 500, margin: '60px auto', padding: '0 20px', textAlign: 'center' }}>
           <div style={{ background: '#ffffff', border: '1px solid rgba(0, 0, 0, 0.12)', borderRadius: 20, padding: 32 }}>
             <div style={{ fontSize: '3rem', marginBottom: 12 }}>📋</div>
-            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#2D493B', marginBottom: 10 }}>
+            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#171717', marginBottom: 10 }}>
               પ્રગતિ રિપોર્ટ માટે મોબાઈલ નંબર જરૂરી છે
             </h2>
-            <p style={{ color: '#2D493B', fontSize: '0.88rem', marginBottom: 20 }}>
+            <p style={{ color: '#171717', fontSize: '0.88rem', marginBottom: 20 }}>
               કૃપા કરીને પહેલાં પોર્ટલ પર લોગિન કરો અથવા સાચો મોબાઈલ નંબર દાખલ કરો.
             </p>
-            <Link to="/" style={{ display: 'inline-block', background: '#2D493B', color: '#ffffff', padding: '10px 24px', borderRadius: 12, fontWeight: 700, textDecoration: 'none' }}>
+            <Link to="/" style={{ display: 'inline-block', background: '#2563eb', color: '#ffffff', padding: '10px 24px', borderRadius: 12, fontWeight: 700, textDecoration: 'none' }}>
               🏠 હોમ પેજ પર જાઓ
             </Link>
           </div>
@@ -86,20 +86,20 @@ export default function PragatiPage() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
+    <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
       <Navbar />
 
       <div style={{ maxWidth: 940, margin: '20px auto', padding: '0 12px' }}>
         {/* Top Control Bar */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginBottom: 16 }}>
-          <Link to="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: '#2D493B', textDecoration: 'none', fontSize: '0.88rem', fontWeight: 600 }}>
+          <Link to="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: '#171717', textDecoration: 'none', fontSize: '0.88rem', fontWeight: 600 }}>
             ← હોમ પેજ
           </Link>
 
           <div style={{ display: 'flex', gap: 10 }}>
             <button
               onClick={handlePrint}
-              style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1px solid rgba(0, 0, 0, 0.12)', color: '#2D493B', padding: '8px 16px', borderRadius: 10, fontSize: '0.84rem', fontWeight: 700, cursor: 'pointer' }}
+              style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1px solid rgba(0, 0, 0, 0.12)', color: '#171717', padding: '8px 16px', borderRadius: 10, fontSize: '0.84rem', fontWeight: 700, cursor: 'pointer' }}
             >
               🖨️ પ્રિન્ટ / સેવ
             </button>

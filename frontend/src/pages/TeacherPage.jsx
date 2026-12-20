@@ -220,8 +220,8 @@ export default function TeacherPage() {
             {isVaultOpening ? '🔓 ACCESS GRANTED: વૉલ્ટ અનલોક થઈ રહ્યું છે...' : 'ત્રિનેત્ર સુરક્ષિત એડમિન પોર્ટલ'}
           </h2>
           
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: isVaultOpening ? '#2563eb' : '#F3EADB', color: isVaultOpening ? '#000000' : '#2D493B', border: '1.5px solid #2D493B', padding: '4px 14px', borderRadius: 20, fontSize: '0.76rem', fontWeight: 800, marginTop: 8, textShadow: 'none' }}>
-            <ShieldCheck size={14} color={isVaultOpening ? '#000000' : '#2D493B'} />
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: isVaultOpening ? '#2563eb' : '#171717', color: isVaultOpening ? '#000000' : '#171717', border: '1.5px solid #171717', padding: '4px 14px', borderRadius: 20, fontSize: '0.76rem', fontWeight: 800, marginTop: 8, textShadow: 'none' }}>
+            <ShieldCheck size={14} color={isVaultOpening ? '#000000' : '#2563eb'} />
             {isVaultOpening ? '🌟 BIOMETRIC SUCCESSFUL' : step === 'credentials' ? 'સ્ટેપ ૧: Credentials & Master PIN' : 'સ્ટેપ ૨: 2FA એડમિન OTP ઓથેન્ટિકેશન'}
           </div>
         </div>
@@ -245,7 +245,7 @@ export default function TeacherPage() {
                   borderRadius: 12,
                   fontSize: '0.94rem',
                   background: '#FFFFFF',
-                  border: '1.5px solid #2D493B',
+                  border: '1.5px solid #2563eb',
                   color: '#000000'
                 }}
                 required
@@ -269,7 +269,7 @@ export default function TeacherPage() {
                     borderRadius: 12,
                     fontSize: '0.94rem',
                     background: '#FFFFFF',
-                    border: '1.5px solid #2D493B',
+                    border: '1.5px solid #2563eb',
                     color: '#000000'
                   }}
                   required
@@ -282,7 +282,7 @@ export default function TeacherPage() {
                     right: 12,
                     background: 'none',
                     border: 'none',
-                    color: '#2D493B',
+                    color: '#171717',
                     cursor: 'pointer',
                     display: 'flex',
                     alignItems: 'center',
@@ -383,9 +383,9 @@ export default function TeacherPage() {
                 fontWeight: 900,
                 borderRadius: 14,
                 color: 'white',
-                background: 'linear-gradient(135deg, #2D493B 0%, #2D493B 50%, #2D493B 100%)',
+                background: '#2563eb',
                 border: '1px solid rgba(255,255,255,0.2)',
-                boxShadow: '0 8px 25px rgba(45, 73, 59,0.45)',
+                boxShadow: '0 8px 25px rgba(37, 99, 235,0.45)',
                 cursor: loading ? 'not-allowed' : 'pointer',
                 fontFamily: 'Hind Vadodara, sans-serif'
               }}
@@ -414,20 +414,20 @@ export default function TeacherPage() {
               <div style={{ fontSize: '0.9rem', fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
                 <Fingerprint size={18} color="#2563eb" /> 2FA બાયોમેટ્રિક ઓથેન્ટિકેશન
               </div>
-              <div style={{ fontSize: '0.82rem', color: '#F3EADB', marginTop: 4 }}>
+              <div style={{ fontSize: '0.82rem', color: '#171717', marginTop: 4 }}>
                 ડિરેક્ટર મોબાઈલ <strong style={{ color: '#2563eb' }}>{adminMobile}</strong> પર OTP મોકલાયો છે.
               </div>
             </div>
 
             {devOtp && (
               <div style={{
-                background: '#F3EADB',
-                border: '1.5px solid #2D493B',
+                background: '#f8fafc',
+                border: '1.5px solid #2563eb',
                 borderRadius: 12,
                 padding: '10px 14px',
                 marginBottom: 18,
                 fontSize: '0.9rem',
-                color: '#2D493B',
+                color: '#171717',
                 fontWeight: 900,
                 textAlign: 'center',
                 textShadow: 'none'
@@ -459,7 +459,7 @@ export default function TeacherPage() {
                         key={idx}
                         className={`pin-pod-box ${isActive ? 'active' : ''} ${isFilled ? 'filled' : ''}`}
                         style={{
-                          borderColor: isFilled ? '#2563eb' : isActive ? '#2D493B' : 'rgba(0, 0, 0, 0.12)',
+                          borderColor: isFilled ? '#2563eb' : isActive ? '#171717' : 'rgba(0, 0, 0, 0.12)',
                           color: isFilled ? '#2563eb' : 'white',
                           background: isFilled ? 'rgba(37, 99, 235, 0.15)' : undefined
                         }}
@@ -523,7 +523,7 @@ export default function TeacherPage() {
                 borderRadius: 14,
                 color: '#000000',
                 background: '#2563eb',
-                border: '1.5px solid #2D493B',
+                border: '1.5px solid #2563eb',
                 boxShadow: '0 8px 25px rgba(0, 0, 0, 0.35)',
                 textShadow: 'none',
                 cursor: loading ? 'not-allowed' : 'pointer',
@@ -539,13 +539,13 @@ export default function TeacherPage() {
               <button
                 type="button"
                 onClick={() => setStep('credentials')}
-                style={{ background: 'none', border: 'none', color: '#F3EADB', cursor: 'pointer', fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}
+                style={{ background: 'none', border: 'none', color: '#171717', cursor: 'pointer', fontWeight: 800, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}
               >
                 ← Credentials બદલો
               </button>
 
               {otpCooldown > 0 ? (
-                <span style={{ color: '#2D493B', fontWeight: 800, background: '#F3EADB', border: '1px solid #2D493B', padding: '4px 10px', borderRadius: 8, fontSize: '0.78rem', textShadow: 'none' }}>
+                <span style={{ color: '#171717', fontWeight: 800, background: '#f8fafc', border: '1px solid #171717', padding: '4px 10px', borderRadius: 8, fontSize: '0.78rem', textShadow: 'none' }}>
                   ⏱️ {otpCooldown}s પછી Resend
                 </span>
               ) : (
@@ -563,7 +563,7 @@ export default function TeacherPage() {
         )}
 
         <div style={{ textAlign: 'center', marginTop: 24, paddingTop: 18, borderTop: '1px solid rgba(243, 234, 219, 0.35)' }}>
-          <a href="/" style={{ color: '#F3EADB', textDecoration: 'none', fontSize: '0.88rem', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 6, transition: 'color 0.2s', textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
+          <a href="/" style={{ color: '#171717', textDecoration: 'none', fontSize: '0.88rem', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 6, transition: 'color 0.2s', textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
             <ArrowLeft size={14} /> હોમ પેજ પર પાછા જાઓ
           </a>
         </div>

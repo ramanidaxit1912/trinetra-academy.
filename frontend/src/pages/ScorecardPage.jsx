@@ -93,7 +93,7 @@ export default function ScorecardPage() {
 
   if (loading) {
     return (
-      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
+      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
         <Navbar />
         <div style={{ maxWidth: 940, margin: '20px auto', padding: '0 12px' }}>
           {/* Top bar skeleton */}
@@ -104,9 +104,9 @@ export default function ScorecardPage() {
           </div>
 
           {/* Student Profile & Test Title Skeleton */}
-          <div style={{ background: '#2D493B', borderRadius: 20, padding: '24px 20px', border: '1px solid rgba(0, 0, 0, 0.06)', marginBottom: 20 }}>
+          <div style={{ background: '#2563eb', borderRadius: 20, padding: '24px 20px', border: '1px solid rgba(0, 0, 0, 0.06)', marginBottom: 20 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginBottom: 20 }}>
-              <div className="skeleton-pulse" style={{ width: 60, height: 60, borderRadius: '50%', background: 'rgba(45, 73, 59,0.15)', flexShrink: 0 }} />
+              <div className="skeleton-pulse" style={{ width: 60, height: 60, borderRadius: '50%', background: 'rgba(37, 99, 235,0.15)', flexShrink: 0 }} />
               <div style={{ flex: 1 }}>
                 <div className="skeleton-pulse" style={{ width: '45%', height: 22, borderRadius: 6, background: 'rgba(0, 0, 0, 0.12)', marginBottom: 10 }} />
                 <div className="skeleton-pulse" style={{ width: '30%', height: 16, borderRadius: 6, background: 'rgba(0, 0, 0, 0.06)' }} />
@@ -118,14 +118,14 @@ export default function ScorecardPage() {
               {[1, 2, 3, 4].map(n => (
                 <div key={n} className="skeleton-pulse" style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 14, padding: '16px 12px', border: '1px solid rgba(0, 0, 0, 0.06)', textAlign: 'center' }}>
                   <div style={{ width: '50%', height: 12, borderRadius: 4, background: 'rgba(0, 0, 0, 0.06)', margin: '0 auto 10px' }} />
-                  <div style={{ width: '70%', height: 26, borderRadius: 6, background: 'rgba(45, 73, 59,0.18)', margin: '0 auto' }} />
+                  <div style={{ width: '70%', height: 26, borderRadius: 6, background: 'rgba(37, 99, 235,0.18)', margin: '0 auto' }} />
                 </div>
               ))}
             </div>
           </div>
 
           {/* Main Certificate / Solution Card Skeleton */}
-          <div style={{ background: '#2D493B', borderRadius: 20, padding: '28px 20px', border: '1px solid rgba(0, 0, 0, 0.06)', textAlign: 'center' }}>
+          <div style={{ background: '#2563eb', borderRadius: 20, padding: '28px 20px', border: '1px solid rgba(0, 0, 0, 0.06)', textAlign: 'center' }}>
             <div className="skeleton-pulse" style={{ width: '50%', height: 20, borderRadius: 6, background: 'rgba(0, 0, 0, 0.12)', margin: '0 auto 18px' }} />
             <div className="skeleton-pulse" style={{ width: '75%', height: 14, borderRadius: 4, background: 'rgba(0, 0, 0, 0.06)', margin: '0 auto 12px' }} />
             <div className="skeleton-pulse" style={{ width: '65%', height: 14, borderRadius: 4, background: 'rgba(0, 0, 0, 0.06)', margin: '0 auto 28px' }} />
@@ -147,7 +147,7 @@ export default function ScorecardPage() {
 
   if (error || !data?.submission) {
     return (
-      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B' }}>
+      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717' }}>
         <Navbar />
         <div style={{ maxWidth: 540, margin: '60px auto', padding: '0 20px', textAlign: 'center' }}>
           <div style={{ background: '#ffffff', border: '1px solid rgba(239,68,68,0.3)', borderRadius: 20, padding: 32 }}>
@@ -155,10 +155,10 @@ export default function ScorecardPage() {
             <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#2563eb', marginBottom: 10 }}>
               પરિણામ મળ્યું નથી
             </h2>
-            <p style={{ color: '#2D493B', fontSize: '0.9rem', marginBottom: 24, lineHeight: 1.6 }}>
+            <p style={{ color: '#171717', fontSize: '0.9rem', marginBottom: 24, lineHeight: 1.6 }}>
               {error || 'આ સ્કોરકાર્ડ ઉપલબ્ધ નથી અથવા લિંક અમાન્ય છે.'}
             </p>
-            <Link to="/" style={{ display: 'inline-block', background: '#2D493B', color: '#ffffff', padding: '10px 24px', borderRadius: 12, fontWeight: 700, textDecoration: 'none' }}>
+            <Link to="/" style={{ display: 'inline-block', background: '#2563eb', color: '#ffffff', padding: '10px 24px', borderRadius: 12, fontWeight: 700, textDecoration: 'none' }}>
               🏠 હોમ પેજ પર જાઓ
             </Link>
           </div>
@@ -180,11 +180,11 @@ export default function ScorecardPage() {
       : null;
 
     return (
-      <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
+      <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
         <Navbar />
         <div style={{ maxWidth: 640, margin: '50px auto', padding: '0 16px', textAlign: 'center' }}>
           <div style={{
-            background: 'linear-gradient(180deg, #ffffff 0%, #F3EADB 100%)',
+            background: '#f8fafc',
             border: '2px solid rgba(245, 158, 11, 0.4)',
             borderRadius: 24,
             padding: '40px 24px',
@@ -208,7 +208,7 @@ export default function ScorecardPage() {
             <span style={{
               display: 'inline-block',
               background: 'rgba(245, 158, 11, 0.2)',
-              color: '#2D493B',
+              color: '#171717',
               border: '1px solid rgba(245, 158, 11, 0.4)',
               padding: '6px 16px',
               borderRadius: 20,
@@ -219,14 +219,14 @@ export default function ScorecardPage() {
               વિગતવાર સ્કોરકાર્ડ & સોલ્યુશન લૉક છે
             </span>
 
-            <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#2D493B', marginBottom: 6 }}>
+            <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#171717', marginBottom: 6 }}>
               {data.submission?.testName || 'ટેસ્ટ પરિણામ'}
             </h2>
-            <div style={{ color: '#2D493B', fontSize: '0.9rem', marginBottom: 20 }}>
-              વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{data.submission?.student?.name || 'વિદ્યાર્થી'}</strong>
+            <div style={{ color: '#171717', fontSize: '0.9rem', marginBottom: 20 }}>
+              વિદ્યાર્થી: <strong style={{ color: '#171717' }}>{data.submission?.student?.name || 'વિદ્યાર્થી'}</strong>
             </div>
 
-            <p style={{ color: '#2D493B', fontSize: '0.95rem', lineHeight: 1.6, maxWidth: 500, margin: '0 auto 24px' }}>
+            <p style={{ color: '#171717', fontSize: '0.95rem', lineHeight: 1.6, maxWidth: 500, margin: '0 auto 24px' }}>
               પરીક્ષાની પારદર્શિતા જાળવવા અને પેપર લીક / ચોરી અટકાવવા માટે તમામ વિદ્યાર્થીઓનું વિગતવાર સોલ્યુશન, આન્સર કી અને રેન્ક કાર્ડ નિર્ધારિત સમયે જ જાહેર કરવામાં આવશે.
             </p>
 
@@ -243,10 +243,10 @@ export default function ScorecardPage() {
               }}>
                 <span style={{ fontSize: '1.5rem' }}>⏳</span>
                 <div style={{ textAlign: 'left' }}>
-                  <div style={{ fontSize: '0.75rem', color: '#2D493B', fontWeight: 700, textTransform: 'uppercase', letterSpacing: 0.5 }}>
+                  <div style={{ fontSize: '0.75rem', color: '#171717', fontWeight: 700, textTransform: 'uppercase', letterSpacing: 0.5 }}>
                     પરિણામ જાહેર થવાનો શિડ્યુલ સમય
                   </div>
-                  <div style={{ fontSize: '1.05rem', color: '#2D493B', fontWeight: 900 }}>
+                  <div style={{ fontSize: '1.05rem', color: '#171717', fontWeight: 900 }}>
                     {publishDateStr}
                   </div>
                 </div>
@@ -262,9 +262,9 @@ export default function ScorecardPage() {
                 maxWidth: 360,
                 margin: '0 auto 28px'
               }}>
-                <div style={{ fontSize: '0.8rem', color: '#2D493B', marginBottom: 4 }}>તમારા મેળવેલ પ્રાથમિક ગુણ</div>
-                <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#2D493B' }}>
-                  {data.submission.score} <span style={{ fontSize: '1rem', color: '#2D493B', fontWeight: 600 }}>/ {data.submission.totalMarks}</span>
+                <div style={{ fontSize: '0.8rem', color: '#171717', marginBottom: 4 }}>તમારા મેળવેલ પ્રાથમિક ગુણ</div>
+                <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#171717' }}>
+                  {data.submission.score} <span style={{ fontSize: '1rem', color: '#171717', fontWeight: 600 }}>/ {data.submission.totalMarks}</span>
                 </div>
               </div>
             )}
@@ -274,13 +274,13 @@ export default function ScorecardPage() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: 8,
-                background: '#2D493B',
+                background: '#2563eb',
                 color: '#ffffff',
                 padding: '12px 28px',
                 borderRadius: 12,
                 fontWeight: 800,
                 textDecoration: 'none',
-                boxShadow: '0 4px 14px rgba(45, 73, 59, 0.4)'
+                boxShadow: '0 4px 14px rgba(37, 99, 235, 0.4)'
               }}>
                 ← વિદ્યાર્થી ડેશબોર્ડ પર પાછા જાઓ
               </Link>
@@ -312,7 +312,7 @@ export default function ScorecardPage() {
   });
 
   return (
-    <div style={{ minHeight: '100vh', background: '#F3EADB', color: '#2D493B', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
+    <div style={{ minHeight: '100vh', background: '#f8fafc', color: '#171717', paddingBottom: 60, fontFamily: 'Plus Jakarta Sans, Noto Sans Gujarati, sans-serif' }}>
       <Navbar />
 
       <style>{`
@@ -406,7 +406,7 @@ export default function ScorecardPage() {
               display: 'inline-flex',
               alignItems: 'center',
               gap: 6,
-              color: '#2D493B',
+              color: '#171717',
               background: 'rgba(0, 0, 0, 0.06)',
               border: '1px solid rgba(0, 0, 0, 0.12)',
               padding: '6px 14px',
@@ -425,8 +425,8 @@ export default function ScorecardPage() {
               onClick={() => setViewMode('PDF')}
               className="btn-touch"
               style={{
-                background: viewMode === 'PDF' ? 'linear-gradient(135deg, #2D493B, #2D493B)' : 'transparent',
-                color: viewMode === 'PDF' ? '#ffffff' : '#2D493B',
+                background: viewMode === 'PDF' ? '#2563eb' : 'transparent',
+                color: viewMode === 'PDF' ? '#ffffff' : '#171717',
                 border: 'none',
                 padding: '7px 16px',
                 borderRadius: 9,
@@ -436,7 +436,7 @@ export default function ScorecardPage() {
                 display: 'flex',
                 alignItems: 'center',
                 gap: 6,
-                boxShadow: viewMode === 'PDF' ? '0 4px 12px rgba(45, 73, 59,0.35)' : 'none'
+                boxShadow: viewMode === 'PDF' ? '0 4px 12px rgba(37, 99, 235,0.35)' : 'none'
               }}
             >
               📄 સત્તાવાર PDF માર્કશીટ
@@ -445,8 +445,8 @@ export default function ScorecardPage() {
               onClick={() => setViewMode('REVIEW')}
               className="btn-touch"
               style={{
-                background: viewMode === 'REVIEW' ? 'linear-gradient(135deg, #2D493B, #2D493B)' : 'transparent',
-                color: viewMode === 'REVIEW' ? '#ffffff' : '#2D493B',
+                background: viewMode === 'REVIEW' ? '#2563eb' : 'transparent',
+                color: viewMode === 'REVIEW' ? '#ffffff' : '#171717',
                 border: 'none',
                 padding: '7px 16px',
                 borderRadius: 9,
@@ -456,7 +456,7 @@ export default function ScorecardPage() {
                 display: 'flex',
                 alignItems: 'center',
                 gap: 6,
-                boxShadow: viewMode === 'REVIEW' ? '0 4px 12px rgba(45, 73, 59,0.35)' : 'none'
+                boxShadow: viewMode === 'REVIEW' ? '0 4px 12px rgba(37, 99, 235,0.35)' : 'none'
               }}
             >
               📝 પ્રશ્નવાર સોલ્યુશન
@@ -479,7 +479,7 @@ export default function ScorecardPage() {
           {/* Header Row: Test Name + Score Badge */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 12 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-              <span style={{ fontSize: '1rem', fontWeight: 800, color: '#2D493B' }}>
+              <span style={{ fontSize: '1rem', fontWeight: 800, color: '#171717' }}>
                 {submission.testName || 'કસોટી પરિણામ'}
               </span>
               <span
@@ -489,15 +489,15 @@ export default function ScorecardPage() {
                   padding: '2px 8px',
                   borderRadius: 20,
                   background: isPassing ? 'rgba(37, 99, 235,0.2)' : 'rgba(239,68,68,0.2)',
-                  color: isPassing ? '#2D493B' : '#2563eb',
+                  color: isPassing ? '#171717' : '#2563eb',
                   border: `1px solid ${isPassing ? '#2563eb' : '#2563eb'}`
                 }}
               >
                 {isPassing ? '✓ ઉત્તીર્ણ (Pass)' : 'પ્રયાસ જરૂરી'}
               </span>
             </div>
-            <div style={{ fontSize: '0.84rem', color: '#2D493B' }}>
-              વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#2D493B' : '#2563eb', fontSize: '0.96rem' }}>{score}/{totalMarks} ({pct}%)</strong>
+            <div style={{ fontSize: '0.84rem', color: '#171717' }}>
+              વિદ્યાર્થી: <strong style={{ color: '#171717' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#171717' : '#2563eb', fontSize: '0.96rem' }}>{score}/{totalMarks} ({pct}%)</strong>
             </div>
           </div>
 
@@ -511,7 +511,7 @@ export default function ScorecardPage() {
                 minHeight: 46,
                 background: 'linear-gradient(135deg, rgba(51, 65, 85, 0.85) 0%, rgba(255, 255, 255, 0.88) 100%)',
                 border: '1.5px solid rgba(255, 255, 255, 0.18)',
-                color: '#2D493B',
+                color: '#171717',
                 padding: '8px 12px',
                 borderRadius: 14,
                 fontSize: '0.92rem',
@@ -536,8 +536,8 @@ export default function ScorecardPage() {
               style={{
                 minHeight: 46,
                 background: downloadingPdf
-                  ? 'linear-gradient(135deg, #2563eb 0%, #2D493B 100%)'
-                  : 'linear-gradient(135deg, #2563eb 0%, #2563eb 55%, #2D493B 100%)',
+                  ? '#2563eb'
+                  : '#2563eb',
                 border: '1.5px solid rgba(52, 211, 153, 0.45)',
                 color: '#ffffff',
                 padding: '8px 14px',
@@ -590,16 +590,16 @@ export default function ScorecardPage() {
 
         {/* ── Mode 2: INTERACTIVE SOLUTION REVIEW ── */}
         {viewMode === 'REVIEW' && (
-          <div style={{ background: 'linear-gradient(180deg, #ffffff 0%, #F3EADB 100%)', border: '1.5px solid rgba(0, 0, 0, 0.12)', borderRadius: 24, overflow: 'hidden', padding: '24px 20px', boxShadow: '0 25px 50px -12px rgba(0,0,0,0.7)' }}>
+          <div style={{ background: '#f8fafc', border: '1.5px solid rgba(0, 0, 0, 0.12)', borderRadius: 24, overflow: 'hidden', padding: '24px 20px', boxShadow: '0 25px 50px -12px rgba(0,0,0,0.7)' }}>
             
             {/* Quick Summary Strip */}
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginBottom: 20, paddingBottom: 16, borderBottom: '1px solid rgba(0, 0, 0, 0.06)' }}>
               <div>
-                <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#2D493B', margin: '0 0 4px 0' }}>
+                <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#171717', margin: '0 0 4px 0' }}>
                   {submission.testName || 'કસોટી'}
                 </h3>
-                <p style={{ color: '#2D493B', fontSize: '0.84rem', margin: 0 }}>
-                  વિદ્યાર્થી: <strong style={{ color: '#2D493B' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#2D493B' : '#2563eb' }}>{score}/{totalMarks} ({pct}%)</strong>
+                <p style={{ color: '#171717', fontSize: '0.84rem', margin: 0 }}>
+                  વિદ્યાર્થી: <strong style={{ color: '#171717' }}>{student.name || 'વિદ્યાર્થી'}</strong> • સ્કોર: <strong style={{ color: isPassing ? '#171717' : '#2563eb' }}>{score}/{totalMarks} ({pct}%)</strong>
                 </p>
               </div>
 
@@ -615,9 +615,9 @@ export default function ScorecardPage() {
                     key={t.key}
                     onClick={() => setFilter(t.key)}
                     style={{
-                      background: filter === t.key ? '#2D493B' : 'rgba(0, 0, 0, 0.06)',
-                      border: filter === t.key ? '1px solid #2D493B' : '1px solid rgba(0, 0, 0, 0.12)',
-                      color: filter === t.key ? '#ffffff' : '#2D493B',
+                      background: filter === t.key ? '#2563eb' : 'rgba(0, 0, 0, 0.06)',
+                      border: filter === t.key ? '1px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.12)',
+                      color: filter === t.key ? '#ffffff' : '#171717',
                       padding: '5px 12px',
                       borderRadius: 8,
                       fontSize: '0.78rem',
@@ -656,7 +656,7 @@ export default function ScorecardPage() {
                     }}
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10, marginBottom: 8 }}>
-                      <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#2D493B' }}>
+                      <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#171717' }}>
                         પ્રશ્ન {qNum} {q.subject ? `• ${q.subject}` : ''}
                       </span>
                       <span style={{ fontSize: '0.74rem', fontWeight: 800, padding: '3px 10px', borderRadius: 12, background: `${statusColor}22`, border: `1px solid ${statusColor}`, color: statusColor }}>
@@ -665,7 +665,7 @@ export default function ScorecardPage() {
                     </div>
 
                     <div 
-                      style={{ fontSize: '0.98rem', fontWeight: 700, color: '#2D493B', lineHeight: 1.6, marginBottom: 12 }}
+                      style={{ fontSize: '0.98rem', fontWeight: 700, color: '#171717', lineHeight: 1.6, marginBottom: 12 }}
                       dangerouslySetInnerHTML={{ __html: formatQuestionText(q.questionText || '') }}
                     />
 
@@ -686,12 +686,12 @@ export default function ScorecardPage() {
 
                         let optBg = 'rgba(0, 0, 0, 0.06)';
                         let optBorder = 'rgba(0, 0, 0, 0.12)';
-                        let optColor = '#2D493B';
+                        let optColor = '#2563eb';
 
                         if (isCorrectChoice) {
                           optBg = 'rgba(37, 99, 235,0.18)';
                           optBorder = '#2563eb';
-                          optColor = '#2D493B';
+                          optColor = '#2563eb';
                         } else if (isStudentChoice && !isCorrect) {
                           optBg = 'rgba(239,68,68,0.18)';
                           optBorder = '#2563eb';
@@ -716,7 +716,7 @@ export default function ScorecardPage() {
                           >
                             <span style={{ fontWeight: 800, minWidth: 20 }}>({optKey})</span>
                             <span style={{ flex: 1 }}>{formatMathText(optText || (optKey === 'E' ? 'Not Attempted' : ''))}</span>
-                            {isCorrectChoice && <span style={{ color: '#2D493B', fontWeight: 900 }}>✓ સાચો</span>}
+                            {isCorrectChoice && <span style={{ color: '#171717', fontWeight: 900 }}>✓ સાચો</span>}
                             {isStudentChoice && !isCorrectChoice && <span style={{ color: '#2563eb', fontWeight: 900 }}>✗ તમારો જવાબ</span>}
                           </div>
                         );
@@ -724,7 +724,7 @@ export default function ScorecardPage() {
                     </div>
 
                     {q.explanation && (
-                      <div style={{ marginTop: 10, padding: '8px 12px', background: 'rgba(45, 73, 59,0.08)', borderLeft: '3px solid #2D493B', borderRadius: '0 8px 8px 0', fontSize: '0.84rem', color: '#2D493B' }}>
+                      <div style={{ marginTop: 10, padding: '8px 12px', background: 'rgba(37, 99, 235,0.08)', borderLeft: '3px solid #171717', borderRadius: '0 8px 8px 0', fontSize: '0.84rem', color: '#171717' }}>
                         <span style={{ fontWeight: 800 }}>💡 સમજૂતી (Explanation):</span> {formatMathText(q.explanation)}
                       </div>
                     )}
@@ -749,13 +749,13 @@ export default function ScorecardPage() {
             background: 'rgba(255, 255, 255, 0.86)',
             backdropFilter: 'blur(12px)',
             WebkitBackdropFilter: 'blur(12px)',
-            border: '1.5px solid rgba(45, 73, 59, 0.4)',
-            color: '#2D493B',
+            border: '1.5px solid rgba(37, 99, 235, 0.4)',
+            color: '#171717',
             padding: '12px 24px',
             borderRadius: 30,
             fontSize: '0.88rem',
             fontWeight: 700,
-            boxShadow: '0 10px 30px rgba(0, 0, 0, 0.6), 0 0 15px rgba(45, 73, 59, 0.3)',
+            boxShadow: '0 10px 30px rgba(0, 0, 0, 0.6), 0 0 15px rgba(37, 99, 235, 0.3)',
             display: 'flex',
             alignItems: 'center',
             gap: 10,

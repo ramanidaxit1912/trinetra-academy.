@@ -47,13 +47,13 @@ class ErrorBoundary extends Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#2D493B', padding: 20, color: 'white', fontFamily: 'Hind Vadodara, system-ui, sans-serif' }}>
-          <div style={{ background: '#2D493B', border: '1.5px solid rgba(239,68,68,0.4)', borderRadius: 16, padding: '32px 24px', maxWidth: 520, width: '100%', textAlign: 'center', boxShadow: '0 25px 50px rgba(0,0,0,0.6)' }}>
+        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#2563eb', padding: 20, color: 'white', fontFamily: 'Hind Vadodara, system-ui, sans-serif' }}>
+          <div style={{ background: '#2563eb', border: '1.5px solid rgba(239,68,68,0.4)', borderRadius: 16, padding: '32px 24px', maxWidth: 520, width: '100%', textAlign: 'center', boxShadow: '0 25px 50px rgba(0,0,0,0.6)' }}>
             <div style={{ fontSize: 44, marginBottom: 10 }}>⚠️</div>
             <h2 style={{ fontSize: '1.25rem', fontWeight: 900, margin: '0 0 8px 0', color: '#2563eb' }}>
               ત્રિનેત્ર એકેડેમી પોર્ટલ - પેજ લોડ ક્ષતિ
             </h2>
-            <p style={{ color: '#2D493B', fontSize: '0.86rem', margin: '0 0 14px 0', lineHeight: 1.5 }}>
+            <p style={{ color: '#171717', fontSize: '0.86rem', margin: '0 0 14px 0', lineHeight: 1.5 }}>
               બ્રાઉઝર કેશ અથવા અગાઉના સેશનની ક્ષતિ. નીચે આપેલા બટન પર ક્લિક કરીને ફરી લોગિન કરો.
             </p>
             {this.state.error?.message && (
@@ -64,19 +64,19 @@ class ErrorBoundary extends Component {
             <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
               <button
                 onClick={this.handleStudentLoginReset}
-                style={{ background: 'linear-gradient(135deg, #2D493B, #2563eb)', color: 'white', border: 'none', padding: '10px 22px', borderRadius: 10, fontWeight: 800, cursor: 'pointer', fontSize: '0.88rem', boxShadow: '0 4px 14px rgba(37,99,235,0.4)' }}
+                style={{ background: '#2563eb', color: 'white', border: 'none', padding: '10px 22px', borderRadius: 10, fontWeight: 800, cursor: 'pointer', fontSize: '0.88rem', boxShadow: '0 4px 14px rgba(37,99,235,0.4)' }}
               >
                 🎓 કેશ ક્લિયર કરી Student Login ખોલો
               </button>
               <button
                 onClick={() => window.location.reload()}
-                style={{ background: 'rgba(255,255,255,0.08)', color: '#F3EADB', border: '1px solid rgba(255,255,255,0.15)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
+                style={{ background: 'rgba(255,255,255,0.08)', color: '#171717', border: '1px solid rgba(255,255,255,0.15)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
               >
                 🔄 રીલોડ (Reload)
               </button>
               <button
                 onClick={this.handleReset}
-                style={{ background: 'rgba(255,255,255,0.08)', color: '#F3EADB', border: '1px solid rgba(255,255,255,0.15)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
+                style={{ background: 'rgba(255,255,255,0.08)', color: '#171717', border: '1px solid rgba(255,255,255,0.15)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
               >
                 🏠 હોમ પેજ
               </button>
