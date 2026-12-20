@@ -472,27 +472,27 @@ function CircularScoreGauge({ score, total, percentage }) {
   const circumference = 2 * Math.PI * radius;
   const strokeDashoffset = circumference - (pct / 100) * circumference;
 
-  let strokeColor = '#2563eb'; // Red <45%
-  let bgTrackColor = '#F3EADB';
+  let strokeColor = '#E10B05'; // Red <45%
+  let bgTrackColor = 'rgba(148, 163, 184, 0.22)';
   let statusEmoji = '📖';
 
   if (pct >= 85) {
-    strokeColor = '#2563eb'; // Emerald Green
-    bgTrackColor = '#F3EADB';
+    strokeColor = '#00DA92'; // Emerald Green
+    bgTrackColor = 'rgba(0, 218, 146, 0.16)';
     statusEmoji = '👑';
   } else if (pct >= 65) {
-    strokeColor = '#2D493B'; // Royal Blue
-    bgTrackColor = '#F3EADB';
+    strokeColor = '#2563eb'; // Royal Blue
+    bgTrackColor = 'rgba(37, 99, 235, 0.16)';
     statusEmoji = '🌟';
   } else if (pct >= 45) {
-    strokeColor = '#2D493B'; // Amber Orange
-    bgTrackColor = '#F3EADB';
+    strokeColor = '#7C7BFF'; // Indigo
+    bgTrackColor = 'rgba(124, 123, 255, 0.16)';
     statusEmoji = '🎯';
   }
 
   return (
-    <div style={{ position: 'relative', width: 78, height: 78, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-      <svg width="78" height="78" style={{ transform: 'rotate(-90deg)' }}>
+    <div style={{ position: 'relative', width: 70, height: 70, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+      <svg width="70" height="70" viewBox="0 0 78 78" style={{ transform: 'rotate(-90deg)' }}>
         {/* Background Track Circle */}
         <circle
           cx="39"
@@ -518,8 +518,8 @@ function CircularScoreGauge({ score, total, percentage }) {
       </svg>
       {/* Center Percentage & Score */}
       <div style={{ position: 'absolute', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', pointerEvents: 'none' }}>
-        <span style={{ fontSize: '1.05rem', fontWeight: 900, color: '#F3EADB', lineHeight: 1 }}>{pct}%</span>
-        <span style={{ fontSize: '0.65rem', fontWeight: 800, color: strokeColor, marginTop: 1 }}>{score}/{total}</span>
+        <span style={{ fontSize: '0.98rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{pct}%</span>
+        <span style={{ fontSize: '0.62rem', fontWeight: 800, color: strokeColor, marginTop: 1 }}>{score}/{total}</span>
       </div>
     </div>
   );
@@ -2654,8 +2654,8 @@ export default function StudentDashboard() {
                 <span>{tab.label}</span>
                 {tab.hasBadge && (
                   <span style={{
-                    background: isActive ? '#2D493B' : '#2D493B',
-                    color: isActive ? '#F3EADB' : '#2D493B',
+                    background: isActive ? '#2563eb' : 'var(--cap-subtle)',
+                    color: isActive ? '#ffffff' : 'var(--cap-text)',
                     fontSize: '0.7rem',
                     fontWeight: 900,
                     padding: '2px 7px',
@@ -2802,7 +2802,7 @@ export default function StudentDashboard() {
                   width: 44,
                   height: 44,
                   border: '4px solid var(--cap-border)',
-                  borderTopcolor: 'var(--cap-text)',
+                  borderTopColor: 'var(--cap-text)',
                   borderRadius: '50%',
                   animation: 'spin 0.8s linear infinite',
                   marginBottom: 14
@@ -2816,9 +2816,9 @@ export default function StudentDashboard() {
               </div>
             ) : liveTests.length === 0 ? (
               <div className="card" style={{
-                padding: '40px 20px',
+                padding: '32px 18px',
                 textAlign: 'center',
-                background: '#2563eb',
+                background: 'var(--cap-card)',
                 border: '1.5px solid var(--cap-border)',
                 borderRadius: 18,
                 boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
@@ -3041,8 +3041,8 @@ export default function StudentDashboard() {
                         <div className="live-test-chips-grid">
                           {/* Chip 1: ❓ પ્રશ્નો */}
                           <div className="live-test-chip" style={{
-                            background: '#2563eb',
-                            bordercolor: 'var(--cap-text)'
+                            background: 'var(--cap-subtle)',
+                            borderColor: 'var(--cap-border)'
                           }}>
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               કુલ પ્રશ્નો
@@ -3055,7 +3055,7 @@ export default function StudentDashboard() {
                           {/* Chip 2: ⏱️ સમય */}
                           <div className="live-test-chip" style={{
                             background: 'var(--cap-subtle)',
-                            bordercolor: 'var(--cap-text)'
+                            borderColor: 'var(--cap-border)'
                           }}>
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               સમય મર્યાદા
@@ -3073,7 +3073,7 @@ export default function StudentDashboard() {
                           {/* Chip 3: 👥 સ્પર્ધકો */}
                           <div className="live-test-chip" style={{
                             background: 'var(--cap-subtle)',
-                            bordercolor: 'var(--cap-text)'
+                            borderColor: 'var(--cap-border)'
                           }}>
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               સ્પર્ધકો
@@ -3434,7 +3434,7 @@ export default function StudentDashboard() {
                       fontSize: '0.82rem',
                       fontWeight: 700,
                       color: 'var(--cap-text)',
-                      background: '#2563eb',
+                      background: 'var(--cap-card)',
                       cursor: 'pointer'
                     }}>
                     <option value="latest">⏱️ સૌથી તાજેતર (Latest)</option>
@@ -3455,9 +3455,9 @@ export default function StudentDashboard() {
                       fontSize: '0.78rem',
                       fontWeight: 800,
                       cursor: 'pointer',
-                      border: resultSubjectFilter === 'all' ? '1.5px solid var(--cap-border)' : '1px solid var(--cap-border)',
-                      background: resultSubjectFilter === 'all' ? 'var(--cap-border)' : 'var(--cap-border)',
-                      color: resultSubjectFilter === 'all' ? 'white' : 'var(--cap-text)',
+                      border: resultSubjectFilter === 'all' ? '1.5px solid #2563eb' : '1px solid var(--cap-border)',
+                      background: resultSubjectFilter === 'all' ? '#2563eb' : 'var(--cap-subtle)',
+                      color: resultSubjectFilter === 'all' ? '#ffffff' : 'var(--cap-text)',
                       whiteSpace: 'nowrap',
                       transition: 'all 0.15s ease'
                     }}>
@@ -3476,9 +3476,9 @@ export default function StudentDashboard() {
                           fontSize: '0.78rem',
                           fontWeight: 800,
                           cursor: 'pointer',
-                          border: isActive ? '1.5px solid var(--cap-border)' : '1px solid var(--cap-border)',
-                          background: isActive ? 'var(--cap-border)' : 'var(--cap-border)',
-                          color: isActive ? 'white' : 'var(--cap-text)',
+                          border: isActive ? '1.5px solid #2563eb' : '1px solid var(--cap-border)',
+                          background: isActive ? '#2563eb' : 'var(--cap-subtle)',
+                          color: isActive ? '#ffffff' : 'var(--cap-text)',
                           whiteSpace: 'nowrap',
                           transition: 'all 0.15s ease'
                         }}>
@@ -3605,7 +3605,7 @@ export default function StudentDashboard() {
                       </div>
 
                       {/* Full-Width Score & Progress Banner */}
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: '#2563eb', border: '1px solid var(--cap-border)', borderRadius: 12, padding: '8px 14px', width: '100%', boxSizing: 'border-box' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'var(--cap-subtle)', border: '1px solid var(--cap-border)', borderRadius: 12, padding: '8px 14px', width: '100%', boxSizing: 'border-box' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                           <CircularScoreGauge score={score} total={total} percentage={pct} />
                           <div>
@@ -3879,9 +3879,9 @@ export default function StudentDashboard() {
                               : isAmber
                                 ? '#2563eb'
                                 : '#2563eb';
-                            const badgeBg = isGreen ? 'var(--cap-subtle)' : isAmber ? 'var(--cap-subtle)' : 'var(--cap-subtle)';
-                            const badgeText = isGreen ? 'var(--cap-border)' : isAmber ? 'var(--cap-border)' : 'var(--cap-border)';
-                            const badgeBorder = isGreen ? 'var(--cap-subtle)' : isAmber ? 'var(--cap-border)' : '#2563eb';
+                            const badgeBg = 'var(--cap-subtle)';
+                            const badgeText = 'var(--cap-text)';
+                            const badgeBorder = isGreen ? '#00DA92' : isAmber ? '#2563eb' : '#E10B05';
 
                             const barWidth = testTrendData.length <= 4 ? 34 : testTrendData.length <= 6 ? 26 : 18;
 
@@ -4516,7 +4516,7 @@ export default function StudentDashboard() {
                                 {sub.pct}% <span style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 600 }}>({sub.totalScore}/{sub.totalMax} ગુણ)</span>
                               </span>
                             </div>
-                            <div style={{ height: 12, background: '#2563eb', borderRadius: 10, overflow: 'hidden' }}>
+                            <div style={{ height: 12, background: 'var(--cap-subtle)', borderRadius: 10, overflow: 'hidden' }}>
                               <div style={{ width: `${sub.pct}%`, height: '100%', background: gradColor, borderRadius: 10, transition: 'width 0.8s ease' }} />
                             </div>
                           </div>
@@ -4560,7 +4560,7 @@ export default function StudentDashboard() {
                       </div>
                     </div>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, background: '#2563eb', padding: '12px', borderRadius: 12, border: '1px solid var(--cap-border)' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, background: 'var(--cap-subtle)', padding: '12px', borderRadius: 12, border: '1px solid var(--cap-border)' }}>
                       <div style={{ textAlign: 'center' }}>
                         <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 700 }}>✓ સાચા જવાબો</div>
                         <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--cap-text)' }}>{accuracyMetrics.correctMCQ}</div>
@@ -4629,19 +4629,19 @@ export default function StudentDashboard() {
         {activeTab === 'leaderboard' && (
           <div className="animate-fade-in">
             {/* 👑 VIP Leaderboard Header Banner */}
-            <div style={{
-              background: '#2563eb',
+            <div className="student-tab-banner" style={{
+              background: 'var(--cap-card)',
               borderRadius: 16,
-              padding: '16px 20px',
-              marginBottom: 16,
+              padding: '14px 18px',
+              marginBottom: 14,
               color: 'var(--cap-text)',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
               flexWrap: 'wrap',
-              gap: 12,
-              boxShadow: '0 8px 24px rgba(11,19,41,0.3), 0 0 16px rgba(245,158,11,0.15)',
-              border: '1px solid rgba(0, 0, 0, 0.12)',
+              gap: 10,
+              boxShadow: '0 4px 16px rgba(15, 23, 42, 0.06)',
+              border: '1px solid var(--cap-border)',
               position: 'relative',
               overflow: 'hidden'
             }}>
@@ -4818,19 +4818,19 @@ export default function StudentDashboard() {
           return (
             <div className="animate-fade-in">
               {/* Header Title Banner */}
-              <div style={{
-                background: '#2563eb',
+              <div className="student-tab-banner" style={{
+                background: 'var(--cap-card)',
                 borderRadius: 16,
-                padding: '16px 20px',
-                marginBottom: 16,
+                padding: '14px 18px',
+                marginBottom: 14,
                 color: 'var(--cap-text)',
                 display: 'flex',
                 justifyContent: 'space-between',
                 alignItems: 'center',
                 flexWrap: 'wrap',
-                gap: 12,
-                boxShadow: '0 6px 20px rgba(11,19,41,0.25)',
-                border: '1px solid rgba(0, 0, 0, 0.12)'
+                gap: 10,
+                boxShadow: '0 4px 16px rgba(15, 23, 42, 0.06)',
+                border: '1px solid var(--cap-border)'
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                   <div style={{
@@ -4908,8 +4908,8 @@ export default function StudentDashboard() {
 
               {/* ── Search & Horizontal Carousel Pills ── */}
               <div className="card" style={{ padding: '12px 14px', marginBottom: 16, background: 'var(--cap-card)', border: '1px solid var(--cap-border)', display: 'flex', flexDirection: 'column', gap: 10, boxShadow: '0 2px 10px rgba(0,0,0,0.03)' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: '#2563eb', padding: '9px 14px', borderRadius: 12, border: '1.5px solid var(--cap-border)' }}>
-                  <Search size={17} color="var(--cap-border)" />
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: 'var(--cap-subtle)', padding: '9px 14px', borderRadius: 12, border: '1.5px solid var(--cap-border)' }}>
+                  <Search size={17} color="var(--cap-muted)" />
                   <input
                     type="text"
                     placeholder="મટીરીયલ અથવા વિષય શોધો..."
@@ -5095,19 +5095,19 @@ export default function StudentDashboard() {
         {activeTab === 'teacher_support' && (
           <div className="animate-fade-in">
             {/* 👑 VIP Header Banner */}
-            <div style={{
-              background: '#2563eb',
+            <div className="student-tab-banner" style={{
+              background: 'var(--cap-card)',
               borderRadius: 16,
-              padding: '18px 20px',
-              marginBottom: 16,
+              padding: '14px 18px',
+              marginBottom: 14,
               color: 'var(--cap-text)',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
               flexWrap: 'wrap',
-              gap: 12,
-              boxShadow: '0 8px 24px rgba(11,19,41,0.3)',
-              border: '1px solid rgba(0, 0, 0, 0.12)'
+              gap: 10,
+              boxShadow: '0 4px 16px rgba(15, 23, 42, 0.06)',
+              border: '1px solid var(--cap-border)'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                 <div style={{
@@ -5359,8 +5359,8 @@ export default function StudentDashboard() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
                 {/* Director Profile Card */}
                 <div className="card" style={{
-                  padding: '18px 20px',
-                  background: '#2563eb',
+                  padding: '16px 18px',
+                  background: 'var(--cap-card)',
                   border: '1.5px solid var(--cap-border)',
                   borderRadius: 16,
                   boxShadow: '0 4px 16px rgba(0,0,0,0.04)'
@@ -5940,14 +5940,14 @@ export default function StudentDashboard() {
         <div className="student-modal-backdrop" style={{ zIndex: 10000020, background: 'rgba(0,0,0,0.85)', backdropFilter: 'blur(10px)' }}>
           <div className="card animate-fade-in" style={{
             width: '100%',
-            maxWidth: 480,
-            background: '#2563eb',
-            border: '2px solid #2563eb',
-            borderRadius: 24,
-            padding: '32px 24px',
-            color: 'var(--cap-text)',
+            maxWidth: 460,
+            background: 'var(--cap-card, #ffffff)',
+            border: '1.5px solid var(--cap-border, rgba(37,99,235,0.25))',
+            borderRadius: 20,
+            padding: '24px 18px',
+            color: 'var(--cap-text, #0f172a)',
             textAlign: 'center',
-            boxShadow: '0 25px 60px rgba(79,70,229,0.4), 0 0 40px rgba(129,140,248,0.25)',
+            boxShadow: '0 20px 50px rgba(15, 23, 42, 0.25)',
             position: 'relative'
           }}>
             {/* Lock Icon Badge */}
@@ -6044,14 +6044,14 @@ export default function StudentDashboard() {
         <div className="student-modal-backdrop" style={{ zIndex: 10000012, background: 'rgba(0,0,0,0.85)', backdropFilter: 'blur(10px)' }}>
           <div className="card animate-fade-in" style={{
             width: '100%',
-            maxWidth: 480,
-            background: '#2563eb',
-            border: '2.5px solid var(--cap-border)',
-            borderRadius: 24,
-            padding: '30px 22px',
-            color: 'white',
+            maxWidth: 460,
+            background: 'var(--cap-card, #ffffff)',
+            border: '1.5px solid var(--cap-border, rgba(0,218,146,0.35))',
+            borderRadius: 20,
+            padding: '24px 18px',
+            color: 'var(--cap-text, #0f172a)',
             textAlign: 'center',
-            boxShadow: '0 25px 60px rgba(5,150,105,0.5), 0 0 50px rgba(52,211,153,0.4)',
+            boxShadow: '0 20px 50px rgba(15, 23, 42, 0.25)',
             position: 'relative'
           }}>
             {/* Big animated WhatsApp check badge */}
@@ -6154,16 +6154,16 @@ export default function StudentDashboard() {
           left: '50%',
           transform: 'translateX(-50%)',
           zIndex: 9999999,
-          background: '#2563eb',
-          border: '1.5px solid var(--cap-border)',
-          borderRadius: 18,
-          padding: '14px 20px',
-          boxShadow: '0 8px 32px rgba(52,211,153,0.45), 0 2px 12px rgba(0,0,0,0.5)',
+          background: 'var(--cap-card, #ffffff)',
+          border: '1.5px solid #00DA92',
+          borderRadius: 16,
+          padding: '12px 16px',
+          boxShadow: '0 10px 30px rgba(15, 23, 42, 0.18)',
           display: 'flex',
           alignItems: 'center',
-          gap: 12,
-          minWidth: 280,
-          maxWidth: '90vw',
+          gap: 10,
+          minWidth: 260,
+          maxWidth: '92vw',
           animation: 'fadeInUp 0.3s ease',
         }}>
           {/* Big green checkmark */}
