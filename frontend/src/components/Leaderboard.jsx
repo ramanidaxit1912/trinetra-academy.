@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { motion } from 'motion/react';
 import { getTestWiseLeaderboard } from '../services/api';
 
 const SUBJECT_ICONS = {
@@ -62,165 +63,75 @@ function getRankTierMeta(rank) {
     badgeText: '#ffffff',
     borderLeft: '#2563eb',
     border: 'var(--cap-border, #e5e5e5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
+    bg: 'var(--cap-card, #ffffff)',
     avatarBg: '#2563eb',
     avatarColor: '#ffffff',
-    tierLabel: '🥇 ગોલ્ડ ટોપર',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-border, #e5e5e5)',
-    shadow: '0 4px 16px rgba(245, 158, 11, 0.22)',
+    tierLabel: '🥇 ટોપર #1',
+    tierPillBg: 'rgba(37, 99, 235, 0.14)',
+    tierPillText: '#2563eb',
+    tierPillBorder: 'rgba(37, 99, 235, 0.35)',
+    shadow: '0 2px 10px rgba(37, 99, 235, 0.12)',
     icon: '👑'
   };
   if (rank === 2) return {
-    badgeBg: '#2563eb',
+    badgeBg: '#7466F6',
     badgeText: '#ffffff',
-    borderLeft: 'var(--cap-border, #e5e5e5)',
+    borderLeft: '#7466F6',
     border: 'var(--cap-border, #e5e5e5)',
-    bg: '#2563eb',
-    avatarBg: '#2563eb',
+    bg: 'var(--cap-card, #ffffff)',
+    avatarBg: '#7466F6',
     avatarColor: '#ffffff',
-    tierLabel: '🥈 સિલ્વર રનર',
-    tierPillBg: 'var(--cap-border, #e5e5e5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-border, #e5e5e5)',
-    shadow: '0 4px 14px rgba(100, 116, 139, 0.16)',
+    tierLabel: '🥈 ૨ જો ક્રમ',
+    tierPillBg: 'rgba(116, 102, 246, 0.14)',
+    tierPillText: '#7466F6',
+    tierPillBorder: 'rgba(116, 102, 246, 0.35)',
+    shadow: '0 2px 10px rgba(116, 102, 246, 0.1)',
     icon: '🥈'
   };
   if (rank === 3) return {
-    badgeBg: '#2563eb',
-    badgeText: '#ffffff',
-    borderLeft: '#2563eb',
-    border: 'var(--cap-subtle, #f5f5f5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: 'linear-gradient(135deg, #2563eb, #2563eb)',
-    avatarColor: '#ffffff',
-    tierLabel: '🥉 બ્રોન્ઝ એચીવર',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-subtle, #f5f5f5)',
-    shadow: '0 4px 14px rgba(234, 88, 12, 0.16)',
+    badgeBg: '#00DA92',
+    badgeText: '#000000',
+    borderLeft: '#00DA92',
+    border: 'var(--cap-border, #e5e5e5)',
+    bg: 'var(--cap-card, #ffffff)',
+    avatarBg: '#00DA92',
+    avatarColor: '#000000',
+    tierLabel: '🥉 ૩ જો ક્રમ',
+    tierPillBg: 'rgba(0, 218, 146, 0.14)',
+    tierPillText: '#00DA92',
+    tierPillBorder: 'rgba(0, 218, 146, 0.35)',
+    shadow: '0 2px 10px rgba(0, 218, 146, 0.1)',
     icon: '🥉'
   };
-  if (rank === 4) return {
+  if (rank <= 5) return {
     badgeBg: '#2563eb',
     badgeText: '#ffffff',
-    borderLeft: 'var(--cap-border, #e5e5e5)',
-    border: 'var(--cap-subtle, #f5f5f5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: '#2563eb',
-    avatarColor: '#ffffff',
-    tierLabel: '💎 Top 5 Elite',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-subtle, #f5f5f5)',
-    shadow: '0 3px 12px rgba(37, 99, 235, 0.12)',
-    icon: '💎'
-  };
-  if (rank === 5) return {
-    badgeBg: '#2563eb',
-    badgeText: '#ffffff',
-    borderLeft: 'var(--cap-border, #e5e5e5)',
+    borderLeft: '#2563eb',
     border: 'var(--cap-border, #e5e5e5)',
     bg: 'var(--cap-subtle, #f5f5f5)',
     avatarBg: '#2563eb',
     avatarColor: '#ffffff',
     tierLabel: '💎 Top 5 Elite',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
+    tierPillBg: 'var(--cap-card, #ffffff)',
+    tierPillText: 'var(--cap-text, #171717)',
     tierPillBorder: 'var(--cap-border, #e5e5e5)',
-    shadow: '0 3px 12px rgba(37, 99, 235, 0.12)',
+    shadow: '0 1px 4px rgba(0, 0, 0, 0.04)',
     icon: '💎'
-  };
-  if (rank === 6) return {
-    badgeBg: '#2563eb',
-    badgeText: '#ffffff',
-    borderLeft: '#2563eb',
-    border: 'var(--cap-subtle, #f5f5f5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: '#2563eb',
-    avatarColor: '#ffffff',
-    tierLabel: '⭐ Top 10 Star',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-subtle, #f5f5f5)',
-    shadow: '0 3px 10px rgba(37, 99, 235, 0.1)',
-    icon: '⭐'
-  };
-  if (rank === 7) return {
-    badgeBg: '#2563eb',
-    badgeText: '#ffffff',
-    borderLeft: 'var(--cap-border, #e5e5e5)',
-    border: 'var(--cap-border, #e5e5e5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: '#2563eb',
-    avatarColor: '#ffffff',
-    tierLabel: '⭐ Top 10 Star',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-border, #e5e5e5)',
-    shadow: '0 3px 10px rgba(2, 132, 199, 0.1)',
-    icon: '⭐'
-  };
-  if (rank === 8) return {
-    badgeBg: 'linear-gradient(135deg, #2563eb, #2563eb)',
-    badgeText: '#ffffff',
-    borderLeft: '#2563eb',
-    border: 'var(--cap-subtle, #f5f5f5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: '#2563eb',
-    avatarColor: '#ffffff',
-    tierLabel: '⭐ Top 10 Star',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-subtle, #f5f5f5)',
-    shadow: '0 3px 10px rgba(37, 99, 235, 0.1)',
-    icon: '⭐'
-  };
-  if (rank === 9) return {
-    badgeBg: 'linear-gradient(135deg, #2563eb, #2563eb)',
-    badgeText: '#ffffff',
-    borderLeft: '#2563eb',
-    border: 'var(--cap-subtle, #f5f5f5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: 'linear-gradient(135deg, #2563eb, #2563eb)',
-    avatarColor: '#ffffff',
-    tierLabel: '⭐ Top 10 Star',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-subtle, #f5f5f5)',
-    shadow: '0 3px 10px rgba(249, 115, 22, 0.1)',
-    icon: '⭐'
-  };
-  if (rank === 10) return {
-    badgeBg: '#2563eb',
-    badgeText: '#ffffff',
-    borderLeft: 'var(--cap-border, #e5e5e5)',
-    border: 'var(--cap-subtle, #f5f5f5)',
-    bg: 'var(--cap-subtle, #f5f5f5)',
-    avatarBg: '#2563eb',
-    avatarColor: '#ffffff',
-    tierLabel: '⭐ Top 10 Star',
-    tierPillbg: 'var(--cap-subtle, #f5f5f5)',
-    tierPilltext: 'var(--cap-text, #171717)',
-    tierPillBorder: 'var(--cap-subtle, #f5f5f5)',
-    shadow: '0 3px 10px rgba(236, 72, 153, 0.1)',
-    icon: '⭐'
   };
   return {
-    badgeBg: '#2563eb',
-    badgeText: '#ffffff',
+    badgeBg: 'var(--cap-subtle, #f5f5f5)',
+    badgeText: 'var(--cap-text, #171717)',
     borderLeft: 'var(--cap-border, #e5e5e5)',
     border: 'var(--cap-border, #e5e5e5)',
-    bg: '#ffffff',
-    avatarBg: '#2563eb',
+    bg: 'var(--cap-card, #ffffff)',
+    avatarBg: '#7466F6',
     avatarColor: '#ffffff',
-    tierLabel: '🎯 સ્પર્ધક',
-    tierPillBg: 'var(--cap-border, #e5e5e5)',
-    tierPilltext: 'var(--cap-text, #171717)',
+    tierLabel: rank <= 10 ? '⭐ Top 10' : '🎯 સ્પર્ધક',
+    tierPillBg: 'var(--cap-subtle, #f5f5f5)',
+    tierPillText: 'var(--cap-text, #171717)',
     tierPillBorder: 'var(--cap-border, #e5e5e5)',
-    shadow: '0 2px 8px rgba(0,0,0,0.04)',
-    icon: '🎯'
+    shadow: '0 1px 3px rgba(0,0,0,0.03)',
+    icon: '⭐'
   };
 }
 
@@ -246,7 +157,7 @@ export function LeaderboardUI({
 
   if (loading) {
     return (
-      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'white', borderRadius: 20, border: '1px solid var(--cap-border, #e5e5e5)', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
+      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'var(--cap-card, #ffffff)', borderRadius: 12, border: '1px solid var(--cap-border, #e5e5e5)' }}>
         <div style={{ fontSize: '2.5rem', marginBottom: 12, animation: 'pulse 1.5s infinite' }}>⏳</div>
         <p style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, fontSize: '1rem', margin: 0 }}>Leaderboard લોડ થઈ રહ્યું છે...</p>
       </div>
@@ -255,10 +166,10 @@ export function LeaderboardUI({
 
   if (tests.length === 0) {
     return (
-      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'white', borderRadius: 20, border: '1.5px solid var(--cap-border, #e5e5e5)', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
+      <div style={{ textAlign: 'center', padding: '50px 20px', background: 'var(--cap-card, #ffffff)', borderRadius: 12, border: '1px solid var(--cap-border, #e5e5e5)' }}>
         <div style={{ fontSize: '3rem', marginBottom: 12 }}>📭</div>
         <h3 style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, margin: '0 0 6px' }}>કોઈ કસોટીનું પરિણામ ઉપલબ્ધ નથી</h3>
-        <p className="gu-text" style={{ color: 'var(--cap-text, #171717)', fontWeight: 600, fontSize: '0.92rem', margin: 0 }}>
+        <p className="gu-text" style={{ color: 'var(--cap-muted, #737373)', fontWeight: 600, fontSize: '0.92rem', margin: 0 }}>
           વિદ્યાર્થીઓ કસોટી આપશે એટલે ટોચના રેન્કર્સનું લિસ્ટ અહીં ચમકશે!
         </p>
       </div>
@@ -363,8 +274,8 @@ export function LeaderboardUI({
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       
-      {/* ── 🌟 1. HORIZONTAL SCROLLABLE TEST FILTER PILLS (MOBILE PRO CAROUSEL) ── */}
-      <div style={{ background: 'white', padding: '14px 16px', borderRadius: 18, border: '1px solid var(--cap-border, #e5e5e5)', boxShadow: '0 4px 16px rgba(0,0,0,0.03)' }}>
+      {/* ── 🌟 1. HORIZONTAL SCROLLABLE TEST FILTER PILLS ── */}
+      <div style={{ background: 'var(--cap-card, #ffffff)', padding: '14px 16px', borderRadius: 12, border: '1px solid var(--cap-border, #e5e5e5)', boxShadow: '0 1px 3px rgba(0,0,0,0.04)' }}>
         <div style={{
           fontSize: '0.74rem', fontWeight: 800, color: 'var(--cap-text, #171717)',
           textTransform: 'uppercase', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6
@@ -917,13 +828,14 @@ export function LeaderboardUI({
                   </div>
                 )}
 
-                {/* ── 👑 3. TOP 3 OLYMPIC 3D PODIUM (STADIUM STAGE) ── */}
+                {/* ── 👑 3. TOP 3 CAPITALIO 3D PODIUM ── */}
                 <div style={{
-                  background: 'radial-gradient(ellipse at bottom, rgba(30, 58, 138, 0.45) 0%, rgba(255, 255, 255, 0.86) 75%)',
-                  borderRadius: 20,
+                  background: 'var(--cap-card, #ffffff)',
+                  backgroundImage: 'radial-gradient(circle, var(--cap-grid-dot, rgba(37,99,235,0.08)) 1px, transparent 1px)',
+                  backgroundSize: '20px 20px',
+                  borderRadius: 14,
                   padding: '20px 14px 16px',
-                  border: '1.5px solid rgba(245, 158, 11, 0.35)',
-                  boxShadow: '0 20px 50px rgba(0,0,0,0.6), inset 0 1px 0 rgba(0, 0, 0, 0.12)',
+                  border: '1px solid var(--cap-border, #e5e5e5)',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
@@ -933,14 +845,14 @@ export function LeaderboardUI({
                   {/* Stage Title Badge */}
                   <div style={{ textAlign: 'center', marginBottom: 18 }}>
                     <span style={{
-                      background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
-                      color: 'white', padding: '6px 18px', borderRadius: 20,
-                      fontSize: '0.78rem', fontWeight: 900, letterSpacing: '0.3px',
-                      boxShadow: '0 4px 14px rgba(245,158,11,0.4)',
+                      background: '#2563eb',
+                      color: '#ffffff', padding: '6px 18px', borderRadius: 999,
+                      fontSize: '0.78rem', fontWeight: 800, letterSpacing: '0.2px',
+                      boxShadow: '0 4px 14px rgba(37, 99, 235, 0.35)',
                       display: 'inline-flex', alignItems: 'center', gap: 6
                     }}>
                       <span>👑</span>
-                      <span>ત્રિનેત્ર ટોપ ૩ વિજેતાઓ (TOP 3 OLYMPIC PODIUM)</span>
+                      <span>ત્રિનેત્ર ટોપ ૩ વિજેતાઓ (TOP 3 PODIUM)</span>
                     </span>
                   </div>
 
@@ -957,64 +869,63 @@ export function LeaderboardUI({
                     boxSizing: 'border-box'
                   }}>
                     
-                    {/* 🥈 Rank 2 (Left - Silver) */}
+                    {/* 🥈 Rank 2 (Left - Capitalio Purple #7466F6) */}
                     {top2 ? (
-                      <div className="leaderboard-podium-card" style={{
-                        flex: '1 1 0%',
-                        minWidth: 0,
-                        background: 'linear-gradient(180deg, rgba(148,163,184,0.15) 0%, rgba(255, 255, 255, 0.88) 100%)',
-                        border: isStudentMatch(top2) ? '2.5px solid var(--cap-border, #e5e5e5)' : '1.5px solid var(--cap-border, #e5e5e5)',
-                        borderRadius: 16,
-                        padding: '14px 6px 10px',
-                        textAlign: 'center',
-                        boxShadow: isStudentMatch(top2) ? '0 0 20px rgba(37, 99, 235,0.5)' : '0 6px 18px rgba(0,0,0,0.4)',
-                        position: 'relative',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        boxSizing: 'border-box'
-                      }}>
-                        {/* Avatar */}
+                      <motion.div
+                        className="leaderboard-podium-card"
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: 0.1 }}
+                        whileHover={{ y: -4 }}
+                        style={{
+                          flex: '1 1 0%',
+                          minWidth: 0,
+                          background: 'var(--cap-subtle, #f5f5f5)',
+                          border: isStudentMatch(top2) ? '2px solid #7466F6' : '1px solid var(--cap-border, #e5e5e5)',
+                          borderRadius: 12,
+                          padding: '14px 6px 8px',
+                          textAlign: 'center',
+                          position: 'relative',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          boxSizing: 'border-box'
+                        }}
+                      >
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
-                            width: 44, height: 44, borderRadius: '50%',
-                            background: 'var(--cap-border, #e5e5e5)', color: '#ffffff',
+                            width: 42, height: 42, borderRadius: '50%',
+                            background: '#7466F6', color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontSize: '1.2rem', fontWeight: 900,
-                            border: '2.5px solid var(--cap-border, #e5e5e5)',
-                            boxShadow: '0 4px 12px rgba(148,163,184,0.3)'
+                            fontSize: '1.15rem', fontWeight: 800,
+                            border: '2px solid #ffffff'
                           }}>
                             {(top2.studentName || 'S')[0].toUpperCase()}
                           </div>
                           {isStudentMatch(top2) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: 'var(--cap-border, #e5e5e5)', color: 'white',
-                              fontSize: '0.58rem', fontWeight: 900,
-                              padding: '1px 5px', borderRadius: 8,
-                              border: '1.5px solid var(--cap-subtle, #f5f5f5)'
+                              background: '#7466F6', color: '#ffffff',
+                              fontSize: '0.58rem', fontWeight: 800,
+                              padding: '1px 5px', borderRadius: 8
                             }}>
                               તમે
                             </span>
                           )}
                         </div>
 
-                        {/* Name */}
-                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top2.studentName}
                         </div>
-                        <div style={{ color: 'var(--cap-text, #171717)', fontSize: '0.64rem', margin: '2px 0 6px' }}>
+                        <div style={{ color: 'var(--cap-muted, #737373)', fontSize: '0.64rem', margin: '2px 0 6px' }}>
                           📱 {top2.mobile?.slice(0, 5)}****
                         </div>
 
-                        {/* Silver 3D Pillar */}
                         <div style={{
                           width: '100%',
-                          minHeight: 124,
-                          borderRadius: '10px 10px 4px 4px',
-                          background: '#2563eb',
-                          border: '1.5px solid var(--cap-border, #e5e5e5)',
-                          boxShadow: '0 8px 20px rgba(0,0,0,0.4), inset 0 2px 2px rgba(255,255,255,0.3)',
+                          minHeight: 120,
+                          borderRadius: '10px 10px 6px 6px',
+                          background: '#7466F6',
                           display: 'flex',
                           flexDirection: 'column',
                           alignItems: 'center',
@@ -1023,28 +934,26 @@ export function LeaderboardUI({
                           padding: '8px 4px 10px',
                           boxSizing: 'border-box'
                         }}>
-                          <span style={{ fontSize: '1.5rem', lineHeight: 1 }}>🥈</span>
-                          <span style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.85rem' }}>૨જો રેન્ક</span>
-                          <span style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.85rem' }}>
+                          <span style={{ fontSize: '1.45rem', lineHeight: 1 }}>🥈</span>
+                          <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem' }}>૨જો રેન્ક</span>
+                          <span style={{ color: '#ffffff', fontWeight: 900, fontSize: '0.9rem' }}>
                             {top2.mcqScore}/{top2.totalMCQ}
                           </span>
-                          <span style={{ background: 'var(--cap-border, #e5e5e5)', color: '#FFFFFF', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8, whiteSpace: 'nowrap' }}>
-                            SILVER • {top2.percentage}%
+                          <span style={{ background: 'rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 999, whiteSpace: 'nowrap' }}>
+                            {top2.percentage}%
                           </span>
                           {getSubmissionTimeInfo(top2).duration && (
                             <span style={{
-                              background: 'rgba(255, 255, 255, 0.86)',
-                              color: 'var(--cap-text, #171717)',
-                              border: '1px solid rgba(147, 197, 253, 0.4)',
+                              background: 'rgba(0,0,0,0.22)',
+                              color: '#ffffff',
                               fontSize: '0.6rem',
-                              fontWeight: 800,
+                              fontWeight: 700,
                               padding: '2px 6px',
-                              borderRadius: 10,
+                              borderRadius: 999,
                               marginTop: 2,
                               display: 'inline-flex',
                               alignItems: 'center',
                               gap: 3,
-                              boxShadow: '0 2px 6px rgba(0,0,0,0.35)',
                               whiteSpace: 'nowrap'
                             }}>
                               <span>⏱️</span>
@@ -1052,74 +961,73 @@ export function LeaderboardUI({
                             </span>
                           )}
                         </div>
-                      </div>
+                      </motion.div>
                     ) : <div style={{ flex: '1 1 0%', minWidth: 0 }} />}
 
-                    {/* 👑 🥇 Rank 1 (Center - Gold Topper Elevated) */}
+                    {/* 👑 🥇 Rank 1 (Center - Capitalio Electric Blue #2563eb Elevated) */}
                     {top1 ? (
-                      <div className="leaderboard-podium-card" style={{
-                        flex: '1.15 1 0%',
-                        minWidth: 0,
-                        background: 'linear-gradient(180deg, rgba(245,158,11,0.2) 0%, rgba(255, 255, 255, 0.88) 100%)',
-                        border: isStudentMatch(top1) ? '3px solid var(--cap-border, #e5e5e5)' : '2px solid #2563eb',
-                        borderRadius: 18,
-                        padding: '16px 6px 12px',
-                        textAlign: 'center',
-                        boxShadow: '0 12px 30px rgba(245,158,11,0.35)',
-                        position: 'relative',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        transform: 'translateY(-8px)',
-                        boxSizing: 'border-box'
-                      }}>
-                        {/* Floating Crown Animation */}
-                        <div className="crown-bounce-anim" style={{ fontSize: '1.8rem', lineHeight: 1, marginBottom: 2 }}>
+                      <motion.div
+                        className="leaderboard-podium-card"
+                        initial={{ opacity: 0, y: 24, scale: 0.96 }}
+                        animate={{ opacity: 1, y: -8, scale: 1 }}
+                        transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                        whileHover={{ y: -12 }}
+                        style={{
+                          flex: '1.15 1 0%',
+                          minWidth: 0,
+                          background: 'var(--cap-subtle, #f5f5f5)',
+                          border: '2px solid #2563eb',
+                          borderRadius: 14,
+                          padding: '16px 6px 8px',
+                          textAlign: 'center',
+                          boxShadow: '0 10px 28px rgba(37, 99, 235, 0.22)',
+                          position: 'relative',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          boxSizing: 'border-box'
+                        }}
+                      >
+                        <div className="crown-bounce-anim" style={{ fontSize: '1.7rem', lineHeight: 1, marginBottom: 2 }}>
                           👑
                         </div>
 
-                        {/* Gold Avatar Ring */}
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
-                            width: 52, height: 52, borderRadius: '50%',
+                            width: 50, height: 50, borderRadius: '50%',
                             background: '#2563eb',
-                            color: 'var(--cap-text, #171717)',
+                            color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontSize: '1.45rem', fontWeight: 900,
-                            border: '3px solid #ffffff',
-                            boxShadow: '0 0 18px rgba(245,158,11,0.6)'
+                            fontSize: '1.35rem', fontWeight: 900,
+                            border: '2.5px solid #ffffff',
+                            boxShadow: '0 4px 16px rgba(37, 99, 235, 0.45)'
                           }}>
                             {(top1.studentName || 'S')[0].toUpperCase()}
                           </div>
                           {isStudentMatch(top1) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: '#2563eb', color: '#000000',
+                              background: '#00DA92', color: '#000000',
                               fontSize: '0.6rem', fontWeight: 900,
-                              padding: '1px 6px', borderRadius: 8,
-                              border: '1.5px solid var(--cap-subtle, #f5f5f5)'
+                              padding: '1px 6px', borderRadius: 8
                             }}>
                               તમે
                             </span>
                           )}
                         </div>
 
-                        {/* Name */}
-                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.9rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.88rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top1.studentName}
                         </div>
-                        <div style={{ color: 'var(--cap-text, #171717)', fontSize: '0.64rem', fontWeight: 700, margin: '2px 0 6px' }}>
+                        <div style={{ color: 'var(--cap-muted, #737373)', fontSize: '0.64rem', fontWeight: 700, margin: '2px 0 6px' }}>
                           📱 {top1.mobile?.slice(0, 5)}****
                         </div>
 
-                        {/* Gold 3D Pillar (Tallest) */}
                         <div style={{
                           width: '100%',
-                          minHeight: 156,
-                          borderRadius: '12px 12px 4px 4px',
+                          minHeight: 148,
+                          borderRadius: '10px 10px 6px 6px',
                           background: '#2563eb',
-                          border: '2px solid var(--cap-border, #e5e5e5)',
-                          boxShadow: '0 12px 28px rgba(245,158,11,0.4), inset 0 2px 4px rgba(255,255,255,0.4)',
                           display: 'flex',
                           flexDirection: 'column',
                           alignItems: 'center',
@@ -1128,30 +1036,28 @@ export function LeaderboardUI({
                           padding: '10px 4px 12px',
                           boxSizing: 'border-box'
                         }}>
-                          <span style={{ fontSize: '1.9rem', lineHeight: 1 }}>🥇</span>
-                          <span style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.95rem', textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}>
+                          <span style={{ fontSize: '1.8rem', lineHeight: 1 }}>🥇</span>
+                          <span style={{ color: '#ffffff', fontWeight: 900, fontSize: '0.92rem' }}>
                             ૧મો રેન્ક
                           </span>
-                          <span style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.95rem' }}>
+                          <span style={{ color: '#ffffff', fontWeight: 900, fontSize: '0.96rem' }}>
                             {top1.mcqScore}/{top1.totalMCQ}
                           </span>
-                          <span style={{ background: 'var(--cap-border, #e5e5e5)', color: '#FFFFFF', fontSize: '0.64rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10, whiteSpace: 'nowrap' }}>
-                            👑 GOLD TOPPER • {top1.percentage}%
+                          <span style={{ background: 'rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.64rem', fontWeight: 800, padding: '2px 9px', borderRadius: 999, whiteSpace: 'nowrap' }}>
+                            👑 TOPPER • {top1.percentage}%
                           </span>
                           {getSubmissionTimeInfo(top1).duration && (
                             <span style={{
-                              background: 'rgba(37, 99, 235, 0.9)',
-                              color: '#FFFFFF',
-                              border: '1px solid rgba(254, 240, 138, 0.5)',
+                              background: 'rgba(0,0,0,0.22)',
+                              color: '#ffffff',
                               fontSize: '0.62rem',
-                              fontWeight: 900,
+                              fontWeight: 700,
                               padding: '2px 8px',
-                              borderRadius: 10,
+                              borderRadius: 999,
                               marginTop: 2,
                               display: 'inline-flex',
                               alignItems: 'center',
                               gap: 3,
-                              boxShadow: '0 2px 8px rgba(0,0,0,0.4)',
                               whiteSpace: 'nowrap'
                             }}>
                               <span>⏱️</span>
@@ -1159,67 +1065,66 @@ export function LeaderboardUI({
                             </span>
                           )}
                         </div>
-                      </div>
+                      </motion.div>
                     ) : <div style={{ flex: '1.15 1 0%', minWidth: 0 }} />}
 
-                    {/* 🥉 Rank 3 (Right - Bronze) */}
+                    {/* 🥉 Rank 3 (Right - Capitalio Emerald Green #00DA92) */}
                     {top3 ? (
-                      <div className="leaderboard-podium-card" style={{
-                        flex: '1 1 0%',
-                        minWidth: 0,
-                        background: 'linear-gradient(180deg, rgba(234,88,12,0.15) 0%, rgba(255, 255, 255, 0.88) 100%)',
-                        border: isStudentMatch(top3) ? '2.5px solid var(--cap-border, #e5e5e5)' : '1.5px solid #2563eb',
-                        borderRadius: 16,
-                        padding: '14px 6px 10px',
-                        textAlign: 'center',
-                        boxShadow: isStudentMatch(top3) ? '0 0 20px rgba(37, 99, 235,0.5)' : '0 6px 18px rgba(0,0,0,0.4)',
-                        position: 'relative',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        boxSizing: 'border-box'
-                      }}>
-                        {/* Avatar */}
+                      <motion.div
+                        className="leaderboard-podium-card"
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: 0.16 }}
+                        whileHover={{ y: -4 }}
+                        style={{
+                          flex: '1 1 0%',
+                          minWidth: 0,
+                          background: 'var(--cap-subtle, #f5f5f5)',
+                          border: isStudentMatch(top3) ? '2px solid #00DA92' : '1px solid var(--cap-border, #e5e5e5)',
+                          borderRadius: 12,
+                          padding: '14px 6px 8px',
+                          textAlign: 'center',
+                          position: 'relative',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          boxSizing: 'border-box'
+                        }}
+                      >
                         <div style={{ position: 'relative', marginBottom: 6 }}>
                           <div style={{
-                            width: 44, height: 44, borderRadius: '50%',
-                            background: 'var(--cap-subtle, #f5f5f5)', color: 'var(--cap-text, #171717)',
+                            width: 42, height: 42, borderRadius: '50%',
+                            background: '#00DA92', color: '#000000',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontSize: '1.2rem', fontWeight: 900,
-                            border: '2.5px solid #2563eb',
-                            boxShadow: '0 4px 12px rgba(234,88,12,0.3)'
+                            fontSize: '1.15rem', fontWeight: 900,
+                            border: '2px solid #ffffff'
                           }}>
                             {(top3.studentName || 'S')[0].toUpperCase()}
                           </div>
                           {isStudentMatch(top3) && (
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
-                              background: 'var(--cap-border, #e5e5e5)', color: 'white',
-                              fontSize: '0.58rem', fontWeight: 900,
-                              padding: '1px 5px', borderRadius: 8,
-                              border: '1.5px solid var(--cap-subtle, #f5f5f5)'
+                              background: '#00DA92', color: '#000000',
+                              fontSize: '0.58rem', fontWeight: 800,
+                              padding: '1px 5px', borderRadius: 8
                             }}>
                               તમે
                             </span>
                           )}
                         </div>
 
-                        {/* Name */}
-                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, fontSize: '0.82rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top3.studentName}
                         </div>
-                        <div style={{ color: 'var(--cap-text, #171717)', fontSize: '0.64rem', margin: '2px 0 6px' }}>
+                        <div style={{ color: 'var(--cap-muted, #737373)', fontSize: '0.64rem', margin: '2px 0 6px' }}>
                           📱 {top3.mobile?.slice(0, 5)}****
                         </div>
 
-                        {/* Bronze 3D Pillar */}
                         <div style={{
                           width: '100%',
-                          minHeight: 110,
-                          borderRadius: '10px 10px 4px 4px',
-                          background: '#2563eb',
-                          border: '1.5px solid #2563eb',
-                          boxShadow: '0 6px 16px rgba(0,0,0,0.4), inset 0 2px 2px rgba(255,255,255,0.2)',
+                          minHeight: 108,
+                          borderRadius: '10px 10px 6px 6px',
+                          background: '#00DA92',
                           display: 'flex',
                           flexDirection: 'column',
                           alignItems: 'center',
@@ -1229,27 +1134,25 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.4rem', lineHeight: 1 }}>🥉</span>
-                          <span style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
-                          <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.82rem' }}>
+                          <span style={{ color: '#052e16', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
+                          <span style={{ color: '#052e16', fontWeight: 900, fontSize: '0.88rem' }}>
                             {top3.mcqScore}/{top3.totalMCQ}
                           </span>
-                          <span style={{ background: 'var(--cap-border, #e5e5e5)', color: 'var(--cap-text, #171717)', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8, whiteSpace: 'nowrap' }}>
-                            BRONZE • {top3.percentage}%
+                          <span style={{ background: 'rgba(0,0,0,0.14)', color: '#052e16', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 999, whiteSpace: 'nowrap' }}>
+                            {top3.percentage}%
                           </span>
                           {getSubmissionTimeInfo(top3).duration && (
                             <span style={{
-                              background: 'rgba(255, 255, 255, 0.86)',
-                              color: 'var(--cap-text, #171717)',
-                              border: '1px solid rgba(253, 186, 116, 0.4)',
+                              background: 'rgba(0,0,0,0.16)',
+                              color: '#052e16',
                               fontSize: '0.6rem',
-                              fontWeight: 800,
+                              fontWeight: 700,
                               padding: '2px 6px',
-                              borderRadius: 10,
+                              borderRadius: 999,
                               marginTop: 2,
                               display: 'inline-flex',
                               alignItems: 'center',
                               gap: 3,
-                              boxShadow: '0 2px 6px rgba(0,0,0,0.35)',
                               whiteSpace: 'nowrap'
                             }}>
                               <span>⏱️</span>
@@ -1257,7 +1160,7 @@ export function LeaderboardUI({
                             </span>
                           )}
                         </div>
-                      </div>
+                      </motion.div>
                     ) : <div style={{ flex: '1 1 0%', minWidth: 0 }} />}
 
                   </div>
