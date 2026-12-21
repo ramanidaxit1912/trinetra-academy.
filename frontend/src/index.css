@@ -736,7 +736,7 @@ h1, h2, h3, .gu-display {
 /* Light Mode Admin Panel: Soft transparent background image */
 .dash-bg:not(.dark) .dash-main {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.84), rgba(248, 250, 252, 0.88)),
+    linear-gradient(rgba(255, 255, 255, 0.28), rgba(248, 250, 252, 0.36)),
     url('/images/teacher_login_bg_desktop.jpg');
   background-size: cover;
   background-position: center;
@@ -747,7 +747,7 @@ h1, h2, h3, .gu-display {
 @media (max-width: 768px) {
   .dash-bg:not(.dark) .dash-main {
     background-image:
-      linear-gradient(rgba(255, 255, 255, 0.86), rgba(248, 250, 252, 0.9)),
+      linear-gradient(rgba(255, 255, 255, 0.32), rgba(248, 250, 252, 0.4)),
       url('/images/teacher_login_bg_mobile.jpg');
     background-attachment: scroll;
   }
