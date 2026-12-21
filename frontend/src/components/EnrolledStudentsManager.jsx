@@ -267,7 +267,7 @@ export default function EnrolledStudentsManager({ showToast }) {
       {/* ─── Top Info Banner ─── */}
       <div className="glass-card" style={{
         padding: '16px 20px',
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.78))',
+        background: 'var(--cap-card)',
         border: '1px solid rgba(0, 0, 0, 0.12)',
         borderRadius: 14,
         display: 'flex',
@@ -477,7 +477,7 @@ export default function EnrolledStudentsManager({ showToast }) {
       {parsedPreview && (
         <div className="glass-card animate-fade-in" style={{
           padding: '16px 18px',
-          background: 'rgba(255, 255, 255, 0.7)',
+          background: 'var(--cap-card)',
           border: '1.5px solid #2563eb',
           borderRadius: 12
         }}>
@@ -487,7 +487,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               <strong style={{ color: 'var(--cap-text)', fontSize: '0.92rem' }}>
                 એક્સેલ ફાઇલ પ્રિવ્યૂ: {uploadFile?.name}
               </strong>
-              <span style={{ background: '#f8fafc', color: 'var(--cap-text)', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
+              <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
                 {parsedPreview.validCount} માન્ય નંબર્સ
               </span>
               {parsedPreview.invalidCount > 0 && (
