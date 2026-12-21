@@ -733,18 +733,35 @@ h1, h2, h3, .gu-display {
   transition: background 0.2s ease, color 0.2s ease;
 }
 
-/* Light Mode Admin Panel: Soft transparent background image across BOTH sidebar & main area */
+/* Light Mode Admin Panel: Soft blurred transparent background image across BOTH sidebar & main area */
 .dash-bg:not(.dark) {
   --cap-text: #020617;
   --cap-text-secondary: #0f172a;
   --cap-muted: #1e293b;
+  position: relative;
+  background: transparent;
+}
+
+.dash-bg:not(.dark)::before {
+  content: '';
+  position: fixed;
+  inset: -12px;
+  z-index: 0;
+  pointer-events: none;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.22), rgba(248, 250, 252, 0.3)),
+    linear-gradient(rgba(255, 255, 255, 0.24), rgba(248, 250, 252, 0.34)),
     url('/images/teacher_login_bg_desktop.jpg');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
+  filter: blur(5px);
+  transform: scale(1.03);
+}
+
+.dash-bg:not(.dark) > .dash-sidebar,
+.dash-bg:not(.dark) > .dash-main {
+  position: relative;
+  z-index: 1;
 }
 
 .dash-bg:not(.dark) .dash-sidebar {
@@ -809,11 +826,10 @@ h1, h2, h3, .gu-display {
 }
 
 @media (max-width: 768px) {
-  .dash-bg:not(.dark) {
+  .dash-bg:not(.dark)::before {
     background-image:
-      linear-gradient(rgba(255, 255, 255, 0.26), rgba(248, 250, 252, 0.34)),
+      linear-gradient(rgba(255, 255, 255, 0.28), rgba(248, 250, 252, 0.38)),
       url('/images/teacher_login_bg_mobile.jpg');
-    background-attachment: scroll;
   }
 }
 
