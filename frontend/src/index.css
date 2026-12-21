@@ -3695,18 +3695,16 @@ textarea.input-dark {
   position: relative;
   border-radius: 16px;
   padding: 16px 18px;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(9, 15, 29, 0.97) 100%);
-  border: 1.5px solid rgba(0, 0, 0, 0.06);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(0, 0, 0, 0.06);
+  background: var(--cap-card, #ffffff);
+  border: 1.5px solid var(--cap-border, #e5e5e5);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
   transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .sa-student-card-item:hover {
   transform: translateY(-2px);
-  border-color: rgba(45, 73, 59, 0.35);
-  box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.65), 0 0 20px -2px rgba(45, 73, 59, 0.18);
+  border-color: rgba(37, 99, 235, 0.4);
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.12);
 }
 
 .sa-student-card-item.rank-1 {
@@ -3775,7 +3773,7 @@ textarea.input-dark {
 }
 
 .sa-student-title-name {
-  color: #ffffff;
+  color: var(--cap-text, #171717);
   font-weight: 900;
   font-size: 1.05rem;
   letter-spacing: -0.01em;
@@ -3794,20 +3792,20 @@ textarea.input-dark {
   gap: 5px;
   font-size: 0.76rem;
   font-weight: 700;
-  color: #2D493B;
-  background: rgba(0, 0, 0, 0.06);
+  color: var(--cap-text-secondary, #475569);
+  background: var(--cap-subtle, #f5f5f5);
   padding: 3px 9px;
   border-radius: 8px;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--cap-border, #e5e5e5);
 }
 .sa-meta-chip.phone {
-  color: #2D493B;
-  background: rgba(45, 73, 59, 0.08);
-  border-color: rgba(45, 73, 59, 0.22);
+  color: var(--cap-text, #171717);
+  background: var(--cap-subtle, #f5f5f5);
+  border-color: var(--cap-border, #e5e5e5);
 }
 .sa-meta-chip.duration {
-  color: #2D493B;
-  background: rgba(245, 158, 11, 0.08);
+  color: var(--cap-text, #171717);
+  background: var(--cap-subtle, #f5f5f5);
   border-color: rgba(245, 158, 11, 0.22);
 }
 
