@@ -733,13 +733,8 @@ h1, h2, h3, .gu-display {
   transition: background 0.2s ease, color 0.2s ease;
 }
 
-/* Light Mode Admin Panel: Soft transparent background image + transparent glass cards (Home Page style) */
-.dash-bg:not(.dark) .dash-main {
-  --cap-card: rgba(255, 255, 255, 0.18);
-  --cap-card-hover: rgba(255, 255, 255, 0.3);
-  --cap-subtle: rgba(255, 255, 255, 0.2);
-  --cap-bg: rgba(255, 255, 255, 0.22);
-  --cap-border: rgba(15, 23, 42, 0.16);
+/* Light Mode Admin Panel: Soft transparent background image across BOTH sidebar & main area */
+.dash-bg:not(.dark) {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.22), rgba(248, 250, 252, 0.3)),
     url('/images/teacher_login_bg_desktop.jpg');
@@ -747,6 +742,22 @@ h1, h2, h3, .gu-display {
   background-position: center;
   background-attachment: fixed;
   background-repeat: no-repeat;
+}
+
+.dash-bg:not(.dark) .dash-sidebar {
+  background: rgba(255, 255, 255, 0.24) !important;
+  backdrop-filter: blur(8px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(8px) saturate(140%) !important;
+  border-right: 1px solid rgba(15, 23, 42, 0.14) !important;
+}
+
+.dash-bg:not(.dark) .dash-main {
+  --cap-card: rgba(255, 255, 255, 0.18);
+  --cap-card-hover: rgba(255, 255, 255, 0.3);
+  --cap-subtle: rgba(255, 255, 255, 0.2);
+  --cap-bg: rgba(255, 255, 255, 0.22);
+  --cap-border: rgba(15, 23, 42, 0.16);
+  background: transparent !important;
 }
 
 .dash-bg:not(.dark) .dash-main .glass-card,
@@ -772,7 +783,7 @@ h1, h2, h3, .gu-display {
 }
 
 @media (max-width: 768px) {
-  .dash-bg:not(.dark) .dash-main {
+  .dash-bg:not(.dark) {
     background-image:
       linear-gradient(rgba(255, 255, 255, 0.26), rgba(248, 250, 252, 0.34)),
       url('/images/teacher_login_bg_mobile.jpg');
@@ -1031,7 +1042,7 @@ h1, h2, h3, .gu-display {
 .stat-grad-card {
   border-radius: 12px;
   padding: 18px 16px;
-  color: #2D493B;
+  color: var(--cap-text);
   cursor: pointer;
   box-shadow: none;
   transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
@@ -1041,8 +1052,8 @@ h1, h2, h3, .gu-display {
 }
 .stat-grad-card:hover {
   transform: translateY(-2px);
-  border-color: #2D493B !important;
-  box-shadow: 0 0 40px rgba(221, 226, 233, 0.7);
+  border-color: #2563eb !important;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.16);
 }
 .stat-grad-card:active { transform: translateY(0); opacity: 0.94; }
 
