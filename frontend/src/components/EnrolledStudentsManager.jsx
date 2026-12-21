@@ -286,13 +286,13 @@ export default function EnrolledStudentsManager({ showToast }) {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: '#171717'
+            color: 'var(--cap-text)'
           }}>
             <ShieldCheck size={24} />
           </div>
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-              <h3 style={{ color: '#171717', fontWeight: 900, fontSize: '1.18rem', margin: 0 }}>
+              <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.18rem', margin: 0 }}>
                 🎓 ત્રિનેત્ર એડમિશન સ્ટુડન્ટ્સ (Master Admission Whitelist)
               </h3>
               <span style={{
@@ -307,7 +307,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                 {totalCount} વિદ્યાર્થીઓ સક્રિય
               </span>
             </div>
-            <div style={{ color: '#171717', fontSize: '0.8rem', marginTop: 3 }}>
+            <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', marginTop: 3 }}>
               અહીં નોંધાયેલા વિદ્યાર્થીઓ જ <strong>'🔒 ત્રિનેત્ર એડમિશન ઓન્લી'</strong> વાળી તમામ પ્રીમિયમ કસોટીઓ આપી શકશે.
             </div>
           </div>
@@ -321,7 +321,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               height: 38,
               background: 'rgba(37, 99, 235, 0.15)',
               border: '1px solid rgba(37, 99, 235, 0.4)',
-              color: '#171717',
+              color: 'var(--cap-text)',
               padding: '0 14px',
               borderRadius: 8,
               cursor: 'pointer',
@@ -341,7 +341,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               height: 38,
               background: 'rgba(0, 0, 0, 0.06)',
               border: '1px solid rgba(0, 0, 0, 0.12)',
-              color: '#171717',
+              color: 'var(--cap-text)',
               padding: '0 12px',
               borderRadius: 8,
               cursor: 'pointer',
@@ -367,10 +367,10 @@ export default function EnrolledStudentsManager({ showToast }) {
           justifyContent: 'space-between'
         }}>
           <div>
-            <div style={{ color: '#171717', fontWeight: 800, fontSize: '0.9rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}>
+            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.9rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}>
               <FileSpreadsheet size={16} /> 📂 Excel / CSV બલ્ક અપલોડ (એકસાથે 50-500 વિદ્યાર્થીઓ)
             </div>
-            <p style={{ color: '#171717', fontSize: '0.78rem', lineHeight: 1.45, margin: '0 0 12px 0' }}>
+            <p style={{ color: 'var(--cap-text)', fontSize: '0.78rem', lineHeight: 1.45, margin: '0 0 12px 0' }}>
               તમારા એડમિશન વિદ્યાર્થીઓના ૧૦ આંકડાના મોબાઈલ નંબર વાળી Excel (.xlsx) કે CSV ફાઈલ અપલોડ કરો. જૂના નંબર્સ આપોઆપ સુરક્ષિત રહેશે અને નવા ઉમેરાઈ જશે.
             </p>
           </div>
@@ -382,7 +382,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               background: 'linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(37, 99, 235, 0.3))',
               border: '1.5px solid #2563eb',
               borderRadius: 8,
-              color: '#171717',
+              color: 'var(--cap-text)',
               fontWeight: 800,
               fontSize: '0.84rem',
               display: 'flex',
@@ -412,7 +412,7 @@ export default function EnrolledStudentsManager({ showToast }) {
           border: '1px solid rgba(0, 0, 0, 0.06)',
           borderRadius: 12
         }}>
-          <div style={{ color: '#171717', fontWeight: 800, fontSize: '0.9rem', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6 }}>
+          <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.9rem', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6 }}>
             <Plus size={16} /> ➕ એક વિદ્યાર્થી સીધો ઉમેરો (Quick Add)
           </div>
 
@@ -484,10 +484,10 @@ export default function EnrolledStudentsManager({ showToast }) {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
               <CheckCircle2 size={18} color="#2563eb" />
-              <strong style={{ color: '#171717', fontSize: '0.92rem' }}>
+              <strong style={{ color: 'var(--cap-text)', fontSize: '0.92rem' }}>
                 એક્સેલ ફાઇલ પ્રિવ્યૂ: {uploadFile?.name}
               </strong>
-              <span style={{ background: '#f8fafc', color: '#171717', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
+              <span style={{ background: '#f8fafc', color: 'var(--cap-text)', fontSize: '0.72rem', padding: '2px 8px', borderRadius: 12, fontWeight: 800 }}>
                 {parsedPreview.validCount} માન્ય નંબર્સ
               </span>
               {parsedPreview.invalidCount > 0 && (
@@ -498,16 +498,16 @@ export default function EnrolledStudentsManager({ showToast }) {
             </div>
             <button
               onClick={() => { setParsedPreview(null); setUploadFile(null); }}
-              style={{ background: 'none', border: 'none', color: '#171717', cursor: 'pointer', padding: 4 }}>
+              style={{ background: 'none', border: 'none', color: 'var(--cap-text)', cursor: 'pointer', padding: 4 }}>
               <X size={18} />
             </button>
           </div>
 
           {/* Quick 5-row preview */}
           <div style={{ maxHeight: 150, overflowY: 'auto', background: 'rgba(0,0,0,0.3)', borderRadius: 8, padding: 8, marginBottom: 12 }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.76rem', color: '#171717' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.76rem', color: 'var(--cap-text)' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid rgba(0, 0, 0, 0.12)', color: '#171717', textAlign: 'left' }}>
+                <tr style={{ borderBottom: '1px solid rgba(0, 0, 0, 0.12)', color: 'var(--cap-text)', textAlign: 'left' }}>
                   <th style={{ padding: '4px 8px' }}>#</th>
                   <th style={{ padding: '4px 8px' }}>મોબાઈલ</th>
                   <th style={{ padding: '4px 8px' }}>વિદ્યાર્થીનું નામ</th>
@@ -530,7 +530,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               </tbody>
             </table>
             {parsedPreview.rows.length > 8 && (
-              <div style={{ textAlign: 'center', fontSize: '0.72rem', color: '#171717', marginTop: 4 }}>
+              <div style={{ textAlign: 'center', fontSize: '0.72rem', color: 'var(--cap-text)', marginTop: 4 }}>
                 ... અને અન્ય {parsedPreview.rows.length - 8} વિદ્યાર્થીઓ
               </div>
             )}
@@ -541,7 +541,7 @@ export default function EnrolledStudentsManager({ showToast }) {
               onClick={() => { setParsedPreview(null); setUploadFile(null); }}
               style={{
                 background: 'rgba(0, 0, 0, 0.06)',
-                color: '#171717',
+                color: 'var(--cap-text)',
                 border: 'none',
                 padding: '8px 16px',
                 borderRadius: 8,
@@ -590,7 +590,7 @@ export default function EnrolledStudentsManager({ showToast }) {
           gap: 10
         }}>
           <div style={{ position: 'relative', flex: '1 1 260px', maxWidth: 380 }}>
-            <Search size={15} style={{ position: 'absolute', left: 10, top: '50%', transform: 'translateY(-50%)', color: '#171717' }} />
+            <Search size={15} style={{ position: 'absolute', left: 10, top: '50%', transform: 'translateY(-50%)', color: 'var(--cap-text)' }} />
             <input
               className="input-dark"
               placeholder="મોબાઈલ, નામ કે બેચથી શોધો..."
@@ -625,20 +625,20 @@ export default function EnrolledStudentsManager({ showToast }) {
 
         {/* Table View */}
         {loading ? (
-          <div style={{ textAlign: 'center', padding: '30px 0', color: '#171717', fontSize: '0.85rem' }}>
-            <RefreshCw size={20} className="animate-spin" style={{ margin: '0 auto 8px auto', display: 'block', color: '#171717' }} />
+          <div style={{ textAlign: 'center', padding: '30px 0', color: 'var(--cap-text)', fontSize: '0.85rem' }}>
+            <RefreshCw size={20} className="animate-spin" style={{ margin: '0 auto 8px auto', display: 'block', color: 'var(--cap-text)' }} />
             વિદ્યાર્થીઓની યાદી લોડ થઈ રહી છે...
           </div>
         ) : students.length === 0 ? (
-          <div style={{ textAlign: 'center', padding: '35px 20px', color: '#171717', fontSize: '0.85rem' }}>
+          <div style={{ textAlign: 'center', padding: '35px 20px', color: 'var(--cap-text)', fontSize: '0.85rem' }}>
             <Users size={32} style={{ margin: '0 auto 8px auto', display: 'block', opacity: 0.4 }} />
             {search ? 'આ શોધ માટે કોઈ વિદ્યાર્થી મળ્યો નથી.' : 'હજી સુધી કોઈ એડમિશન વિદ્યાર્થી ઉમેરાયેલ નથી. ઉપરથી Excel ફાઈલ અપલોડ કરો!'}
           </div>
         ) : (
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem', color: '#171717' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem', color: 'var(--cap-text)' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid rgba(0, 0, 0, 0.06)', color: '#171717', textAlign: 'left' }}>
+                <tr style={{ borderBottom: '1px solid rgba(0, 0, 0, 0.06)', color: 'var(--cap-text)', textAlign: 'left' }}>
                   <th style={{ padding: '8px 10px' }}>#</th>
                   <th style={{ padding: '8px 10px' }}>મોબાઈલ નંબર</th>
                   <th style={{ padding: '8px 10px' }}>વિદ્યાર્થીનું નામ</th>
@@ -650,12 +650,12 @@ export default function EnrolledStudentsManager({ showToast }) {
               <tbody>
                 {students.map((s, idx) => (
                   <tr key={s.id} style={{ borderBottom: '1px solid rgba(0, 0, 0, 0.06)', transition: 'background 0.15s ease' }}>
-                    <td style={{ padding: '8px 10px', color: '#171717' }}>{idx + 1}</td>
-                    <td style={{ padding: '8px 10px', fontWeight: 800, fontFamily: 'monospace', color: '#171717' }}>
+                    <td style={{ padding: '8px 10px', color: 'var(--cap-text)' }}>{idx + 1}</td>
+                    <td style={{ padding: '8px 10px', fontWeight: 800, fontFamily: 'monospace', color: 'var(--cap-text)' }}>
                       {s.mobile}
                     </td>
                     <td style={{ padding: '8px 10px', fontWeight: 600 }}>
-                      {s.name || <span style={{ color: '#171717' }}>—</span>}
+                      {s.name || <span style={{ color: 'var(--cap-text)' }}>—</span>}
                     </td>
                     <td style={{ padding: '8px 10px' }}>
                       <span style={{
@@ -670,7 +670,7 @@ export default function EnrolledStudentsManager({ showToast }) {
                         {s.batch || 'Trinetra Regular'}
                       </span>
                     </td>
-                    <td style={{ padding: '8px 10px', color: '#171717', fontSize: '0.74rem' }}>
+                    <td style={{ padding: '8px 10px', color: 'var(--cap-text)', fontSize: '0.74rem' }}>
                       {new Date(s.createdAt).toLocaleDateString('gu-IN')}
                     </td>
                     <td style={{ padding: '8px 10px', textAlign: 'center' }}>

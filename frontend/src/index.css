@@ -776,6 +776,42 @@ h1, h2, h3, .gu-display {
   color: #ffffff !important;
 }
 
+/* Teacher Dashboard Dark Mode: prevent hardcoded light/white backgrounds from blinding white text */
+.dash-bg.dark input:not([type="checkbox"]):not([type="radio"]),
+.dash-bg.dark select,
+.dash-bg.dark textarea {
+  background: var(--cap-subtle) !important;
+  color: var(--cap-text) !important;
+  border-color: var(--cap-border) !important;
+}
+
+.dash-bg.dark input::placeholder,
+.dash-bg.dark textarea::placeholder {
+  color: var(--cap-muted) !important;
+}
+
+.dash-bg.dark .gt-card,
+.dash-bg.dark .gt-card.card-expanded,
+.dash-bg.dark .live-test-card {
+  background: var(--cap-card) !important;
+  border-color: var(--cap-border) !important;
+  color: var(--cap-text) !important;
+}
+
+.dash-bg.dark [style*="rgba(255, 255, 255, 0."],
+.dash-bg.dark [style*="rgba(255,255,255,0."] {
+  background: var(--cap-subtle) !important;
+  border-color: var(--cap-border) !important;
+  color: var(--cap-text) !important;
+}
+
+.dash-bg.dark [style*="color: rgb(23, 23, 23)"],
+.dash-bg.dark [style*="color: #171717"],
+.dash-bg.dark [style*="color: rgb(15, 23, 42)"],
+.dash-bg.dark [style*="color: #0f172a"] {
+  color: var(--cap-text) !important;
+}
+
 .dash-sidebar {
   width: 248px;
   flex-shrink: 0;
@@ -3352,8 +3388,8 @@ textarea.input-dark {
   height: 100%;
   box-sizing: border-box;
   border-radius: 12px;
-  background: #ffffff;
-  border: 1.5px solid #F3EADB;
+  background: var(--cap-card, #ffffff);
+  border: 1.5px solid var(--cap-border, #e5e5e5);
   box-shadow: none;
   padding: 16px 18px;
   display: flex;
@@ -3362,20 +3398,20 @@ textarea.input-dark {
   gap: 12px;
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
   overflow: hidden;
-  color: #2D493B;
+  color: var(--cap-text, #171717);
 }
 
 .gt-card:hover {
   transform: translateY(-2px);
-  border-color: transparent;
-  box-shadow: 0 0 50px rgba(221, 226, 233, 0.7);
+  border-color: var(--cap-border-hover, #d4d4d8);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
 }
 
 .gt-card.card-expanded {
   grid-column: 1 / -1 !important;
-  border-color: #2D493B;
-  background: #ffffff;
-  box-shadow: 0 12px 32px rgba(45, 73, 59, 0.1);
+  border-color: #2563eb;
+  background: var(--cap-card, #ffffff);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.12);
 }
 
 .gt-card-beam {

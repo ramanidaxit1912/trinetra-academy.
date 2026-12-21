@@ -9451,7 +9451,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                             }}
                           />
                           <span style={{
-                            color: isCurrentLive ? '#2563eb' : '#ffffff',
+                            color: isCurrentLive ? '#2563eb' : 'var(--cap-text)',
                             fontWeight: 900,
                             fontSize: '0.88rem',
                             display: 'flex',
