@@ -745,17 +745,17 @@ h1, h2, h3, .gu-display {
 .dash-bg:not(.dark)::before {
   content: '';
   position: fixed;
-  inset: -12px;
+  inset: -16px;
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.24), rgba(248, 250, 252, 0.34)),
+    linear-gradient(rgba(255, 255, 255, 0.42), rgba(248, 250, 252, 0.52)),
     url('/images/teacher_login_bg_desktop.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: blur(5px);
-  transform: scale(1.03);
+  filter: blur(10px);
+  transform: scale(1.04);
 }
 
 .dash-bg:not(.dark) > .dash-sidebar,
@@ -765,25 +765,25 @@ h1, h2, h3, .gu-display {
 }
 
 .dash-bg:not(.dark) .dash-sidebar {
-  background: rgba(255, 255, 255, 0.24) !important;
-  backdrop-filter: blur(8px) saturate(140%) !important;
-  -webkit-backdrop-filter: blur(8px) saturate(140%) !important;
-  border-right: 1px solid rgba(15, 23, 42, 0.14) !important;
+  background: rgba(255, 255, 255, 0.42) !important;
+  backdrop-filter: blur(12px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(150%) !important;
+  border-right: 1px solid rgba(15, 23, 42, 0.16) !important;
   color: #020617 !important;
 }
 
 .dash-bg:not(.dark) .dash-sidebar .dash-nav-item:not(.active) {
   color: #0f172a !important;
   font-weight: 700 !important;
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85);
 }
 
 .dash-bg:not(.dark) .dash-main {
-  --cap-card: rgba(255, 255, 255, 0.18);
-  --cap-card-hover: rgba(255, 255, 255, 0.3);
-  --cap-subtle: rgba(255, 255, 255, 0.2);
-  --cap-bg: rgba(255, 255, 255, 0.22);
-  --cap-border: rgba(15, 23, 42, 0.18);
+  --cap-card: rgba(255, 255, 255, 0.36);
+  --cap-card-hover: rgba(255, 255, 255, 0.48);
+  --cap-subtle: rgba(255, 255, 255, 0.38);
+  --cap-bg: rgba(255, 255, 255, 0.42);
+  --cap-border: rgba(15, 23, 42, 0.2);
   --cap-text: #020617;
   --cap-text-secondary: #0f172a;
   --cap-muted: #1e293b;
@@ -800,7 +800,7 @@ h1, h2, h3, .gu-display {
 .dash-bg:not(.dark) .dash-main td {
   color: #020617;
   font-weight: 700;
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.75);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.88);
 }
 
 .dash-bg:not(.dark) .dash-main .glass-card,
@@ -808,27 +808,27 @@ h1, h2, h3, .gu-display {
 .dash-bg:not(.dark) .dash-main .live-test-card,
 .dash-bg:not(.dark) .dash-main .sa-student-card-item,
 .dash-bg:not(.dark) .dash-main .stat-grad-card {
-  background: rgba(255, 255, 255, 0.16) !important;
-  backdrop-filter: blur(6px) saturate(140%) !important;
-  -webkit-backdrop-filter: blur(6px) saturate(140%) !important;
-  border-color: rgba(15, 23, 42, 0.16) !important;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05) !important;
+  background: rgba(255, 255, 255, 0.36) !important;
+  backdrop-filter: blur(10px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(150%) !important;
+  border-color: rgba(15, 23, 42, 0.18) !important;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06) !important;
 }
 
 .dash-bg:not(.dark) .dash-main input:not([type="checkbox"]):not([type="radio"]),
 .dash-bg:not(.dark) .dash-main select,
 .dash-bg:not(.dark) .dash-main textarea {
-  background: rgba(255, 255, 255, 0.28) !important;
-  backdrop-filter: blur(6px) !important;
-  -webkit-backdrop-filter: blur(6px) !important;
-  border-color: rgba(15, 23, 42, 0.2) !important;
+  background: rgba(255, 255, 255, 0.48) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-color: rgba(15, 23, 42, 0.22) !important;
   color: #0f172a !important;
 }
 
 @media (max-width: 768px) {
   .dash-bg:not(.dark)::before {
     background-image:
-      linear-gradient(rgba(255, 255, 255, 0.28), rgba(248, 250, 252, 0.38)),
+      linear-gradient(rgba(255, 255, 255, 0.46), rgba(248, 250, 252, 0.56)),
       url('/images/teacher_login_bg_mobile.jpg');
   }
 }
