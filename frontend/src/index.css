@@ -733,10 +733,15 @@ h1, h2, h3, .gu-display {
   transition: background 0.2s ease, color 0.2s ease;
 }
 
-/* Light Mode Admin Panel: Soft transparent background image */
+/* Light Mode Admin Panel: Soft transparent background image + transparent glass cards (Home Page style) */
 .dash-bg:not(.dark) .dash-main {
+  --cap-card: rgba(255, 255, 255, 0.18);
+  --cap-card-hover: rgba(255, 255, 255, 0.3);
+  --cap-subtle: rgba(255, 255, 255, 0.2);
+  --cap-bg: rgba(255, 255, 255, 0.22);
+  --cap-border: rgba(15, 23, 42, 0.16);
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.28), rgba(248, 250, 252, 0.36)),
+    linear-gradient(rgba(255, 255, 255, 0.22), rgba(248, 250, 252, 0.3)),
     url('/images/teacher_login_bg_desktop.jpg');
   background-size: cover;
   background-position: center;
@@ -744,10 +749,32 @@ h1, h2, h3, .gu-display {
   background-repeat: no-repeat;
 }
 
+.dash-bg:not(.dark) .dash-main .glass-card,
+.dash-bg:not(.dark) .dash-main .gt-card,
+.dash-bg:not(.dark) .dash-main .live-test-card,
+.dash-bg:not(.dark) .dash-main .sa-student-card-item,
+.dash-bg:not(.dark) .dash-main .stat-grad-card {
+  background: rgba(255, 255, 255, 0.16) !important;
+  backdrop-filter: blur(6px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(6px) saturate(140%) !important;
+  border-color: rgba(15, 23, 42, 0.16) !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05) !important;
+}
+
+.dash-bg:not(.dark) .dash-main input:not([type="checkbox"]):not([type="radio"]),
+.dash-bg:not(.dark) .dash-main select,
+.dash-bg:not(.dark) .dash-main textarea {
+  background: rgba(255, 255, 255, 0.28) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  border-color: rgba(15, 23, 42, 0.2) !important;
+  color: #0f172a !important;
+}
+
 @media (max-width: 768px) {
   .dash-bg:not(.dark) .dash-main {
     background-image:
-      linear-gradient(rgba(255, 255, 255, 0.32), rgba(248, 250, 252, 0.4)),
+      linear-gradient(rgba(255, 255, 255, 0.26), rgba(248, 250, 252, 0.34)),
       url('/images/teacher_login_bg_mobile.jpg');
     background-attachment: scroll;
   }
