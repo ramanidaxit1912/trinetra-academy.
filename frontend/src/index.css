@@ -733,6 +733,26 @@ h1, h2, h3, .gu-display {
   transition: background 0.2s ease, color 0.2s ease;
 }
 
+/* Light Mode Admin Panel: Soft transparent background image */
+.dash-bg:not(.dark) .dash-main {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.84), rgba(248, 250, 252, 0.88)),
+    url('/images/teacher_login_bg_desktop.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .dash-bg:not(.dark) .dash-main {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.86), rgba(248, 250, 252, 0.9)),
+      url('/images/teacher_login_bg_mobile.jpg');
+    background-attachment: scroll;
+  }
+}
+
 .dash-bg.dark {
   --cap-outer: #0c0c0e;
   --cap-bg: #151517;
