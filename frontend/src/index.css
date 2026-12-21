@@ -735,6 +735,9 @@ h1, h2, h3, .gu-display {
 
 /* Light Mode Admin Panel: Soft transparent background image across BOTH sidebar & main area */
 .dash-bg:not(.dark) {
+  --cap-text: #020617;
+  --cap-text-secondary: #0f172a;
+  --cap-muted: #1e293b;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.22), rgba(248, 250, 252, 0.3)),
     url('/images/teacher_login_bg_desktop.jpg');
@@ -749,6 +752,13 @@ h1, h2, h3, .gu-display {
   backdrop-filter: blur(8px) saturate(140%) !important;
   -webkit-backdrop-filter: blur(8px) saturate(140%) !important;
   border-right: 1px solid rgba(15, 23, 42, 0.14) !important;
+  color: #020617 !important;
+}
+
+.dash-bg:not(.dark) .dash-sidebar .dash-nav-item:not(.active) {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7);
 }
 
 .dash-bg:not(.dark) .dash-main {
@@ -756,8 +766,24 @@ h1, h2, h3, .gu-display {
   --cap-card-hover: rgba(255, 255, 255, 0.3);
   --cap-subtle: rgba(255, 255, 255, 0.2);
   --cap-bg: rgba(255, 255, 255, 0.22);
-  --cap-border: rgba(15, 23, 42, 0.16);
+  --cap-border: rgba(15, 23, 42, 0.18);
+  --cap-text: #020617;
+  --cap-text-secondary: #0f172a;
+  --cap-muted: #1e293b;
   background: transparent !important;
+}
+
+.dash-bg:not(.dark) .dash-main h1,
+.dash-bg:not(.dark) .dash-main h2,
+.dash-bg:not(.dark) .dash-main h3,
+.dash-bg:not(.dark) .dash-main h4,
+.dash-bg:not(.dark) .dash-main p,
+.dash-bg:not(.dark) .dash-main label,
+.dash-bg:not(.dark) .dash-main th,
+.dash-bg:not(.dark) .dash-main td {
+  color: #020617;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.75);
 }
 
 .dash-bg:not(.dark) .dash-main .glass-card,
