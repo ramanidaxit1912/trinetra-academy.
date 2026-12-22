@@ -671,7 +671,7 @@ export default function ExamPage() {
                     required
                   />
                   {form.mobile.length === 10 && validateIndianMobile(form.mobile).isValid && (
-                    <span style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', color: '#2563eb', fontWeight: 900, fontSize: '1.1rem' }}>
+                    <span style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', color: '#2563eb', fontWeight: 800, fontSize: '1.1rem' }}>
                       ✓
                     </span>
                   )}
@@ -741,7 +741,7 @@ export default function ExamPage() {
                 <div style={{ fontSize: '0.82rem', color: '#171717', fontWeight: 800, marginBottom: 4 }}>
                   ⚡ લૉગિન OTP (સુરક્ષિત પ્રવેશ):
                 </div>
-                <div style={{ letterSpacing: '4px', fontSize: '1.4rem', color: '#171717', fontWeight: 900, fontFamily: 'monospace' }}>
+                <div style={{ letterSpacing: '4px', fontSize: '1.4rem', color: '#171717', fontWeight: 800, fontFamily: 'monospace' }}>
                   {devOtp}
                 </div>
               </div>
@@ -783,7 +783,7 @@ export default function ExamPage() {
         <div style={{ maxWidth: 720, margin: '40px auto', padding: '0 16px' }}>
           <div className="card animate-fade-in" style={{ padding: '28px 24px', marginBottom: 20, textAlign: 'center', background: '#2563eb', color: 'white' }}>
             <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>🎯</div>
-            <h2 style={{ fontSize: '1.4rem', fontWeight: 900, margin: '0 0 6px 0' }}>
+            <h2 style={{ fontSize: '1.4rem', fontWeight: 800, margin: '0 0 6px 0' }}>
               ઉપલબ્ધ લાઈવ કસોટીઓ (Active Tests)
             </h2>
             <p style={{ color: '#171717', fontSize: '0.9rem', margin: 0 }}>
@@ -808,7 +808,7 @@ export default function ExamPage() {
                             background: '#2563eb',
                             color: '#ffffff',
                             fontSize: '0.72rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             padding: '3px 8px',
                             borderRadius: 6
                           }}>
@@ -911,7 +911,7 @@ export default function ExamPage() {
                 <div style={{ width: 56, height: 56, borderRadius: 16, background: '#2563eb', color: 'white', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem', marginBottom: 10, boxShadow: '0 6px 16px rgba(37, 99, 235,0.3)' }}>
                   📜
                 </div>
-                <h2 style={{ fontSize: '1.35rem', fontWeight: 900, color: '#171717', margin: '0 0 6px' }}>
+                <h2 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#171717', margin: '0 0 6px' }}>
                   કસોટીના નિયમો અને અગત્યની સૂચનાઓ (Exam Rules & Guidelines)
                 </h2>
                 <div style={{ color: '#171717', fontWeight: 800, fontSize: '0.92rem' }}>
@@ -959,7 +959,7 @@ export default function ExamPage() {
                     <div style={{ color: '#171717', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.3px' }}>
                       કુલ પ્રશ્નો
                     </div>
-                    <div style={{ color: '#171717', fontWeight: 900, fontSize: '1.45rem', lineHeight: 1.1, marginTop: 2 }}>
+                    <div style={{ color: '#171717', fontWeight: 800, fontSize: '1.45rem', lineHeight: 1.1, marginTop: 2 }}>
                       {selectedTestQuestions.length}
                     </div>
                     <div style={{
@@ -1011,7 +1011,7 @@ export default function ExamPage() {
                     <div style={{ color: '#171717', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.3px' }}>
                       કુલ ગુણ
                     </div>
-                    <div style={{ color: '#171717', fontWeight: 900, fontSize: '1.45rem', lineHeight: 1.1, marginTop: 2 }}>
+                    <div style={{ color: '#171717', fontWeight: 800, fontSize: '1.45rem', lineHeight: 1.1, marginTop: 2 }}>
                       {totalMarks}
                     </div>
                     <div style={{
@@ -1064,7 +1064,7 @@ export default function ExamPage() {
                       <div style={{ color: '#171717', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.3px' }}>
                         સમય મર્યાદા
                       </div>
-                      <div style={{ color: '#171717', fontWeight: 900, fontSize: isTotalTime ? '1.35rem' : '1.25rem', lineHeight: 1.1, marginTop: 2 }}>
+                      <div style={{ color: '#171717', fontWeight: 800, fontSize: isTotalTime ? '1.35rem' : '1.25rem', lineHeight: 1.1, marginTop: 2 }}>
                         {isTotalTime ? `${Math.round(rawTime / 60)} મિનિટ` : `${rawTime} સેકન્ડ`}
                       </div>
                       <div style={{
@@ -1100,7 +1100,7 @@ export default function ExamPage() {
                       ⚡
                     </div>
                     <div>
-                      <h3 style={{ margin: 0, color: '#171717', fontSize: '1.08rem', fontWeight: 900 }}>
+                      <h3 style={{ margin: 0, color: '#171717', fontSize: '1.08rem', fontWeight: 800 }}>
                         તમારી અગાઉની અધૂરી કસોટી મળી આવી છે! (Resume Test)
                       </h3>
                       <div style={{ fontSize: '0.84rem', color: '#171717', marginTop: 3 }}>
@@ -1121,7 +1121,7 @@ export default function ExamPage() {
                         background: 'linear-gradient(135deg,#2563eb,#2563eb)',
                         padding: '11px 22px',
                         fontSize: '0.95rem',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 6,
@@ -1181,7 +1181,7 @@ export default function ExamPage() {
                         📌 આ કસોટી માટેના ચોક્કસ નિયમો & માર્ગદર્શિકા:
                       </h4>
                       {hasOptionE ? (
-                        <span style={{ background: '#f8fafc', color: '#171717', border: '1px solid #2563eb', padding: '3px 10px', borderRadius: 12, fontSize: '0.72rem', fontWeight: 900 }}>
+                        <span style={{ background: '#f8fafc', color: '#171717', border: '1px solid #2563eb', padding: '3px 10px', borderRadius: 12, fontSize: '0.72rem', fontWeight: 800 }}>
                           🎯 TAT ૫-ઓપ્શન પદ્ધતિ
                         </span>
                       ) : (
@@ -1195,7 +1195,7 @@ export default function ExamPage() {
                       
                       {/* Rule 1: Timer */}
                       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <span style={{ color: '#171717', fontWeight: 900 }}>{ruleNum++}.</span>
+                        <span style={{ color: '#171717', fontWeight: 800 }}>{ruleNum++}.</span>
                         <span>
                           <strong>સમય મર્યાદા (Timer):</strong>{' '}
                           {isNoLimit
@@ -1208,7 +1208,7 @@ export default function ExamPage() {
 
                       {/* Rule 2: MCQ Options (4 vs 5) */}
                       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <span style={{ color: '#171717', fontWeight: 900 }}>{ruleNum++}.</span>
+                        <span style={{ color: '#171717', fontWeight: 800 }}>{ruleNum++}.</span>
                         <span>
                           <strong>પ્રશ્નોના વિકલ્પો (Options):</strong>{' '}
                           {hasOptionE ? (
@@ -1221,7 +1221,7 @@ export default function ExamPage() {
 
                       {/* Rule 3: Negative Marking */}
                       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <span style={{ color: hasNeg ? '#171717' : '#2563eb', fontWeight: 900 }}>{ruleNum++}.</span>
+                        <span style={{ color: hasNeg ? '#171717' : '#2563eb', fontWeight: 800 }}>{ruleNum++}.</span>
                         <span>
                           <strong>નેગેટિવ માર્કિંગ (Negative Marking):</strong>{' '}
                           {hasNeg ? (
@@ -1245,20 +1245,20 @@ export default function ExamPage() {
                       {/* Rule 4: Descriptive if present */}
                       {descCount > 0 && (
                         <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                          <span style={{ color: '#171717', fontWeight: 900 }}>{ruleNum++}.</span>
+                          <span style={{ color: '#171717', fontWeight: 800 }}>{ruleNum++}.</span>
                           <span><strong>વર્ણાત્મક પ્રશ્નો (Descriptive):</strong> વર્ણાત્મક પ્રશ્નોના જવાબો તમારી ઉત્તરવહી/કાગળમાં સુંદર અક્ષરે લખી રાખો. કસોટીના અંતે તેનો સ્પષ્ટ ફોટો પાડીને અપલોડ કરવાનો રહેશે.</span>
                         </div>
                       )}
 
                       {/* Rule 5: Anti-cheat / Security */}
                       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <span style={{ color: '#171717', fontWeight: 900 }}>{ruleNum++}.</span>
+                        <span style={{ color: '#171717', fontWeight: 800 }}>{ruleNum++}.</span>
                         <span style={{ color: '#171717' }}><strong>સુરક્ષા નિયમ:</strong> કસોટી ચાલુ હોય ત્યારે બ્રાઉઝર ટેબ બદલવી નહીં કે પેજ બંધ ન કરવું.</span>
                       </div>
 
                       {/* Rule 6: Anti-Cheating Question & Option Shuffling */}
                       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
-                        <span style={{ color: '#171717', fontWeight: 900 }}>{ruleNum++}.</span>
+                        <span style={{ color: '#171717', fontWeight: 800 }}>{ruleNum++}.</span>
                         <span style={{ color: '#171717' }}>
                           <strong>🔀 ચોરી-મુક્ત સુરક્ષા (Anti-Cheating Shuffling):</strong> દરેક વિદ્યાર્થીના ફોનમાં <strong>પ્રશ્નો અને વિકલ્પો (A, B, C, D) આપોઆપ અલગ-અલગ ક્રમમાં</strong> આવે છે. તેથી બીજા વિદ્યાર્થીના ફોનમાંથી જોઈને ઉત્તર ટીક કરવો નહીં, કારણ કે તમારા અને તેમના વિકલ્પો તદ્દન અલગ હશે.
                         </span>
@@ -1275,7 +1275,7 @@ export default function ExamPage() {
                   type="checkbox"
                   checked={agreeRules}
                   onChange={e => setAgreeRules(e.target.checked)}
-                  style={{ width: 18, height: 18, cursor: 'pointer', accentcolor: '#171717' }}
+                  style={{ width: 18, height: 18, cursor: 'pointer', accentColor: '#171717' }}
                 />
                 <span style={{ fontSize: '0.85rem', fontWeight: 700, color: agreeRules ? '#171717' : '#171717' }}>
                   મેં ઉપરોક્ત તમામ નિયમો અને સૂચનાઓ ધ્યાનપૂર્વક વાંચી લીધા છે અને હું કસોટી શરૂ કરવા સંમત છું.
@@ -1349,7 +1349,7 @@ export default function ExamPage() {
             <div style={{ width: 72, height: 72, borderRadius: '50%', background: 'linear-gradient(135deg,#2563eb,#2563eb)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2.5rem', margin: '0 auto 16px', boxShadow: '0 8px 24px rgba(37, 99, 235,0.35)' }}>
               ✓
             </div>
-            <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#171717', margin: '0 0 8px' }}>
+            <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#171717', margin: '0 0 8px' }}>
               કસોટી સફળતાપૂર્વક સબમિટ થઈ ગઈ! 🎉
             </h2>
             <p style={{ color: '#171717', fontSize: '0.92rem', lineHeight: 1.6, margin: '0 0 20px' }}>
@@ -1409,7 +1409,7 @@ export default function ExamPage() {
               color: '#2563eb',
               border: '1px solid rgba(239,68,68,0.4)',
               fontSize: '0.76rem',
-              fontWeight: 900,
+              fontWeight: 800,
               padding: '4px 14px',
               borderRadius: 20,
               display: 'inline-block',
@@ -1418,13 +1418,13 @@ export default function ExamPage() {
               એડમિશન મર્યાદિત કસોટી (Restricted Access)
             </span>
 
-            <h3 style={{ fontSize: '1.25rem', fontWeight: 900, color: '#171717', margin: '0 0 10px' }}>
+            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#171717', margin: '0 0 10px' }}>
               ત્રિનેત્ર એકેડેમી પ્રવેશ જરૂરી છે!
             </h3>
 
             <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 12, padding: '12px 14px', marginBottom: 16, border: '1px solid rgba(0, 0, 0, 0.12)' }}>
               <div style={{ color: '#171717', fontSize: '0.74rem', fontWeight: 700 }}>કસોટીનું નામ:</div>
-              <div style={{ color: '#2563eb', fontSize: '0.98rem', fontWeight: 900, marginTop: 2 }}>{enrolledLockModal.testName}</div>
+              <div style={{ color: '#2563eb', fontSize: '0.98rem', fontWeight: 800, marginTop: 2 }}>{enrolledLockModal.testName}</div>
             </div>
 
             <p style={{ color: '#171717', fontSize: '0.88rem', lineHeight: 1.6, margin: '0 0 24px' }}>
@@ -1461,7 +1461,7 @@ export default function ExamPage() {
                   textDecoration: 'none',
                   padding: '13px',
                   borderRadius: 12,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: '0.92rem',
                   display: 'flex',
                   alignItems: 'center',

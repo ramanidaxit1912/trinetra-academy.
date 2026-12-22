@@ -55,7 +55,7 @@ export default function ResultCard({ result, questions, answers, onRetry }) {
 
         {percentage != null ? (
           <>
-            <div style={{ fontSize: '3rem', fontWeight: 900, color: isPassing ? '#2563eb' : '#2563eb', lineHeight: 1.2, marginBottom: 4 }}>
+            <div style={{ fontSize: '3rem', fontWeight: 800, color: isPassing ? '#2563eb' : '#2563eb', lineHeight: 1.2, marginBottom: 4 }}>
               {mcqScore} / {totalMCQ}
             </div>
             <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#171717', marginBottom: 8 }}>

@@ -199,7 +199,7 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
               {b.icon}
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: '0.88rem', fontWeight: 900, color: b.color, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+              <div style={{ fontSize: '0.88rem', fontWeight: 800, color: b.color, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                 {b.title}
               </div>
               <div style={{ fontSize: '0.74rem', color: '#171717', lineHeight: 1.3, marginTop: 2, fontWeight: 600 }}>

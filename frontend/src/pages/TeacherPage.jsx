@@ -216,7 +216,7 @@ export default function TeacherPage() {
             />
           </div>
 
-          <h2 style={{ fontSize: '1.55rem', fontWeight: 900, color: '#FFFFFF', margin: '6px 0 0 0', letterSpacing: '-0.02em', textShadow: '0 2px 12px rgba(0,0,0,0.95)' }}>
+          <h2 style={{ fontSize: '1.55rem', fontWeight: 800, color: '#FFFFFF', margin: '6px 0 0 0', letterSpacing: '-0.02em', textShadow: '0 2px 12px rgba(0,0,0,0.95)' }}>
             {isVaultOpening ? '🔓 ACCESS GRANTED: વૉલ્ટ અનલોક થઈ રહ્યું છે...' : 'ત્રિનેત્ર સુરક્ષિત એડમિન પોર્ટલ'}
           </h2>
           
@@ -380,7 +380,7 @@ export default function TeacherPage() {
                 gap: 8,
                 padding: '14px',
                 fontSize: '1rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 borderRadius: 14,
                 color: 'white',
                 background: '#2563eb',
@@ -428,7 +428,7 @@ export default function TeacherPage() {
                 marginBottom: 18,
                 fontSize: '0.9rem',
                 color: '#171717',
-                fontWeight: 900,
+                fontWeight: 800,
                 textAlign: 'center',
                 textShadow: 'none'
               }}>
@@ -519,7 +519,7 @@ export default function TeacherPage() {
                 gap: 8,
                 padding: '14px',
                 fontSize: '1rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 borderRadius: 14,
                 color: '#000000',
                 background: '#2563eb',

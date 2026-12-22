@@ -5,7 +5,7 @@ const POSTERS = [
     desc: 'ચેપ્ટર વાઈઝ MCQ ટેસ્ટ સિરીઝ + પ્રેક્ટીસ PDF (નવા પાઠ્યપુસ્તક સાથે)',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagcolor: '#171717',
+    tagColor: '#171717',
     features: ['ધોરણ-6 નવા પાઠ્યપુસ્તક', 'Chapter-wise MCQ Test', 'Solution PDF'],
     wa: 'I want TET-2 Maths Test Series Rs.149',
     badge: 'BEST SELLER',
@@ -27,7 +27,7 @@ const POSTERS = [
     desc: 'ભારત અને તેના આગળ, સમાજ શોધયાત્રા - Chapter-wise MCQ',
     price: '₹149', oldPrice: '₹299',
     tag: '50% OFF',
-    tagcolor: '#171717',
+    tagColor: '#171717',
     features: ['Social Science Full', 'Chapter-wise Practice', 'MCQ + Explanation'],
     wa: 'I want TET-2 Social Science Test Series Rs.149',
   },
@@ -37,7 +37,7 @@ const POSTERS = [
     desc: 'ALL Lecture PDF, ગુજરાતી વ્યાકરણ PDF, સંદર્ભ સાહિત્ય + FULL Mock Test PDF',
     price: '₹99',
     tag: 'SUPER SAVER',
-    tagcolor: '#171717',
+    tagColor: '#171717',
     features: ['ALL Lecture PDF', 'Grammar PDF', 'Full Mock Test'],
     wa: 'I want Gujarati Varnanatmak Material PDF Rs.99',
   },
@@ -51,7 +51,7 @@ export default function PosterShowcase({ onPosterClick }) {
           <div style={{ display: 'inline-block', background: 'rgba(37, 99, 235,0.15)', color: '#171717', fontWeight: 800, fontSize: '0.8rem', padding: '4px 14px', borderRadius: 20, marginBottom: 8, border: '1px solid rgba(37, 99, 235,0.3)' }}>
             📚 વિષયવાર કોર્સ
           </div>
-          <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2rem)', fontWeight: 900, color: 'white', marginBottom: 8 }}>
+          <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2rem)', fontWeight: 800, color: 'white', marginBottom: 8 }}>
             TET-2 Study Material & Test Series
           </h2>
           <p className="gu-text" style={{ color: '#171717', fontSize: 'clamp(0.88rem,3vw,1rem)' }}>
@@ -78,7 +78,7 @@ export default function PosterShowcase({ onPosterClick }) {
             >
               
               {p.badge && (
-                <div style={{ position: 'absolute', top: 12, left: 12, background: '#2563eb', color: '#000000', fontWeight: 900, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
+                <div style={{ position: 'absolute', top: 12, left: 12, background: '#2563eb', color: '#000000', fontWeight: 800, fontSize: '0.72rem', padding: '4px 10px', borderRadius: 20, zIndex: 2, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>
                   {p.badge}
                 </div>
               )}
@@ -97,7 +97,7 @@ export default function PosterShowcase({ onPosterClick }) {
                   <span style={{ background: p.tagColor + '25', color: p.tagColor, border: `1px solid ${p.tagColor}50`, fontWeight: 800, fontSize: '0.74rem', padding: '3px 9px', borderRadius: 6, marginBottom: 10, display: 'inline-block' }}>
                     {p.tag}
                   </span>
-                  <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.05rem', color: '#171717', marginBottom: 8 }}>{p.subject}</h3>
+                  <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1.05rem', color: '#171717', marginBottom: 8 }}>{p.subject}</h3>
                   <p className="gu-text" style={{ color: '#171717', fontSize: '0.86rem', lineHeight: 1.55, marginBottom: 12 }}>{p.desc}</p>
 
                   <ul style={{ listStyle: 'none', marginBottom: 16, padding: 0 }}>
@@ -112,14 +112,14 @@ export default function PosterShowcase({ onPosterClick }) {
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingTop: 10, borderTop: '1px dashed rgba(0, 0, 0, 0.12)' }}>
                     {p.oldPrice && <span style={{ textDecoration: 'line-through', color: '#171717', fontSize: '0.92rem' }}>{p.oldPrice}</span>}
-                    <span style={{ fontSize: '1.45rem', fontWeight: 900, color: '#2563eb' }}>{p.price}</span>
+                    <span style={{ fontSize: '1.45rem', fontWeight: 800, color: '#2563eb' }}>{p.price}</span>
                   </div>
 
                   <a
                     href={`https://wa.me/918200405300?text=${encodeURIComponent(p.wa)}`}
                     target="_blank" rel="noreferrer"
                     className="btn-whatsapp"
-                    style={{ width: '100%', justifyContent: 'center', textDecoration: 'none', display: 'flex', padding: '11px 0', borderRadius: 8, fontWeight: 900, fontSize: '0.88rem' }}
+                    style={{ width: '100%', justifyContent: 'center', textDecoration: 'none', display: 'flex', padding: '11px 0', borderRadius: 8, fontWeight: 800, fontSize: '0.88rem' }}
                   >
                     💬 WhatsApp કરો
                   </a>

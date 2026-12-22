@@ -19,7 +19,7 @@ export default function Navbar() {
     <div className="sticky-header-container" style={{ position: 'sticky', top: 0, zIndex: 1000, width: '100%' }}>
       {/* 🌟 CENTERED BOLD RGB RAINBOW NEON MOTIVATION BAR (NO PHONE NUMBER) 🌟 */}
       <div className="announcement-bar">
-        <span className="rgb-rainbow-text" style={{ fontSize: 'clamp(0.84rem, 2.6vw, 1rem)', fontWeight: 900, letterSpacing: '0.4px' }}>
+        <span className="rgb-rainbow-text" style={{ fontSize: 'clamp(0.84rem, 2.6vw, 1rem)', fontWeight: 800, letterSpacing: '0.4px' }}>
           ✨ સફળતા એટલે વાર લાગવી પણ પરાજય નહી! 🏆
         </span>
       </div>
@@ -49,16 +49,16 @@ export default function Navbar() {
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               overflow: 'hidden',
               boxShadow: '0 2px 10px rgba(0,0,0,0.3)',
-              border: '1.5px solid rgba(45, 73, 59, 0.5)',
+              border: '1.5px solid rgba(37, 99, 235, 0.45)',
               padding: 2
             }}>
               <img src="/images/logo.jpg" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
             <div>
-              <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 900, color: '#FFFFFF', lineHeight: 1.2, textShadow: '0 2px 8px rgba(0,0,0,0.85)' }}>
+              <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.2, textShadow: '0 2px 8px rgba(0,0,0,0.85)' }}>
                 Trinetra Online Academy
               </div>
-              <div style={{ fontSize: '0.68rem', color: '#F3EADB', fontWeight: 700, textShadow: '0 1px 6px rgba(0,0,0,0.85)' }}>
+              <div style={{ fontSize: '0.68rem', color: '#e2e8f0', fontWeight: 700, textShadow: '0 1px 6px rgba(0,0,0,0.85)' }}>
                 Learning Is Limitless
               </div>
             </div>
@@ -208,7 +208,7 @@ export default function Navbar() {
               color: 'white',
               padding: '12px 16px',
               borderRadius: 12,
-              fontWeight: 900,
+              fontWeight: 800,
               textDecoration: 'none',
               textAlign: 'center',
               fontSize: '0.94rem',

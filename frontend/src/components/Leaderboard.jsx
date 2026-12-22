@@ -168,7 +168,7 @@ export function LeaderboardUI({
     return (
       <div style={{ textAlign: 'center', padding: '50px 20px', background: 'var(--cap-card, #ffffff)', borderRadius: 12, border: '1px solid var(--cap-border, #e5e5e5)' }}>
         <div style={{ fontSize: '3rem', marginBottom: 12 }}>📭</div>
-        <h3 style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, margin: '0 0 6px' }}>કોઈ કસોટીનું પરિણામ ઉપલબ્ધ નથી</h3>
+        <h3 style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, margin: '0 0 6px' }}>કોઈ કસોટીનું પરિણામ ઉપલબ્ધ નથી</h3>
         <p className="gu-text" style={{ color: 'var(--cap-muted, #737373)', fontWeight: 600, fontSize: '0.92rem', margin: 0 }}>
           વિદ્યાર્થીઓ કસોટી આપશે એટલે ટોચના રેન્કર્સનું લિસ્ટ અહીં ચમકશે!
         </p>
@@ -325,7 +325,7 @@ export function LeaderboardUI({
                     background: 'var(--cap-subtle, #f5f5f5)',
                     color: 'var(--cap-text, #171717)',
                     border: '1px solid var(--cap-border, #e5e5e5)',
-                    fontSize: '0.66rem', fontWeight: 900,
+                    fontSize: '0.66rem', fontWeight: 800,
                     padding: '2px 6px', borderRadius: 12,
                     display: 'inline-flex', alignItems: 'center', gap: 3
                   }}>
@@ -378,7 +378,7 @@ export function LeaderboardUI({
                 {icon}
               </div>
               <div style={{ minWidth: 0, flex: 1 }}>
-                <h3 style={{ margin: '0 0 2px 0', fontSize: 'clamp(0.95rem, 3vw, 1.15rem)', fontWeight: 900, color: 'var(--cap-text, #171717)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                <h3 style={{ margin: '0 0 2px 0', fontSize: 'clamp(0.95rem, 3vw, 1.15rem)', fontWeight: 800, color: 'var(--cap-text, #171717)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                   {activeData.testName} {activeData.isLocked ? '🔒' : ''}
                 </h3>
                 <div style={{ color: 'var(--cap-text, #171717)', fontSize: '0.74rem', fontWeight: 700, display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
@@ -407,7 +407,7 @@ export function LeaderboardUI({
                 borderRadius: 18, border: '2px solid #2563eb', boxShadow: '0 4px 20px rgba(245,158,11,0.15)'
               }}>
                 <div style={{ fontSize: '3rem', marginBottom: 10 }}>⏳ 🔒</div>
-                <h4 style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, margin: '0 0 6px', fontSize: '1.15rem' }}>
+                <h4 style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, margin: '0 0 6px', fontSize: '1.15rem' }}>
                   લીડરબોર્ડ નિયત સમયે જાહેર થશે!
                 </h4>
                 <p style={{ color: 'var(--cap-text, #171717)', fontSize: '0.88rem', margin: '0 0 16px', lineHeight: 1.5, maxWidth: 500, marginLeft: 'auto', marginRight: 'auto' }}>
@@ -440,7 +440,7 @@ export function LeaderboardUI({
             ) : leaders.length === 0 ? (
               <div style={{ textAlign: 'center', padding: 34, background: 'var(--cap-card, #ffffff)', borderRadius: 16, border: '1.5px solid var(--cap-border, #e5e5e5)' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>📝</div>
-                <h4 style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, margin: '0 0 4px' }}>હજુ કોઈ પરિણામ નથી</h4>
+                <h4 style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, margin: '0 0 4px' }}>હજુ કોઈ પરિણામ નથી</h4>
                 <p style={{ color: 'var(--cap-text, #171717)', fontSize: '0.84rem', margin: 0 }}>આ ટેસ્ટ આપનાર પ્રથમ વિદ્યાર્થી બનો!</p>
               </div>
             ) : (
@@ -527,7 +527,7 @@ export function LeaderboardUI({
                             ? '#2563eb'
                             : '#2563eb',
                           display: 'flex', alignItems: 'center', justifyContent: 'center',
-                          fontSize: '1.5rem', fontWeight: 900,
+                          fontSize: '1.5rem', fontWeight: 800,
                           color: userLeaderEntry?.rank === 1 ? 'var(--cap-text, #171717)' : '#ffffff',
                           boxShadow: '0 4px 16px rgba(0,0,0,0.3)',
                           border: '2px solid #ffffff'
@@ -537,7 +537,7 @@ export function LeaderboardUI({
                         <span style={{
                           position: 'absolute', bottom: -3, right: -4,
                           background: '#2563eb', color: '#ffffff',
-                          fontSize: '0.62rem', fontWeight: 900,
+                          fontSize: '0.62rem', fontWeight: 800,
                           padding: '1px 5px', borderRadius: 8,
                           border: '1.5px solid var(--cap-subtle, #f5f5f5)'
                         }}>
@@ -551,14 +551,14 @@ export function LeaderboardUI({
                             background: userLeaderEntry?.rank === 1 ? 'rgba(245, 158, 11, 0.25)' : 'rgba(37, 99, 235, 0.2)',
                             color: userLeaderEntry?.rank === 1 ? 'var(--cap-text, #171717)' : '#2563eb',
                             border: userLeaderEntry?.rank === 1 ? '1px solid #2563eb' : '1px solid var(--cap-border, #e5e5e5)',
-                            fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10
+                            fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 10
                           }}>
                             🎯 તમારો લાઇવ પર્ફોર્મન્સ
                           </span>
                           {userLeaderEntry && (
                             <span style={{
                               background: '#2563eb', color: '#ffffff',
-                              fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10,
+                              fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 10,
                               boxShadow: '0 2px 8px rgba(37, 99, 235, 0.4)'
                             }}>
                               🔥 TOP 10 RANKER
@@ -566,7 +566,7 @@ export function LeaderboardUI({
                           )}
                         </div>
 
-                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '1.05rem', marginTop: 3 }}>
+                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, fontSize: '1.05rem', marginTop: 3 }}>
                           {currentUserName || 'વિદ્યાર્થી'}
                         </div>
 
@@ -637,7 +637,7 @@ export function LeaderboardUI({
                           </div>
                           <div style={{
                             fontSize: '1.4rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             lineHeight: 1.1,
                             marginTop: 1,
                             color: userLeaderEntry?.rank === 1
@@ -732,7 +732,7 @@ export function LeaderboardUI({
                             marginTop: 1,
                             lineHeight: 1.1
                           }}>
-                            <span style={{ fontSize: '1.35rem', fontWeight: 900, color: 'var(--cap-text, #171717)' }}>
+                            <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--cap-text, #171717)' }}>
                               {userLeaderEntry ? userLeaderEntry.mcqScore : (userSubmissionForTest?.mcqScore ?? userSubmissionForTest?.score ?? 0)}
                             </span>
                             <span style={{ fontSize: '0.75rem', color: 'var(--cap-text, #171717)', fontWeight: 700 }}>
@@ -798,7 +798,7 @@ export function LeaderboardUI({
                           </div>
                           <div style={{
                             fontSize: '1.25rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             color: '#2563eb',
                             lineHeight: 1.1,
                             marginTop: 1,
@@ -937,7 +937,7 @@ export function LeaderboardUI({
                         }}>
                           <span style={{ fontSize: '1.45rem', lineHeight: 1 }}>🥈</span>
                           <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem' }}>૨જો રેન્ક</span>
-                          <span style={{ color: '#ffffff', fontWeight: 900, fontSize: '0.9rem' }}>
+                          <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.9rem' }}>
                             {top2.mcqScore}/{top2.totalMCQ}
                           </span>
                           <span style={{ background: 'rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 999, whiteSpace: 'nowrap' }}>
@@ -999,7 +999,7 @@ export function LeaderboardUI({
                             background: '#2563eb',
                             color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontSize: '1.35rem', fontWeight: 900,
+                            fontSize: '1.35rem', fontWeight: 800,
                             border: '2.5px solid #ffffff',
                             boxShadow: '0 4px 16px rgba(37, 99, 235, 0.45)'
                           }}>
@@ -1009,7 +1009,7 @@ export function LeaderboardUI({
                             <span style={{
                               position: 'absolute', bottom: -4, right: -4,
                               background: '#00DA92', color: '#000000',
-                              fontSize: '0.6rem', fontWeight: 900,
+                              fontSize: '0.6rem', fontWeight: 800,
                               padding: '1px 6px', borderRadius: 8
                             }}>
                               તમે
@@ -1017,7 +1017,7 @@ export function LeaderboardUI({
                           )}
                         </div>
 
-                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 900, fontSize: '0.88rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <div style={{ color: 'var(--cap-text, #171717)', fontWeight: 800, fontSize: '0.88rem', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {top1.studentName}
                         </div>
                         <div style={{ color: 'var(--cap-muted, #737373)', fontSize: '0.64rem', fontWeight: 700, margin: '2px 0 6px' }}>
@@ -1038,10 +1038,10 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.8rem', lineHeight: 1 }}>🥇</span>
-                          <span style={{ color: '#ffffff', fontWeight: 900, fontSize: '0.92rem' }}>
+                          <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.92rem' }}>
                             ૧મો રેન્ક
                           </span>
-                          <span style={{ color: '#ffffff', fontWeight: 900, fontSize: '0.96rem' }}>
+                          <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.96rem' }}>
                             {top1.mcqScore}/{top1.totalMCQ}
                           </span>
                           <span style={{ background: 'rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.64rem', fontWeight: 800, padding: '2px 9px', borderRadius: 999, whiteSpace: 'nowrap' }}>
@@ -1097,7 +1097,7 @@ export function LeaderboardUI({
                             width: 42, height: 42, borderRadius: '50%',
                             background: '#00DA92', color: '#000000',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontSize: '1.15rem', fontWeight: 900,
+                            fontSize: '1.15rem', fontWeight: 800,
                             border: '2px solid #ffffff'
                           }}>
                             {(top3.studentName || 'S')[0].toUpperCase()}
@@ -1135,8 +1135,8 @@ export function LeaderboardUI({
                           boxSizing: 'border-box'
                         }}>
                           <span style={{ fontSize: '1.4rem', lineHeight: 1 }}>🥉</span>
-                          <span style={{ color: '#052e16', fontWeight: 900, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
-                          <span style={{ color: '#052e16', fontWeight: 900, fontSize: '0.88rem' }}>
+                          <span style={{ color: '#052e16', fontWeight: 800, fontSize: '0.82rem' }}>૩જો રેન્ક</span>
+                          <span style={{ color: '#052e16', fontWeight: 800, fontSize: '0.88rem' }}>
                             {top3.mcqScore}/{top3.totalMCQ}
                           </span>
                           <span style={{ background: 'rgba(0,0,0,0.14)', color: '#052e16', fontSize: '0.62rem', fontWeight: 800, padding: '2px 8px', borderRadius: 999, whiteSpace: 'nowrap' }}>
@@ -1233,7 +1233,7 @@ export function LeaderboardUI({
                             alignItems: 'center',
                             justifyContent: 'center',
                             fontSize: isTop3 ? '1.15rem' : '0.88rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             flexShrink: 0,
                             boxShadow: isMe ? '0 4px 12px rgba(2,132,199,0.4)' : '0 2px 8px rgba(0,0,0,0.14)',
                             letterSpacing: '-0.3px'
@@ -1252,7 +1252,7 @@ export function LeaderboardUI({
                             alignItems: 'center',
                             justifyContent: 'center',
                             fontSize: '0.88rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             flexShrink: 0,
                             boxShadow: '0 2px 6px rgba(0,0,0,0.12)',
                             border: '2px solid #ffffff'
@@ -1269,7 +1269,7 @@ export function LeaderboardUI({
                               flexWrap: 'wrap'
                             }}>
                               <span style={{
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 fontSize: isMe ? '0.95rem' : '0.89rem',
                                 color: isMe ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                                 overflow: 'hidden',
@@ -1284,7 +1284,7 @@ export function LeaderboardUI({
                                   background: '#2563eb',
                                   color: 'white',
                                   fontSize: '0.64rem',
-                                  fontWeight: 900,
+                                  fontWeight: 800,
                                   padding: '2px 8px',
                                   borderRadius: 12,
                                   boxShadow: '0 2px 8px rgba(37, 99, 235,0.35)',
@@ -1358,7 +1358,7 @@ export function LeaderboardUI({
                         {/* Right: Score + Percentage + Duration */}
                         <div style={{ textAlign: 'right', flexShrink: 0, display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 2 }}>
                           <div style={{
-                            fontWeight: 900,
+                            fontWeight: 800,
                             fontSize: isMe ? '1.05rem' : '0.96rem',
                             color: isMe ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                             letterSpacing: '-0.2px'
@@ -1374,7 +1374,7 @@ export function LeaderboardUI({
                             color: leader.percentage >= 80 ? 'var(--cap-text, #171717)' : leader.percentage >= 50 ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                             border: leader.percentage >= 80 ? '1px solid var(--cap-subtle, #f5f5f5)' : leader.percentage >= 50 ? '1px solid var(--cap-border, #e5e5e5)' : '1px solid var(--cap-subtle, #f5f5f5)',
                             fontSize: '0.68rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             padding: '1.5px 7px',
                             borderRadius: 8
                           }}>
@@ -1445,7 +1445,7 @@ export function LeaderboardUI({
                             color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
                             fontSize: '0.88rem',
-                            fontWeight: 900, flexShrink: 0,
+                            fontWeight: 800, flexShrink: 0,
                             boxShadow: '0 4px 12px rgba(2,132,199,0.4)'
                           }}>
                             #{myRank || '?'}
@@ -1456,7 +1456,7 @@ export function LeaderboardUI({
                             background: '#2563eb',
                             color: '#ffffff',
                             display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            fontSize: '0.88rem', fontWeight: 900, flexShrink: 0,
+                            fontSize: '0.88rem', fontWeight: 800, flexShrink: 0,
                             boxShadow: '0 2px 6px rgba(0,0,0,0.1)',
                             border: '2px solid #ffffff'
                           }}>
@@ -1465,7 +1465,7 @@ export function LeaderboardUI({
 
                           <div style={{ minWidth: 0, flex: 1 }}>
                             <div style={{
-                              fontWeight: 900,
+                              fontWeight: 800,
                               fontSize: '0.94rem',
                               color: 'var(--cap-text, #171717)',
                               display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap'
@@ -1474,7 +1474,7 @@ export function LeaderboardUI({
                               <span style={{
                                 background: '#2563eb',
                                 color: 'white',
-                                fontSize: '0.64rem', fontWeight: 900,
+                                fontSize: '0.64rem', fontWeight: 800,
                                 padding: '2px 8px', borderRadius: 12,
                                 boxShadow: '0 2px 8px rgba(2,132,199,0.35)',
                                 display: 'inline-flex', alignItems: 'center', gap: 3,
@@ -1491,7 +1491,7 @@ export function LeaderboardUI({
 
                         {/* Score + Percentage + Duration */}
                         <div style={{ textAlign: 'right', flexShrink: 0, display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 2 }}>
-                          <div style={{ fontWeight: 900, fontSize: '1.05rem', color: 'var(--cap-text, #171717)' }}>
+                          <div style={{ fontWeight: 800, fontSize: '1.05rem', color: 'var(--cap-text, #171717)' }}>
                             {myScore !== null ? myScore : 0} <span style={{ fontSize: '0.78rem', color: 'var(--cap-text, #171717)', fontWeight: 700 }}>/ {myTotal}</span>
                           </div>
                           <div style={{
@@ -1499,7 +1499,7 @@ export function LeaderboardUI({
                             background: (myPct || 0) >= 80 ? 'var(--cap-subtle, #f5f5f5)' : (myPct || 0) >= 50 ? 'var(--cap-subtle, #f5f5f5)' : 'var(--cap-subtle, #f5f5f5)',
                             color: (myPct || 0) >= 80 ? 'var(--cap-text, #171717)' : (myPct || 0) >= 50 ? 'var(--cap-text, #171717)' : 'var(--cap-text, #171717)',
                             border: (myPct || 0) >= 80 ? '1px solid var(--cap-subtle, #f5f5f5)' : (myPct || 0) >= 50 ? '1px solid var(--cap-border, #e5e5e5)' : '1px solid var(--cap-subtle, #f5f5f5)',
-                            fontSize: '0.68rem', fontWeight: 900,
+                            fontSize: '0.68rem', fontWeight: 800,
                             padding: '1.5px 7px', borderRadius: 8
                           }}>
                             {myPct !== null ? `${myPct}%` : '0%'}
@@ -1561,7 +1561,7 @@ export default function Leaderboard() {
       <div style={{ maxWidth: 900, margin: '0 auto' }}>
         <div style={{ textAlign: 'center', marginBottom: 28 }}>
           <div style={{ fontSize: '2rem', marginBottom: 6 }}>🏆</div>
-          <h2 style={{ fontSize: 'clamp(1.3rem, 4vw, 1.8rem)', fontWeight: 900, color: 'var(--cap-text, #171717)', marginBottom: 6 }}>
+          <h2 style={{ fontSize: 'clamp(1.3rem, 4vw, 1.8rem)', fontWeight: 800, color: 'var(--cap-text, #171717)', marginBottom: 6 }}>
             Test-wise Leaderboard
           </h2>
           <p className="gu-text" style={{ color: 'var(--cap-text, #171717)', fontSize: '0.9rem' }}>

@@ -210,7 +210,7 @@ export function StoreProvider({ children }) {
               <ShieldAlert size={32} />
             </div>
 
-            <h3 style={{ color: 'white', fontWeight: 900, fontSize: '1.25rem', marginBottom: 10 }}>
+            <h3 style={{ color: 'white', fontWeight: 800, fontSize: '1.25rem', marginBottom: 10 }}>
               સુરક્ષા એલર્ટ: અન્ય ડિવાઇસમાં લોગિન થયું છે!
             </h3>
 
@@ -231,7 +231,7 @@ export function StoreProvider({ children }) {
                 border: 'none',
                 padding: '12px 20px',
                 borderRadius: 12,
-                fontWeight: 900,
+                fontWeight: 800,
                 fontSize: '0.95rem',
                 cursor: 'pointer',
                 boxShadow: '0 4px 16px rgba(37,99,235,0.4)',

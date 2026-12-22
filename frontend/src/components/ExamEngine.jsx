@@ -1004,7 +1004,7 @@ export default function ExamEngine({ onFinish }) {
           }}>
             🛡️
           </div>
-          <h2 style={{ fontSize: '1.4rem', color: '#2563eb', fontWeight: 900, margin: '0 0 10px 0' }}>
+          <h2 style={{ fontSize: '1.4rem', color: '#2563eb', fontWeight: 800, margin: '0 0 10px 0' }}>
             સ્ક્રીનશોટ બ્લોક કરેલ છે! (Screenshot Blocked)
           </h2>
           <p style={{ color: '#171717', fontSize: '0.95rem', maxWidth: 420, lineHeight: 1.6, margin: 0 }}>
@@ -1044,7 +1044,7 @@ export default function ExamEngine({ onFinish }) {
           }}>
             📱
           </div>
-          <h2 style={{ fontSize: '1.35rem', color: '#2563eb', fontWeight: 900, margin: '0 0 10px 0' }}>
+          <h2 style={{ fontSize: '1.35rem', color: '#2563eb', fontWeight: 800, margin: '0 0 10px 0' }}>
             ⚠️ સ્પ્લિટ-સ્ક્રીન ડિટેક્ટ થઈ છે! (Split-Screen Blocked)
           </h2>
           <p style={{ color: '#171717', fontSize: '0.94rem', maxWidth: 440, lineHeight: 1.6, margin: '0 0 16px 0' }}>
@@ -1206,7 +1206,7 @@ export default function ExamEngine({ onFinish }) {
                 margin: '0 0 10px 0',
                 color: securityModal.color,
                 fontSize: '1.28rem',
-                fontWeight: 900
+                fontWeight: 800
               }}>
                 {securityModal.title}
               </h3>
@@ -1259,7 +1259,7 @@ export default function ExamEngine({ onFinish }) {
                     justifyContent: 'center',
                     padding: '14px',
                     fontSize: '1.02rem',
-                    fontWeight: 900,
+                    fontWeight: 800,
                     borderRadius: 12,
                     background: securityModal.strike === 2
                       ? '#2563eb'
@@ -1318,7 +1318,7 @@ export default function ExamEngine({ onFinish }) {
                 margin: '0 0 10px 0',
                 color: '#171717',
                 fontSize: '1.35rem',
-                fontWeight: 900
+                fontWeight: 800
               }}>
                 {inactivityWarningSeconds <= 0
                   ? '🛑 કસોટી આપોઆપ સબમિટ થઈ રહી છે...'
@@ -1346,7 +1346,7 @@ export default function ExamEngine({ onFinish }) {
                   marginBottom: 22,
                   fontSize: '1.25rem',
                   color: '#171717',
-                  fontWeight: 900
+                  fontWeight: 800
                 }}>
                   ⏱️ ઓટો-સબમિટ બાકી: <span style={{ color: '#171717', fontSize: '1.45rem' }}>{inactivityWarningSeconds}</span> સેકન્ડ
                 </div>
@@ -1362,7 +1362,7 @@ export default function ExamEngine({ onFinish }) {
                     justifyContent: 'center',
                     padding: '14px',
                     fontSize: '1.05rem',
-                    fontWeight: 900,
+                    fontWeight: 800,
                     borderRadius: 12,
                     background: 'linear-gradient(135deg, #2563eb, #2563eb)',
                     cursor: 'pointer',
@@ -1520,7 +1520,7 @@ export default function ExamEngine({ onFinish }) {
                     style={{ transition: 'stroke-dashoffset 0.8s ease, stroke 0.3s ease' }}
                   />
                 </svg>
-                <span style={{ position: 'absolute', fontSize: '0.7rem', fontWeight: 900, color: isWarning ? '#E10B05' : '#ffffff' }}>
+                <span style={{ position: 'absolute', fontSize: '0.7rem', fontWeight: 800, color: isWarning ? '#E10B05' : '#ffffff' }}>
                   ⏱️
                 </span>
               </div>
@@ -1528,7 +1528,7 @@ export default function ExamEngine({ onFinish }) {
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
                 <div style={{
                   fontSize: '0.98rem',
-                  fontWeight: 900,
+                  fontWeight: 800,
                   color: isWarning ? '#E10B05' : '#ffffff',
                   fontVariantNumeric: 'tabular-nums',
                   lineHeight: 1.1
@@ -1780,7 +1780,7 @@ export default function ExamEngine({ onFinish }) {
                           alignItems: 'center',
                           justifyContent: 'center',
                           fontSize: '0.92rem',
-                          fontWeight: 900,
+                          fontWeight: 800,
                           flexShrink: 0,
                           background: badgeBg,
                           color: '#ffffff',
@@ -1829,7 +1829,7 @@ export default function ExamEngine({ onFinish }) {
                           alignItems: 'center',
                           justifyContent: 'center',
                           fontSize: '12px',
-                          fontWeight: 900,
+                          fontWeight: 800,
                           flexShrink: 0,
                           boxShadow: '0 2px 6px rgba(37, 99, 235,0.4)'
                         }}>
@@ -1898,7 +1898,7 @@ export default function ExamEngine({ onFinish }) {
             style={{
               flex: 1,
               fontSize: '1.05rem',
-              fontWeight: 900,
+              fontWeight: 800,
               padding: '14px 20px',
               borderRadius: 12,
               justifyContent: 'center',
@@ -2063,7 +2063,7 @@ function DesktopPalette({ total, currentIndex, answers, questions, reviewedQuest
     <div className="card" style={{ padding: '16px 14px', position: 'sticky', top: 80, borderRadius: 16, border: '1.5px solid #2563eb', boxShadow: '0 4px 18px rgba(0,0,0,0.04)' }}>
       {/* Header with Title and Overall Stats */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
-        <div style={{ fontSize: '0.88rem', fontWeight: 900, color: '#171717', display: 'flex', alignItems: 'center', gap: 6 }}>
+        <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#171717', display: 'flex', alignItems: 'center', gap: 6 }}>
           <span>📋</span>
           <span>Question Palette</span>
         </div>

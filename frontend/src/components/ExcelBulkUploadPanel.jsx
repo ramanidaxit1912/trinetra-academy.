@@ -572,7 +572,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
             <ArrowLeft size={16} /> પાછા જાઓ
           </button>
           <div>
-            <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 900, color: 'var(--cap-text)', display: 'flex', alignItems: 'center', gap: 8 }}>
+            <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: 'var(--cap-text)', display: 'flex', alignItems: 'center', gap: 8 }}>
               📊 એક્સેલ / CSV બલ્ક પ્રશ્નપત્ર અપલોડ
             </h2>
             <div style={{ fontSize: '0.78rem', color: 'var(--cap-text)', marginTop: 2 }}>
@@ -710,15 +710,15 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
         }}>
           <div style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1.5px solid rgba(0, 0, 0, 0.22)', borderRadius: 14, padding: '14px 16px' }}>
             <div style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--cap-text)' }}>કુલ ઓળખાયેલા પ્રશ્નો</div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 900, color: 'var(--cap-text)', marginTop: 4 }}>{parsedRows.length} MCQ</div>
+            <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--cap-text)', marginTop: 4 }}>{parsedRows.length} MCQ</div>
           </div>
           <div style={{ background: 'rgba(37, 99, 235, 0.15)', border: '1.5px solid rgba(37, 99, 235, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
             <div style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--cap-text)' }}>કુલ ગુણ (Total Marks)</div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 900, color: 'var(--cap-text)', marginTop: 4 }}>{totalMarks} ગુણ</div>
+            <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--cap-text)', marginTop: 4 }}>{totalMarks} ગુણ</div>
           </div>
           <div style={{ background: 'rgba(245, 158, 11, 0.15)', border: '1.5px solid rgba(245, 158, 11, 0.4)', borderRadius: 14, padding: '14px 16px' }}>
             <div style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--cap-text)' }}>ક્ષતિગ્રસ્ત / સ્કીપ સવાલો</div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 900, color: 'var(--cap-text)', marginTop: 4 }}>{parseIssues.length}</div>
+            <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--cap-text)', marginTop: 4 }}>{parseIssues.length}</div>
           </div>
         </div>
       )}
@@ -758,7 +758,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           marginBottom: 24,
           boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
         }}>
-          <h3 style={{ margin: '0 0 16px', fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', display: 'flex', alignItems: 'center', gap: 8 }}>
+          <h3 style={{ margin: '0 0 16px', fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)', display: 'flex', alignItems: 'center', gap: 8 }}>
             ⚙️ કસોટીની વિગતો અને સેટિંગ્સ (Test Settings)
           </h3>
 
@@ -983,7 +983,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 id="hasOptionECheck"
                 checked={testMeta.hasOptionE}
                 onChange={(e) => setTestMeta({ ...testMeta, hasOptionE: e.target.checked })}
-                style={{ width: 18, height: 18, cursor: 'pointer', accentcolor: 'var(--cap-text)' }}
+                style={{ width: 18, height: 18, cursor: 'pointer', accentColor: 'var(--cap-text)' }}
               />
               <label htmlFor="hasOptionECheck" style={{ fontSize: '0.84rem', fontWeight: 700, color: 'var(--cap-text)', cursor: 'pointer' }}>
                 ૫ વિકલ્પો (Option E) ઓટોમેટિક સેટ કરો (TAT/GPSC સ્પર્ધાત્મક પરીક્ષા નિયમ મુજબ "ઉત્તર આપવા માંગતા નથી")
@@ -997,7 +997,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
       {parsedRows.length > 0 && (
         <div style={{ marginBottom: 28 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
-            <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+            <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)' }}>
               📋 પ્રશ્નોનો લાઈવ પ્રિવ્યુ ({parsedRows.length})
             </h3>
             <span style={{ fontSize: '0.78rem', color: 'var(--cap-text)' }}>
@@ -1027,7 +1027,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                       padding: '2px 8px',
                       borderRadius: 6,
                       fontSize: '0.75rem',
-                      fontWeight: 900
+                      fontWeight: 800
                     }}>
                       Q{idx + 1}
                     </span>
@@ -1104,7 +1104,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                           alignItems: 'center',
                           justifyContent: 'center',
                           fontSize: '0.72rem',
-                          fontWeight: 900
+                          fontWeight: 800
                         }}>
                           {o.opt}
                         </span>
@@ -1152,7 +1152,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
           zIndex: 100
         }}>
           <div>
-            <div style={{ fontWeight: 900, color: 'var(--cap-text)', fontSize: '0.95rem' }}>
+            <div style={{ fontWeight: 800, color: 'var(--cap-text)', fontSize: '0.95rem' }}>
               🎯 {parsedRows.length} પ્રશ્નો સાથે '{testMeta.testName}' તૈયાર છે!
             </div>
             <div style={{ fontSize: '0.76rem', color: 'var(--cap-text)', marginTop: 2 }}>
@@ -1190,7 +1190,7 @@ export default function ExcelBulkUploadPanel({ showToast, onBack, onDone, subjec
                 border: 'none',
                 padding: '11px 24px',
                 borderRadius: 12,
-                fontWeight: 900,
+                fontWeight: 800,
                 fontSize: '0.92rem',
                 cursor: isUploading ? 'not-allowed' : 'pointer',
                 boxShadow: '0 4px 16px rgba(37, 99, 235, 0.4)',

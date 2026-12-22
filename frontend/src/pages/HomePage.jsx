@@ -296,7 +296,7 @@ export default function HomePage() {
 
             <h1 style={{
               fontSize: 'clamp(1.42rem, 5.2vw, 2.4rem)',
-              fontWeight: 900,
+              fontWeight: 800,
               color: '#FFFFFF',
               lineHeight: 1.35,
               marginBottom: 12,
@@ -370,7 +370,7 @@ export default function HomePage() {
                   <div style={{
                     position: 'absolute', top: 12, left: 12,
                     background: currentPoster.tagColor || (currentPoster.badge.toUpperCase().includes('BEST') ? '#2563eb' : '#2563eb'),
-                    color: 'white', fontWeight: 900, fontSize: '0.74rem',
+                    color: 'white', fontWeight: 800, fontSize: '0.74rem',
                     padding: '4px 11px', borderRadius: 20, zIndex: 3,
                     boxShadow: '0 2px 10px rgba(0,0,0,0.5)',
                     border: '1px solid rgba(255,255,255,0.3)',
@@ -459,7 +459,7 @@ export default function HomePage() {
                 {/* Title */}
                 <h3 style={{
                   color: '#FFFFFF',
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: 'clamp(1.15rem, 3.4vw, 1.32rem)',
                   margin: 0,
                   lineHeight: 1.32,
@@ -524,7 +524,7 @@ export default function HomePage() {
                               <span style={{ fontSize: '1.1rem', fontWeight: 800, marginTop: 1, marginRight: 2, color: '#2563eb', textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}>₹</span>
                               <span style={{
                                 fontSize: 'clamp(1.45rem, 4.2vw, 1.85rem)',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 lineHeight: 1,
                                 letterSpacing: '-0.02em',
                                 textShadow: '0 2px 10px rgba(0, 0, 0, 0.95)'
@@ -568,7 +568,7 @@ export default function HomePage() {
                         padding: '6px 14px',
                         borderRadius: 20,
                         fontSize: '0.78rem',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 5,
@@ -649,7 +649,7 @@ export default function HomePage() {
                     color: 'white',
                     padding: '10px 16px',
                     borderRadius: 10,
-                    fontWeight: 900,
+                    fontWeight: 800,
                     fontSize: '0.86rem',
                     textDecoration: 'none',
                     display: 'inline-flex',
@@ -761,7 +761,7 @@ export default function HomePage() {
             <div style={{ display: 'inline-block', background: '#2563eb', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 12, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 14px rgba(37, 99, 235, 0.35)' }}>
               🏛️ Trinetra Online Academy — શિક્ષક સજ્જતા મંચ
             </div>
-            <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2.1rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 12, letterSpacing: '-0.2px', textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
+            <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2.1rem)', fontWeight: 800, color: '#FFFFFF', marginBottom: 12, letterSpacing: '-0.2px', textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
               ત્રિનેત્ર ઓનલાઇન એકેડેમી વિશે
             </h2>
             <p className="gu-text" style={{ color: '#f5f5f5', fontSize: 'clamp(0.88rem,3vw,1.05rem)', maxWidth: 780, margin: '0 auto', lineHeight: 1.8, fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
@@ -846,7 +846,7 @@ export default function HomePage() {
             <div style={{ display: 'inline-block', background: '#7466F6', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 10, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 12px rgba(116, 102, 246, 0.35)' }}>
               🔥 ખાસ સમય મર્યાદિત ઑફર્સ
             </div>
-            <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: 6, textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
+            <h2 style={{ fontSize: 'clamp(1.4rem, 4vw, 2rem)', fontWeight: 800, color: '#FFFFFF', marginBottom: 6, textShadow: '0 2px 10px rgba(0,0,0,0.9)' }}>
               ધમાકા ઑફર્સ (Dhamaka Offers)
             </h2>
             <p className="gu-text" style={{ color: '#f5f5f5', fontSize: 'clamp(0.85rem, 3vw, 0.98rem)', fontWeight: 600, textShadow: '0 2px 8px rgba(0,0,0,0.9)' }}>
@@ -921,7 +921,7 @@ export default function HomePage() {
                 style={{
                   background: 'linear-gradient(135deg, #2D493B 0%, #2D493B 100%)',
                   color: 'white', padding: '8px 16px',
-                  borderRadius: 8, fontWeight: 900, fontSize: '0.82rem',
+                  borderRadius: 8, fontWeight: 800, fontSize: '0.82rem',
                   textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6,
                   boxShadow: '0 2px 10px rgba(45, 73, 59,0.4)',
                   border: '1px solid rgba(255,255,255,0.2)'
@@ -1058,7 +1058,7 @@ function OfferCard({ offer, onZoom }) {
           <span style={{
             background: '#7466F6',
             color: '#ffffff',
-            fontWeight: 900,
+            fontWeight: 800,
             fontSize: '0.74rem',
             padding: '4px 12px',
             borderRadius: 999,
@@ -1132,7 +1132,7 @@ function OfferCard({ offer, onZoom }) {
         )}
 
         {/* Title */}
-        <h3 className="gu-text" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#FFFFFF', marginBottom: 6, lineHeight: 1.35 }}>
+        <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1.15rem', color: '#FFFFFF', marginBottom: 6, lineHeight: 1.35 }}>
           {title}
         </h3>
 
@@ -1169,7 +1169,7 @@ function OfferCard({ offer, onZoom }) {
                 <div style={{ color: '#2D493B', fontSize: '0.68rem', fontWeight: 800, letterSpacing: '0.5px' }}>
                   🎟️ કૂપન કોડ (COUPON):
                 </div>
-                <div style={{ color: '#000000', fontWeight: 900, fontSize: '0.96rem', letterSpacing: '1px', fontFamily: 'monospace' }}>
+                <div style={{ color: '#000000', fontWeight: 800, fontSize: '0.96rem', letterSpacing: '1px', fontFamily: 'monospace' }}>
                   {couponCode}
                 </div>
               </div>
@@ -1185,7 +1185,7 @@ function OfferCard({ offer, onZoom }) {
                 padding: '5px 11px',
                 borderRadius: 6,
                 fontSize: '0.74rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 cursor: 'pointer',
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -1217,7 +1217,7 @@ function OfferCard({ offer, onZoom }) {
                 {oldPrice}
               </span>
             )}
-            <span style={{ fontSize: '1.55rem', fontWeight: 900, color: '#00DA92' }}>
+            <span style={{ fontSize: '1.55rem', fontWeight: 800, color: '#00DA92' }}>
               {price}
             </span>
           </div>

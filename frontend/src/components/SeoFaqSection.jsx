@@ -65,7 +65,7 @@ export default function SeoFaqSection() {
             id="seo-faq-heading"
             style={{
               fontSize: 'clamp(1.3rem, 3.6vw, 1.85rem)',
-              fontWeight: 900,
+              fontWeight: 800,
               color: '#FFFFFF',
               margin: '0 0 10px',
               lineHeight: 1.3,
@@ -145,7 +145,7 @@ export default function SeoFaqSection() {
                       style={{
                         background: '#2563eb',
                         color: '#ffffff',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         fontSize: '0.78rem',
                         padding: '3px 9px',
                         borderRadius: 8,

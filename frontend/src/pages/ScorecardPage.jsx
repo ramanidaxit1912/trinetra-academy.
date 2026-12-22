@@ -219,7 +219,7 @@ export default function ScorecardPage() {
               વિગતવાર સ્કોરકાર્ડ & સોલ્યુશન લૉક છે
             </span>
 
-            <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#171717', marginBottom: 6 }}>
+            <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#171717', marginBottom: 6 }}>
               {data.submission?.testName || 'ટેસ્ટ પરિણામ'}
             </h2>
             <div style={{ color: '#171717', fontSize: '0.9rem', marginBottom: 20 }}>
@@ -246,7 +246,7 @@ export default function ScorecardPage() {
                   <div style={{ fontSize: '0.75rem', color: '#171717', fontWeight: 700, textTransform: 'uppercase', letterSpacing: 0.5 }}>
                     પરિણામ જાહેર થવાનો શિડ્યુલ સમય
                   </div>
-                  <div style={{ fontSize: '1.05rem', color: '#171717', fontWeight: 900 }}>
+                  <div style={{ fontSize: '1.05rem', color: '#171717', fontWeight: 800 }}>
                     {publishDateStr}
                   </div>
                 </div>
@@ -263,7 +263,7 @@ export default function ScorecardPage() {
                 margin: '0 auto 28px'
               }}>
                 <div style={{ fontSize: '0.8rem', color: '#171717', marginBottom: 4 }}>તમારા મેળવેલ પ્રાથમિક ગુણ</div>
-                <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#171717' }}>
+                <div style={{ fontSize: '1.8rem', fontWeight: 800, color: '#171717' }}>
                   {data.submission.score} <span style={{ fontSize: '1rem', color: '#171717', fontWeight: 600 }}>/ {data.submission.totalMarks}</span>
                 </div>
               </div>
@@ -543,7 +543,7 @@ export default function ScorecardPage() {
                 padding: '8px 14px',
                 borderRadius: 14,
                 fontSize: '0.9rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 cursor: downloadingPdf ? 'wait' : 'pointer',
                 display: 'flex',
                 alignItems: 'center',
@@ -561,7 +561,7 @@ export default function ScorecardPage() {
                 <>
                   <span style={{ fontSize: '1.25rem' }}>📥</span>
                   <div style={{ textAlign: 'left', lineHeight: 1.2 }}>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 900 }}>Download Scorecard PDF</div>
+                    <div style={{ fontSize: '0.88rem', fontWeight: 800 }}>Download Scorecard PDF</div>
                     <div style={{ fontSize: '0.66rem', fontWeight: 600, opacity: 0.9 }}>ઓરિજિનલ HD માર્કશીટ</div>
                   </div>
                 </>
@@ -716,8 +716,8 @@ export default function ScorecardPage() {
                           >
                             <span style={{ fontWeight: 800, minWidth: 20 }}>({optKey})</span>
                             <span style={{ flex: 1 }}>{formatMathText(optText || (optKey === 'E' ? 'Not Attempted' : ''))}</span>
-                            {isCorrectChoice && <span style={{ color: '#171717', fontWeight: 900 }}>✓ સાચો</span>}
-                            {isStudentChoice && !isCorrectChoice && <span style={{ color: '#2563eb', fontWeight: 900 }}>✗ તમારો જવાબ</span>}
+                            {isCorrectChoice && <span style={{ color: '#171717', fontWeight: 800 }}>✓ સાચો</span>}
+                            {isStudentChoice && !isCorrectChoice && <span style={{ color: '#2563eb', fontWeight: 800 }}>✗ તમારો જવાબ</span>}
                           </div>
                         );
                       })}

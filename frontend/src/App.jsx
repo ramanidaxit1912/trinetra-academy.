@@ -50,7 +50,7 @@ class ErrorBoundary extends Component {
         <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#2563eb', padding: 20, color: 'white', fontFamily: 'Hind Vadodara, system-ui, sans-serif' }}>
           <div style={{ background: '#2563eb', border: '1.5px solid rgba(239,68,68,0.4)', borderRadius: 16, padding: '32px 24px', maxWidth: 520, width: '100%', textAlign: 'center', boxShadow: '0 25px 50px rgba(0,0,0,0.6)' }}>
             <div style={{ fontSize: 44, marginBottom: 10 }}>⚠️</div>
-            <h2 style={{ fontSize: '1.25rem', fontWeight: 900, margin: '0 0 8px 0', color: '#2563eb' }}>
+            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, margin: '0 0 8px 0', color: '#2563eb' }}>
               ત્રિનેત્ર એકેડેમી પોર્ટલ - પેજ લોડ ક્ષતિ
             </h2>
             <p style={{ color: '#171717', fontSize: '0.86rem', margin: '0 0 14px 0', lineHeight: 1.5 }}>

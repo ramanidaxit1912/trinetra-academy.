@@ -379,7 +379,7 @@ h1, h2, h3, .gu-display {
   -webkit-text-fill-color: #FFFFFF !important;
   color: #FFFFFF !important;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85) !important;
-  font-weight: 900 !important;
+  font-weight: 800 !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -1300,7 +1300,7 @@ h1, h2, h3, .gu-display {
 
 .student-mobile-nav-item.active .nav-label {
   color: #2563eb;
-  font-weight: 900;
+  font-weight: 800;
 }
 
 .student-mobile-nav-item .nav-badge {
@@ -1310,7 +1310,7 @@ h1, h2, h3, .gu-display {
   background: #2563eb;
   color: #ffffff;
   font-size: 0.58rem;
-  font-weight: 900;
+  font-weight: 800;
   padding: 1px 4px;
   border-radius: 10px;
   min-width: 13px;
@@ -2027,7 +2027,7 @@ textarea.input-dark {
 
 .material-stat-card .stat-value {
   font-size: 1.2rem;
-  font-weight: 900;
+  font-weight: 800;
   color: #F3EADB;
   line-height: 1.2;
 }
@@ -2178,7 +2178,7 @@ textarea.input-dark {
   border: none;
   padding: 10px 18px;
   border-radius: 12px;
-  font-weight: 900;
+  font-weight: 800;
   font-size: 0.88rem;
   cursor: pointer;
   display: inline-flex;
@@ -2242,7 +2242,7 @@ textarea.input-dark {
 
 .pragati-stat-card .stat-value {
   font-size: 1.2rem;
-  font-weight: 900;
+  font-weight: 800;
   color: #F3EADB;
   line-height: 1.2;
 }
@@ -2466,7 +2466,7 @@ textarea.input-dark {
   justify-content: center;
   padding: 13px 18px;
   font-size: 0.98rem;
-  font-weight: 900;
+  font-weight: 800;
   border-radius: 14px;
   background: linear-gradient(135deg, #2D493B 0%, #2D493B 50%, #2D493B 100%);
   box-shadow: 0 8px 24px -4px rgba(45, 73, 59, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.35);
@@ -2511,7 +2511,7 @@ textarea.input-dark {
   justify-content: center;
   padding: 13px 18px;
   font-size: 0.96rem;
-  font-weight: 900;
+  font-weight: 800;
   border-radius: 14px;
   background: linear-gradient(135deg, #2563eb 0%, #2563eb 100%);
   box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
@@ -3136,7 +3136,7 @@ textarea.input-dark {
   height: 24px;
   border-radius: 50%;
   font-size: 0.82rem;
-  font-weight: 900;
+  font-weight: 800;
   transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
@@ -3677,7 +3677,7 @@ textarea.input-dark {
   padding: 2px 7px;
   border-radius: 10px;
   font-size: 0.72rem;
-  font-weight: 900;
+  font-weight: 800;
 }
 .sa-type-pill.active-all {
   background: rgba(45, 73, 59, 0.18);
@@ -3887,7 +3887,7 @@ textarea.input-dark {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 900;
+  font-weight: 800;
   font-size: 1.15rem;
   flex-shrink: 0;
 }
@@ -3910,7 +3910,7 @@ textarea.input-dark {
 
 .sa-student-title-name {
   color: var(--cap-text, #171717);
-  font-weight: 900;
+  font-weight: 800;
   font-size: 1.05rem;
   letter-spacing: -0.01em;
 }
@@ -3998,7 +3998,7 @@ textarea.input-dark {
 
 .sa-score-val {
   font-size: 1.18rem;
-  font-weight: 900;
+  font-weight: 800;
   line-height: 1;
 }
 
@@ -4014,7 +4014,7 @@ textarea.input-dark {
 
 .sa-score-pct {
   font-size: 0.72rem;
-  font-weight: 900;
+  font-weight: 800;
   padding: 2px 7px;
   border-radius: 6px;
   letter-spacing: 0.01em;
@@ -4042,7 +4042,7 @@ textarea.input-dark {
   color: #ffffff;
   padding: 8px 16px;
   border-radius: 11px;
-  font-weight: 900;
+  font-weight: 800;
   cursor: pointer;
   font-size: 0.82rem;
   display: inline-flex;
@@ -4442,7 +4442,7 @@ body {
 
 .gold-ribbon-text {
   color: #2D493B !important;
-  font-weight: 900 !important;
+  font-weight: 800 !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -5642,7 +5642,7 @@ body {
   border: 1.8px solid rgba(0, 0, 0, 0.12);
   color: #2D493B;
   font-size: 1.5rem;
-  font-weight: 900;
+  font-weight: 800;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -6350,7 +6350,7 @@ textarea:focus-visible {
 
 .quick-stat-num {
   font-size: 1.45rem;
-  font-weight: 900;
+  font-weight: 800;
   color: #2563eb;
   line-height: 1.1;
 }
@@ -6413,6 +6413,88 @@ textarea:focus-visible {
     background-image: url('/images/teacher_login_bg_mobile.jpg');
     background-size: cover;
     background-position: center center;
+  }
+}
+
+/* ─── Unified Design Craft Floor (impeccable + ui-ux-pro-max + unslop) ─── */
+::selection {
+  background: rgba(37, 99, 235, 0.22);
+  color: inherit;
+}
+
+input,
+textarea,
+select {
+  caret-color: #2563eb;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #2563eb !important;
+  outline-offset: 2px !important;
+}
+
+/* Smooth themed scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.55);
+}
+
+.dash-bg.dark ::-webkit-scrollbar-thumb,
+.student-cap-shell.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.32);
+}
+
+/* Respect OS reduced-motion preference globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Consistent tabular numerals for metrics, timers, scores, ranks */
+.stat-num,
+.sa-score-val,
+.sa-score-pct,
+.vip-stat-ring-val,
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Comfortable touch targets on mobile screens */
+@media (max-width: 768px) {
+  .btn-primary,
+  .live-start-btn,
+  .live-result-btn,
+  .pragati-wa-btn,
+  .sa-view-btn {
+    min-height: 44px;
   }
 }
 

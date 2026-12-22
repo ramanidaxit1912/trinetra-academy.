@@ -133,7 +133,7 @@ function Avatar({ name, size = 36, colors }) {
   const palettes = ['#2563eb','#2563eb','#2563eb','#2563eb','#2563eb','#2563eb'];
   const color = colors || palettes[(name?.charCodeAt(0) || 0) % palettes.length];
   return (
-    <div style={{ width: size, height: size, borderRadius: '50%', background: `linear-gradient(135deg,${color},${color}cc)`, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: size * 0.38, flexShrink: 0, boxShadow: `0 0 0 2px rgba(0, 0, 0, 0.12)` }}>
+    <div style={{ width: size, height: size, borderRadius: '50%', background: `linear-gradient(135deg,${color},${color}cc)`, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: size * 0.38, flexShrink: 0, boxShadow: `0 0 0 2px rgba(0, 0, 0, 0.12)` }}>
       {(name || '?')[0].toUpperCase()}
     </div>
   );
@@ -871,7 +871,7 @@ export default function TeacherDashboard() {
               />
             </div>
             
-            <h2 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.4rem', marginTop: 16, letterSpacing: '-0.02em', textShadow: '0 0 20px rgba(255,255,255,0.4)' }}>
+            <h2 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.4rem', marginTop: 16, letterSpacing: '-0.02em', textShadow: '0 0 20px rgba(255,255,255,0.4)' }}>
               🔒 સુરક્ષિત લોગઆઉટ થઈ રહ્યું છે...
             </h2>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.85rem', fontWeight: 700, marginTop: 4 }}>
@@ -1151,7 +1151,7 @@ function AnimatedOverviewCalendar({ subs = [], setActiveTab }) {
               <Calendar size={18} color="#2563eb" />
             </div>
             <div>
-              <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.96rem', letterSpacing: '-0.01em' }}>
+              <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.96rem', letterSpacing: '-0.01em' }}>
                 {gujaratiMonths[month]} {year}
               </div>
               <div style={{ color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 700 }}>
@@ -1171,7 +1171,7 @@ function AnimatedOverviewCalendar({ subs = [], setActiveTab }) {
                 border: '1px solid rgba(0, 0, 0, 0.12)',
                 color: 'var(--cap-text)', cursor: 'pointer',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontSize: '0.85rem', fontWeight: 900,
+                fontSize: '0.85rem', fontWeight: 800,
                 transition: 'all 0.15s ease'
               }}
               onMouseEnter={e => e.currentTarget.style.background = 'rgba(0, 0, 0, 0.12)'}
@@ -1203,7 +1203,7 @@ function AnimatedOverviewCalendar({ subs = [], setActiveTab }) {
                 border: '1px solid rgba(0, 0, 0, 0.12)',
                 color: 'var(--cap-text)', cursor: 'pointer',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontSize: '0.85rem', fontWeight: 900,
+                fontSize: '0.85rem', fontWeight: 800,
                 transition: 'all 0.15s ease'
               }}
               onMouseEnter={e => e.currentTarget.style.background = 'rgba(0, 0, 0, 0.12)'}
@@ -1619,7 +1619,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
               width: 46, height: 46, borderRadius: 10,
               background: 'var(--cap-primary-soft)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
-              fontSize: '1.3rem', fontWeight: 900, color: '#2563eb',
+              fontSize: '1.3rem', fontWeight: 800, color: '#2563eb',
               border: '1px solid var(--cap-primary-border)',
               flexShrink: 0
             }}>
@@ -1681,7 +1681,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                 <span style={{ fontSize: '1.4rem' }}>🧹</span>
-                <h3 style={{ margin: 0, color: '#2563eb', fontWeight: 900, fontSize: '1.15rem' }}>
+                <h3 style={{ margin: 0, color: '#2563eb', fontWeight: 800, fontSize: '1.15rem' }}>
                   લાઈવ લોન્ચિંગ: ટેસ્ટિંગ ડેટા સાફ કરો
                 </h3>
               </div>
@@ -1734,7 +1734,7 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                   border: 'none',
                   padding: '10px 20px',
                   borderRadius: 10,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   cursor: cleaningLoading ? 'not-allowed' : 'pointer',
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -2806,14 +2806,14 @@ function Overview({ showToast, setActiveTab, teacherProfile, saveTeacherProfile,
                     <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.75rem', color: 'var(--cap-text)', background: 'var(--cap-subtle)', padding: '8px 12px', borderRadius: 8, border: '1px solid var(--cap-border)' }}>
                         <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                          <span style={{ color: '#00DA92', fontWeight: 900 }}>✓</span>
+                          <span style={{ color: '#00DA92', fontWeight: 800 }}>✓</span>
                           <span>પેન્ડિંગ કસોટીઓ</span>
                         </span>
                         <strong style={{ color: '#00DA92' }}>૦ પેન્ડિંગ (Ready)</strong>
                       </div>
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.75rem', color: 'var(--cap-text)', background: 'var(--cap-subtle)', padding: '8px 12px', borderRadius: 8, border: '1px solid var(--cap-border)' }}>
                         <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                          <span style={{ color: '#2563eb', fontWeight: 900 }}>⚡</span>
+                          <span style={{ color: '#2563eb', fontWeight: 800 }}>⚡</span>
                           <span>રીઅલ-ટાઇમ સ્કોરકાર્ડ</span>
                         </span>
                         <strong style={{ color: '#2563eb' }}>ઓટો-સિન્ક સક્રિય</strong>
@@ -3061,7 +3061,7 @@ function PdfToJsonPanel({ showToast, onBack, setJsonText, setNewMode, setJsonTes
       {/* Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
         <div>
-          <h3 style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.2rem', margin: 0 }}>
+          <h3 style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.2rem', margin: 0 }}>
             📄 PDF ➜ JSON — PDF માંથી Questions Extract
           </h3>
           <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', marginTop: 2 }}>
@@ -3086,7 +3086,7 @@ function PdfToJsonPanel({ showToast, onBack, setJsonText, setNewMode, setJsonTes
           ) : (
             <>
               <div style={{ fontSize: '3.5rem', marginBottom: 14 }}>📄</div>
-              <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', marginBottom: 6 }}>
+              <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', marginBottom: 6 }}>
                 PDF ફાઈલ Select કરો
               </div>
               <div style={{ color: 'var(--cap-text)', fontSize: '0.82rem', marginBottom: 18, lineHeight: 1.7 }}>
@@ -3095,7 +3095,7 @@ function PdfToJsonPanel({ showToast, onBack, setJsonText, setNewMode, setJsonTes
                 ➜ Review & Edit ➜ Upload
               </div>
               <button onClick={() => pdfRef.current?.click()}
-                style={{ background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 32px', borderRadius: 12, fontWeight: 900, cursor: 'pointer', fontSize: '0.95rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
+                style={{ background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 32px', borderRadius: 12, fontWeight: 800, cursor: 'pointer', fontSize: '0.95rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
                 📂 PDF Select કરો
               </button>
               <input ref={pdfRef} type="file" accept=".pdf" style={{ display: 'none' }}
@@ -3200,11 +3200,11 @@ function PdfToJsonPanel({ showToast, onBack, setJsonText, setNewMode, setJsonTes
           {/* Action Buttons */}
           <div style={{ display: 'flex', gap: 10, marginTop: 14, flexWrap: 'wrap' }}>
             <button onClick={handleDownload}
-              style={{ flex: 1, minWidth: 140, background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))', border: '1px solid rgba(45, 73, 59, 0.35)', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 900, cursor: 'pointer', fontSize: '0.9rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
+              style={{ flex: 1, minWidth: 140, background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))', border: '1px solid rgba(45, 73, 59, 0.35)', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 800, cursor: 'pointer', fontSize: '0.9rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
               ⬇️ JSON Download ({questions.length} Q)
             </button>
             <button onClick={handleSendToUpload}
-              style={{ flex: 2, minWidth: 200, background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 900, cursor: 'pointer', fontSize: '0.9rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
+              style={{ flex: 2, minWidth: 200, background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 800, cursor: 'pointer', fontSize: '0.9rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
               🚀 Upload Tab માં મોકલો ➜ Test Create કરો
             </button>
           </div>
@@ -3344,7 +3344,7 @@ function JsonBuilderPanel({ showToast, onBack, setJsonText, setNewMode, setJsonT
       {/* Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
         <div>
-          <h3 style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.2rem', margin: 0 }}>🧱 JSON Builder — ફોર્મ ભરો ➜ JSON બનાવો</h3>
+          <h3 style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.2rem', margin: 0 }}>🧱 JSON Builder — ફોર્મ ભરો ➜ JSON બનાવો</h3>
           <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', marginTop: 2 }}>
             Maths · Science · SS · Gujarati · Hindi · Sanskrit · English ··· {questions.length} પ્રશ્ન
           </div>
@@ -3365,10 +3365,10 @@ function JsonBuilderPanel({ showToast, onBack, setJsonText, setNewMode, setJsonT
             borderRadius: 12, padding: '12px 14px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'space-between'
           }}>
           <div>
-            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.88rem' }}>🎯 TAT-S / TAT-HS Pattern</div>
+            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem' }}>🎯 TAT-S / TAT-HS Pattern</div>
             <div style={{ color: '#2563eb', fontSize: '0.72rem' }}>૫ ઓપ્શન્સ (Option E = Skip)</div>
           </div>
-          {examPattern === 'tat' && <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.1rem' }}>✓</span>}
+          {examPattern === 'tat' && <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.1rem' }}>✓</span>}
         </div>
 
         <div
@@ -3379,10 +3379,10 @@ function JsonBuilderPanel({ showToast, onBack, setJsonText, setNewMode, setJsonT
             borderRadius: 12, padding: '12px 14px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'space-between'
           }}>
           <div>
-            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.88rem' }}>📘 સામાન્ય કસોટી Pattern</div>
+            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem' }}>📘 સામાન્ય કસોટી Pattern</div>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem' }}>૪ ઓપ્શન્સ (A, B, C, D)</div>
           </div>
-          {examPattern === 'standard' && <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.1rem' }}>✓</span>}
+          {examPattern === 'standard' && <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.1rem' }}>✓</span>}
         </div>
       </div>
 
@@ -3472,17 +3472,17 @@ function JsonBuilderPanel({ showToast, onBack, setJsonText, setNewMode, setJsonT
       {/* Action Buttons */}
       <div style={{ display: 'flex', gap: 10, marginTop: 16, flexWrap: 'wrap' }}>
         <button onClick={handleGenerate}
-          style={{ flex: 1, minWidth: 140, background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 900, cursor: 'pointer', fontSize: '0.92rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
+          style={{ flex: 1, minWidth: 140, background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 800, cursor: 'pointer', fontSize: '0.92rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
           ⚡ JSON Generate કરો ({questions.length} Q)
         </button>
         {generated && (
           <>
             <button onClick={handleDownload}
-              style={{ flex: 1, minWidth: 140, background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))', border: '1px solid rgba(45, 73, 59, 0.35)', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 900, cursor: 'pointer', fontSize: '0.92rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
+              style={{ flex: 1, minWidth: 140, background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))', border: '1px solid rgba(45, 73, 59, 0.35)', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 800, cursor: 'pointer', fontSize: '0.92rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
               ⬇️ JSON Download
             </button>
             <button onClick={handleSendToUpload}
-              style={{ flex: 1, minWidth: 180, background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 900, cursor: 'pointer', fontSize: '0.92rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
+              style={{ flex: 1, minWidth: 180, background: 'linear-gradient(135deg,#2563eb,#2563eb)', border: 'none', color: 'white', padding: '13px 20px', borderRadius: 12, fontWeight: 800, cursor: 'pointer', fontSize: '0.92rem', fontFamily: 'Hind Vadodara, sans-serif' }}>
               🚀 Upload Tab માં મોકલો & Upload કરો
             </button>
           </>
@@ -3738,7 +3738,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   boxShadow: testInfo.examPattern === 'tat' ? '0 0 20px rgba(45, 73, 59,0.35)' : 'none'
                 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-                  <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem' }}>
+                  <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem' }}>
                     🎯 TAT-S / TAT-HS પ્રિલિમ્સ
                   </span>
                   <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8 }}>
@@ -3774,7 +3774,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   boxShadow: (!testInfo.examPattern || testInfo.examPattern === 'standard') ? '0 0 20px rgba(45, 73, 59,0.3)' : 'none'
                 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-                  <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem' }}>
+                  <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem' }}>
                     📘 સામાન્ય કસોટી (TET / અન્ય)
                   </span>
                   <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 8 }}>
@@ -3813,7 +3813,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   boxShadow: testType === 'mcq_only' ? '0 0 20px rgba(45, 73, 59,0.3)' : 'none'
                 }}>
                 <div style={{ fontSize: '2rem', marginBottom: 6 }}>🔵</div>
-                <div style={{ color: testType === 'mcq_only' ? '#2563eb' : 'white', fontWeight: 900, fontSize: '0.95rem', marginBottom: 4 }}>
+                <div style={{ color: testType === 'mcq_only' ? '#2563eb' : 'white', fontWeight: 800, fontSize: '0.95rem', marginBottom: 4 }}>
                   ફક્ત MCQ કસોટી
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', lineHeight: 1.4 }}>
@@ -3840,7 +3840,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   boxShadow: testType === 'desc_only' ? '0 0 20px rgba(245,158,11,0.3)' : 'none'
                 }}>
                 <div style={{ fontSize: '2rem', marginBottom: 6 }}>📝</div>
-                <div style={{ color: testType === 'desc_only' ? 'var(--cap-text)' : 'white', fontWeight: 900, fontSize: '0.95rem', marginBottom: 4 }}>
+                <div style={{ color: testType === 'desc_only' ? 'var(--cap-text)' : 'white', fontWeight: 800, fontSize: '0.95rem', marginBottom: 4 }}>
                   ફક્ત વર્ણાત્મક કસોટી
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', lineHeight: 1.4 }}>
@@ -3867,7 +3867,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   boxShadow: testType === 'mixed' ? '0 0 20px rgba(45, 73, 59,0.3)' : 'none'
                 }}>
                 <div style={{ fontSize: '2rem', marginBottom: 6 }}>🔀</div>
-                <div style={{ color: testType === 'mixed' ? '#2563eb' : 'white', fontWeight: 900, fontSize: '0.95rem', marginBottom: 4 }}>
+                <div style={{ color: testType === 'mixed' ? '#2563eb' : 'white', fontWeight: 800, fontSize: '0.95rem', marginBottom: 4 }}>
                   સંયુક્ત કસોટી (Mixed)
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', lineHeight: 1.4 }}>
@@ -3967,7 +3967,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                     <input type="radio" checked={testInfo.timerMode === 'per_question'} onChange={() => {}} style={{ accentColor: 'var(--cap-text)' }} />
-                    <span style={{ color: testInfo.timerMode === 'per_question' ? '#2563eb' : 'white', fontWeight: 900, fontSize: '0.92rem' }}>
+                    <span style={{ color: testInfo.timerMode === 'per_question' ? '#2563eb' : 'white', fontWeight: 800, fontSize: '0.92rem' }}>
                       ⏱️ પ્રશ્ન દીઠ સમય (Per MCQ)
                     </span>
                   </div>
@@ -3987,7 +3987,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                     <input type="radio" checked={testInfo.timerMode === 'total_test'} onChange={() => {}} style={{ accentColor: '#2563eb' }} />
-                    <span style={{ color: testInfo.timerMode === 'total_test' ? 'var(--cap-text)' : 'white', fontWeight: 900, fontSize: '0.92rem' }}>
+                    <span style={{ color: testInfo.timerMode === 'total_test' ? 'var(--cap-text)' : 'white', fontWeight: 800, fontSize: '0.92rem' }}>
                       ⏳ આખી કસોટીનો સમય (Whole Test)
                     </span>
                   </div>
@@ -4007,7 +4007,7 @@ function ManualTestCreator({ showToast, onDone }) {
                   }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                     <input type="radio" checked={testInfo.timerMode === 'no_limit'} onChange={() => {}} style={{ accentColor: '#2563eb' }} />
-                    <span style={{ color: testInfo.timerMode === 'no_limit' ? '#2563eb' : 'white', fontWeight: 900, fontSize: '0.92rem' }}>
+                    <span style={{ color: testInfo.timerMode === 'no_limit' ? '#2563eb' : 'white', fontWeight: 800, fontSize: '0.92rem' }}>
                       ♾️ સમય મર્યાદા નથી (No Limit)
                     </span>
                   </div>
@@ -4027,7 +4027,7 @@ function ManualTestCreator({ showToast, onDone }) {
                     className="input-dark"
                     value={testInfo.perQuestionSec}
                     onChange={e => setTestInfo(t => ({ ...t, perQuestionSec: Number(e.target.value) }))}
-                    style={{ minWidth: 200, padding: '10px 14px', color: 'var(--cap-text)', fontWeight: 900 }}>
+                    style={{ minWidth: 200, padding: '10px 14px', color: 'var(--cap-text)', fontWeight: 800 }}>
                     <option value="30">⚡ 30 સેકન્ડ (Speed Test)</option>
                     <option value="45">⚡ 45 સેકન્ડ</option>
                     <option value="60">🟢 60 સેકન્ડ (૧ મિનિટ - Standard)</option>
@@ -4050,7 +4050,7 @@ function ManualTestCreator({ showToast, onDone }) {
                     max={300}
                     value={testInfo.timeLimit}
                     onChange={e => setTestInfo(t => ({ ...t, timeLimit: Number(e.target.value) }))}
-                    style={{ width: 140, padding: '10px 14px', fontWeight: 900, color: 'var(--cap-text)' }}
+                    style={{ width: 140, padding: '10px 14px', fontWeight: 800, color: 'var(--cap-text)' }}
                   />
                 </div>
               )}
@@ -4175,7 +4175,7 @@ function ManualTestCreator({ showToast, onDone }) {
           <div className="glass-card animate-fade-in" style={{ padding: '14px 18px', marginBottom: 14, border: '1px solid rgba(45, 73, 59,0.25)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 12 }}>
               <div>
-                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem', display: 'flex', alignItems: 'center', gap: 8 }}>
+                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem', display: 'flex', alignItems: 'center', gap: 8 }}>
                   <span>📋</span> નક્કી કરેલા {qList.length} પ્રશ્નોનું ફોર્મેશન:
                   <span style={{ background: filledCount === qList.length ? 'rgba(37, 99, 235,0.2)' : 'rgba(245,158,11,0.2)', color: filledCount === qList.length ? '#2563eb' : '#2563eb', fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6 }}>
                     {filledCount} / {qList.length} ભરાયા {filledCount === qList.length && '✅ બધા પૂર્ણ'}
@@ -4238,7 +4238,7 @@ function ManualTestCreator({ showToast, onDone }) {
               {/* Slot Header */}
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14, flexWrap: 'wrap', gap: 8 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                  <span style={{ width: 30, height: 30, borderRadius: '50%', background: curQ.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: curQ.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.85rem', fontWeight: 900 }}>
+                  <span style={{ width: 30, height: 30, borderRadius: '50%', background: curQ.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: curQ.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.85rem', fontWeight: 800 }}>
                     {activeIdx + 1}
                   </span>
                   <span style={{ background: curQ.type === 'mcq' ? 'rgba(45, 73, 59,0.2)' : 'rgba(217,119,6,0.2)', color: curQ.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', fontSize: '0.74rem', fontWeight: 800, padding: '3px 10px', borderRadius: 8 }}>
@@ -4362,7 +4362,7 @@ function ManualTestCreator({ showToast, onDone }) {
                       {(testInfo.examPattern === 'tat' ? ['A','B','C','D','E'] : ['A','B','C','D']).map(opt => (
                         <button key={opt} type="button"
                           onClick={() => updateQuestionAtIndex(activeIdx, 'correctOpt', opt)}
-                          style={{ flex: 1, minWidth: 60, height: 46, borderRadius: 10, border: `2px solid ${curQ.correctOpt === opt ? '#2563eb' : 'rgba(0, 0, 0, 0.12)'}`, background: curQ.correctOpt === opt ? 'rgba(37, 99, 235,0.25)' : 'rgba(0, 0, 0, 0.06)', color: curQ.correctOpt === opt ? '#2563eb' : 'var(--cap-text)', fontWeight: 900, cursor: 'pointer', fontSize: '1rem', transition: 'all 0.15s', fontFamily: 'Hind Vadodara, sans-serif' }}>
+                          style={{ flex: 1, minWidth: 60, height: 46, borderRadius: 10, border: `2px solid ${curQ.correctOpt === opt ? '#2563eb' : 'rgba(0, 0, 0, 0.12)'}`, background: curQ.correctOpt === opt ? 'rgba(37, 99, 235,0.25)' : 'rgba(0, 0, 0, 0.06)', color: curQ.correctOpt === opt ? '#2563eb' : 'var(--cap-text)', fontWeight: 800, cursor: 'pointer', fontSize: '1rem', transition: 'all 0.15s', fontFamily: 'Hind Vadodara, sans-serif' }}>
                           {opt} {curQ.correctOpt === opt && '✓'}
                         </button>
                       ))}
@@ -4425,7 +4425,7 @@ function ManualTestCreator({ showToast, onDone }) {
                 <div key={q.id || idx} className="glass-card animate-fade-in" style={{ padding: 18, border: '1px solid rgba(0, 0, 0, 0.06)' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <span style={{ width: 28, height: 28, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.8rem', fontWeight: 900 }}>
+                      <span style={{ width: 28, height: 28, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.8rem', fontWeight: 800 }}>
                         {idx + 1}
                       </span>
                       <span style={{ color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', fontWeight: 800, fontSize: '0.85rem' }}>
@@ -4462,7 +4462,7 @@ function ManualTestCreator({ showToast, onDone }) {
 
           {/* Finish & Save Test Button */}
           <button onClick={saveAll} disabled={saving}
-            style={{ width: '100%', background: 'linear-gradient(135deg,#2563eb,#2563eb)', color: 'white', border: 'none', padding: '16px', borderRadius: 14, fontWeight: 900, cursor: saving ? 'not-allowed' : 'pointer', fontSize: '1.05rem', fontFamily: 'Hind Vadodara, sans-serif', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, boxShadow: '0 4px 20px rgba(5,150,105,0.4)' }}>
+            style={{ width: '100%', background: 'linear-gradient(135deg,#2563eb,#2563eb)', color: 'white', border: 'none', padding: '16px', borderRadius: 14, fontWeight: 800, cursor: saving ? 'not-allowed' : 'pointer', fontSize: '1.05rem', fontFamily: 'Hind Vadodara, sans-serif', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, boxShadow: '0 4px 20px rgba(5,150,105,0.4)' }}>
             {saving
               ? <><div style={{ width: 20, height: 20, border: '2px solid rgba(255,255,255,0.3)', borderTopColor: 'white', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }} /> સેવ થઈ રહ્યું છે...</>
               : <>🚀 કસોટી પૂર્ણ કરો અને સેવ કરો (બરાબર {qList.length} પ્રશ્નો • {qList.reduce((a,q)=>a + Number(q.marks || 1),0)} ગુણ)</>
@@ -4715,10 +4715,10 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
         {/* Left: Badges, Test Title & Metadata */}
         <div style={{ flex: '1 1 320px', minWidth: 280 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 6 }}>
-            <span style={{ background: 'rgba(245,158,11,0.2)', border: '1px solid rgba(245,158,11,0.4)', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 900, padding: '2px 8px', borderRadius: 6 }}>
+            <span style={{ background: 'rgba(245,158,11,0.2)', border: '1px solid rgba(245,158,11,0.4)', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6 }}>
               ✏️ EDIT TEST
             </span>
-            <span style={{ background: 'rgba(37, 99, 235,0.18)', border: '1px solid rgba(37, 99, 235,0.4)', color: '#2563eb', fontSize: '0.7rem', fontWeight: 900, padding: '2px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+            <span style={{ background: 'rgba(37, 99, 235,0.18)', border: '1px solid rgba(37, 99, 235,0.4)', color: '#2563eb', fontSize: '0.7rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
               ⚡ પ્રશ્નો ઓટો-સેવ સક્રિય
             </span>
             {(() => {
@@ -4738,7 +4738,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
               🔀 શફલિંગ સક્રિય
             </span>
             {testData.isEnrolledOnly ? (
-              <span style={{ background: 'rgba(239,68,68,0.2)', border: '1px solid #2563eb', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 900, padding: '2px 8px', borderRadius: 6 }}>
+              <span style={{ background: 'rgba(239,68,68,0.2)', border: '1px solid #2563eb', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6 }}>
                 🔒 ત્રિનેત્ર એડમિશન સ્પેશિયલ
               </span>
             ) : (
@@ -4748,7 +4748,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
             )}
           </div>
 
-          <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.25rem', margin: '0 0 4px 0', letterSpacing: '-0.3px', lineHeight: 1.3 }}>
+          <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.25rem', margin: '0 0 4px 0', letterSpacing: '-0.3px', lineHeight: 1.3 }}>
             {testData.testName}
           </h3>
 
@@ -5220,7 +5220,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10, marginBottom: 8, flexWrap: 'wrap' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                      <span style={{ width: 24, height: 24, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 900 }}>
+                      <span style={{ width: 24, height: 24, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 800 }}>
                         {idx + 1}
                       </span>
                       <span style={{ background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.2)' : 'rgba(217,119,6,0.2)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6 }}>
@@ -5298,7 +5298,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                                   background: isCorrect ? '#2563eb' : 'rgba(0, 0, 0, 0.06)',
                                   color: isCorrect ? 'white' : 'var(--cap-text)',
                                   display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                                  fontSize: '0.72rem', fontWeight: 900, flexShrink: 0, marginTop: 1
+                                  fontSize: '0.72rem', fontWeight: 800, flexShrink: 0, marginTop: 1
                                 }}>
                                   {opt}
                                 </span>
@@ -5308,7 +5308,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                                 />
                               </div>
                               {isCorrect && (
-                                <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 900, padding: '2px 7px', borderRadius: 10, flexShrink: 0 }}>
+                                <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 800, padding: '2px 7px', borderRadius: 10, flexShrink: 0 }}>
                                   ✓ સાચો જવાબ
                                 </span>
                               )}
@@ -5334,7 +5334,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 /* Question Edit Mode with ⚡ Live Auto-Save */
                 <div className="animate-fade-in" style={{ border: '1.5px solid rgba(37, 99, 235,0.3)', borderRadius: 12, padding: 14, background: 'var(--cap-subtle)' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
-                    <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                    <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                       ✏️ પ્રશ્ન #{idx + 1} સુધારો (Edit Question)
                     </div>
 
@@ -5813,7 +5813,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 <span style={{
                   background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))',
                   color: 'var(--cap-text)',
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: '0.7rem',
                   padding: '2px 8px',
                   borderRadius: 6
@@ -5865,7 +5865,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                       border: isActive ? '2px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.12)',
                       background: isActive ? 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))' : 'rgba(0, 0, 0, 0.06)',
                       color: isActive ? '#ffffff' : 'var(--cap-text)',
-                      fontWeight: 900,
+                      fontWeight: 800,
                       fontSize: '0.8rem',
                       cursor: 'pointer',
                       display: 'flex',
@@ -5899,7 +5899,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 <div style={{ flex: 1, overflowY: 'auto', padding: '14px', background: 'var(--cap-subtle)' }}>
                   {/* Question Meta Header */}
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
-                    <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.85rem' }}>
+                    <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.85rem' }}>
                       પ્રશ્ન {fullTestQIndex + 1} / {testData.questions.length}
                     </span>
                     <div style={{ display: 'flex', gap: 6 }}>
@@ -5970,7 +5970,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'center',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               fontSize: '0.78rem',
                               flexShrink: 0
                             }}>
@@ -5981,7 +5981,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                               {optImg && <img src={optImg} alt="" style={{ maxHeight: 60, marginTop: 4, borderRadius: 4 }} />}
                             </div>
                             {isCorrect && (
-                              <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.66rem', padding: '2px 8px', borderRadius: 10, flexShrink: 0 }}>
+                              <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.66rem', padding: '2px 8px', borderRadius: 10, flexShrink: 0 }}>
                                 ✓ સાચો
                               </span>
                             )}
@@ -6024,7 +6024,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                         border: 'none',
                         padding: '10px 14px',
                         borderRadius: 10,
-                        fontWeight: 900,
+                        fontWeight: 800,
                         fontSize: '0.86rem',
                         cursor: 'pointer',
                         display: 'flex',
@@ -6742,7 +6742,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
           { l: 'Desc.',       v: questions.filter(q => q.type === 'descriptive').length, grad: 'stat-grad-orange' },
         ].map((s, i) => (
           <div key={i} className={`stat-grad-card ${s.grad}`} style={{ padding: '12px 10px' }}>
-            <div style={{ fontSize: '1.25rem', fontWeight: 900 }}><CountUp target={s.v} /></div>
+            <div style={{ fontSize: '1.25rem', fontWeight: 800 }}><CountUp target={s.v} /></div>
             <div style={{ fontSize: '0.7rem', opacity: 0.85 }}>{s.l}</div>
           </div>
         ))}
@@ -6766,7 +6766,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 border: '1px solid rgba(0, 0, 0, 0.22)',
                 color: 'var(--cap-text)',
                 fontSize: '0.74rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 padding: '4px 14px',
                 borderRadius: 20,
                 display: 'inline-flex',
@@ -6779,7 +6779,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
               </span>
             </div>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', fontWeight: 700 }}>
-              કુલ સક્રિય કસોટીઓ: <span style={{ color: 'var(--cap-text)', fontWeight: 900 }}>{existingTests.length}</span>
+              કુલ સક્રિય કસોટીઓ: <span style={{ color: 'var(--cap-text)', fontWeight: 800 }}>{existingTests.length}</span>
             </div>
           </div>
 
@@ -6830,7 +6830,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 </div>
                 <div style={{ minWidth: 0 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 3 }}>
-                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: 0, lineHeight: 1.25 }}>
+                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: 0, lineHeight: 1.25 }}>
                       ૧. નવી કસોટી બનાવો
                     </h3>
                     <span style={{
@@ -6910,7 +6910,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 </div>
                 <div style={{ minWidth: 0 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 3 }}>
-                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: 0, lineHeight: 1.25 }}>
+                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: 0, lineHeight: 1.25 }}>
                       ૨. જૂની કસોટીમાં ફેરફાર
                     </h3>
                     <span style={{
@@ -6990,7 +6990,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                   background: 'linear-gradient(135deg, #2563eb, #2563eb)',
                   color: '#ffffff',
                   fontSize: '0.7rem',
-                  fontWeight: 900,
+                  fontWeight: 800,
                   padding: '3px 10px',
                   borderRadius: 20,
                   display: 'inline-flex',
@@ -7007,7 +7007,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
               </div>
               <h2 style={{
                 color: 'var(--cap-text)',
-                fontWeight: 900,
+                fontWeight: 800,
                 fontSize: '1.25rem',
                 margin: '0 0 4px',
                 letterSpacing: '-0.01em'
@@ -7187,7 +7187,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 background: 'linear-gradient(135deg, #2563eb, #2563eb)',
                 color: '#ffffff',
                 fontSize: '0.68rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 padding: '3px 9px',
                 borderRadius: 20,
                 boxShadow: '0 2px 6px rgba(37, 99, 235, 0.4)'
@@ -7211,7 +7211,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 }}>
                   📊
                 </div>
-                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.12rem', marginBottom: 4 }}>
+                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.12rem', marginBottom: 4 }}>
                   Excel / CSV Bulk Upload
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.82rem', lineHeight: 1.5, marginBottom: 16 }}>
@@ -7277,7 +7277,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 }}>
                   ✍️
                 </div>
-                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.12rem', marginBottom: 4 }}>
+                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.12rem', marginBottom: 4 }}>
                   Manual Entry (વિઝાર્ડ)
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.82rem', lineHeight: 1.5, marginBottom: 16 }}>
@@ -7343,7 +7343,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 }}>
                   📂
                 </div>
-                <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.12rem', marginBottom: 4 }}>
+                <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.12rem', marginBottom: 4 }}>
                   JSON File Upload
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.82rem', lineHeight: 1.5, marginBottom: 16 }}>
@@ -7426,7 +7426,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
         <div className="animate-fade-in" style={{ marginBottom: 20 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
             <div>
-              <h3 style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.2rem', margin: 0 }}>
+              <h3 style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.2rem', margin: 0 }}>
                 📂 JSON Bulk Upload (બલ્ક પ્રશ્નો અપલોડ)
               </h3>
               <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', marginTop: 2 }}>
@@ -7467,7 +7467,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                     boxShadow: jsonTestMeta.examPattern === 'tat' ? '0 0 16px rgba(0, 0, 0, 0.22)' : 'none'
                   }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 3 }}>
-                    <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.9rem' }}>🎯 TAT-S / TAT-HS પ્રિલિમ્સ</span>
+                    <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.9rem' }}>🎯 TAT-S / TAT-HS પ્રિલિમ્સ</span>
                     <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.66rem', fontWeight: 800, padding: '2px 7px', borderRadius: 8 }}>૫ ઓપ્શન</span>
                   </div>
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem' }}>Option E (Skip - 0 ગુણ) + Neg: -0.25 માર્ક્સ</div>
@@ -7491,7 +7491,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                     boxShadow: (!jsonTestMeta.examPattern || jsonTestMeta.examPattern === 'standard') ? '0 0 16px rgba(0, 0, 0, 0.22)' : 'none'
                   }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 3 }}>
-                    <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.9rem' }}>📘 સામાન્ય કસોટી (TET / અન્ય)</span>
+                    <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.9rem' }}>📘 સામાન્ય કસોટી (TET / અન્ય)</span>
                     <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.66rem', fontWeight: 800, padding: '2px 7px', borderRadius: 8 }}>૪ ઓપ્શન</span>
                   </div>
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem' }}>Standard (A, B, C, D) સામાન્ય પદ્ધતિ</div>
@@ -7808,7 +7808,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
         <div className="animate-fade-in" style={{ marginBottom: 20 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14, flexWrap: 'wrap', gap: 10 }}>
             <div>
-              <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.1rem', margin: 0 }}>
+              <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.1rem', margin: 0 }}>
                 📝 જૂની કસોટી પસંદ કરો (Select Test to Edit)
               </h3>
               <div style={{ color: 'var(--cap-text)', fontSize: '0.78rem' }}>
@@ -7897,7 +7897,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
         <div style={{ marginTop: 24 }}>
           <div style={{ display: 'flex', gap: 12, marginBottom: 14, flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
             <div>
-              <div style={{ color: 'var(--cap-text)', fontSize: '1.05rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 8 }}>
+              <div style={{ color: 'var(--cap-text)', fontSize: '1.05rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
                 📚 બનાવેલી કસોટીઓની યાદી ({existingTests.length} કસોટીઓ)
               </div>
               <div style={{ color: 'var(--cap-text)', fontSize: '0.78rem', marginTop: 2 }}>
@@ -7964,7 +7964,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                       gradient: 'linear-gradient(90deg, #2563eb, #2563eb)',
                       glow: 'rgba(217, 119, 6, 0.35)',
                       badgeBg: 'rgba(217, 119, 6, 0.16)',
-                      badgecolor: 'var(--cap-text)',
+                      badgeColor: 'var(--cap-text)',
                       borderColor: 'rgba(217, 119, 6, 0.4)'
                     };
                   }
@@ -7997,7 +7997,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                       gradient: 'linear-gradient(90deg, #2563eb, #2563eb)',
                       glow: 'rgba(217, 119, 6, 0.35)',
                       badgeBg: 'rgba(217, 119, 6, 0.16)',
-                      badgecolor: 'var(--cap-text)',
+                      badgeColor: 'var(--cap-text)',
                       borderColor: 'rgba(217, 119, 6, 0.4)'
                     };
                   }
@@ -8122,7 +8122,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                       {/* Test Title */}
                       <h3 style={{
                         color: 'var(--cap-text)',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         fontSize: '1.06rem',
                         margin: '2px 0 0 0',
                         lineHeight: 1.35,
@@ -8143,15 +8143,15 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                       }}>
                         <div style={{ textAlign: 'center' }}>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.66rem', fontWeight: 700 }}>પ્રશ્નો</div>
-                          <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.88rem' }}>{t.questions.length}</div>
+                          <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem' }}>{t.questions.length}</div>
                         </div>
                         <div style={{ textAlign: 'center', borderLeft: '1px solid rgba(0, 0, 0, 0.06)', borderRight: '1px solid rgba(0, 0, 0, 0.06)' }}>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.66rem', fontWeight: 700 }}>કુલ ગુણ</div>
-                          <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.88rem' }}>{t.totalMarks}m</div>
+                          <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '0.88rem' }}>{t.totalMarks}m</div>
                         </div>
                         <div style={{ textAlign: 'center' }}>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.66rem', fontWeight: 700 }}>સમય</div>
-                          <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.88rem' }}>
+                          <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem' }}>
                             {t.timeLimit === 0 ? 'No Limit' : t.timeLimit <= 300 ? `${t.timeLimit}s/Q` : `${Math.round(t.timeLimit / 60)}m`}
                           </div>
                         </div>
@@ -8304,7 +8304,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                             }}>
                               <div style={{ flex: 1, minWidth: 0 }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4, flexWrap: 'wrap' }}>
-                                  <span style={{ width: 20, height: 20, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(0, 0, 0, 0.22)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.65rem', fontWeight: 900 }}>
+                                  <span style={{ width: 20, height: 20, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(0, 0, 0, 0.22)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : '#2563eb', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.65rem', fontWeight: 800 }}>
                                     {idx + 1}
                                   </span>
                                   <span style={{
@@ -8886,10 +8886,10 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, gap: 6, flexWrap: 'wrap' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
               <span className="live-dot" style={{ width: 9, height: 9, boxShadow: '0 0 10px #2563eb', flexShrink: 0 }} />
-              <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.86rem' }}>
+              <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '0.86rem' }}>
                 🔴 LIVE TEST:
               </span>
-              <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem' }}>
+              <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem' }}>
                 {activeTestObj.testName}
               </span>
             </div>
@@ -8897,7 +8897,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
             {/* Test Code Badge */}
             <div style={{ display: 'flex', gap: 4, alignItems: 'center' }}>
               {activeTestObj.testList?.map(t => (
-                <span key={t.testCode} style={{ background: 'rgba(45, 73, 59,0.15)', color: 'var(--cap-text)', fontSize: '0.72rem', fontFamily: 'monospace', fontWeight: 900, padding: '2px 6px', borderRadius: 6, border: '1px solid rgba(45, 73, 59,0.3)' }}>
+                <span key={t.testCode} style={{ background: 'rgba(45, 73, 59,0.15)', color: 'var(--cap-text)', fontSize: '0.72rem', fontFamily: 'monospace', fontWeight: 800, padding: '2px 6px', borderRadius: 6, border: '1px solid rgba(45, 73, 59,0.3)' }}>
                   🏷️ {t.testCode}
                 </span>
               ))}
@@ -8911,13 +8911,13 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
 
           {/* Master Stop Live Button (Compact 1-Line) */}
           <button onClick={handleStopAllLive}
-            style={{ width: '100%', background: 'linear-gradient(135deg,#2563eb,#2563eb)', color: 'white', border: 'none', padding: '9px 12px', borderRadius: 8, fontWeight: 900, cursor: 'pointer', fontSize: '0.85rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, fontFamily: 'Hind Vadodara, sans-serif', boxShadow: '0 3px 12px rgba(220,38,38,0.35)', marginBottom: 10 }}>
+            style={{ width: '100%', background: 'linear-gradient(135deg,#2563eb,#2563eb)', color: 'white', border: 'none', padding: '9px 12px', borderRadius: 8, fontWeight: 800, cursor: 'pointer', fontSize: '0.85rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, fontFamily: 'Hind Vadodara, sans-serif', boxShadow: '0 3px 12px rgba(220,38,38,0.35)', marginBottom: 10 }}>
             <Square size={13} fill="white" /> ⏹️ તમામ Live બંધ કરો (Stop All)
           </button>
 
           {/* Active Live Stopwatch (Compact Strip) */}
           <div style={{ textAlign: 'center', padding: '8px 10px', background: 'rgba(0,0,0,0.35)', borderRadius: 10, border: '1px solid rgba(37, 99, 235,0.2)', marginBottom: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>
-            <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#2563eb', fontVariantNumeric: 'tabular-nums', textShadow: '0 0 15px rgba(37, 99, 235,0.4)', lineHeight: 1 }}>
+            <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#2563eb', fontVariantNumeric: 'tabular-nums', textShadow: '0 0 15px rgba(37, 99, 235,0.4)', lineHeight: 1 }}>
               ⏱️ {elapsedStr}
             </div>
             <div style={{ textAlign: 'left' }}>
@@ -8965,7 +8965,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
               display: 'inline-block'
             }} />
             <div>
-              <h3 style={{ margin: 0, color: 'var(--cap-text)', fontSize: '1.05rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <h3 style={{ margin: 0, color: 'var(--cap-text)', fontSize: '1.05rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 6 }}>
                 🔴 લાઈવ પરીક્ષા હોલ મોનિટર <span style={{ fontSize: '0.8rem', color: 'var(--cap-text)', fontWeight: 600 }}>(Live Exam Hall Monitor)</span>
               </h3>
               <p style={{ margin: '2px 0 0 0', color: 'var(--cap-text)', fontSize: '0.74rem' }}>
@@ -9036,7 +9036,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
           }}>
             <div style={{ fontSize: '1.8rem', lineHeight: 1 }}>✍️</div>
             <div>
-              <div style={{ fontSize: '1.4rem', fontWeight: 900, color: '#2563eb' }}>
+              <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#2563eb' }}>
                 {liveMonitorData.activeCount}
               </div>
               <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 700 }}>
@@ -9056,7 +9056,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
           }}>
             <div style={{ fontSize: '1.8rem', lineHeight: 1 }}>✅</div>
             <div>
-              <div style={{ fontSize: '1.4rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+              <div style={{ fontSize: '1.4rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                 {liveMonitorData.completedRecentCount}
               </div>
               <div style={{ fontSize: '0.72rem', color: '#2563eb', fontWeight: 700 }}>
@@ -9106,7 +9106,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                 {/* Student Name & Status Dot */}
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 6 }}>
                   <div>
-                    <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.92rem' }}>
+                    <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.92rem' }}>
                       {student.studentName}
                     </div>
                     <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontFamily: 'monospace' }}>
@@ -9274,7 +9274,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                 border: 'none',
                 padding: '10px 14px',
                 borderRadius: 8,
-                fontWeight: 900,
+                fontWeight: 800,
                 cursor: 'pointer',
                 fontSize: '0.86rem',
                 display: 'flex',
@@ -9452,7 +9452,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                           />
                           <span style={{
                             color: isCurrentLive ? '#2563eb' : 'var(--cap-text)',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             fontSize: '0.88rem',
                             display: 'flex',
                             alignItems: 'center',
@@ -9514,7 +9514,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                           {typeText}
                         </span>
 
-                        <span style={{ marginLeft: 'auto', background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', padding: '3px 8px', borderRadius: 6, fontFamily: 'monospace', fontWeight: 900, border: '1px solid rgba(45, 73, 59,0.3)' }}>
+                        <span style={{ marginLeft: 'auto', background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', padding: '3px 8px', borderRadius: 6, fontFamily: 'monospace', fontWeight: 800, border: '1px solid rgba(45, 73, 59,0.3)' }}>
                           🏷️ {t.testCode}
                         </span>
                       </div>
@@ -9536,7 +9536,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                       )}
 
                       {/* Test Title */}
-                      <h4 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.1rem', margin: '4px 0 10px', lineHeight: 1.35 }}>
+                      <h4 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.1rem', margin: '4px 0 10px', lineHeight: 1.35 }}>
                         {t.testName}
                       </h4>
 
@@ -9555,7 +9555,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                         {/* 1. Questions */}
                         <div style={{ borderRight: '1px solid rgba(0, 0, 0, 0.06)', paddingRight: 2 }}>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 700, lineHeight: 1 }}>પ્રશ્નો</div>
-                          <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.88rem', lineHeight: 1.2, marginTop: 2 }}>
+                          <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem', lineHeight: 1.2, marginTop: 2 }}>
                             {t.questions.length} <span style={{ fontSize: '0.6rem', color: 'var(--cap-text)', fontWeight: 600 }}>({t.mcqCount}M)</span>
                           </div>
                         </div>
@@ -9563,7 +9563,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                         {/* 2. Total Marks */}
                         <div style={{ borderRight: '1px solid rgba(0, 0, 0, 0.06)', paddingRight: 2 }}>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 700, lineHeight: 1 }}>કુલ ગુણ</div>
-                          <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.88rem', lineHeight: 1.2, marginTop: 2 }}>
+                          <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem', lineHeight: 1.2, marginTop: 2 }}>
                             {t.totalMarks}m
                           </div>
                         </div>
@@ -9571,7 +9571,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                         {/* 3. Time */}
                         <div>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 700, lineHeight: 1 }}>સમય</div>
-                          <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.86rem', lineHeight: 1.2, marginTop: 2 }}>
+                          <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.86rem', lineHeight: 1.2, marginTop: 2 }}>
                             {t.timeLimit === 0 ? '♾️ No Limit' : t.timeLimit <= 300 ? `${t.timeLimit}s/Q` : `${Math.round(t.timeLimit / 60)}m`}
                           </div>
                         </div>
@@ -9591,7 +9591,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                           color: 'var(--cap-text)',
                           padding: '10px 12px',
                           borderRadius: 10,
-                          fontWeight: 900,
+                          fontWeight: 800,
                           cursor: 'pointer',
                           fontSize: '0.85rem',
                           display: 'flex',
@@ -9639,7 +9639,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                             color: '#ffffff',
                             padding: '11px 14px',
                             borderRadius: 10,
-                            fontWeight: 900,
+                            fontWeight: 800,
                             cursor: 'pointer',
                             fontSize: '0.92rem',
                             display: 'flex',
@@ -9662,7 +9662,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                             color: 'white',
                             padding: '11px 14px',
                             borderRadius: 10,
-                            fontWeight: 900,
+                            fontWeight: 800,
                             cursor: 'pointer',
                             fontSize: '0.92rem',
                             display: 'flex',
@@ -9683,7 +9683,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
 
                         {/* Top Action Strip of Inline Preview */}
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8, background: 'var(--cap-subtle)', padding: '10px 14px', borderRadius: 10, border: '1px solid rgba(0, 0, 0, 0.06)' }}>
-                          <span style={{ color: '#2563eb', fontSize: '0.9rem', fontWeight: 900, display: 'flex', alignItems: 'center', gap: 6 }}>
+                          <span style={{ color: '#2563eb', fontSize: '0.9rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 6 }}>
                             📋 પ્રશ્નવાર પ્રીવ્યુ & સુધારો ({t.questions.length} પ્રશ્નો):
                           </span>
                           <button onClick={() => setShowAddInPreview(!showAddInPreview)}
@@ -9810,7 +9810,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                                   <div>
                                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, marginBottom: 8, flexWrap: 'wrap' }}>
                                       <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                                        <span style={{ width: 22, height: 22, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : 'var(--cap-text)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 900 }}>
+                                        <span style={{ width: 22, height: 22, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : 'var(--cap-text)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 800 }}>
                                           {i+1}
                                         </span>
                                         <span style={{ background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.2)' : 'rgba(217,119,6,0.2)', color: q.type === 'mcq' ? 'var(--cap-text)' : 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 800, padding: '2px 7px', borderRadius: 6 }}>
@@ -9880,7 +9880,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                                                 <span><strong>({opt})</strong> {optText}</span>
                                                 {isCorrect && (
-                                                  <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.62rem', fontWeight: 900, padding: '1px 5px', borderRadius: 4 }}>
+                                                  <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.62rem', fontWeight: 800, padding: '1px 5px', borderRadius: 4 }}>
                                                     🎯 સાચો જવાબ
                                                   </span>
                                                 )}
@@ -10102,7 +10102,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                   ⏰
                 </div>
                 <div>
-                  <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: 0 }}>
+                  <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: 0 }}>
                     કસોટી શિડ્યુલ અને ઓટો-સમાપ્તિ (Schedule & Auto-End)
                   </h3>
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 600, marginTop: 2 }}>
@@ -10122,7 +10122,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
             <div className="schedule-modal-body" style={{ padding: '16px 20px', maxHeight: '70vh', overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 14 }}>
               {/* Test Info Box */}
               <div style={{ background: 'var(--cap-subtle)', padding: '12px 14px', borderRadius: 12, border: '1px solid rgba(0, 0, 0, 0.06)' }}>
-                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.92rem' }}>
+                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.92rem' }}>
                   {schedulingTest.testName}
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.78rem', marginTop: 4, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
@@ -10133,7 +10133,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                     </span>
                   )}
                   {activeTestCodes.includes(schedulingTest.testCode) && (
-                    <span style={{ background: 'rgba(37, 99, 235,0.2)', color: '#2563eb', padding: '2px 8px', borderRadius: 6, fontWeight: 900, border: '1px solid rgba(37, 99, 235,0.4)', fontSize: '0.72rem' }}>
+                    <span style={{ background: 'rgba(37, 99, 235,0.2)', color: '#2563eb', padding: '2px 8px', borderRadius: 6, fontWeight: 800, border: '1px solid rgba(37, 99, 235,0.4)', fontSize: '0.72rem' }}>
                       🟢 હાલમાં LIVE છે
                     </span>
                   )}
@@ -10146,7 +10146,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
               {/* ── SECTION 1: START SCHEDULE (ક્યારે શરૂ કરવી?) ── */}
               <div style={{ background: 'rgba(245,158,11,0.06)', border: '1.5px solid rgba(245,158,11,0.25)', borderRadius: 12, padding: '13px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
-                  <label style={{ ...darkLbl, margin: 0, color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <label style={{ ...darkLbl, margin: 0, color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                     <span>⏰</span> ૧. પરીક્ષા Live શરૂ કરવાનો સમય (Start Time - વૈકલ્પિક):
                   </label>
                   {scheduleDateTime && (
@@ -10206,7 +10206,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
               {/* ── SECTION 2: AUTO-END SCHEDULE (ક્યારે પૂર્ણ/બંધ કરવી?) ── */}
               <div style={{ background: 'rgba(239,68,68,0.06)', border: '1.5px solid rgba(239,68,68,0.3)', borderRadius: 12, padding: '13px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
-                  <label style={{ ...darkLbl, margin: 0, color: '#2563eb', fontWeight: 900, fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <label style={{ ...darkLbl, margin: 0, color: '#2563eb', fontWeight: 800, fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                     <span>🛑</span> ૨. પરીક્ષા આપમેળે પૂર્ણ / બંધ કરવાનો સમય (Auto End Time):
                   </label>
                   {scheduleEndDateTime && (
@@ -10439,7 +10439,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                     {previewTest.testCode}
                   </span>
                 </div>
-                <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: 0, lineHeight: 1.3 }}>
+                <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: 0, lineHeight: 1.3 }}>
                   {previewTest.testName}
                 </h3>
               </div>
@@ -10510,7 +10510,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 700 }}>📡 સ્થિતિ (Status)</div>
                   <div style={{ marginTop: 2 }}>
                     {activeTestCodes.includes(previewTest.testCode) ? (
-                      <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.78rem', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                      <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '0.78rem', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                         <span className="live-dot" style={{ width: 6, height: 6 }} /> LIVE NOW
                       </span>
                     ) : (
@@ -10646,7 +10646,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                         {/* Question Card Header (Badges + Action Buttons) */}
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8, flexWrap: 'wrap' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-                            <span style={{ width: 22, height: 22, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : 'var(--cap-text)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 900 }}>
+                            <span style={{ width: 22, height: 22, borderRadius: '50%', background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.3)' : 'rgba(217,119,6,0.3)', color: q.type === 'mcq' ? 'var(--cap-text)' : 'var(--cap-text)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 800 }}>
                               {i+1}
                             </span>
                             <span style={{ background: q.type === 'mcq' ? 'rgba(45, 73, 59,0.2)' : 'rgba(217,119,6,0.2)', color: q.type === 'mcq' ? 'var(--cap-text)' : 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 800, padding: '2px 7px', borderRadius: 6 }}>
@@ -10712,7 +10712,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                                         background: isCorrect ? '#2563eb' : 'rgba(0, 0, 0, 0.06)',
                                         color: isCorrect ? 'white' : 'var(--cap-text)',
                                         display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                                        fontSize: '0.72rem', fontWeight: 900, flexShrink: 0, marginTop: 1
+                                        fontSize: '0.72rem', fontWeight: 800, flexShrink: 0, marginTop: 1
                                       }}>
                                         {opt}
                                       </span>
@@ -10721,7 +10721,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                                       </span>
                                     </div>
                                     {isCorrect && (
-                                      <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 900, padding: '2px 7px', borderRadius: 10, flexShrink: 0 }}>
+                                      <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 800, padding: '2px 7px', borderRadius: 10, flexShrink: 0 }}>
                                         ✓ સાચો જવાબ
                                       </span>
                                     )}
@@ -10922,7 +10922,7 @@ function LiveController({ showToast, selectedTestCode, setSelectedTestCode }) {
                   border: 'none',
                   padding: '9px 20px',
                   borderRadius: 8,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   cursor: 'pointer',
                   fontSize: '0.88rem',
                   display: 'flex',
@@ -11629,7 +11629,7 @@ function StudentAnswers({ showToast }) {
         glow: 'rgba(37, 99, 235, 0.45)',
         border: 'rgba(37, 99, 235, 0.4)',
         badgeBg: 'rgba(37, 99, 235, 0.14)',
-        badgecolor: 'var(--cap-text)'
+        badgeColor: 'var(--cap-text)'
       };
     }
     if (s.includes('ગણિત') || s.includes('math')) {
@@ -11669,7 +11669,7 @@ function StudentAnswers({ showToast }) {
         glow: 'rgba(217, 119, 6, 0.45)',
         border: 'rgba(217, 119, 6, 0.4)',
         badgeBg: 'rgba(217, 119, 6, 0.14)',
-        badgecolor: 'var(--cap-text)'
+        badgeColor: 'var(--cap-text)'
       };
     }
     if (s.includes('તર્ક') || s.includes('રીઝનિંગ') || s.includes('reasoning') || s.includes('માનસિક')) {
@@ -11709,7 +11709,7 @@ function StudentAnswers({ showToast }) {
         glow: 'rgba(217, 119, 6, 0.45)',
         border: 'rgba(217, 119, 6, 0.4)',
         badgeBg: 'rgba(217, 119, 6, 0.14)',
-        badgecolor: 'var(--cap-text)'
+        badgeColor: 'var(--cap-text)'
       };
     }
     return {
@@ -11730,7 +11730,7 @@ function StudentAnswers({ showToast }) {
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <span style={{ fontSize: '1.4rem' }}>📝</span>
           <div>
-            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.94rem' }}>
+            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.94rem' }}>
               વિદ્યાર્થી ઉત્તરવહી તપાસણી & સોલ્યુશન રીવ્યુ
             </div>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.76rem', marginTop: 1 }}>
@@ -11811,7 +11811,7 @@ function StudentAnswers({ showToast }) {
                 justifyContent: 'center',
                 cursor: 'pointer',
                 fontSize: '0.75rem',
-                fontWeight: 900
+                fontWeight: 800
               }}>
               ✕
             </button>
@@ -11986,7 +11986,7 @@ function StudentAnswers({ showToast }) {
               pointerEvents: 'none',
               color: 'var(--cap-text)',
               fontSize: '0.75rem',
-              fontWeight: 900
+              fontWeight: 800
             }}>
               ▼
             </span>
@@ -12034,7 +12034,7 @@ function StudentAnswers({ showToast }) {
             searchQuery.trim() ? (
               <div className="glass-card" style={{ padding: '36px 20px', textAlign: 'center' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: 10 }}>🔍</div>
-                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', marginBottom: 6 }}>
+                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', marginBottom: 6 }}>
                   "{searchQuery}" માટે કોઈ પરિણામ મળ્યું નથી
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.84rem', marginBottom: 16 }}>
@@ -12372,7 +12372,7 @@ function StudentAnswers({ showToast }) {
                               padding: '8px 12px',
                               borderRadius: 8,
                               fontSize: '0.78rem',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               cursor: zipExporting[group.testCode] ? 'not-allowed' : 'pointer',
                               display: 'inline-flex',
                               alignItems: 'center',
@@ -12418,7 +12418,7 @@ function StudentAnswers({ showToast }) {
                               padding: '8px 8px',
                               borderRadius: 8,
                               fontSize: '0.76rem',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               cursor: cloudSaving[group.testCode] ? 'not-allowed' : 'pointer',
                               display: 'inline-flex',
                               alignItems: 'center',
@@ -12463,7 +12463,7 @@ function StudentAnswers({ showToast }) {
                               padding: '8px 8px',
                               borderRadius: 8,
                               fontSize: '0.76rem',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               cursor: cloudSaving[group.testCode] ? 'not-allowed' : 'pointer',
                               display: 'inline-flex',
                               alignItems: 'center',
@@ -12508,7 +12508,7 @@ function StudentAnswers({ showToast }) {
                         border: 'none',
                         borderTop: '1px solid rgba(0, 0, 0, 0.12)',
                         color: 'var(--cap-text)',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         fontSize: '0.85rem',
                         cursor: 'pointer',
                         display: 'flex',
@@ -12653,7 +12653,7 @@ function StudentAnswers({ showToast }) {
                                   ? 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)'
                                   : 'var(--cap-subtle)',
                                 color: (sub.leaderboardRank <= 3 || (!sub.leaderboardRank && sIdx <= 2)) ? '#ffffff' : 'var(--cap-text)',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 fontSize: '0.74rem',
                                 padding: '2.5px 9px',
                                 borderRadius: 20,
@@ -12675,7 +12675,7 @@ function StudentAnswers({ showToast }) {
                                 <span style={{
                                   background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                                   color: '#ffffff',
-                                  fontWeight: 900,
+                                  fontWeight: 800,
                                   fontSize: '0.74rem',
                                   padding: '2.5px 9px',
                                   borderRadius: 20,
@@ -12692,7 +12692,7 @@ function StudentAnswers({ showToast }) {
                                 <span style={{
                                   background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                                   color: '#ffffff',
-                                  fontWeight: 900,
+                                  fontWeight: 800,
                                   fontSize: '0.74rem',
                                   padding: '2.5px 9px',
                                   borderRadius: 20,
@@ -12708,7 +12708,7 @@ function StudentAnswers({ showToast }) {
                                 <span style={{
                                   background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                                   color: '#ffffff',
-                                  fontWeight: 900,
+                                  fontWeight: 800,
                                   fontSize: '0.74rem',
                                   padding: '2.5px 9px',
                                   borderRadius: 20,
@@ -12804,7 +12804,7 @@ function StudentAnswers({ showToast }) {
                                 background: 'rgba(245, 158, 11, 0.22)',
                                 color: '#2563eb',
                                 fontSize: '0.72rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 padding: '2px 8px',
                                 borderRadius: 6,
                                 border: '1px solid rgba(245, 158, 11, 0.5)',
@@ -12820,7 +12820,7 @@ function StudentAnswers({ showToast }) {
                                 background: 'rgba(37, 99, 235, 0.2)',
                                 color: '#2563eb',
                                 fontSize: '0.72rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 padding: '2px 8px',
                                 borderRadius: 6,
                                 border: '1px solid rgba(37, 99, 235, 0.45)',
@@ -12954,7 +12954,7 @@ function StudentAnswers({ showToast }) {
                               padding: '7px 14px',
                               borderRadius: 8,
                               fontSize: '0.8rem',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               cursor: 'pointer',
                               display: 'inline-flex',
                               alignItems: 'center',
@@ -13122,15 +13122,15 @@ function StudentAnswers({ showToast }) {
                             {/* Right Column: Grading Inputs + Quick Chips */}
                             <div className="sa-split-grading-box" style={{ background: 'var(--cap-subtle)', padding: '16px 18px', borderRadius: 12, border: '1.5px solid rgba(245,158,11,0.4)' }}>
                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10, flexWrap: 'wrap', gap: 6 }}>
-                                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.92rem' }}>
+                                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.92rem' }}>
                                   ✍️ માર્ક્સ અને શિક્ષક અભિપ્રાય (Marks Entry & Grading):
                                 </div>
                                 {isGraded ? (
-                                  <span style={{ background: 'rgba(37, 99, 235,0.25)', color: '#2563eb', fontSize: '0.74rem', fontWeight: 900, padding: '3px 10px', borderRadius: 8, border: '1.5px solid #2563eb' }}>
+                                  <span style={{ background: 'rgba(37, 99, 235,0.25)', color: '#2563eb', fontSize: '0.74rem', fontWeight: 800, padding: '3px 10px', borderRadius: 8, border: '1.5px solid #2563eb' }}>
                                     ✅ તપાસાઈ ગયેલ છે
                                   </span>
                                 ) : (
-                                  <span style={{ background: 'rgba(245,158,11,0.25)', color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 900, padding: '3px 10px', borderRadius: 8, border: '1.5px solid #2563eb' }}>
+                                  <span style={{ background: 'rgba(245,158,11,0.25)', color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 800, padding: '3px 10px', borderRadius: 8, border: '1.5px solid #2563eb' }}>
                                     ⏳ તપાસવાની બાકી છે
                                   </span>
                                 )}
@@ -13163,7 +13163,7 @@ function StudentAnswers({ showToast }) {
                                         placeholder={`દા.ત. ${targetDescMax}`}
                                         value={gradeMarks[sub.id] !== undefined ? gradeMarks[sub.id] : ''}
                                         onChange={e => setGradeMarks({ ...gradeMarks, [sub.id]: e.target.value })}
-                                        style={{ padding: '10px 12px', fontSize: '0.95rem', fontWeight: 900, color: '#2563eb', width: '100%' }}
+                                        style={{ padding: '10px 12px', fontSize: '0.95rem', fontWeight: 800, color: '#2563eb', width: '100%' }}
                                       />
                                       {/* Quick Marks Presets */}
                                       <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap', marginTop: 7 }}>
@@ -13247,7 +13247,7 @@ function StudentAnswers({ showToast }) {
                               {/* Live Score Breakdown Pill */}
                               <div style={{ background: 'rgba(45, 73, 59,0.12)', padding: '10px 14px', borderRadius: 8, border: '1px solid rgba(45, 73, 59,0.25)', marginBottom: 14, display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
                                 <div style={{ color: 'var(--cap-text)', fontSize: '0.82rem', fontWeight: 700 }}>
-                                  📊 કુલ પરિણામ: MCQ ({mcqVal}) + વર્ણાત્મક ({gradeMarks[sub.id] || 0}) = <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '1rem' }}>{mcqVal + Number(gradeMarks[sub.id] || 0)} / {maxMarks}</span>
+                                  📊 કુલ પરિણામ: MCQ ({mcqVal}) + વર્ણાત્મક ({gradeMarks[sub.id] || 0}) = <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '1rem' }}>{mcqVal + Number(gradeMarks[sub.id] || 0)} / {maxMarks}</span>
                                 </div>
                               </div>
 
@@ -13261,7 +13261,7 @@ function StudentAnswers({ showToast }) {
                                     border: 'none',
                                     padding: '10px 22px',
                                     borderRadius: 8,
-                                    fontWeight: 900,
+                                    fontWeight: 800,
                                     cursor: 'pointer',
                                     fontSize: '0.85rem',
                                     display: 'flex',
@@ -13352,7 +13352,7 @@ function StudentAnswers({ showToast }) {
                           return (
                             <div style={{ marginBottom: 18 }}>
                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
-                                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem', display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem', display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                                   <span>📋 પ્રશ્નવાર જવાબો અને તપાસણી ({displayedRevList.length} પ્રશ્નો):</span>
                                   {sub.status === 'IN_PROGRESS' && (
                                     <span style={{
@@ -13519,17 +13519,17 @@ function StudentAnswers({ showToast }) {
                                     boxShadow: '0 4px 14px rgba(0,0,0,0.25)'
                                   }}>
                                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10, flexWrap: 'wrap', gap: 6 }}>
-                                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 900, fontSize: '0.88rem', color: hasAlerts ? 'var(--cap-text)' : 'var(--cap-text)' }}>
+                                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 800, fontSize: '0.88rem', color: hasAlerts ? 'var(--cap-text)' : 'var(--cap-text)' }}>
                                         <span>🛡️ એન્ટી-ચીટિંગ પ્રોક્ટરિંગ અને સુરક્ષા વિશ્લેષણ (Anti-Cheating & Proctoring)</span>
                                       </div>
                                       <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                                         {suspiciousFast.length > 0 && (
-                                          <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 900, padding: '3px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                                          <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800, padding: '3px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                                             🚨 {suspiciousFast.length} શંકાસ્પદ ઝડપી ઉત્તર!
                                           </span>
                                         )}
                                         {ssCount > 0 && (
-                                          <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 900, padding: '3px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                                          <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800, padding: '3px 8px', borderRadius: 6, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                                             📸 {ssCount} વાર સ્ક્રીનશોટ પ્રયાસ!
                                           </span>
                                         )}
@@ -13539,12 +13539,12 @@ function StudentAnswers({ showToast }) {
                                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: 8 }}>
                                       <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 8, padding: '8px 10px', border: '1px solid rgba(0, 0, 0, 0.06)' }}>
                                         <div style={{ fontSize: '0.7rem', color: 'var(--cap-text)', fontWeight: 700 }}>⏱️ કુલ લીધેલ સમય:</div>
-                                        <div style={{ fontSize: '0.88rem', color: 'var(--cap-text)', fontWeight: 900, marginTop: 2 }}>{fmtTime(totalSec)}</div>
+                                        <div style={{ fontSize: '0.88rem', color: 'var(--cap-text)', fontWeight: 800, marginTop: 2 }}>{fmtTime(totalSec)}</div>
                                       </div>
 
                                       <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 8, padding: '8px 10px', border: '1px solid rgba(0, 0, 0, 0.06)' }}>
                                         <div style={{ fontSize: '0.7rem', color: 'var(--cap-text)', fontWeight: 700 }}>⚡ સરેરાશ પ્રતિ પ્રશ્ન:</div>
-                                        <div style={{ fontSize: '0.88rem', color: 'var(--cap-text)', fontWeight: 900, marginTop: 2 }}>{fmtTime(avgSec)}</div>
+                                        <div style={{ fontSize: '0.88rem', color: 'var(--cap-text)', fontWeight: 800, marginTop: 2 }}>{fmtTime(avgSec)}</div>
                                       </div>
 
                                       <div style={{
@@ -13556,7 +13556,7 @@ function StudentAnswers({ showToast }) {
                                         <div style={{ fontSize: '0.7rem', color: suspiciousFast.length > 0 ? 'var(--cap-text)' : 'var(--cap-text)', fontWeight: 700 }}>
                                           🚨 શંકાસ્પદ ઝડપ (&lt; 4s):
                                         </div>
-                                        <div style={{ fontSize: '0.88rem', color: suspiciousFast.length > 0 ? '#2563eb' : '#2563eb', fontWeight: 900, marginTop: 2 }}>
+                                        <div style={{ fontSize: '0.88rem', color: suspiciousFast.length > 0 ? '#2563eb' : '#2563eb', fontWeight: 800, marginTop: 2 }}>
                                           {suspiciousFast.length > 0 ? `${suspiciousFast.length} પ્રશ્ન (અતિ ઝડપી)` : '0 (સ્વાભાવિક ગતિ)'}
                                         </div>
                                       </div>
@@ -13570,7 +13570,7 @@ function StudentAnswers({ showToast }) {
                                         <div style={{ fontSize: '0.7rem', color: tabSwitches > 0 ? 'var(--cap-text)' : 'var(--cap-text)', fontWeight: 700 }}>
                                           📱 સ્ક્રીન સ્વિચ:
                                         </div>
-                                        <div style={{ fontSize: '0.88rem', color: tabSwitches > 0 ? '#2563eb' : '#2563eb', fontWeight: 900, marginTop: 2 }}>
+                                        <div style={{ fontSize: '0.88rem', color: tabSwitches > 0 ? '#2563eb' : '#2563eb', fontWeight: 800, marginTop: 2 }}>
                                           {tabSwitches > 0 ? `${tabSwitches} વાર સ્વિચ કર્યું` : 'કોઈ સ્વિચ નહીં'}
                                         </div>
                                       </div>
@@ -13584,7 +13584,7 @@ function StudentAnswers({ showToast }) {
                                         <div style={{ fontSize: '0.7rem', color: ssCount > 0 ? 'var(--cap-text)' : 'var(--cap-text)', fontWeight: 700 }}>
                                           📸 સ્ક્રીનશોટ પ્રયાસ:
                                         </div>
-                                        <div style={{ fontSize: '0.88rem', color: ssCount > 0 ? '#2563eb' : '#2563eb', fontWeight: 900, marginTop: 2 }}>
+                                        <div style={{ fontSize: '0.88rem', color: ssCount > 0 ? '#2563eb' : '#2563eb', fontWeight: 800, marginTop: 2 }}>
                                           {ssCount > 0 ? `${ssCount} વાર ${ssQText ? `(${ssQText})` : ''}` : 'કોઈ પ્રયાસ નહીં'}
                                         </div>
                                       </div>
@@ -13650,7 +13650,7 @@ function StudentAnswers({ showToast }) {
                                               width: 26, height: 26, borderRadius: '50%',
                                               background: isStudentCurrentQ ? '#2563eb' : (isMCQ ? (effectiveCorrect ? '#059669' : (studentAns ? '#E10B05' : '#64748b')) : '#7466F6'),
                                               color: 'white', display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                                              fontSize: '0.78rem', fontWeight: 900, flexShrink: 0
+                                              fontSize: '0.78rem', fontWeight: 800, flexShrink: 0
                                             }}>
                                               {curSeqOrder === 'STUDENT' ? (item.studentSeq || (qIdx + 1)) : ((item.masterOrderIndex !== null && item.masterOrderIndex !== undefined) ? item.masterOrderIndex + 1 : (qIdx + 1))}
                                             </span>
@@ -13667,7 +13667,7 @@ function StudentAnswers({ showToast }) {
                                                     </span>
                                                   )}
                                                   {isStudentCurrentQ && (
-                                                    <span style={{ color: '#2563eb', fontSize: '0.7rem', marginLeft: 6, fontWeight: 900, background: 'rgba(37, 99, 235,0.22)', padding: '2px 7px', borderRadius: 5, border: '1px solid rgba(37, 99, 235,0.45)' }}>
+                                                    <span style={{ color: '#2563eb', fontSize: '0.7rem', marginLeft: 6, fontWeight: 800, background: 'rgba(37, 99, 235,0.22)', padding: '2px 7px', borderRadius: 5, border: '1px solid rgba(37, 99, 235,0.45)' }}>
                                                       🔴 Live સવાલ
                                                     </span>
                                                   )}
@@ -13694,11 +13694,11 @@ function StudentAnswers({ showToast }) {
                                       <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
                                         {isMCQ ? (
                                           effectiveCorrect ? (
-                                            <span style={{ background: 'rgba(37, 99, 235,0.2)', color: '#2563eb', fontSize: '0.72rem', fontWeight: 900, padding: '3px 8px', borderRadius: 6, border: '1px solid rgba(37, 99, 235,0.4)', whiteSpace: 'nowrap' }}>
+                                            <span style={{ background: 'rgba(37, 99, 235,0.2)', color: '#2563eb', fontSize: '0.72rem', fontWeight: 800, padding: '3px 8px', borderRadius: 6, border: '1px solid rgba(37, 99, 235,0.4)', whiteSpace: 'nowrap' }}>
                                               ✓ સાચો જવાબ (+{q.marks || 1}m)
                                             </span>
                                           ) : studentAns ? (
-                                            <span style={{ background: 'rgba(239,68,68,0.2)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 900, padding: '3px 8px', borderRadius: 6, border: '1px solid rgba(239,68,68,0.4)', whiteSpace: 'nowrap' }}>
+                                            <span style={{ background: 'rgba(239,68,68,0.2)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800, padding: '3px 8px', borderRadius: 6, border: '1px solid rgba(239,68,68,0.4)', whiteSpace: 'nowrap' }}>
                                               ✗ ખોટો જવાબ (0m)
                                             </span>
                                           ) : (
@@ -13726,7 +13726,7 @@ function StudentAnswers({ showToast }) {
                                               padding: '4px 9px',
                                               borderRadius: 6,
                                               fontSize: '0.72rem',
-                                              fontWeight: 900,
+                                              fontWeight: 800,
                                               cursor: 'pointer',
                                               display: 'inline-flex',
                                               alignItems: 'center',
@@ -13902,7 +13902,7 @@ function StudentAnswers({ showToast }) {
                                                     background: isRightOpt ? '#2563eb' : (isStudentChoice ? '#2563eb' : 'rgba(0, 0, 0, 0.06)'),
                                                     color: (isRightOpt || isStudentChoice) ? 'white' : 'var(--cap-text)',
                                                     display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                                                    fontSize: '0.72rem', fontWeight: 900, flexShrink: 0, marginTop: 1
+                                                    fontSize: '0.72rem', fontWeight: 800, flexShrink: 0, marginTop: 1
                                                   }}>
                                                     {optKey}
                                                   </span>
@@ -13913,17 +13913,17 @@ function StudentAnswers({ showToast }) {
 
                                                 <div style={{ display: 'flex', gap: 4, alignItems: 'center', flexWrap: 'wrap' }}>
                                                   {isRightOpt && (
-                                                    <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
+                                                    <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
                                                       🎯 સાચો જવાબ
                                                     </span>
                                                   )}
                                                   {isStudentChoice && !isRightOpt && (
-                                                    <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
+                                                    <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
                                                       ✗ વિદ્યાર્થીનો જવાબ
                                                     </span>
                                                   )}
                                                   {isStudentChoice && isRightOpt && (
-                                                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 900, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
+                                                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.68rem', fontWeight: 800, padding: '2px 8px', borderRadius: 4, whiteSpace: 'nowrap' }}>
                                                       ✓ વિદ્યાર્થીનો જવાબ
                                                     </span>
                                                   )}
@@ -13969,7 +13969,7 @@ function StudentAnswers({ showToast }) {
                                                     background: isSelectedKey ? '#2563eb' : 'rgba(0, 0, 0, 0.06)',
                                                     color: isSelectedKey ? 'var(--cap-text)' : 'var(--cap-text)',
                                                     border: isSelectedKey ? '1.5px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.12)',
-                                                    fontWeight: 900,
+                                                    fontWeight: 800,
                                                     fontSize: '0.74rem',
                                                     padding: '3px 9px',
                                                     borderRadius: 5,
@@ -13994,7 +13994,7 @@ function StudentAnswers({ showToast }) {
                                               border: 'none',
                                               padding: '4px 12px',
                                               borderRadius: 6,
-                                              fontWeight: 900,
+                                              fontWeight: 800,
                                               fontSize: '0.74rem',
                                               cursor: 'pointer',
                                               display: 'inline-flex',
@@ -14162,7 +14162,7 @@ function StudentAnswers({ showToast }) {
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                   <span style={{ fontSize: '1.3rem' }}>📝</span>
-                  <h3 style={{ color: 'var(--cap-text)', fontSize: '1.15rem', fontWeight: 900, margin: 0, fontFamily: 'Hind Vadodara, sans-serif' }}>
+                  <h3 style={{ color: 'var(--cap-text)', fontSize: '1.15rem', fontWeight: 800, margin: 0, fontFamily: 'Hind Vadodara, sans-serif' }}>
                     {masterTestModal.testName || 'કસોટી'}
                   </h3>
                   <span style={{ background: 'rgba(45, 73, 59,0.3)', color: '#2563eb', fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6, border: '1px solid rgba(45, 73, 59,0.4)' }}>
@@ -14194,7 +14194,7 @@ function StudentAnswers({ showToast }) {
                   alignItems: 'center',
                   justifyContent: 'center',
                   fontSize: '1rem',
-                  fontWeight: 900
+                  fontWeight: 800
                 }}
               >
                 ✕
@@ -14214,7 +14214,7 @@ function StudentAnswers({ showToast }) {
                     <div style={{ background: 'rgba(37, 99, 235,0.15)', border: '1.5px solid rgba(37, 99, 235,0.4)', borderRadius: 12, padding: '14px 16px', display: 'flex', alignItems: 'center', gap: 10, animation: 'fadeIn 0.25s ease' }}>
                       <span style={{ fontSize: '1.5rem' }}>🎉</span>
                       <div>
-                        <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.92rem' }}>
+                        <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '0.92rem' }}>
                           Answer Key સફળતાપૂર્વક સાચવાઈ ગઈ છે!
                         </div>
                         <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', marginTop: 2 }}>
@@ -14245,7 +14245,7 @@ function StudentAnswers({ showToast }) {
                       {/* Top Header */}
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, flexWrap: 'wrap', gap: 6 }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                          <span style={{ width: 24, height: 24, borderRadius: '50%', background: isChanged ? '#2563eb' : '#64748b', color: 'white', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.75rem', fontWeight: 900 }}>
+                          <span style={{ width: 24, height: 24, borderRadius: '50%', background: isChanged ? '#2563eb' : '#64748b', color: 'white', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.75rem', fontWeight: 800 }}>
                             {qIdx + 1}
                           </span>
                           <span style={{ color: 'var(--cap-text)', fontSize: '0.8rem', fontWeight: 800 }}>
@@ -14254,7 +14254,7 @@ function StudentAnswers({ showToast }) {
                         </div>
 
                         {isChanged && (
-                          <span style={{ background: 'rgba(37, 99, 235,0.2)', color: '#2563eb', fontSize: '0.72rem', fontWeight: 900, padding: '2px 8px', borderRadius: 6, border: '1px solid rgba(37, 99, 235,0.4)' }}>
+                          <span style={{ background: 'rgba(37, 99, 235,0.2)', color: '#2563eb', fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6, border: '1px solid rgba(37, 99, 235,0.4)' }}>
                             ✏️ નવો જવાબ: ({currentSelectedKey}) [મૂળ: ({q.correctOpt})]
                           </span>
                         )}
@@ -14308,7 +14308,7 @@ function StudentAnswers({ showToast }) {
                                     <strong>({optKey})</strong> {optText}
                                   </span>
                                   {isThisKey && (
-                                    <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 900, padding: '2px 6px', borderRadius: 4 }}>
+                                    <span style={{ background: '#2563eb', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 800, padding: '2px 6px', borderRadius: 4 }}>
                                       ✓ સાચો જવાબ
                                     </span>
                                   )}
@@ -14349,7 +14349,7 @@ function StudentAnswers({ showToast }) {
                                     border: isSel ? '1.5px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.12)',
                                     padding: '4px 12px',
                                     borderRadius: 6,
-                                    fontWeight: 900,
+                                    fontWeight: 800,
                                     fontSize: '0.8rem',
                                     cursor: 'pointer',
                                     transition: 'all 0.15s'
@@ -14412,7 +14412,7 @@ function StudentAnswers({ showToast }) {
                     border: 'none',
                     padding: '8px 22px',
                     borderRadius: 8,
-                    fontWeight: 900,
+                    fontWeight: 800,
                     fontSize: '0.88rem',
                     cursor: 'pointer',
                     display: 'flex',
@@ -14472,7 +14472,7 @@ function StudentAnswers({ showToast }) {
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                 <span style={{ fontSize: '1.5rem' }}>🔓</span>
                 <div>
-                  <h3 style={{ color: 'var(--cap-text)', margin: 0, fontSize: '1.05rem', fontWeight: 900 }}>
+                  <h3 style={{ color: 'var(--cap-text)', margin: 0, fontSize: '1.05rem', fontWeight: 800 }}>
                     વિદ્યાર્થીને કસોટી Access આપો
                   </h3>
                   <p style={{ color: 'var(--cap-text)', margin: 0, fontSize: '0.74rem' }}>
@@ -14559,7 +14559,7 @@ function StudentAnswers({ showToast }) {
                 >
                   <span style={{ fontSize: '1.8rem' }}>▶️</span>
                   <div>
-                    <div style={{ fontSize: '0.95rem', fontWeight: 900 }}>
+                    <div style={{ fontSize: '0.95rem', fontWeight: 800 }}>
                       Resume (જ્યાંથી અટક્યા હતા ત્યાંથી ચાલુ રાખો)
                     </div>
                     <div style={{ fontSize: '0.75rem', color: 'var(--cap-text)', marginTop: 2 }}>
@@ -14590,7 +14590,7 @@ function StudentAnswers({ showToast }) {
                 >
                   <span style={{ fontSize: '1.8rem' }}>🔄</span>
                   <div>
-                    <div style={{ fontSize: '0.95rem', fontWeight: 900 }}>
+                    <div style={{ fontSize: '0.95rem', fontWeight: 800 }}>
                       Fresh Restart (શરૂઆતથી નવેસરથી આપવા દો)
                     </div>
                     <div style={{ fontSize: '0.75rem', color: 'var(--cap-text)', marginTop: 2 }}>
@@ -15063,7 +15063,7 @@ function StudentLogins({ showToast }) {
             padding: '2px 8px',
             borderRadius: 12,
             fontSize: '0.72rem',
-            fontWeight: 900
+            fontWeight: 800
           }}>
             {students.length}
           </span>
@@ -15085,7 +15085,7 @@ function StudentLogins({ showToast }) {
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: 0.5 }}>
                     કુલ રજીસ્ટર્ડ વિદ્યાર્થીઓ
                   </div>
-                  <div style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--cap-text)', marginTop: 2 }}>
+                  <div style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--cap-text)', marginTop: 2 }}>
                     <CountUp target={totalStudents} />
                   </div>
                 </div>
@@ -15106,7 +15106,7 @@ function StudentLogins({ showToast }) {
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: 0.5 }}>
                     આજે સક્રિય વિદ્યાર્થીઓ
                   </div>
-                  <div style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--cap-text)', marginTop: 2 }}>
+                  <div style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--cap-text)', marginTop: 2 }}>
                     <CountUp target={activeTodayCount} />
                   </div>
                 </div>
@@ -15127,7 +15127,7 @@ function StudentLogins({ showToast }) {
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: 0.5 }}>
                     કુલ કસોટી પ્રયાસો (Attempts)
                   </div>
-                  <div style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--cap-text)', marginTop: 2 }}>
+                  <div style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--cap-text)', marginTop: 2 }}>
                     <CountUp target={totalSubmissionsCount} />
                   </div>
                 </div>
@@ -15157,7 +15157,7 @@ function StudentLogins({ showToast }) {
                 </span>
                 <span style={{
                   background: waBridge.isPaused ? '#64748b' : waBridge.status === 'CONNECTED' ? '#059669' : waBridge.status === 'SCAN_QR' ? '#2563eb' : '#E10B05',
-                  color: 'white', padding: '2px 8px', borderRadius: 6, fontWeight: 900, fontSize: '0.7rem'
+                  color: 'white', padding: '2px 8px', borderRadius: 6, fontWeight: 800, fontSize: '0.7rem'
                 }}>
                   {waBridge.isPaused ? '⏸️ PAUSED (OFF)' : waBridge.status === 'CONNECTED' ? `✓ CONNECTED (${waBridge.connectedCount || 1}/${waBridge.totalSlots || 3} પુલ)` : waBridge.status === 'SCAN_QR' ? '📱 SCAN QR' : '⚠️ DISCONNECTED'}
                 </span>
@@ -15185,7 +15185,7 @@ function StudentLogins({ showToast }) {
                     padding: '7px 11px',
                     borderRadius: 8,
                     fontSize: '0.74rem',
-                    fontWeight: 900,
+                    fontWeight: 800,
                     cursor: isTogglingWa ? 'wait' : 'pointer',
                     display: 'flex',
                     alignItems: 'center',
@@ -15312,7 +15312,7 @@ function StudentLogins({ showToast }) {
           <div className="sl-quick-panel">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
               <div>
-                <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.92rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+                <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.92rem', display: 'flex', alignItems: 'center', gap: 6 }}>
                   <Zap size={16} /> ⚡ ત્વરિત સહાયતા & અનબ્લોક પેનલ (Quick Master Access & Unblock)
                 </div>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.76rem', marginTop: 2 }}>
@@ -15343,7 +15343,7 @@ function StudentLogins({ showToast }) {
                 <KeyRound size={14} />
                 <span>🔑 લાઇવ OTP મોનિટર</span>
                 {liveOtps.length > 0 && (
-                  <span style={{ background: '#2563eb', color: 'var(--cap-text)', padding: '1px 6px', borderRadius: 10, fontSize: '0.68rem', fontWeight: 900 }}>
+                  <span style={{ background: '#2563eb', color: 'var(--cap-text)', padding: '1px 6px', borderRadius: 10, fontSize: '0.68rem', fontWeight: 800 }}>
                     {liveOtps.length}
                   </span>
                 )}
@@ -15388,7 +15388,7 @@ function StudentLogins({ showToast }) {
                   border: 'none',
                   padding: '0 16px',
                   borderRadius: 10,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: '0.8rem',
                   cursor: 'pointer',
                   fontFamily: 'Hind Vadodara, sans-serif',
@@ -15415,7 +15415,7 @@ function StudentLogins({ showToast }) {
                   border: '1.5px solid rgba(45, 73, 59, 0.45)',
                   padding: '0 14px',
                   borderRadius: 10,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: '0.8rem',
                   cursor: 'pointer',
                   fontFamily: 'Hind Vadodara, sans-serif',
@@ -15436,10 +15436,10 @@ function StudentLogins({ showToast }) {
             <div className="upload-modal-overlay" onClick={() => setShowWaModal(false)}>
               <div className="glass-card animate-fade-in" onClick={e => e.stopPropagation()} style={{ maxWidth: 440, width: '100%', padding: 26, textAlign: 'center', background: 'var(--cap-subtle)', border: '2px solid #2563eb', borderRadius: 22, boxShadow: '0 25px 70px rgba(0,0,0,0.85)' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
-                  <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.15rem', display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.15rem', display: 'flex', alignItems: 'center', gap: 8 }}>
                     💬 WhatsApp Auto-Bridge
                   </div>
-                  <button onClick={() => setShowWaModal(false)} style={{ background: 'none', border: 'none', color: 'var(--cap-text)', fontSize: '1.2rem', cursor: 'pointer', fontWeight: 900 }}>✕</button>
+                  <button onClick={() => setShowWaModal(false)} style={{ background: 'none', border: 'none', color: 'var(--cap-text)', fontSize: '1.2rem', cursor: 'pointer', fontWeight: 800 }}>✕</button>
                 </div>
 
                 <p style={{ color: 'var(--cap-text)', fontSize: '0.84rem', margin: '0 0 16px', lineHeight: 1.45 }}>
@@ -15472,11 +15472,11 @@ function StudentLogins({ showToast }) {
           {showLiveOtps && (
             <div className="glass-card animate-fade-in" style={{ padding: 16, marginBottom: 20, border: '1.5px solid rgba(45, 73, 59, 0.6)', background: 'linear-gradient(135deg, rgba(30, 27, 75, 0.85) 0%, rgba(255, 255, 255, 0.78) 100%)', borderRadius: 16 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                <div style={{ fontWeight: 900, color: 'var(--cap-text)', fontSize: '0.92rem', display: 'flex', alignItems: 'center', gap: 8 }}>
+                <div style={{ fontWeight: 800, color: 'var(--cap-text)', fontSize: '0.92rem', display: 'flex', alignItems: 'center', gap: 8 }}>
                   <span className="sa-radar-pulse" style={{ background: '#2563eb' }} />
                   🔑 તાજેતરમાં મોકલાયેલા Live OTPs (છેલ્લી 15 મિનિટ):
                 </div>
-                <button onClick={() => setShowLiveOtps(false)} style={{ background: 'none', border: 'none', color: 'var(--cap-text)', cursor: 'pointer', fontSize: '1.1rem', fontWeight: 900 }}>✕</button>
+                <button onClick={() => setShowLiveOtps(false)} style={{ background: 'none', border: 'none', color: 'var(--cap-text)', cursor: 'pointer', fontSize: '1.1rem', fontWeight: 800 }}>✕</button>
               </div>
               {liveOtps.length === 0 ? (
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.8rem', fontStyle: 'italic', padding: '10px 0' }}>
@@ -15501,7 +15501,7 @@ function StudentLogins({ showToast }) {
                           color: 'white',
                           padding: '4px 10px',
                           borderRadius: 8,
-                          fontWeight: 900,
+                          fontWeight: 800,
                           fontSize: '0.95rem',
                           letterSpacing: 1.5,
                           cursor: 'pointer',
@@ -15553,7 +15553,7 @@ function StudentLogins({ showToast }) {
                       color: 'var(--cap-text)',
                       cursor: 'pointer',
                       fontSize: '0.9rem',
-                      fontWeight: 900
+                      fontWeight: 800
                     }}
                   >
                     ✕
@@ -15763,7 +15763,7 @@ function StudentLogins({ showToast }) {
                             >
                               {isCopied ? <Check size={12} /> : <Copy size={12} />}
                               <span>{s.mobile}</span>
-                              {isCopied && <span style={{ fontSize: '0.68rem', fontWeight: 900 }}>(કૉપી થયું!)</span>}
+                              {isCopied && <span style={{ fontSize: '0.68rem', fontWeight: 800 }}>(કૉપી થયું!)</span>}
                             </button>
 
                             <span style={{ color: 'var(--cap-text)', fontSize: '0.72rem' }}>•</span>
@@ -15784,7 +15784,7 @@ function StudentLogins({ showToast }) {
                             padding: '4px 10px',
                             borderRadius: 14,
                             fontSize: '0.72rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             display: 'flex',
                             alignItems: 'center',
                             gap: 4,
@@ -16409,7 +16409,7 @@ ${topperList}
             👑
           </div>
           <div>
-            <h2 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.15rem', margin: 0, letterSpacing: '0.2px' }}>
+            <h2 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.15rem', margin: 0, letterSpacing: '0.2px' }}>
               ત્રિનેત્ર સુપર લીડરબોર્ડ (Toppers Stage)
             </h2>
             <p style={{ color: 'var(--cap-text)', fontSize: '0.78rem', margin: '3px 0 0' }}>
@@ -16446,7 +16446,7 @@ ${topperList}
               border: 'none',
               padding: '8px 16px',
               borderRadius: 10,
-              fontWeight: 900,
+              fontWeight: 800,
               fontSize: '0.82rem',
               cursor: 'pointer',
               display: 'inline-flex',
@@ -16478,7 +16478,7 @@ ${topperList}
               border: '1.5px solid #2563eb',
               padding: '8px 16px',
               borderRadius: 10,
-              fontWeight: 900,
+              fontWeight: 800,
               fontSize: '0.82rem',
               cursor: 'pointer',
               display: 'inline-flex',
@@ -16508,7 +16508,7 @@ ${topperList}
           <button
             onClick={() => setSelectedGroupKey('ALL')}
             style={{
-              padding: '7px 14px', borderRadius: 20, fontWeight: 900, fontSize: '0.78rem', cursor: 'pointer', whiteSpace: 'nowrap', flexShrink: 0,
+              padding: '7px 14px', borderRadius: 20, fontWeight: 800, fontSize: '0.78rem', cursor: 'pointer', whiteSpace: 'nowrap', flexShrink: 0,
               border: selectedGroupKey === 'ALL' ? '2px solid #2563eb' : '1px solid rgba(0, 0, 0, 0.12)',
               background: selectedGroupKey === 'ALL' ? 'linear-gradient(135deg, #2563eb, #2563eb)' : 'rgba(0, 0, 0, 0.06)',
               color: selectedGroupKey === 'ALL' ? 'white' : 'var(--cap-text)',
@@ -16534,7 +16534,7 @@ ${topperList}
                 }}
               >
                 <span>📝 {group.testName}</span>
-                <span style={{ background: isSel ? '#ffffff' : 'rgba(0, 0, 0, 0.12)', color: isSel ? 'rgba(255, 255, 255, 0.78)' : 'var(--cap-text)', padding: '1px 6px', borderRadius: 10, fontSize: '0.68rem', fontWeight: 900 }}>
+                <span style={{ background: isSel ? '#ffffff' : 'rgba(0, 0, 0, 0.12)', color: isSel ? 'rgba(255, 255, 255, 0.78)' : 'var(--cap-text)', padding: '1px 6px', borderRadius: 10, fontSize: '0.68rem', fontWeight: 800 }}>
                   {group.studentsCount}
                 </span>
               </button>
@@ -16560,7 +16560,7 @@ ${topperList}
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--cap-text)' }}>
               <span style={{ fontSize: '1.3rem' }}>👑</span>
               <div>
-                <span style={{ fontSize: '0.84rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                <span style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                   શિક્ષક દ્વારા નિયુક્ત લીડર (Manual Override):
                 </span>{' '}
                 <span style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--cap-text)' }}>
@@ -16603,7 +16603,7 @@ ${topperList}
             background: m.g, border: '1px solid rgba(0, 0, 0, 0.06)',
             borderRadius: 14, padding: '12px 14px', textAlign: 'center'
           }}>
-            <div style={{ color: m.c, fontWeight: 900, fontSize: '1.25rem', lineHeight: 1.2 }}>
+            <div style={{ color: m.c, fontWeight: 800, fontSize: '1.25rem', lineHeight: 1.2 }}>
               {m.v}
             </div>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem', marginTop: 4, fontWeight: 700 }}>
@@ -16639,7 +16639,7 @@ ${topperList}
             <span style={{
               background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
               color: 'white', padding: '6px 18px', borderRadius: 20,
-              fontSize: '0.8rem', fontWeight: 900, letterSpacing: '0.4px',
+              fontSize: '0.8rem', fontWeight: 800, letterSpacing: '0.4px',
               boxShadow: '0 4px 14px rgba(245,158,11,0.4)',
               display: 'inline-flex', alignItems: 'center', gap: 6
             }}>
@@ -16667,7 +16667,7 @@ ${topperList}
                     <span style={{ position: 'absolute', top: -14, left: '50%', transform: 'translateX(-50%)', fontSize: '1.4rem' }}>🥈</span>
                     <Avatar name={top2.student?.name} size={50} />
                   </div>
-                  <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.86rem', textAlign: 'center', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+                  <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.86rem', textAlign: 'center', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
                     <span title={top2.student?.name}>{top2.student?.name}</span>
                     <button
                       type="button"
@@ -16682,7 +16682,7 @@ ${topperList}
                       ✏️
                     </button>
                   </div>
-                  <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.1rem', margin: '2px 0' }}>
+                  <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.1rem', margin: '2px 0' }}>
                     {top2.score} <span style={{ fontSize: '0.7rem', color: 'var(--cap-text)' }}>/{top2.totalMarks}</span>
                   </div>
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800 }}>
@@ -16728,7 +16728,7 @@ ${topperList}
                 gap: 4
               }}>
                 <span style={{ fontSize: '1.8rem', lineHeight: 1 }}>🥈</span>
-                <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.9rem' }}>૨જો રેન્ક</span>
+                <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.9rem' }}>૨જો રેન્ક</span>
                 <span style={{ color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 700 }}>SILVER</span>
               </div>
             </div>
@@ -16750,7 +16750,7 @@ ${topperList}
                       <Avatar name={top1.student?.name} size={64} />
                     </div>
                   </div>
-                  <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.96rem', textAlign: 'center', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+                  <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.96rem', textAlign: 'center', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
                     <span title={top1.student?.name}>{top1.student?.name}</span>
                     <button
                       type="button"
@@ -16765,10 +16765,10 @@ ${topperList}
                       ✏️
                     </button>
                   </div>
-                  <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.35rem', margin: '2px 0' }}>
+                  <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.35rem', margin: '2px 0' }}>
                     {top1.score} <span style={{ fontSize: '0.75rem', color: 'var(--cap-text)' }}>/{top1.totalMarks}</span>
                   </div>
-                  <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 900 }}>
+                  <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 800 }}>
                     ⭐ {top1.pct}% • {top1.accuracy}% Acc
                   </div>
                   {top1.isTied && (
@@ -16783,7 +16783,7 @@ ${topperList}
                       rel="noreferrer"
                       style={{
                         marginTop: 6, background: 'linear-gradient(135deg, #2563eb, #2563eb)',
-                        color: 'white', padding: '4px 10px', borderRadius: 6, fontSize: '0.72rem', fontWeight: 900,
+                        color: 'white', padding: '4px 10px', borderRadius: 6, fontSize: '0.72rem', fontWeight: 800,
                         textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 4,
                         boxShadow: '0 2px 10px rgba(37, 99, 235,0.4)'
                       }}
@@ -16810,10 +16810,10 @@ ${topperList}
                 gap: 5
               }}>
                 <span style={{ fontSize: '2.4rem', lineHeight: 1 }}>🥇</span>
-                <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1rem', textShadow: '0 2px 4px rgba(0,0,0,0.4)' }}>
+                <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1rem', textShadow: '0 2px 4px rgba(0,0,0,0.4)' }}>
                   ૧મો રેન્ક
                 </span>
-                <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 900, padding: '2px 8px', borderRadius: 10 }}>
+                <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 800, padding: '2px 8px', borderRadius: 10 }}>
                   👑 GOLD TOPPER
                 </span>
               </div>
@@ -16827,7 +16827,7 @@ ${topperList}
                     <span style={{ position: 'absolute', top: -14, left: '50%', transform: 'translateX(-50%)', fontSize: '1.4rem' }}>🥉</span>
                     <Avatar name={top3.student?.name} size={46} />
                   </div>
-                  <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.84rem', textAlign: 'center', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+                  <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.84rem', textAlign: 'center', width: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
                     <span title={top3.student?.name}>{top3.student?.name}</span>
                     <button
                       type="button"
@@ -16842,7 +16842,7 @@ ${topperList}
                       ✏️
                     </button>
                   </div>
-                  <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.05rem', margin: '2px 0' }}>
+                  <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.05rem', margin: '2px 0' }}>
                     {top3.score} <span style={{ fontSize: '0.7rem', color: 'var(--cap-text)' }}>/{top3.totalMarks}</span>
                   </div>
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800 }}>
@@ -16888,7 +16888,7 @@ ${topperList}
                 gap: 4
               }}>
                 <span style={{ fontSize: '1.6rem', lineHeight: 1 }}>🥉</span>
-                <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.85rem' }}>૩જો રેન્ક</span>
+                <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.85rem' }}>૩જો રેન્ક</span>
                 <span style={{ color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 700 }}>BRONZE</span>
               </div>
             </div>
@@ -16999,7 +16999,7 @@ ${topperList}
                     border: `1.5px solid ${rankColor}`,
                     color: rankColor,
                     display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontWeight: 900, fontSize: isTopper ? '1.1rem' : '0.84rem',
+                    fontWeight: 800, fontSize: isTopper ? '1.1rem' : '0.84rem',
                     flexShrink: 0
                   }}>
                     {rankMedal}
@@ -17056,7 +17056,7 @@ ${topperList}
                   {/* Score & Progress */}
                   <div style={{ minWidth: 100, textAlign: 'right' }}>
                     <div style={{
-                      fontWeight: 900,
+                      fontWeight: 800,
                       fontSize: '0.98rem',
                       color: s.pct >= 60 ? '#2563eb' : s.pct >= 40 ? '#2563eb' : '#2563eb'
                     }}>
@@ -17111,7 +17111,7 @@ ${topperList}
                         borderRadius: 6,
                         padding: '0 4px',
                         fontSize: '0.76rem',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         textAlign: 'center',
                         outline: 'none',
                         boxSizing: 'border-box'
@@ -17128,7 +17128,7 @@ ${topperList}
                         padding: '4px 8px',
                         borderRadius: 6,
                         fontSize: '0.7rem',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         cursor: 'pointer',
                         fontFamily: 'Hind Vadodara, sans-serif',
                         whiteSpace: 'nowrap',
@@ -17153,7 +17153,7 @@ ${topperList}
                           alignItems: 'center',
                           justifyContent: 'center',
                           fontSize: '0.7rem',
-                          fontWeight: 900,
+                          fontWeight: 800,
                           cursor: 'pointer',
                           padding: 0
                         }}
@@ -17209,14 +17209,14 @@ ${topperList}
               alignItems: 'center', justifyContent: 'space-between'
             }}>
               <div>
-                <h3 style={{ color: 'var(--cap-text)', margin: 0, fontWeight: 900, fontSize: '1.1rem', display: 'flex', alignItems: 'center', gap: 8 }}>
+                <h3 style={{ color: 'var(--cap-text)', margin: 0, fontWeight: 800, fontSize: '1.1rem', display: 'flex', alignItems: 'center', gap: 8 }}>
                   <span>👑</span> કસોટી લીડર બદલો / ટોપર સેટ કરો
                 </h3>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.78rem', marginTop: 3 }}>
                   {activeGroup?.testName || 'કસોટી'} ({selectedGroupKey})
                 </div>
               </div>
-              <button onClick={() => setChangingLeader(false)} style={{ background: 'rgba(0, 0, 0, 0.12)', border: '1px solid rgba(0, 0, 0, 0.18)', color: 'var(--cap-text)', width: 30, height: 30, borderRadius: 8, cursor: 'pointer', fontWeight: 900 }}>✕</button>
+              <button onClick={() => setChangingLeader(false)} style={{ background: 'rgba(0, 0, 0, 0.12)', border: '1px solid rgba(0, 0, 0, 0.18)', color: 'var(--cap-text)', width: 30, height: 30, borderRadius: 8, cursor: 'pointer', fontWeight: 800 }}>✕</button>
             </div>
 
             {/* Modal Body */}
@@ -17362,7 +17362,7 @@ ${topperList}
                   disabled={savingOverride}
                   style={{
                     background: 'linear-gradient(135deg, #2563eb, #2563eb)', color: 'white', border: 'none',
-                    padding: '9px 20px', borderRadius: 9, cursor: 'pointer', fontWeight: 900, fontSize: '0.85rem',
+                    padding: '9px 20px', borderRadius: 9, cursor: 'pointer', fontWeight: 800, fontSize: '0.85rem',
                     boxShadow: '0 4px 14px rgba(245,158,11,0.4)', display: 'inline-flex', alignItems: 'center', gap: 6
                   }}
                 >
@@ -17389,7 +17389,7 @@ ${topperList}
               alignItems: 'center', justifyContent: 'space-between'
             }}>
               <div>
-                <h3 style={{ color: 'var(--cap-text)', margin: 0, fontWeight: 900, fontSize: '1.05rem', display: 'flex', alignItems: 'center', gap: 8 }}>
+                <h3 style={{ color: 'var(--cap-text)', margin: 0, fontWeight: 800, fontSize: '1.05rem', display: 'flex', alignItems: 'center', gap: 8 }}>
                   <span>✏️</span> વિદ્યાર્થીનું સાચું નામ સુધારો
                 </h3>
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', marginTop: 3 }}>
@@ -17399,7 +17399,7 @@ ${topperList}
               <button
                 disabled={savingName}
                 onClick={() => setEditingStudent(null)}
-                style={{ background: 'rgba(0, 0, 0, 0.12)', border: '1px solid rgba(0, 0, 0, 0.18)', color: 'var(--cap-text)', width: 30, height: 30, borderRadius: 8, cursor: 'pointer', fontWeight: 900 }}
+                style={{ background: 'rgba(0, 0, 0, 0.12)', border: '1px solid rgba(0, 0, 0, 0.18)', color: 'var(--cap-text)', width: 30, height: 30, borderRadius: 8, cursor: 'pointer', fontWeight: 800 }}
               >
                 ✕
               </button>
@@ -17455,7 +17455,7 @@ ${topperList}
                 disabled={savingName}
                 style={{
                   background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))', color: 'white', border: '1px solid rgba(45, 73, 59, 0.35)',
-                  padding: '9px 20px', borderRadius: 9, cursor: 'pointer', fontWeight: 900, fontSize: '0.86rem',
+                  padding: '9px 20px', borderRadius: 9, cursor: 'pointer', fontWeight: 800, fontSize: '0.86rem',
                   boxShadow: '0 4px 14px rgba(45, 73, 59,0.4)', display: 'inline-flex', alignItems: 'center', gap: 6
                 }}
               >
@@ -18168,7 +18168,7 @@ ${statusText}
           { l: '📊 સરેરાશ સ્કોર', v: avgOverallScore, g: 'stat-grad-orange' }
         ].map((s, i) => (
           <div key={i} className={`stat-grad-card ${s.g}`}>
-            <div style={{ fontSize: '1.6rem', fontWeight: 900 }}><CountUp target={Number(s.v)} /></div>
+            <div style={{ fontSize: '1.6rem', fontWeight: 800 }}><CountUp target={Number(s.v)} /></div>
             <div style={{ fontSize: '0.72rem', opacity: 0.88 }}>{s.l}</div>
           </div>
         ))}
@@ -18180,7 +18180,7 @@ ${statusText}
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <button onClick={() => setActiveTab('leaderboard')}
             style={{
-              padding: '8px 16px', borderRadius: 9, fontWeight: 900, cursor: 'pointer', fontSize: '0.84rem',
+              padding: '8px 16px', borderRadius: 9, fontWeight: 800, cursor: 'pointer', fontSize: '0.84rem',
               border: `1.5px solid ${activeTab === 'leaderboard' ? '#2563eb' : 'rgba(0, 0, 0, 0.12)'}`,
               background: activeTab === 'leaderboard' ? 'linear-gradient(135deg, rgba(245,158,11,0.25) 0%, rgba(217,119,6,0.15) 100%)' : 'rgba(0, 0, 0, 0.06)',
               color: activeTab === 'leaderboard' ? '#2563eb' : 'var(--cap-text)',
@@ -18277,7 +18277,7 @@ ${statusText}
                       <span style={{ background: 'rgba(45, 73, 59,0.2)', color: 'var(--cap-text)', fontSize: '0.7rem', fontWeight: 800, padding: '2px 8px', borderRadius: 6 }}>
                         📚 {group.subject}
                       </span>
-                      <span style={{ background: 'rgba(0, 0, 0, 0.06)', color: 'var(--cap-text)', fontSize: '0.72rem', fontFamily: 'monospace', fontWeight: 900, padding: '2px 6px', borderRadius: 4 }}>
+                      <span style={{ background: 'rgba(0, 0, 0, 0.06)', color: 'var(--cap-text)', fontSize: '0.72rem', fontFamily: 'monospace', fontWeight: 800, padding: '2px 6px', borderRadius: 4 }}>
                         {group.testCode}
                       </span>
                       <span style={{ color: 'var(--cap-text)', fontSize: '0.72rem' }}>
@@ -18285,7 +18285,7 @@ ${statusText}
                       </span>
                     </div>
 
-                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: 0, lineHeight: 1.3 }}>
+                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: 0, lineHeight: 1.3 }}>
                       {group.testName}
                     </h3>
                   </div>
@@ -18298,7 +18298,7 @@ ${statusText}
                       color: 'var(--cap-text)',
                       padding: '6px 14px',
                       borderRadius: 20,
-                      fontWeight: 900,
+                      fontWeight: 800,
                       fontSize: '0.88rem',
                       display: 'flex',
                       alignItems: 'center',
@@ -18323,21 +18323,21 @@ ${statusText}
                 }}>
                   <div>
                     <div style={{ color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 700 }}>👥 વિદ્યાર્થીઓની સંખ્યા</div>
-                    <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem', marginTop: 2 }}>
+                    <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem', marginTop: 2 }}>
                       {group.studentsCount} Students
                     </div>
                   </div>
 
                   <div>
                     <div style={{ color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 700 }}>🏆 સર્વોચ્ચ ગુણ (Top Score)</div>
-                    <div style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.95rem', marginTop: 2 }}>
+                    <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '0.95rem', marginTop: 2 }}>
                       {group.topScore} / {group.totalMarks || '-'}
                     </div>
                   </div>
 
                   <div>
                     <div style={{ color: 'var(--cap-text)', fontSize: '0.65rem', fontWeight: 700 }}>📊 સરેરાશ સ્કોર (Avg)</div>
-                    <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem', marginTop: 2 }}>
+                    <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem', marginTop: 2 }}>
                       {group.avgScore} / {group.totalMarks || '-'}
                     </div>
                   </div>
@@ -18372,7 +18372,7 @@ ${statusText}
                         border: '1px solid rgba(45, 73, 59,0.5)',
                         padding: '8px 14px',
                         borderRadius: 8,
-                        fontWeight: 900,
+                        fontWeight: 800,
                         cursor: 'pointer',
                         fontSize: '0.78rem',
                         display: 'flex',
@@ -18452,7 +18452,7 @@ ${statusText}
                               flexWrap: 'wrap'
                             }}>
                             {/* Rank Badge */}
-                            <span style={{ fontSize: sIdx < 3 ? '1.2rem' : '0.82rem', width: 24, textAlign: 'center', fontWeight: 900, color: sIdx >= 3 ? 'var(--cap-text)' : undefined }}>
+                            <span style={{ fontSize: sIdx < 3 ? '1.2rem' : '0.82rem', width: 24, textAlign: 'center', fontWeight: 800, color: sIdx >= 3 ? 'var(--cap-text)' : undefined }}>
                               {medals[sIdx] || `#${sIdx+1}`}
                             </span>
 
@@ -18470,7 +18470,7 @@ ${statusText}
 
                             {/* Score & Progress */}
                             <div style={{ minWidth: 100, textAlign: 'right' }}>
-                              <div style={{ fontWeight: 900, fontSize: '0.98rem', color: pct >= 60 ? '#2563eb' : pct >= 40 ? '#2563eb' : '#2563eb' }}>
+                              <div style={{ fontWeight: 800, fontSize: '0.98rem', color: pct >= 60 ? '#2563eb' : pct >= 40 ? '#2563eb' : '#2563eb' }}>
                                 {score} / {total}
                               </div>
                               <div style={{ height: 5, background: 'rgba(0, 0, 0, 0.06)', borderRadius: 3, marginTop: 3 }}>
@@ -18551,7 +18551,7 @@ ${statusText}
                 </div>
 
                 <div style={{ minWidth: 100, textAlign: 'right' }}>
-                  <div style={{ fontWeight: 900, fontSize: '1rem', color: pct >= 60 ? '#2563eb' : pct >= 40 ? '#2563eb' : '#2563eb' }}>
+                  <div style={{ fontWeight: 800, fontSize: '1rem', color: pct >= 60 ? '#2563eb' : pct >= 40 ? '#2563eb' : '#2563eb' }}>
                     {score} / {total}
                   </div>
                   <div style={{ height: 5, background: 'rgba(0, 0, 0, 0.06)', borderRadius: 3, marginTop: 3 }}>
@@ -18767,9 +18767,9 @@ function MaterialManager({ showToast }) {
         gradient: 'linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(255, 255, 255, 0.78) 100%)',
         border: '1.5px solid rgba(37, 99, 235,0.4)',
         badgeBg: 'rgba(37, 99, 235,0.2)',
-        badgecolor: 'var(--cap-text)',
+        badgeColor: 'var(--cap-text)',
         badgeBorder: 'rgba(37, 99, 235,0.4)',
-        accentcolor: 'var(--cap-text)'
+        accentColor: 'var(--cap-text)'
       };
     }
     if (sub.includes('ગણિત') || sub.includes('math')) {
@@ -18789,9 +18789,9 @@ function MaterialManager({ showToast }) {
         gradient: 'linear-gradient(135deg, rgba(217, 119, 6, 0.1) 0%, rgba(255, 255, 255, 0.78) 100%)',
         border: '1.5px solid rgba(245,158,11,0.4)',
         badgeBg: 'rgba(245,158,11,0.2)',
-        badgecolor: 'var(--cap-text)',
+        badgeColor: 'var(--cap-text)',
         badgeBorder: 'rgba(245,158,11,0.4)',
-        accentcolor: 'var(--cap-text)'
+        accentColor: 'var(--cap-text)'
       };
     }
     if (sub.includes('સામ') || sub.includes('સામાજિક') || sub.includes('social') || sub.includes('gk')) {
@@ -18840,7 +18840,7 @@ function MaterialManager({ showToast }) {
         gap: 10
       }}>
         <div style={{ flex: 1, minWidth: 200 }}>
-          <h2 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+          <h2 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
             <span>📁</span> સ્ટડી મટીરીયલ અને સાહિત્ય મેનેજર
           </h2>
           <p style={{ color: 'var(--cap-text)', fontSize: '0.74rem', margin: '2px 0 0', lineHeight: 1.3 }}>
@@ -18992,7 +18992,7 @@ function MaterialManager({ showToast }) {
                       color: meta.badgeColor,
                       border: `1px solid ${meta.badgeBorder}`,
                       fontSize: '0.72rem',
-                      fontWeight: 900,
+                      fontWeight: 800,
                       padding: '3px 8px',
                       borderRadius: 6
                     }}>
@@ -19009,7 +19009,7 @@ function MaterialManager({ showToast }) {
                   </div>
 
                   {/* Title & Subject */}
-                  <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', margin: '0 0 6px', lineHeight: 1.35 }}>
+                  <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', margin: '0 0 6px', lineHeight: 1.35 }}>
                     {mat.title}
                   </h3>
 
@@ -19128,7 +19128,7 @@ function MaterialManager({ showToast }) {
                   📁
                 </div>
                 <div>
-                  <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, margin: 0, fontSize: '1.05rem' }}>
+                  <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, margin: 0, fontSize: '1.05rem' }}>
                     {editingMat ? '✏️ મટીરીયલ વિગત સુધારો' : '➕ નવું સ્ટડી મટીરીયલ અપલોડ કરો'}
                   </h3>
                   <p style={{ color: 'var(--cap-text)', fontSize: '0.74rem', margin: '2px 0 0', fontWeight: 600 }}>
@@ -19139,7 +19139,7 @@ function MaterialManager({ showToast }) {
               <button
                 type="button"
                 onClick={() => setShowAddModal(false)}
-                style={{ background: 'rgba(0, 0, 0, 0.12)', border: '1px solid rgba(0, 0, 0, 0.12)', color: 'var(--cap-text)', width: 34, height: 34, borderRadius: 10, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: '1rem', transition: 'all 0.2s' }}>
+                style={{ background: 'rgba(0, 0, 0, 0.12)', border: '1px solid rgba(0, 0, 0, 0.12)', color: 'var(--cap-text)', width: 34, height: 34, borderRadius: 10, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: '1rem', transition: 'all 0.2s' }}>
                 ✕
               </button>
             </div>
@@ -19598,7 +19598,7 @@ function MarketingManager({ showToast }) {
       {/* ── Mobile-Friendly Header ── */}
       <div style={{ marginBottom: 14, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 8 }}>
         <div>
-          <h2 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.2rem', margin: '0 0 2px' }}>🎨 Posters & Offers</h2>
+          <h2 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.2rem', margin: '0 0 2px' }}>🎨 Posters & Offers</h2>
           <p style={{ color: 'var(--cap-text)', fontSize: '0.78rem', margin: 0 }}>Home Carousel • PDF Brochure • Dhamaka Offers</p>
         </div>
         <button onClick={fetchItems} style={{
@@ -19627,7 +19627,7 @@ function MarketingManager({ showToast }) {
               border: 'none',
               padding: '12px 16px',
               borderRadius: 14,
-              fontWeight: 900,
+              fontWeight: 800,
               cursor: 'pointer',
               fontSize: '0.88rem',
               display: 'flex',
@@ -19657,7 +19657,7 @@ function MarketingManager({ showToast }) {
         ].map(stat => (
           <div key={stat.label} style={{ background: stat.bg, border: `1px solid ${stat.border}`, borderRadius: 12, padding: '10px 14px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800 }}>{stat.label}</div>
-            <div style={{ color: stat.color, fontSize: '1.45rem', fontWeight: 900, lineHeight: 1.15, marginTop: 2 }}>{stat.count}</div>
+            <div style={{ color: stat.color, fontSize: '1.45rem', fontWeight: 800, lineHeight: 1.15, marginTop: 2 }}>{stat.count}</div>
           </div>
         ))}
       </div>
@@ -19723,7 +19723,7 @@ function MarketingManager({ showToast }) {
                         background: 'linear-gradient(135deg, #2563eb, #2563eb)',
                         color: 'white',
                         fontSize: '0.68rem',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         padding: '3px 8px',
                         borderRadius: 8,
                         boxShadow: '0 2px 8px rgba(234,88,12,0.35)'
@@ -19738,7 +19738,7 @@ function MarketingManager({ showToast }) {
                         border: '1px dashed rgba(245,158,11,0.6)',
                         color: 'var(--cap-text)',
                         fontSize: '0.68rem',
-                        fontWeight: 900,
+                        fontWeight: 800,
                         padding: '3px 8px',
                         borderRadius: 6,
                         fontFamily: 'monospace'
@@ -19883,7 +19883,7 @@ function MarketingManager({ showToast }) {
                 {/* Body Details */}
                 <div style={{ padding: '14px', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                   <div>
-                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.96rem', margin: '0 0 4px', lineHeight: 1.35 }}>
+                    <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.96rem', margin: '0 0 4px', lineHeight: 1.35 }}>
                       {item.title}
                     </h3>
                     {item.subtitle && (
@@ -19896,7 +19896,7 @@ function MarketingManager({ showToast }) {
                   {(item.price || item.oldPrice) && (
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 8 }}>
                       {item.oldPrice && <span style={{ textDecoration: 'line-through', color: 'var(--cap-text)', fontSize: '0.84rem' }}>{item.oldPrice}</span>}
-                      {item.price && <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '1.12rem' }}>{item.price}</span>}
+                      {item.price && <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.12rem' }}>{item.price}</span>}
                     </div>
                   )}
                 </div>
@@ -19922,7 +19922,7 @@ function MarketingManager({ showToast }) {
                       padding: '6px 12px',
                       borderRadius: 8,
                       fontSize: '0.75rem',
-                      fontWeight: 900,
+                      fontWeight: 800,
                       cursor: 'pointer',
                       display: 'inline-flex',
                       alignItems: 'center',
@@ -20004,7 +20004,7 @@ function MarketingManager({ showToast }) {
             {/* Modal Header */}
             <div style={{ padding: '14px 18px', borderBottom: '1px solid rgba(0, 0, 0, 0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: mc.bg }}>
               <div>
-                <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1rem', margin: 0 }}>
+                <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1rem', margin: 0 }}>
                   {editingItem ? '✏️ પોસ્ટર સુધારો' : mc.title + ' ઉમેરો'}
                 </h3>
                 <p style={{ color: 'var(--cap-text)', fontSize: '0.73rem', margin: '2px 0 0' }}>
@@ -20031,7 +20031,7 @@ function MarketingManager({ showToast }) {
                   
                   {/* Large Direct Image Picker Only */}
                   <div>
-                    <label style={{ display: 'block', color: 'var(--cap-text)', fontSize: '0.88rem', fontWeight: 900, marginBottom: 8, textAlign: 'center' }}>
+                    <label style={{ display: 'block', color: 'var(--cap-text)', fontSize: '0.88rem', fontWeight: 800, marginBottom: 8, textAlign: 'center' }}>
                       📸 માત્ર પોસ્ટર ફોટો પસંદ કરો (Only Upload Poster Image) *
                     </label>
                     <div
@@ -20060,20 +20060,20 @@ function MarketingManager({ showToast }) {
                             alt="Selected Poster"
                             style={{ maxHeight: 260, maxWidth: '100%', borderRadius: 8, objectFit: 'contain', boxShadow: '0 6px 20px rgba(0,0,0,0.5)', border: '1.5px solid rgba(37, 99, 235,0.4)' }}
                           />
-                          <div style={{ background: '#2563eb', color: 'var(--cap-text)', padding: '6px 18px', borderRadius: 20, fontSize: '0.8rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                          <div style={{ background: '#2563eb', color: 'var(--cap-text)', padding: '6px 18px', borderRadius: 20, fontSize: '0.8rem', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
                             🔄 બીજો ફોટો બદલવા અહીં ક્લિક કરો
                           </div>
                         </div>
                       ) : (
                         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
                           <div style={{ fontSize: '3rem', marginBottom: 2 }}>🖼️</div>
-                          <div style={{ color: 'var(--cap-text)', fontSize: '1.05rem', fontWeight: 900 }}>
+                          <div style={{ color: 'var(--cap-text)', fontSize: '1.05rem', fontWeight: 800 }}>
                             કમ્પ્યુટર / મોબાઇલમાંથી Poster Image સિલેક્ટ કરો
                           </div>
                           <div style={{ color: 'var(--cap-text)', fontSize: '0.78rem' }}>
                             (PNG / JPG / JPEG • વિદ્યાર્થીની PDF Answer Sheet માં આખું પોસ્ટર ડાયરેક્ટ દેખાશે)
                           </div>
-                          <div style={{ marginTop: 8, background: '#2563eb', color: 'var(--cap-text)', padding: '9px 22px', borderRadius: 10, fontSize: '0.86rem', fontWeight: 900, boxShadow: '0 4px 12px rgba(5,150,105,0.4)' }}>
+                          <div style={{ marginTop: 8, background: '#2563eb', color: 'var(--cap-text)', padding: '9px 22px', borderRadius: 10, fontSize: '0.86rem', fontWeight: 800, boxShadow: '0 4px 12px rgba(5,150,105,0.4)' }}>
                             👆 Choose File / ફોટો પસંદ કરો
                           </div>
                         </div>
@@ -20083,7 +20083,7 @@ function MarketingManager({ showToast }) {
 
                   {/* PDF Live Active Switch */}
                   <div style={{ background: 'rgba(5,150,105,0.12)', border: '1.5px solid rgba(5,150,105,0.35)', borderRadius: 10, padding: '10px 14px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <label style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.86rem', cursor: 'pointer' }}>
+                    <label style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.86rem', cursor: 'pointer' }}>
                       <input
                         type="checkbox"
                         checked={form.isActive}
@@ -20193,7 +20193,7 @@ function MarketingManager({ showToast }) {
               {/* Footer Buttons */}
               <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10, paddingTop: 6 }}>
                 <button type="button" onClick={() => setShowModal(false)} style={{ background: 'rgba(0, 0, 0, 0.06)', border: '1px solid rgba(0, 0, 0, 0.12)', color: 'var(--cap-text)', padding: '9px 18px', borderRadius: 8, fontWeight: 700, cursor: 'pointer', fontSize: '0.84rem', fontFamily: 'Hind Vadodara, sans-serif' }}>રદ</button>
-                <button type="submit" disabled={saving} style={{ background: saving ? '#64748b' : `linear-gradient(135deg, ${mc.color}, ${mc.color}bb)`, color: 'white', border: 'none', padding: '9px 22px', borderRadius: 8, fontWeight: 900, fontSize: '0.86rem', cursor: saving ? 'not-allowed' : 'pointer', boxShadow: '0 4px 12px rgba(0,0,0,0.3)', fontFamily: 'Hind Vadodara, sans-serif', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                <button type="submit" disabled={saving} style={{ background: saving ? '#64748b' : `linear-gradient(135deg, ${mc.color}, ${mc.color}bb)`, color: 'white', border: 'none', padding: '9px 22px', borderRadius: 8, fontWeight: 800, fontSize: '0.86rem', cursor: saving ? 'not-allowed' : 'pointer', boxShadow: '0 4px 12px rgba(0,0,0,0.3)', fontFamily: 'Hind Vadodara, sans-serif', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
                   {saving ? '⏳ Saving...' : editingItem ? '💾 Save Changes' : modalMode === 'PDF' ? '🚀 PDF માં લાઈવ કરો' : '🚀 Publish'}
                 </button>
               </div>

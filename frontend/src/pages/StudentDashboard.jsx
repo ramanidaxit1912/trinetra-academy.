@@ -518,7 +518,7 @@ function CircularScoreGauge({ score, total, percentage }) {
       </svg>
       {/* Center Percentage & Score */}
       <div style={{ position: 'absolute', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', pointerEvents: 'none' }}>
-        <span style={{ fontSize: '0.98rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{pct}%</span>
+        <span style={{ fontSize: '0.98rem', fontWeight: 800, color: 'var(--cap-text)', lineHeight: 1 }}>{pct}%</span>
         <span style={{ fontSize: '0.62rem', fontWeight: 800, color: strokeColor, marginTop: 1 }}>{score}/{total}</span>
       </div>
     </div>
@@ -2016,7 +2016,7 @@ export default function StudentDashboard() {
                   <img src="/images/logo.jpg" alt="Trinetra Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                 </div>
 
-                <div style={{ marginTop: 24, fontSize: '1.4rem', fontWeight: 900, color: '#2D493B', textShadow: '0 0 20px rgba(251,191,36,0.8)', letterSpacing: '0.5px' }}>
+                <div style={{ marginTop: 24, fontSize: '1.4rem', fontWeight: 800, color: '#2D493B', textShadow: '0 0 20px rgba(251,191,36,0.8)', letterSpacing: '0.5px' }}>
                   🎉 ત્રિનેત્ર એકેડેમીમાં આપનું સ્વાગત છે!
                 </div>
               </div>
@@ -2132,7 +2132,7 @@ export default function StudentDashboard() {
                   <img src="/trinetra-logo.png" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                 </div>
                 
-                <h2 style={{ fontSize: '1.45rem', fontWeight: 900, color: '#FFFFFF', margin: '0 0 6px 0', textShadow: '0 2px 12px rgba(0, 0, 0, 0.95)' }}>
+                <h2 style={{ fontSize: '1.45rem', fontWeight: 800, color: '#FFFFFF', margin: '0 0 6px 0', textShadow: '0 2px 12px rgba(0, 0, 0, 0.95)' }}>
                   {isVaultOpening ? '🔓 ACCESS GRANTED: વૉલ્ટ અનલોક થઈ રહ્યું છે...' : authMode === 'login' ? 'વિદ્યાર્થી પ્રવેશ (Student Login)' : '🔐 સુરક્ષિત OTP ચકાસણી'}
                 </h2>
                 <p style={{ color: isVaultOpening ? '#2563eb' : isThorAnimating ? '#2563eb' : '#F3EADB', fontSize: '0.86rem', margin: 0, fontWeight: 700, transition: 'color 0.2s', textShadow: '0 2px 10px rgba(0, 0, 0, 0.95)' }}>
@@ -2200,7 +2200,7 @@ export default function StudentDashboard() {
                           required
                         />
                         {mobile.length === 10 && validateIndianMobile(mobile).isValid && (
-                          <span className="checkmark-pop" style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', color: '#2563eb', fontWeight: 900, fontSize: '1.15rem' }}>
+                          <span className="checkmark-pop" style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', color: '#2563eb', fontWeight: 800, fontSize: '1.15rem' }}>
                             ✓
                           </span>
                         )}
@@ -2279,7 +2279,7 @@ export default function StudentDashboard() {
                       <div style={{ fontSize: '0.82rem', color: '#2D493B', fontWeight: 800, marginBottom: 4 }}>
                         ⚡ લૉગિન OTP (સુરક્ષિત પ્રવેશ):
                       </div>
-                      <div style={{ letterSpacing: '4px', fontSize: '1.35rem', color: '#2D493B', fontWeight: 900, fontFamily: 'monospace' }}>
+                      <div style={{ letterSpacing: '4px', fontSize: '1.35rem', color: '#2D493B', fontWeight: 800, fontFamily: 'monospace' }}>
                         {devOtp}
                       </div>
                     </div>
@@ -2327,7 +2327,7 @@ export default function StudentDashboard() {
                             height: 50,
                             textAlign: 'center',
                             fontSize: '1.4rem',
-                            fontWeight: 900,
+                            fontWeight: 800,
                             borderRadius: 10,
                             background: otp[index] ? '#F3EADB' : '#FFFFFF',
                             color: '#000000',
@@ -2439,7 +2439,7 @@ export default function StudentDashboard() {
               />
             </div>
             
-            <h2 style={{ color: '#2D493B', fontWeight: 900, fontSize: '1.4rem', marginTop: 16, letterSpacing: '-0.02em', textShadow: '0 0 20px rgba(255,255,255,0.4)' }}>
+            <h2 style={{ color: '#2D493B', fontWeight: 800, fontSize: '1.4rem', marginTop: 16, letterSpacing: '-0.02em', textShadow: '0 0 20px rgba(255,255,255,0.4)' }}>
               🔒 સુરક્ષિત લોગઆઉટ થઈ રહ્યું છે...
             </h2>
             <div style={{ color: '#2D493B', fontSize: '0.85rem', fontWeight: 700, marginTop: 4 }}>
@@ -2461,7 +2461,7 @@ export default function StudentDashboard() {
           
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16, marginBottom: 18 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-              <div style={{ width: 48, height: 48, borderRadius: 12, background: '#2563eb', color: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.35rem', fontWeight: 900, border: '1px solid rgba(255,255,255,0.2)' }}>
+              <div style={{ width: 48, height: 48, borderRadius: 12, background: '#2563eb', color: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.35rem', fontWeight: 800, border: '1px solid rgba(255,255,255,0.2)' }}>
                 {String(user?.name || 'S').trim()[0]?.toUpperCase() || 'S'}
               </div>
               <div>
@@ -2657,7 +2657,7 @@ export default function StudentDashboard() {
                     background: isActive ? '#2563eb' : 'var(--cap-subtle)',
                     color: isActive ? '#ffffff' : 'var(--cap-text)',
                     fontSize: '0.7rem',
-                    fontWeight: 900,
+                    fontWeight: 800,
                     padding: '2px 7px',
                     borderRadius: 20
                   }}>
@@ -2697,9 +2697,9 @@ export default function StudentDashboard() {
                   🔔
                 </div>
                 <div>
-                  <div style={{ color: '#F3EADB', fontWeight: 900, fontSize: '1rem', display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                  <div style={{ color: '#F3EADB', fontWeight: 800, fontSize: '1rem', display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                     <span>સૂચના: તમારી કસોટીના ગુણ અપડેટ થયા છે!</span>
-                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 900, padding: '2px 8px', borderRadius: 20, border: '1px solid var(--cap-text)' }}>
+                    <span style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 800, padding: '2px 8px', borderRadius: 20, border: '1px solid var(--cap-text)' }}>
                       ✓ Updated Marks
                     </span>
                   </div>
@@ -2807,7 +2807,7 @@ export default function StudentDashboard() {
                   animation: 'spin 0.8s linear infinite',
                   marginBottom: 14
                 }} />
-                <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.15rem', margin: '0 0 4px' }}>
+                <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.15rem', margin: '0 0 4px' }}>
                   🔴 લાઈવ કસોટીઓ લોડ થઈ રહી છે...
                 </h3>
                 <p style={{ color: 'var(--cap-text)', fontSize: '0.82rem', margin: 0 }}>
@@ -2838,7 +2838,7 @@ export default function StudentDashboard() {
                 }}>
                   ⏳
                 </div>
-                <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.2rem', margin: '0 0 6px' }}>
+                <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.2rem', margin: '0 0 6px' }}>
                   હાલ કોઈ કસોટી લાઈવ નથી!
                 </h3>
                 <p style={{ color: 'var(--cap-text)', fontSize: '0.88rem', maxWidth: 420, margin: '0 auto 20px', lineHeight: 1.5 }}>
@@ -2852,7 +2852,7 @@ export default function StudentDashboard() {
                     display: 'inline-flex',
                     padding: '11px 22px',
                     borderRadius: 12,
-                    fontWeight: 900,
+                    fontWeight: 800,
                     fontSize: '0.92rem',
                     gap: 8,
                     boxShadow: '0 4px 16px rgba(37, 99, 235,0.3)'
@@ -2894,7 +2894,7 @@ export default function StudentDashboard() {
                               background: 'var(--cap-subtle)',
                               color: 'var(--cap-text)',
                               fontSize: '0.74rem',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               padding: '4px 12px',
                               borderRadius: 20,
                               display: 'inline-flex',
@@ -2922,7 +2922,7 @@ export default function StudentDashboard() {
                                 background: '#2563eb',
                                 color: '#ffffff',
                                 fontSize: '0.74rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 padding: '4px 12px 4px 10px',
                                 borderRadius: 20,
                                 display: 'inline-flex',
@@ -2943,7 +2943,7 @@ export default function StudentDashboard() {
                               color: '#ffffff',
                               fontSize: '0.72rem',
                               fontFamily: 'monospace',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               padding: '3px 9px',
                               borderRadius: 8,
                               border: '1px solid var(--cap-border)'
@@ -2955,7 +2955,7 @@ export default function StudentDashboard() {
                                 background: '#2563eb',
                                 color: '#ffffff',
                                 fontSize: '0.72rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 padding: '3px 10px',
                                 borderRadius: 8,
                                 display: 'inline-flex',
@@ -3010,7 +3010,7 @@ export default function StudentDashboard() {
                                 color: subTheme.badgeColor,
                                 border: `1.5px solid ${subTheme.badgeBorder}`,
                                 fontSize: '0.72rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 padding: '2px 9px',
                                 borderRadius: 7,
                                 display: 'inline-flex',
@@ -3027,7 +3027,7 @@ export default function StudentDashboard() {
                             </div>
                             <h3 style={{
                               fontSize: '1.18rem',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               color: 'var(--cap-text)',
                               margin: 0,
                               lineHeight: 1.35
@@ -3047,7 +3047,7 @@ export default function StudentDashboard() {
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               કુલ પ્રશ્નો
                             </div>
-                            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
+                            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
                               <span>❓</span> {t.questions?.length || 0}
                             </div>
                           </div>
@@ -3060,7 +3060,7 @@ export default function StudentDashboard() {
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               સમય મર્યાદા
                             </div>
-                            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.02rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
+                            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.02rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
                               <span>⏱️</span>
                               {t.timeLimit === 0
                                 ? 'No Limit'
@@ -3078,7 +3078,7 @@ export default function StudentDashboard() {
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               સ્પર્ધકો
                             </div>
-                            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
+                            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
                               <span>👥</span> {participantCount > 0 ? participantCount : 'લાઇવ'}
                             </div>
                           </div>
@@ -3086,12 +3086,12 @@ export default function StudentDashboard() {
                           {/* Chip 4: 💯 ગુણ */}
                           <div className="live-test-chip" style={{
                             background: 'var(--cap-subtle)',
-                            bordercolor: 'var(--cap-text)'
+                            borderColor: 'var(--cap-text)'
                           }}>
                             <div style={{ color: 'var(--cap-text)', fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.2px' }}>
                               કુલ ગુણ
                             </div>
-                            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.05rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
+                            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.05rem', marginTop: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
                               <span>💯</span> {t.totalMarks || (t.questions?.length || 0)}
                             </div>
                           </div>
@@ -3145,7 +3145,7 @@ export default function StudentDashboard() {
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 7 }}>
                       <span style={{ fontSize: '1.15rem' }}>📜</span>
-                      <h2 className="vip-result-title" style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.01em' }}>
+                      <h2 className="vip-result-title" style={{ fontSize: '1.15rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.01em' }}>
                         મારી કસોટીઓ & પરિણામ
                       </h2>
                     </div>
@@ -3169,7 +3169,7 @@ export default function StudentDashboard() {
                     <span style={{ fontSize: '1.05rem' }}>{stats.avgScore >= 80 ? '👑' : stats.avgScore >= 60 ? '🌟' : '🎯'}</span>
                     <div style={{ textAlign: 'left' }}>
                       <div style={{ fontSize: '0.58rem', color: 'var(--cap-text)', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em', opacity: 0.8 }}>પરફોર્મન્સ લેવલ</div>
-                      <div style={{ fontSize: '0.82rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                      <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                         {stats.avgScore >= 80 ? 'સુવર્ણ ટોપર (Topper)' : stats.avgScore >= 60 ? 'સ્ટાર પરફોર્મર (Star)' : 'પ્રેક્ટિસ મોડ (Need Revision)'}
                       </div>
                     </div>
@@ -3219,7 +3219,7 @@ export default function StudentDashboard() {
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 900, color: '#2563eb', lineHeight: 1 }}>{avgVal}%</span>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 800, color: '#2563eb', lineHeight: 1 }}>{avgVal}%</span>
                           </div>
                         </div>
 
@@ -3268,7 +3268,7 @@ export default function StudentDashboard() {
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 900, color: '#059669', lineHeight: 1 }}>{highVal}%</span>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 800, color: '#059669', lineHeight: 1 }}>{highVal}%</span>
                           </div>
                         </div>
 
@@ -3317,7 +3317,7 @@ export default function StudentDashboard() {
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 900, color: '#6366f1', lineHeight: 1 }}>{accVal}%</span>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.8rem', fontWeight: 800, color: '#6366f1', lineHeight: 1 }}>{accVal}%</span>
                           </div>
                         </div>
 
@@ -3367,7 +3367,7 @@ export default function StudentDashboard() {
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <span className="vip-stat-ring-val" style={{ fontSize: '0.84rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1 }}>{testsCount}</span>
+                            <span className="vip-stat-ring-val" style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--cap-text)', lineHeight: 1 }}>{testsCount}</span>
                           </div>
                         </div>
 
@@ -3572,7 +3572,7 @@ export default function StudentDashboard() {
 
                       {/* Middle: Test Name + Accuracy Snapshot Chips */}
                       <div>
-                        <h3 style={{ fontSize: '1.1rem', fontWeight: 900, color: 'var(--cap-text)', margin: '0 0 6px 0', lineHeight: 1.35 }}>
+                        <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--cap-text)', margin: '0 0 6px 0', lineHeight: 1.35 }}>
                           {sub.testName}
                         </h3>
 
@@ -3610,12 +3610,12 @@ export default function StudentDashboard() {
                           <CircularScoreGauge score={score} total={total} percentage={pct} />
                           <div>
                             <div style={{ fontSize: '0.7rem', color: 'var(--cap-text)', fontWeight: 700 }}>મેળવેલ ગુણ</div>
-                            <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--cap-text)', lineHeight: 1.1 }}>{score} / {total}</div>
+                            <div style={{ fontSize: '1.15rem', fontWeight: 800, color: 'var(--cap-text)', lineHeight: 1.1 }}>{score} / {total}</div>
                           </div>
                         </div>
                         <div style={{ textAlign: 'right' }}>
                           <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 700 }}>પરિણામ સ્થિતિ</div>
-                          <div style={{ fontSize: '0.85rem', fontWeight: 900, color: isPass ? '#2563eb' : 'var(--cap-text)', marginTop: 1 }}>
+                          <div style={{ fontSize: '0.85rem', fontWeight: 800, color: isPass ? '#2563eb' : 'var(--cap-text)', marginTop: 1 }}>
                             {isPass ? '🟢 પાસ (Passed)' : '🔴 વધુ પ્રેક્ટિસ જરૂરી'}
                           </div>
                         </div>
@@ -3737,7 +3737,7 @@ export default function StudentDashboard() {
                     📈
                   </div>
                   <div>
-                    <h2 style={{ fontSize: '1.18rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
+                    <h2 style={{ fontSize: '1.18rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
                       પ્રગતિ એનાલિટિક્સ & પરફોર્મન્સ હબ
                     </h2>
                     <p style={{ color: 'var(--cap-text)', fontSize: '0.78rem', margin: '2px 0 0', fontWeight: 600 }}>
@@ -3756,7 +3756,7 @@ export default function StudentDashboard() {
                       cursor: sendingPragatiWa ? 'not-allowed' : 'pointer'
                     }}>
                     {sendingPragatiWa
-                      ? <><span style={{ display: 'inline-block', width: 14, height: 14, border: '2px solid rgba(255,255,255,0.3)', borderTopcolor: 'var(--cap-text)', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }} /> ⏳ WhatsApp પર મોકલી રહ્યા...</>
+                      ? <><span style={{ display: 'inline-block', width: 14, height: 14, border: '2px solid rgba(255,255,255,0.3)', borderTopColor: 'var(--cap-text)', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }} /> ⏳ WhatsApp પર મોકલી રહ્યા...</>
                       : <>📲 WhatsApp માં મેળવો</>
                     }
                   </button>
@@ -3828,7 +3828,7 @@ export default function StudentDashboard() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                       <span style={{ fontSize: '1.25rem' }}>📊</span>
                       <div>
-                        <h3 style={{ fontSize: '1.02rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0 }}>
+                        <h3 style={{ fontSize: '1.02rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0 }}>
                           કસોટી-દર-કસોટી સ્કોર બાર ચાર્ટ (Score Bar Chart)
                         </h3>
                         <div style={{ fontSize: '0.74rem', color: 'var(--cap-text)', marginTop: 1 }}>
@@ -3910,7 +3910,7 @@ export default function StudentDashboard() {
                                     borderRadius: 6,
                                     padding: '1px 4px',
                                     fontSize: '0.68rem',
-                                    fontWeight: 900,
+                                    fontWeight: 800,
                                     whiteSpace: 'nowrap',
                                     boxShadow: '0 2px 4px rgba(0,0,0,0.06)',
                                     textAlign: 'center',
@@ -3954,7 +3954,7 @@ export default function StudentDashboard() {
                             style={{
                               background: '#2563eb',
                               color: '#ffffff',
-                              fontWeight: 900,
+                              fontWeight: 800,
                               fontSize: '0.72rem',
                               padding: '1px 6px',
                               borderRadius: 5,
@@ -4012,7 +4012,7 @@ export default function StudentDashboard() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                       <span style={{ fontSize: '1.4rem' }}>🥧</span>
                       <div>
-                        <h3 style={{ fontSize: '1.1rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0 }}>
+                        <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0 }}>
                           વિષયવાર ગુણ વિતરણ પાઈ ચાર્ટ (Subject Distribution)
                         </h3>
                         <div style={{ fontSize: '0.78rem', color: 'var(--cap-text)', marginTop: 2 }}>
@@ -4471,7 +4471,7 @@ export default function StudentDashboard() {
                                   </div>
                                 </div>
                                 <div style={{ textAlign: 'right' }}>
-                                  <div style={{ fontSize: '1.15rem', fontWeight: 900, color: s.color }}>
+                                  <div style={{ fontSize: '1.15rem', fontWeight: 800, color: s.color }}>
                                     {s.pct}%
                                   </div>
                                   <div style={{ fontSize: '0.7rem', color: '#2563eb', fontWeight: 800 }}>
@@ -4495,7 +4495,7 @@ export default function StudentDashboard() {
                   <div className="card" style={{ padding: 22, background: 'var(--cap-card)', border: '1px solid var(--cap-border)' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 16 }}>
                       <span style={{ fontSize: '1.2rem' }}>📊</span>
-                      <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0 }}>
+                      <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0 }}>
                         વિષયવાર ગુણ સરખામણી (Subject Comparison)
                       </h3>
                     </div>
@@ -4512,7 +4512,7 @@ export default function StudentDashboard() {
                               <span style={{ fontSize: '0.88rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                                 📚 {sub.subject}
                               </span>
-                              <span style={{ fontSize: '0.92rem', fontWeight: 900, color: isHigh ? 'var(--cap-text)' : isMed ? 'var(--cap-text)' : 'var(--cap-text)' }}>
+                              <span style={{ fontSize: '0.92rem', fontWeight: 800, color: isHigh ? 'var(--cap-text)' : isMed ? 'var(--cap-text)' : 'var(--cap-text)' }}>
                                 {sub.pct}% <span style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 600 }}>({sub.totalScore}/{sub.totalMax} ગુણ)</span>
                               </span>
                             </div>
@@ -4530,7 +4530,7 @@ export default function StudentDashboard() {
                     <div>
                       <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 14 }}>
                         <span style={{ fontSize: '1.2rem' }}>🎯</span>
-                        <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0 }}>
+                        <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0 }}>
                           ચોકસાઈ દર (Accuracy & Precision Rate)
                         </h3>
                       </div>
@@ -4549,7 +4549,7 @@ export default function StudentDashboard() {
                             />
                           </svg>
                           <div style={{ position: 'absolute', textAlign: 'center' }}>
-                            <div style={{ fontSize: '1.6rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                            <div style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                               {accuracyMetrics.accuracy}%
                             </div>
                             <div style={{ fontSize: '0.68rem', color: 'var(--cap-text)', fontWeight: 700 }}>
@@ -4563,11 +4563,11 @@ export default function StudentDashboard() {
                     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, background: 'var(--cap-subtle)', padding: '12px', borderRadius: 12, border: '1px solid var(--cap-border)' }}>
                       <div style={{ textAlign: 'center' }}>
                         <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 700 }}>✓ સાચા જવાબો</div>
-                        <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--cap-text)' }}>{accuracyMetrics.correctMCQ}</div>
+                        <div style={{ fontSize: '1.15rem', fontWeight: 800, color: 'var(--cap-text)' }}>{accuracyMetrics.correctMCQ}</div>
                       </div>
                       <div style={{ textAlign: 'center' }}>
                         <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', fontWeight: 700 }}>✕ ખોટા જવાબો</div>
-                        <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--cap-text)' }}>{accuracyMetrics.wrongMCQ}</div>
+                        <div style={{ fontSize: '1.15rem', fontWeight: 800, color: 'var(--cap-text)' }}>{accuracyMetrics.wrongMCQ}</div>
                       </div>
                     </div>
                   </div>
@@ -4581,7 +4581,7 @@ export default function StudentDashboard() {
                   <div className="card" style={{ padding: 18, background: 'var(--cap-subtle)', border: '1.5px solid var(--cap-subtle)' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
                       <span style={{ fontSize: '1.2rem' }}>🌟</span>
-                      <h4 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                      <h4 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                         તમારા મજબૂત વિષયો (Strong Areas)
                       </h4>
                     </div>
@@ -4600,7 +4600,7 @@ export default function StudentDashboard() {
                   <div className="card" style={{ padding: 18, background: 'var(--cap-subtle)', border: '1.5px solid var(--cap-border)' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
                       <span style={{ fontSize: '1.2rem' }}>💡</span>
-                      <h4 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                      <h4 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                         વધુ ધ્યાન આપવા જેવો વિષય (Focus Areas)
                       </h4>
                     </div>
@@ -4675,7 +4675,7 @@ export default function StudentDashboard() {
                 </div>
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <h2 style={{ fontSize: '1.22rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
+                    <h2 style={{ fontSize: '1.22rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
                       ટેસ્ટ-wise Top 10 લીડરબોર્ડ (Leaderboard)
                     </h2>
                     <span style={{
@@ -4739,9 +4739,9 @@ export default function StudentDashboard() {
                 bgGradient: 'var(--cap-subtle)',
                 border: '1.5px solid var(--cap-subtle)',
                 badgeBg: 'var(--cap-subtle)',
-                badgecolor: 'var(--cap-text)',
+                badgeColor: 'var(--cap-text)',
                 badgeBorder: 'var(--cap-subtle)',
-                accentcolor: 'var(--cap-text)',
+                accentColor: 'var(--cap-text)',
                 btnGrad: 'linear-gradient(135deg, #2563eb, #2563eb)'
               };
             }
@@ -4751,9 +4751,9 @@ export default function StudentDashboard() {
                 bgGradient: 'var(--cap-subtle)',
                 border: '1.5px solid var(--cap-border)',
                 badgeBg: 'var(--cap-subtle)',
-                badgecolor: 'var(--cap-text)',
+                badgeColor: 'var(--cap-text)',
                 badgeBorder: 'var(--cap-border)',
-                accentcolor: 'var(--cap-text)',
+                accentColor: 'var(--cap-text)',
                 btnGrad: '#2563eb'
               };
             }
@@ -4763,9 +4763,9 @@ export default function StudentDashboard() {
                 bgGradient: 'var(--cap-subtle)',
                 border: '1.5px solid var(--cap-border)',
                 badgeBg: 'var(--cap-subtle)',
-                badgecolor: 'var(--cap-text)',
+                badgeColor: 'var(--cap-text)',
                 badgeBorder: 'var(--cap-border)',
-                accentcolor: 'var(--cap-text)',
+                accentColor: 'var(--cap-text)',
                 btnGrad: '#2563eb'
               };
             }
@@ -4775,9 +4775,9 @@ export default function StudentDashboard() {
                 bgGradient: 'var(--cap-subtle)',
                 border: '1.5px solid var(--cap-subtle)',
                 badgeBg: 'var(--cap-subtle)',
-                badgecolor: 'var(--cap-text)',
+                badgeColor: 'var(--cap-text)',
                 badgeBorder: 'var(--cap-subtle)',
-                accentcolor: 'var(--cap-text)',
+                accentColor: 'var(--cap-text)',
                 btnGrad: 'linear-gradient(135deg, #2563eb, #2563eb)'
               };
             }
@@ -4787,9 +4787,9 @@ export default function StudentDashboard() {
                 bgGradient: 'var(--cap-subtle)',
                 border: '1.5px solid #2563eb',
                 badgeBg: 'var(--cap-subtle)',
-                badgecolor: 'var(--cap-text)',
+                badgeColor: 'var(--cap-text)',
                 badgeBorder: 'var(--cap-border)',
-                accentcolor: 'var(--cap-text)',
+                accentColor: 'var(--cap-text)',
                 btnGrad: '#2563eb'
               };
             }
@@ -4798,9 +4798,9 @@ export default function StudentDashboard() {
               bgGradient: '#2563eb',
               border: '1.5px solid var(--cap-border)',
               badgeBg: 'var(--cap-border)',
-              badgecolor: 'var(--cap-text)',
+              badgeColor: 'var(--cap-text)',
               badgeBorder: 'var(--cap-border)',
-              accentcolor: 'var(--cap-text)',
+              accentColor: 'var(--cap-text)',
               btnGrad: '#2563eb'
             };
           };
@@ -4848,7 +4848,7 @@ export default function StudentDashboard() {
                     📁
                   </div>
                   <div>
-                    <h2 style={{ fontSize: '1.18rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
+                    <h2 style={{ fontSize: '1.18rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
                       સ્ટડી મટીરીયલ અને મોડેલ પેપર્સ
                     </h2>
                     <p style={{ color: 'var(--cap-text)', fontSize: '0.78rem', margin: '2px 0 0', fontWeight: 600 }}>
@@ -4861,7 +4861,7 @@ export default function StudentDashboard() {
                   backdropFilter: 'blur(8px)',
                   color: 'var(--cap-text)',
                   fontSize: '0.78rem',
-                  fontWeight: 900,
+                  fontWeight: 800,
                   padding: '6px 14px',
                   borderRadius: 20,
                   border: '1px solid rgba(253,224,71,0.3)',
@@ -5016,7 +5016,7 @@ export default function StudentDashboard() {
                                 color: meta.badgeColor,
                                 border: `1px solid ${meta.badgeBorder}`,
                                 fontSize: '0.74rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 padding: '3px 9px',
                                 borderRadius: 8,
                                 display: 'inline-flex',
@@ -5037,7 +5037,7 @@ export default function StudentDashboard() {
                             </span>
                           </div>
 
-                          <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', margin: '0 0 6px', lineHeight: 1.4 }}>
+                          <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)', margin: '0 0 6px', lineHeight: 1.4 }}>
                             {mat.title}
                           </h3>
 
@@ -5070,7 +5070,7 @@ export default function StudentDashboard() {
                               background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                               color: 'white',
                               borderRadius: 12,
-                              fontWeight: 900,
+                              fontWeight: 800,
                               display: 'inline-flex',
                               alignItems: 'center',
                               boxShadow: '0 4px 16px rgba(37, 99, 235,0.35)',
@@ -5125,7 +5125,7 @@ export default function StudentDashboard() {
                   👨‍🏫
                 </div>
                 <div>
-                  <h2 style={{ fontSize: '1.22rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
+                  <h2 style={{ fontSize: '1.22rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0, letterSpacing: '0.2px' }}>
                     શિક્ષક સહાય & લાઈવ શંકા નિવારણ
                   </h2>
                   <p style={{ color: 'var(--cap-text)', fontSize: '0.8rem', margin: '2px 0 0', fontWeight: 600 }}>
@@ -5138,7 +5138,7 @@ export default function StudentDashboard() {
                 border: '1px solid #2563eb',
                 color: 'var(--cap-text)',
                 fontSize: '0.78rem',
-                fontWeight: 900,
+                fontWeight: 800,
                 padding: '6px 14px',
                 borderRadius: 20,
                 display: 'inline-flex',
@@ -5188,7 +5188,7 @@ export default function StudentDashboard() {
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.74rem', color: 'var(--cap-text)', fontWeight: 700 }}>ડાયરેક્ટ કૉલ (Helpline)</div>
-                  <div style={{ fontSize: '1.08rem', fontWeight: 900, color: 'var(--cap-text)', letterSpacing: '0.3px' }}>8200405300</div>
+                  <div style={{ fontSize: '1.08rem', fontWeight: 800, color: 'var(--cap-text)', letterSpacing: '0.3px' }}>8200405300</div>
                   <div style={{ fontSize: '0.68rem', color: 'var(--cap-text)', fontWeight: 800, marginTop: 1 }}>📞 1-ટેપ કૉલ કરો</div>
                 </div>
               </a>
@@ -5226,7 +5226,7 @@ export default function StudentDashboard() {
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.74rem', color: 'var(--cap-text)', fontWeight: 700 }}>WhatsApp ઈન્સ્ટન્ટ ચેટ</div>
-                  <div style={{ fontSize: '1.08rem', fontWeight: 900, color: 'var(--cap-text)', letterSpacing: '0.3px' }}>+91 8200405300</div>
+                  <div style={{ fontSize: '1.08rem', fontWeight: 800, color: 'var(--cap-text)', letterSpacing: '0.3px' }}>+91 8200405300</div>
                   <div style={{ fontSize: '0.68rem', color: '#2563eb', fontWeight: 800, marginTop: 1 }}>⚡ ઝડપી પ્રત્યુત્તર મળશે</div>
                 </div>
               </a>
@@ -5264,7 +5264,7 @@ export default function StudentDashboard() {
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.74rem', color: 'var(--cap-text)', fontWeight: 700 }}>સત્તાવાર Telegram</div>
-                  <div style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', letterSpacing: '0.2px' }}>@Trinetra_Online</div>
+                  <div style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)', letterSpacing: '0.2px' }}>@Trinetra_Online</div>
                   <div style={{ fontSize: '0.68rem', color: 'var(--cap-text)', fontWeight: 800, marginTop: 1 }}>📢 રોજ નવા IMP પ્રશ્નો & PDF</div>
                 </div>
               </a>
@@ -5298,13 +5298,13 @@ export default function StudentDashboard() {
                   flexShrink: 0,
                   boxShadow: '0 4px 10px rgba(239,68,68,0.3)',
                   fontSize: '1.2rem',
-                  fontWeight: 900
+                  fontWeight: 800
                 }}>
                   ▶
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.74rem', color: 'var(--cap-text)', fontWeight: 700 }}>સત્તાવાર YouTube ચેનલ</div>
-                  <div style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--cap-text)', letterSpacing: '0.2px' }}>@trinetra_academy100</div>
+                  <div style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--cap-text)', letterSpacing: '0.2px' }}>@trinetra_academy100</div>
                   <div style={{ fontSize: '0.68rem', color: 'var(--cap-text)', fontWeight: 800, marginTop: 1 }}>🎥 વિડીયો લેક્ચર્સ & સોલ્યુશન</div>
                 </div>
               </a>
@@ -5343,7 +5343,7 @@ export default function StudentDashboard() {
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.74rem', color: 'var(--cap-text)', fontWeight: 700 }}>સત્તાવાર Instagram</div>
-                  <div style={{ fontSize: '1.02rem', fontWeight: 900, color: 'var(--cap-text)', letterSpacing: '0.2px' }}>@trinetra_online_academy</div>
+                  <div style={{ fontSize: '1.02rem', fontWeight: 800, color: 'var(--cap-text)', letterSpacing: '0.2px' }}>@trinetra_online_academy</div>
                   <div style={{ fontSize: '0.68rem', color: 'var(--cap-text)', fontWeight: 800, marginTop: 1 }}>📸 ડેઇલી ક્વિઝ & શોર્ટ ટિપ્સ</div>
                 </div>
               </a>
@@ -5383,7 +5383,7 @@ export default function StudentDashboard() {
                       🎓
                     </div>
                     <div>
-                      <div style={{ fontSize: '1.12rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                      <div style={{ fontSize: '1.12rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                         સુનિલ સર (Sunil Sir)
                       </div>
                       <div style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--cap-text)' }}>
@@ -5422,7 +5422,7 @@ export default function StudentDashboard() {
                     alignItems: 'center',
                     gap: 8,
                     color: 'var(--cap-text)',
-                    fontWeight: 900,
+                    fontWeight: 800,
                     fontSize: '0.92rem',
                     marginBottom: 10,
                     borderBottom: '1px solid var(--cap-border)',
@@ -5458,7 +5458,7 @@ export default function StudentDashboard() {
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                   <span style={{ fontSize: '1.3rem' }}>✍️</span>
-                  <h3 style={{ fontSize: '1.08rem', fontWeight: 900, color: 'var(--cap-text)', margin: 0 }}>
+                  <h3 style={{ fontSize: '1.08rem', fontWeight: 800, color: 'var(--cap-text)', margin: 0 }}>
                     શિક્ષકને શંકા પૂછો (Ask Doubt)
                   </h3>
                 </div>
@@ -5575,7 +5575,7 @@ export default function StudentDashboard() {
                       justifyContent: 'center',
                       padding: '12px 16px',
                       fontSize: '0.92rem',
-                      fontWeight: 900,
+                      fontWeight: 800,
                       gap: 8,
                       background: 'linear-gradient(135deg, #2563eb 0%, #2563eb 100%)',
                       borderRadius: 12,
@@ -5603,7 +5603,7 @@ export default function StudentDashboard() {
             {/* Modal Header */}
             <div className="student-modal-header">
               <div>
-                <h3 style={{ margin: 0, fontSize: '1.15rem', fontWeight: 900 }}>
+                <h3 style={{ margin: 0, fontSize: '1.15rem', fontWeight: 800 }}>
                   🔍 વિગતવાર પ્રશ્નવાર સોલ્યુશન (Test Solutions)
                 </h3>
                 <div style={{ fontSize: '0.78rem', color: 'var(--cap-text)', marginTop: 2 }}>
@@ -5611,7 +5611,7 @@ export default function StudentDashboard() {
                 </div>
               </div>
               <button onClick={() => setReviewSubId(null)}
-                style={{ background: 'rgba(0, 0, 0, 0.12)', border: 'none', color: 'var(--cap-text)', width: 34, height: 34, borderRadius: 8, cursor: 'pointer', fontWeight: 900, fontSize: '1.1rem' }}>
+                style={{ background: 'rgba(0, 0, 0, 0.12)', border: 'none', color: 'var(--cap-text)', width: 34, height: 34, borderRadius: 8, cursor: 'pointer', fontWeight: 800, fontSize: '1.1rem' }}>
                 ✕
               </button>
             </div>
@@ -5632,7 +5632,7 @@ export default function StudentDashboard() {
                   margin: '12px 0'
                 }}>
                   <div style={{ fontSize: '3rem', marginBottom: 12 }}>🔒</div>
-                  <h4 style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--cap-text)', marginBottom: 8 }}>
+                  <h4 style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--cap-text)', marginBottom: 8 }}>
                     સોલ્યુશન અને આન્સર કી હાલ લૉક છે
                   </h4>
                   <p style={{ color: 'var(--cap-text)', fontSize: '0.92rem', maxWidth: 440, margin: '0 auto 16px', lineHeight: 1.5 }}>
@@ -5693,7 +5693,7 @@ export default function StudentDashboard() {
                         
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, flexWrap: 'wrap', gap: 6 }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                            <span style={{ fontWeight: 900, color: 'var(--cap-text)', fontSize: '0.88rem' }}>
+                            <span style={{ fontWeight: 800, color: 'var(--cap-text)', fontSize: '0.88rem' }}>
                               પ્રશ્ન #{idx + 1} ({q.type === 'mcq' ? 'MCQ' : 'Descriptive'})
                             </span>
                             {item.timeSpent > 0 && (
@@ -5764,9 +5764,9 @@ export default function StudentDashboard() {
                                     <div>
                                       <strong>({opt})</strong> <span dangerouslySetInnerHTML={{ __html: formatMathText(optText) }} />
                                     </div>
-                                    {isRight && <span style={{ color: '#2563eb', fontWeight: 900, fontSize: '0.78rem', whiteSpace: 'nowrap' }}>✓ સાચો</span>}
-                                    {isSelected && !isRight && !isOptE && <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.78rem', whiteSpace: 'nowrap' }}>તમારો જવાબ</span>}
-                                    {isSelected && isOptE && <span style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.78rem', whiteSpace: 'nowrap' }}>પસંદ કરેલ Skip</span>}
+                                    {isRight && <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap' }}>✓ સાચો</span>}
+                                    {isSelected && !isRight && !isOptE && <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap' }}>તમારો જવાબ</span>}
+                                    {isSelected && isOptE && <span style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap' }}>પસંદ કરેલ Skip</span>}
                                   </div>
                                   {optImg && (
                                     <div style={{ marginTop: 2, textAlign: 'center' }}>
@@ -5843,11 +5843,11 @@ export default function StudentDashboard() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                 <span style={{ fontSize: '1.5rem' }}>📱</span>
-                <h3 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 900, color: 'var(--cap-text)' }}>
+                <h3 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 800, color: 'var(--cap-text)' }}>
                   WhatsApp પર PDF મેળવો
                 </h3>
               </div>
-              <button onClick={() => setWaModalSub(null)} style={{ background: 'rgba(0, 0, 0, 0.12)', border: 'none', color: 'var(--cap-text)', width: 30, height: 30, borderRadius: 8, cursor: 'pointer', fontSize: '1rem', fontWeight: 900 }}>✕</button>
+              <button onClick={() => setWaModalSub(null)} style={{ background: 'rgba(0, 0, 0, 0.12)', border: 'none', color: 'var(--cap-text)', width: 30, height: 30, borderRadius: 8, cursor: 'pointer', fontSize: '1rem', fontWeight: 800 }}>✕</button>
             </div>
 
             <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 12, padding: '12px 14px', marginBottom: 16, border: '1px solid rgba(0, 0, 0, 0.06)' }}>
@@ -5860,7 +5860,7 @@ export default function StudentDashboard() {
                 તમારો ૧૦-આંકડાનો WhatsApp નંબર દાખલ કરો:
               </label>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <div style={{ background: 'var(--cap-card)', border: '1.5px solid var(--cap-border)', borderRadius: 10, padding: '10px 12px', fontWeight: 900, color: 'var(--cap-text)', fontSize: '0.92rem' }}>
+                <div style={{ background: 'var(--cap-card)', border: '1.5px solid var(--cap-border)', borderRadius: 10, padding: '10px 12px', fontWeight: 800, color: 'var(--cap-text)', fontSize: '0.92rem' }}>
                   🇮🇳 +91
                 </div>
                 <input
@@ -5914,7 +5914,7 @@ export default function StudentDashboard() {
                   color: 'white',
                   padding: '12px',
                   borderRadius: 10,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   cursor: sendingWaSubId === waModalSub.id ? 'not-allowed' : 'pointer',
                   fontSize: '0.92rem',
                   display: 'flex',
@@ -5971,7 +5971,7 @@ export default function StudentDashboard() {
               color: '#2563eb',
               border: '1px solid rgba(239,68,68,0.4)',
               fontSize: '0.76rem',
-              fontWeight: 900,
+              fontWeight: 800,
               padding: '4px 14px',
               borderRadius: 20,
               display: 'inline-block',
@@ -5980,13 +5980,13 @@ export default function StudentDashboard() {
               એડમિશન મર્યાદિત કસોટી (Restricted Access)
             </span>
 
-            <h3 style={{ fontSize: '1.25rem', fontWeight: 900, color: 'var(--cap-text)', margin: '0 0 10px' }}>
+            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--cap-text)', margin: '0 0 10px' }}>
               ત્રિનેત્ર એકેડેમી પ્રવેશ જરૂરી છે!
             </h3>
 
             <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 12, padding: '12px 14px', marginBottom: 16, border: '1px solid rgba(0, 0, 0, 0.12)' }}>
               <div style={{ color: 'var(--cap-text)', fontSize: '0.74rem', fontWeight: 700 }}>કસોટીનું નામ:</div>
-              <div style={{ color: '#2563eb', fontSize: '0.98rem', fontWeight: 900, marginTop: 2 }}>{enrolledLockModal.testName}</div>
+              <div style={{ color: '#2563eb', fontSize: '0.98rem', fontWeight: 800, marginTop: 2 }}>{enrolledLockModal.testName}</div>
             </div>
 
             <p style={{ color: 'var(--cap-text)', fontSize: '0.88rem', lineHeight: 1.6, margin: '0 0 24px' }}>
@@ -6023,7 +6023,7 @@ export default function StudentDashboard() {
                   textDecoration: 'none',
                   padding: '13px',
                   borderRadius: 12,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: '0.92rem',
                   display: 'flex',
                   alignItems: 'center',
@@ -6071,10 +6071,10 @@ export default function StudentDashboard() {
               ✓
             </div>
 
-            <h2 style={{ fontSize: '1.5rem', fontWeight: 900, color: 'var(--cap-text)', margin: '0 0 6px', letterSpacing: '-0.02em' }}>
+            <h2 style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--cap-text)', margin: '0 0 6px', letterSpacing: '-0.02em' }}>
               🎉 Send Successfully!
             </h2>
-            <div style={{ color: '#2563eb', fontSize: '1.02rem', fontWeight: 900, marginBottom: 16 }}>
+            <div style={{ color: '#2563eb', fontSize: '1.02rem', fontWeight: 800, marginBottom: 16 }}>
               ✨ WhatsApp પર PDF સફળતાપૂર્વક મોકલાઈ ગયું છે!
             </div>
 
@@ -6083,7 +6083,7 @@ export default function StudentDashboard() {
                 <span style={{ fontSize: '1.3rem' }}>📱</span>
                 <div>
                   <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 700 }}>પ્રાપ્તકર્તા નંબર (Recipient Mobile):</div>
-                  <div style={{ color: 'var(--cap-text)', fontSize: '1rem', fontWeight: 900, fontFamily: 'monospace' }}>
+                  <div style={{ color: 'var(--cap-text)', fontSize: '1rem', fontWeight: 800, fontFamily: 'monospace' }}>
                     +91 {waSuccessModal.mobile}
                   </div>
                 </div>
@@ -6115,7 +6115,7 @@ export default function StudentDashboard() {
                   color: 'white',
                   padding: '13px 16px',
                   borderRadius: 12,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   fontSize: '0.94rem',
                   textDecoration: 'none',
                   display: 'flex',
@@ -6134,7 +6134,7 @@ export default function StudentDashboard() {
                   color: 'var(--cap-text)',
                   padding: '13px 22px',
                   borderRadius: 12,
-                  fontWeight: 900,
+                  fontWeight: 800,
                   cursor: 'pointer',
                   fontSize: '0.94rem'
                 }}>
@@ -6182,7 +6182,7 @@ export default function StudentDashboard() {
 
           {/* Text */}
           <div style={{ flex: 1, minWidth: 0 }}>
-            <div style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '0.95rem', lineHeight: 1.3 }}>
+            <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.95rem', lineHeight: 1.3 }}>
               {downloadPopup.type === 'whatsapp' ? '✨ WhatsApp પર PDF મોકલાઈ ગયું!' : '✨ ફાઇલ ડાઉનલોડ થઈ ગઈ!'}
             </div>
             <div style={{ color: 'var(--cap-text)', fontSize: '0.72rem', fontWeight: 700, marginTop: 2, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
@@ -6205,7 +6205,7 @@ export default function StudentDashboard() {
               borderRadius: 8,
               cursor: 'pointer',
               fontSize: '0.85rem',
-              fontWeight: 900,
+              fontWeight: 800,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

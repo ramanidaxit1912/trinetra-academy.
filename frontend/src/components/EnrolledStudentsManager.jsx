@@ -292,7 +292,7 @@ export default function EnrolledStudentsManager({ showToast }) {
           </div>
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-              <h3 style={{ color: 'var(--cap-text)', fontWeight: 900, fontSize: '1.18rem', margin: 0 }}>
+              <h3 style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '1.18rem', margin: 0 }}>
                 🎓 ત્રિનેત્ર એડમિશન સ્ટુડન્ટ્સ (Master Admission Whitelist)
               </h3>
               <span style={{

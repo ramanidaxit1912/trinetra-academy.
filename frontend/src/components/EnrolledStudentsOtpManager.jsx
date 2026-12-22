@@ -273,7 +273,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <span style={{ color: 'var(--cap-text)', fontSize: '0.76rem', fontWeight: 800 }}>કુલ એડમિશન વિદ્યાર્થીઓ</span>
             <ShieldCheck size={18} color="#2563eb" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--cap-text)' }}>{totalEnrolled}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--cap-text)' }}>{totalEnrolled}</div>
           <div style={{ color: 'var(--cap-text)', fontSize: '0.7rem' }}>એક્સેલ વ્હાઇટલિસ્ટમાં નોંધાયેલા</div>
         </div>
 
@@ -288,7 +288,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <span style={{ color: 'var(--cap-text)', fontSize: '0.76rem', fontWeight: 800 }}>લૉગિન થયેલા (Active)</span>
             <UserCheck size={18} color="#2563eb" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--cap-text)' }}>{loggedInCount}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--cap-text)' }}>{loggedInCount}</div>
           <div style={{ color: 'var(--cap-text)', fontSize: '0.7rem' }}>એકાઉન્ટ બનાવી સક્રિય થયા</div>
         </div>
 
@@ -303,7 +303,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <span style={{ color: 'var(--cap-text)', fontSize: '0.76rem', fontWeight: 800 }}>પ્રથમ લૉગિન બાકી</span>
             <UserX size={18} color="#2563eb" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--cap-text)' }}>{pendingCount}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--cap-text)' }}>{pendingCount}</div>
           <div style={{ color: 'var(--cap-text)', fontSize: '0.7rem' }}>હજુ સુધી લૉગિન નથી કર્યું</div>
         </div>
 
@@ -318,7 +318,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
             <span style={{ color: '#2563eb', fontSize: '0.76rem', fontWeight: 800 }}>લાઇવ / સક્રિય OTPs</span>
             <KeyRound size={18} color="#2563eb" />
           </div>
-          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#2563eb' }}>{activeOtpCount}</div>
+          <div style={{ fontSize: '1.8rem', fontWeight: 800, color: '#2563eb' }}>{activeOtpCount}</div>
           <div style={{ color: 'var(--cap-text)', fontSize: '0.7rem' }}>હાલમાં માન્ય OTP કોડ્સ</div>
         </div>
       </div>
@@ -424,7 +424,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
               border: '1px solid rgba(255, 255, 255, 0.2)',
               color: '#ffffff',
               fontSize: '0.82rem',
-              fontWeight: 900,
+              fontWeight: 800,
               cursor: 'pointer',
               display: 'inline-flex',
               alignItems: 'center',
@@ -555,7 +555,7 @@ export default function EnrolledStudentsOtpManager({ showToast }) {
                                   : '1px solid rgba(239, 68, 68, 0.4)',
                                 color: hasActiveOtp ? '#ffffff' : s.latestOtp.used ? '#171717' : '#2563eb',
                                 fontSize: '1.05rem',
-                                fontWeight: 900,
+                                fontWeight: 800,
                                 fontFamily: 'monospace',
                                 letterSpacing: '0.12em',
                                 padding: '4px 10px',
