@@ -1,4 +1,5 @@
 import { formatMathText } from '../utils/mathFormatter';
+import AnimatedCounter from '../components/AnimatedCounter';
 
 function cleanIndianMobile(rawMobile) {
   let digits = String(rawMobile || '').replace(/\D/g, '');
@@ -2504,10 +2505,10 @@ export default function StudentDashboard() {
           {/* ── 4 CAPITALIO KPI CARDS WITH SPARKLINES & GRAPHS ── */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(210px,1fr))', gap: 12 }}>
             {[
-              { id: 'avg', label: 'સરેરાશ સ્કોર (Avg. %)', val: `${stats.avgScore}%`, sub: 'ઓલ-ટાઈમ સરેરાશ', accent: '#00DA92', icon: <TrendingUp size={15} color="#ffffff" />, type: 'area-up' },
-              { id: 'tests', label: 'આપેલી પરીક્ષાઓ (Tests)', val: stats.totalTests, sub: 'કુલ સબમિશન', accent: '#2563eb', icon: <FileText size={15} color="#ffffff" />, type: 'bars' },
-              { id: 'best', label: 'શ્રેષ્ઠ સ્કોર (Highest)', val: `${stats.highestScore}%`, sub: 'ટોપ પર્ફોર્મન્સ', accent: '#7466F6', icon: <Trophy size={15} color="#ffffff" />, type: 'progress', pct: Math.min(100, Math.max(12, Number(stats.highestScore) || 0)) },
-              { id: 'marks', label: 'કુલ મેળવેલ ગુણ (Marks)', val: stats.totalMarksObtained, sub: 'કુલ સ્કોર પોઈન્ટ્સ', accent: '#7466F6', icon: <Award size={15} color="#ffffff" />, type: 'area-wave' },
+              { id: 'avg', label: 'સરેરાશ સ્કોર (Avg. %)', val: stats.avgScore, suffix: '%', sub: 'ઓલ-ટાઈમ સરેરાશ', accent: '#00DA92', icon: <TrendingUp size={15} color="#ffffff" />, type: 'area-up' },
+              { id: 'tests', label: 'આપેલી પરીક્ષાઓ (Tests)', val: stats.totalTests, suffix: '', sub: 'કુલ સબમિશન', accent: '#2563eb', icon: <FileText size={15} color="#ffffff" />, type: 'bars' },
+              { id: 'best', label: 'શ્રેષ્ઠ સ્કોર (Highest)', val: stats.highestScore, suffix: '%', sub: 'ટોપ પર્ફોર્મન્સ', accent: '#7466F6', icon: <Trophy size={15} color="#ffffff" />, type: 'progress', pct: Math.min(100, Math.max(12, Number(stats.highestScore) || 0)) },
+              { id: 'marks', label: 'કુલ મેળવેલ ગુણ (Marks)', val: stats.totalMarksObtained, suffix: '', sub: 'કુલ સ્કોર પોઈન્ટ્સ', accent: '#7466F6', icon: <Award size={15} color="#ffffff" />, type: 'area-wave' },
             ].map((m, i) => (
               <motion.div
                 key={m.id}
@@ -2533,7 +2534,9 @@ export default function StudentDashboard() {
                   </div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, marginTop: 6 }}>
-                  <div style={{ fontSize: '1.55rem', fontWeight: 800, color: 'var(--cap-text)', fontVariantNumeric: 'tabular-nums' }}>{m.val}</div>
+                  <div style={{ fontSize: '1.55rem', fontWeight: 800, color: 'var(--cap-text)', fontVariantNumeric: 'tabular-nums' }}>
+                    <AnimatedCounter value={m.val} suffix={m.suffix} />
+                  </div>
                   <span style={{ fontSize: '0.68rem', fontWeight: 700, color: m.accent }}>{m.sub}</span>
                 </div>
                 <div style={{ marginTop: 10 }}>
@@ -2634,10 +2637,10 @@ export default function StudentDashboard() {
             return (
               <button key={tab.id} onClick={() => setActiveTab(tab.id)}
                 style={{
+                  position: 'relative',
                   background: isActive ? 'var(--cap-subtle)' : 'transparent',
                   color: isActive ? 'var(--cap-text)' : 'var(--cap-muted)',
                   border: isActive ? '1px solid var(--cap-border)' : '1px solid transparent',
-                  borderBottom: isActive ? '2px solid #2563eb' : '1px solid transparent',
                   borderRadius: 8,
                   padding: '8px 14px',
                   fontWeight: isActive ? 800 : 600,
@@ -2647,9 +2650,25 @@ export default function StudentDashboard() {
                   display: 'flex',
                   alignItems: 'center',
                   gap: 7,
-                  transition: 'all 0.15s ease',
+                  transition: 'color 0.15s ease, background 0.15s ease',
                   fontFamily: 'Plus Jakarta Sans, Hind Vadodara, sans-serif'
                 }}>
+                {isActive && (
+                  <motion.span
+                    layoutId="student-desktop-tab-indicator"
+                    transition={{ type: 'spring', stiffness: 460, damping: 36 }}
+                    style={{
+                      position: 'absolute',
+                      left: 10,
+                      right: 10,
+                      bottom: 0,
+                      height: 2.5,
+                      borderRadius: 999,
+                      background: '#2563eb',
+                      pointerEvents: 'none'
+                    }}
+                  />
+                )}
                 <span style={{ fontSize: '0.95rem' }}>{tab.icon}</span>
                 <span>{tab.label}</span>
                 {tab.hasBadge && (

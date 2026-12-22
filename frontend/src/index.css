@@ -6498,6 +6498,82 @@ textarea:focus-visible,
   }
 }
 
+/* ─── Motion & Interaction System (Option 3, 4 & 5) ─── */
+@keyframes modalBackdropFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroFocalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Option 4: Smooth modal & drawer entrances */
+.student-modal-backdrop,
+.upload-modal-overlay {
+  animation: modalBackdropFade 0.18s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.student-modal-backdrop > .card,
+.upload-modal-overlay > div {
+  animation: modalPopIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Option 5: Home Page choreographed focal entrance */
+.hero-focal-enter {
+  animation: heroFocalEnter 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.hero-focal-delay-1 { animation-delay: 0.08s; }
+.hero-focal-delay-2 { animation-delay: 0.16s; }
+.hero-focal-delay-3 { animation-delay: 0.24s; }
+
+/* Option 3: Crisp tactile press feedback on exam options & interactive buttons */
+.exam-option-btn,
+.option-card,
+.dash-nav-item,
+.student-mobile-nav-item {
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.exam-option-btn:active,
+.option-card:active,
+.dash-nav-item:active {
+  transform: scale(0.985);
+}
+
+@keyframes examQuestionSlide {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.exam-question-slide {
+  animation: examQuestionSlide 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
 
 
 

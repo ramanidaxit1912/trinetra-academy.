@@ -1693,7 +1693,8 @@ export default function ExamEngine({ onFinish }) {
 
           {/* Question Text with Math & Science LaTeX Engine (Distinct Question Card) */}
           <div
-            className="gu-text"
+            key={`q-slide-${currentIndex}`}
+            className="gu-text exam-question-slide"
             style={{
               fontSize: '1.08rem',
               fontWeight: 700,

@@ -294,7 +294,7 @@ export default function HomePage() {
               <Sparkles size={14} /> Trinetra Online Academy — શિક્ષક ભરતી સ્પેશિયલ
             </motion.div>
 
-            <h1 style={{
+            <h1 className="hero-focal-enter" style={{
               fontSize: 'clamp(1.42rem, 5.2vw, 2.4rem)',
               fontWeight: 800,
               color: '#FFFFFF',
@@ -308,7 +308,7 @@ export default function HomePage() {
               </div>
             </h1>
 
-            <p className="gu-text" style={{
+            <p className="gu-text hero-focal-enter hero-focal-delay-1" style={{
               color: '#f5f5f5', fontSize: 'clamp(0.88rem, 2.5vw, 1.02rem)',
               fontWeight: 600,
               marginBottom: 18, lineHeight: 1.65, maxWidth: 540
@@ -317,7 +317,7 @@ export default function HomePage() {
             </p>
 
             {/* Micro Highlights Glass Badges */}
-            <div style={{ display: 'flex', gap: 7, marginTop: 12, marginBottom: 18, flexWrap: 'wrap' }}>
+            <div className="hero-focal-enter hero-focal-delay-2" style={{ display: 'flex', gap: 7, marginTop: 12, marginBottom: 18, flexWrap: 'wrap' }}>
               <motion.span whileHover={{ y: -2 }} style={{ background: '#2563eb', border: '1px solid rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.76rem', fontWeight: 800, padding: '4px 11px', borderRadius: 999, display: 'inline-flex', alignItems: 'center', gap: 5, textShadow: 'none' }}>
                 ✓ TET & TAT ટેસ્ટ સિરીઝ
               </motion.span>

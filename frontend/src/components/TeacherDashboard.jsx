@@ -907,14 +907,34 @@ export default function TeacherDashboard() {
 
         {/* Nav */}
         <nav style={{ padding: '10px 10px', flex: 1 }}>
-          {TABS.map(tab => (
-            <button key={tab.id}
-              className={`dash-nav-item ${activeTab === tab.id ? 'active' : ''}`}
-              onClick={() => setActiveTab(tab.id)}>
-              <span style={{ fontSize: '1rem', width: 20, textAlign: 'center' }}>{tab.icon}</span>
-              {tab.label}
-            </button>
-          ))}
+          {TABS.map(tab => {
+            const isActive = activeTab === tab.id;
+            return (
+              <button key={tab.id}
+                className={`dash-nav-item ${isActive ? 'active' : ''}`}
+                style={{ position: 'relative' }}
+                onClick={() => setActiveTab(tab.id)}>
+                {isActive && (
+                  <motion.span
+                    layoutId="teacher-sidebar-indicator"
+                    transition={{ type: 'spring', stiffness: 460, damping: 36 }}
+                    style={{
+                      position: 'absolute',
+                      left: 0,
+                      top: '18%',
+                      bottom: '18%',
+                      width: 3,
+                      borderRadius: 999,
+                      background: '#2563eb',
+                      pointerEvents: 'none'
+                    }}
+                  />
+                )}
+                <span style={{ fontSize: '1rem', width: 20, textAlign: 'center' }}>{tab.icon}</span>
+                {tab.label}
+              </button>
+            );
+          })}
         </nav>
 
         {/* Theme + Logout */}
