@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, useScroll, useSpring } from 'motion/react';
+import { motion, AnimatePresence, useInView, useScroll, useSpring, useTransform } from 'motion/react';
 
 function AnimatedCounter({ target, suffix = '+' }) {
   const ref = useRef(null);
@@ -28,6 +28,42 @@ function AnimatedCounter({ target, suffix = '+' }) {
   }, [inView, target]);
 
   return <span ref={ref}>{val}{suffix}</span>;
+}
+
+function ScrollDeckCard({ progress, startX, startY, startRot, startScale, index, accent, emoji, title, desc, aboutSpread }) {
+  const x = useTransform(progress, [0, 1], [startX, 0]);
+  const y = useTransform(progress, [0, 1], [startY, 0]);
+  const rotate = useTransform(progress, [0, 1], [startRot, 0]);
+  const scale = useTransform(progress, [0, 1], [startScale, 1]);
+  const opacity = useTransform(progress, [0, 0.25, 1], [index === 0 ? 1 : 0.85, 0.96, 1]);
+
+  return (
+    <motion.div
+      style={{
+        x,
+        y,
+        rotate,
+        scale,
+        opacity,
+        background: '#ffffff',
+        border: '1px solid #e5e5e5',
+        borderTop: `3px solid ${accent}`,
+        padding: '22px 18px',
+        borderRadius: 12,
+        textAlign: 'center',
+        boxShadow: aboutSpread ? '0 8px 24px rgba(0,0,0,0.18)' : '0 14px 36px rgba(0,0,0,0.3)',
+        cursor: 'default',
+        position: 'relative',
+        zIndex: 4 - index,
+        willChange: 'transform, opacity'
+      }}
+      whileHover={{ y: -6, borderColor: accent }}
+    >
+      <div className="dashboard-icon-badge" style={{ width: 46, height: 46, borderRadius: 10, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', marginBottom: 12 }}>{emoji}</div>
+      <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1rem', color: '#171717', marginBottom: 8, lineHeight: 1.4 }}>{title}</h3>
+      <p className="gu-text" style={{ color: '#525252', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{desc}</p>
+    </motion.div>
+  );
 }
 import Navbar from '../components/Navbar';
 import SeoFaqSection from '../components/SeoFaqSection';
@@ -241,10 +277,32 @@ export default function HomePage() {
 
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 200, damping: 30, restDelta: 0.001 });
+  // Option 2: Parallax classroom background
+  const parallaxY = useTransform(scrollYProgress, [0, 1], [0, -64]);
+  const parallaxScale = useTransform(scrollYProgress, [0, 1], [1, 1.07]);
+  // Option 5: Scroll-reactive horizontal marquee offset
+  const marqueeX = useTransform(scrollYProgress, [0, 1], [0, -140]);
+  // Option 4: Direct scroll-linked reversible fan-out for About Us cards
+  const { scrollYProgress: aboutScroll } = useScroll({
+    target: aboutDeckRef,
+    offset: ['start 92%', 'center 52%']
+  });
+  const smoothAbout = useSpring(aboutScroll, { stiffness: 160, damping: 24, restDelta: 0.002 });
+
+  const EXAM_BADGES = [
+    'TET-1', 'TET-2', 'TAT (માધ્યમિક)', 'TAT (ઉચ્ચતર)', 'HMAT',
+    'GCERT / NCERT', 'SEB Option-E', 'Negative Marking', 'All Gujarat Live Rank', 'Instant PDF Scorecard'
+  ];
 
   return (
-    <div className="home-classroom-bg" style={{ minHeight: '100dvh', overflowX: 'clip' }}>
-      {/* ── Top Modern Scroll Progress Indicator ── */}
+    <div className="home-classroom-bg has-parallax-layer" style={{ minHeight: '100dvh', overflowX: 'clip' }}>
+      {/* ── Option 2: Parallax Classroom Background Layer ── */}
+      <motion.div
+        className="home-parallax-layer"
+        aria-hidden="true"
+        style={{ y: parallaxY, scale: parallaxScale }}
+      />
+      {/* ── Option 1: Top Modern Scroll Progress Indicator ── */}
       <motion.div
         style={{
           scaleX,
@@ -746,16 +804,30 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* ── About Us Section ── */}
-      <section id="about" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
+      {/* ── Option 5: Horizontal Scroll-Reactive Exam Marquee Strip ── */}
+      <div className="home-marquee-wrap" aria-label="Supported Exams and Features">
+        <motion.div style={{ x: marqueeX }}>
+          <div className="home-marquee-track">
+            {[...EXAM_BADGES, ...EXAM_BADGES, ...EXAM_BADGES].map((badge, idx) => (
+              <span key={idx} className="home-marquee-pill">
+                <span className="home-marquee-dot" aria-hidden="true" />
+                {badge}
+              </span>
+            ))}
+          </div>
+        </motion.div>
+      </div>
+
+      {/* ── Option 3 & 4: About Us Section (Sticky Story + Scroll-Linked Card Deck) ── */}
+      <section id="about" className="home-sticky-section" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
 
-          {/* Heading */}
+          {/* Option 6: Masked Clip-Path Editorial Heading Reveal */}
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.4 }}
+            initial={{ opacity: 0, y: 22, clipPath: 'inset(0 0 100% 0)' }}
+            whileInView={{ opacity: 1, y: 0, clipPath: 'inset(0 0 0% 0)' }}
+            viewport={{ once: false, amount: 0.25 }}
+            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
             style={{ textAlign: 'center', marginBottom: 36 }}
           >
             <div style={{ display: 'inline-block', background: '#2563eb', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 12, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 14px rgba(37, 99, 235, 0.35)' }}>
@@ -788,59 +860,40 @@ export default function HomePage() {
               { emoji: '📊', title: 'લાઈવ એનાલિટિક્સ & PDF', desc: 'ઓલ ગુજરાત લાઈવ રેન્ક, વિગતવાર પ્રશ્નવાર સોલ્યુશન અને સેકન્ડોમાં કલરફુલ PDF સ્કોરકાર્ડ.', accent: '#2563eb' },
             ].map((c, i) => {
               const isDesktop = typeof window !== 'undefined' ? window.innerWidth >= 768 : true;
-              // When stacked (!aboutSpread): all 4 cards sit at center behind Card 0
-              const stackedX = isDesktop ? `${(1.5 - i) * 104}%` : 0;
-              const stackedY = isDesktop ? i * 5 : i * -18;
-              const stackedRotate = i === 0 ? 0 : (i % 2 === 0 ? -3.5 : 3.5);
-              const stackedScale = 1 - i * 0.04;
+              const startX = isDesktop ? (1.5 - i) * 68 : 0;
+              const startY = isDesktop ? i * 6 : i * -14;
+              const startRot = i === 0 ? 0 : (i % 2 === 0 ? -4 : 4);
+              const startScale = 1 - i * 0.04;
 
               return (
-                <motion.div
+                <ScrollDeckCard
                   key={i}
-                  initial={false}
-                  animate={
-                    aboutSpread
-                      ? { x: 0, y: 0, rotate: 0, scale: 1, opacity: 1 }
-                      : { x: stackedX, y: stackedY, rotate: stackedRotate, scale: stackedScale, opacity: i === 0 ? 1 : 0.92 }
-                  }
-                  transition={{
-                    type: 'spring',
-                    stiffness: 170,
-                    damping: 20,
-                    delay: aboutSpread ? i * 0.07 : 0
-                  }}
-                  whileHover={{ y: -6, borderColor: c.accent }}
-                  style={{
-                    background: '#ffffff',
-                    border: '1px solid #e5e5e5',
-                    borderTop: `3px solid ${c.accent}`,
-                    padding: '22px 18px',
-                    borderRadius: 12,
-                    textAlign: 'center',
-                    boxShadow: aboutSpread ? '0 8px 24px rgba(0,0,0,0.18)' : '0 14px 36px rgba(0,0,0,0.3)',
-                    cursor: 'default',
-                    position: 'relative',
-                    zIndex: aboutSpread ? 1 : 4 - i
-                  }}
-                >
-                  <div className="dashboard-icon-badge" style={{ width: 46, height: 46, borderRadius: 10, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', marginBottom: 12 }}>{c.emoji}</div>
-                  <h3 className="gu-text" style={{ fontWeight: 800, fontSize: '1rem', color: '#171717', marginBottom: 8, lineHeight: 1.4 }}>{c.title}</h3>
-                  <p className="gu-text" style={{ color: '#525252', fontSize: '0.86rem', lineHeight: 1.7, margin: 0 }}>{c.desc}</p>
-                </motion.div>
+                  progress={smoothAbout}
+                  startX={startX}
+                  startY={startY}
+                  startRot={startRot}
+                  startScale={startScale}
+                  index={i}
+                  accent={c.accent}
+                  emoji={c.emoji}
+                  title={c.title}
+                  desc={c.desc}
+                  aboutSpread={aboutSpread}
+                />
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* ── Dynamic Dhamaka Offers Section ── */}
-      <section id="offers" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
+      {/* ── Option 3 & 6: Dynamic Dhamaka Offers Section ── */}
+      <section id="offers" className="home-sticky-section" style={{ padding: 'clamp(36px,6vw,64px) 16px', background: 'transparent' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.4 }}
+            initial={{ opacity: 0, y: 22, clipPath: 'inset(0 0 100% 0)' }}
+            whileInView={{ opacity: 1, y: 0, clipPath: 'inset(0 0 0% 0)' }}
+            viewport={{ once: false, amount: 0.25 }}
+            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
             style={{ textAlign: 'center', marginBottom: 32 }}
           >
             <div style={{ display: 'inline-block', background: '#7466F6', color: '#ffffff', fontWeight: 800, fontSize: '0.8rem', padding: '5px 16px', borderRadius: 999, marginBottom: 10, border: '1px solid rgba(255,255,255,0.2)', boxShadow: '0 4px 12px rgba(116, 102, 246, 0.35)' }}>
