@@ -526,6 +526,10 @@ function CircularScoreGauge({ score, total, percentage }) {
   );
 }
 
+// Temporarily disable Study Material & Help tabs in Student Portal for 7 days (until 06 Jan 2027, 23:59 IST)
+const HIDE_MATERIALS_AND_HELP_UNTIL = new Date('2027-01-06T23:59:59+05:30').getTime();
+const IS_MATERIALS_AND_HELP_DISABLED = Date.now() < HIDE_MATERIALS_AND_HELP_UNTIL;
+
 const TABS = [
   { id: 'live',            label: 'લાઈવ કસોટીઓ',             icon: '🔴' },
   { id: 'results',         label: 'મારી કસોટીઓ & રિઝલ્ટ',    icon: '📜', hasBadge: true },
@@ -533,7 +537,7 @@ const TABS = [
   { id: 'leaderboard',     label: 'લીડરબોર્ડ',               icon: '🏆' },
   { id: 'materials',       label: 'સ્ટડી મટીરીયલ',           icon: '📁' },
   { id: 'teacher_support', label: 'શિક્ષક સહાય',              icon: '💭' },
-];
+].filter(tab => !(IS_MATERIALS_AND_HELP_DISABLED && (tab.id === 'materials' || tab.id === 'teacher_support')));
 
 // Sample Study Materials for competitive exam students
 const STUDY_MATERIALS = [
@@ -4744,7 +4748,7 @@ export default function StudentDashboard() {
         {/* ═══════════════════════════════════════════════════════
             TAB 5: 📁 સ્ટડી મટીરીયલ (ULTRA-MODERN DYNAMIC UI)
         ═══════════════════════════════════════════════════════ */}
-        {activeTab === 'materials' && (() => {
+        {!IS_MATERIALS_AND_HELP_DISABLED && activeTab === 'materials' && (() => {
           const displayList = materialsList.length > 0 ? materialsList : STUDY_MATERIALS;
           const distinctSubjects = Array.from(new Set(displayList.map(m => m.subject).filter(Boolean)));
           const modelPapersCount = displayList.filter(m => m.fileType === 'Model Paper' || m.type === 'PDF Paper').length;
@@ -5111,7 +5115,7 @@ export default function StudentDashboard() {
         {/* ═══════════════════════════════════════════════════════
             TAB 6: 💭 શિક્ષક સહાય (TEACHER SUPPORT)
         ═══════════════════════════════════════════════════════ */}
-        {activeTab === 'teacher_support' && (
+        {!IS_MATERIALS_AND_HELP_DISABLED && activeTab === 'teacher_support' && (
           <div className="animate-fade-in">
             {/* 👑 VIP Header Banner */}
             <div className="student-tab-banner" style={{
@@ -6244,7 +6248,7 @@ export default function StudentDashboard() {
             { id: 'leaderboard',     label: 'લીડરબોર્ડ', icon: '🏆' },
             { id: 'materials',       label: 'મટીરીયલ',   icon: '📁' },
             { id: 'teacher_support', label: 'સહાય',      icon: '💭' },
-          ].map(tab => {
+          ].filter(tab => !(IS_MATERIALS_AND_HELP_DISABLED && (tab.id === 'materials' || tab.id === 'teacher_support'))).map(tab => {
             const isActive = activeTab === tab.id;
             return (
               <button key={tab.id}
