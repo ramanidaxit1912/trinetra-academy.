@@ -109,7 +109,7 @@ function buildMarketingBrochureHtml(marketingItems = []) {
 
   const displayItems = (uniqueItems.length > 0 ? uniqueItems : marketingItems).slice(0, 4);
   const origin = window.location.origin;
-  const logoUrl = `${origin}/images/logo.jpg`;
+  const logoUrl = `${origin}/images/master_no_masalo_logo.png`;
   const playAppUrl = 'https://play.google.com/store/apps/details?id=co.bolton.unhnx';
 
   return `
@@ -1451,7 +1451,7 @@ export default function StudentDashboard() {
     }
 
     const origin = window.location.origin;
-    const logoUrl = `${origin}/images/logo.jpg`;
+    const logoUrl = `${origin}/images/master_no_masalo_logo.png`;
     const certNumber = `TRN-${Math.floor(100000 + Math.random() * 900000)}`;
 
     // Overall grade calculation
@@ -2014,7 +2014,7 @@ export default function StudentDashboard() {
                 ))}
 
                 <div className="grand-logo-center">
-                  <img src="/images/logo.jpg" alt="Trinetra Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+                  <img src="/images/master_no_masalo_logo.png" alt="માસ્તરનો મસાલો" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                 </div>
 
                 <div style={{ marginTop: 24, fontSize: '1.4rem', fontWeight: 800, color: '#2D493B', textShadow: '0 0 20px rgba(251,191,36,0.8)', letterSpacing: '0.5px' }}>
@@ -2130,7 +2130,7 @@ export default function StudentDashboard() {
                     transition: 'all 0.3s'
                   }}
                 >
-                  <img src="/trinetra-logo.png" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+                  <img src="/images/master_no_masalo_logo.png" alt="માસ્તરનો મસાલો" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                 </div>
                 
                 <h2 style={{ fontSize: '1.45rem', fontWeight: 800, color: '#FFFFFF', margin: '0 0 6px 0', textShadow: '0 2px 12px rgba(0, 0, 0, 0.95)' }}>
@@ -2429,7 +2429,7 @@ export default function StudentDashboard() {
               <div className="teacher-shield-ring" />
               <div className="teacher-shield-ring-reverse" />
               <img
-                src="/trinetra-logo.png"
+                src="/images/master_no_masalo_logo.png"
                 alt="Trinetra Logo"
                 style={{
                   width: '100%',

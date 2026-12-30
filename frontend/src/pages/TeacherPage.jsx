@@ -204,7 +204,7 @@ export default function TeacherPage() {
             <div className="teacher-shield-ring" />
             <div className="teacher-shield-ring-reverse" />
             <img
-              src="/trinetra-logo.png"
+              src="/images/master_no_masalo_logo.png"
               alt="Trinetra Online Academy Logo"
               style={{
                 width: '100%',

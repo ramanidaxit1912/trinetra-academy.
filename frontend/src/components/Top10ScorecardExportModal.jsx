@@ -197,7 +197,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
   }
 
   const origin = window.location.origin;
-  const logoUrl = origin + '/trinetra-logo.png';
+  const logoUrl = origin + '/images/master_no_masalo_logo.png';
   const approvedStampUrl = origin + '/approved-stamp.png';
   const academy = customSettings.academy || teacherProfile.academy || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
   const convenerName = customSettings.convenerName || 'Dixit Ramani';
@@ -339,7 +339,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
           <div style="position: absolute; top: 8px; left: 20px; width: 200px; display: flex; justify-content: center; z-index: 10;">
             <!-- Big Trinetra Logo Image (100px x 100px) -->
             <div style="width: 100px; height: 100px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 22px rgba(0,0,0,0.5); border: 3.5px solid #2563eb; overflow: hidden; padding: 5px;">
-              <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/trinetra-logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
+              <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/images/master_no_masalo_logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
             </div>
           </div>
 
@@ -590,7 +590,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
       <div>
         <div style="display: flex; align-items: center; justify-content: center; gap: 12px; border-bottom: 1.5px solid #2D493B; padding-bottom: 5px; margin-bottom: 5px;">
           <div style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 8px rgba(0,0,0,0.2); border: 2px solid #2563eb; overflow: hidden; padding: 2px; flex-shrink: 0;">
-            <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/trinetra-logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
+            <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/images/master_no_masalo_logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
           </div>
           <div style="text-align: left;">
             <div style="color: #2D493B; font-size: 20px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.15;">

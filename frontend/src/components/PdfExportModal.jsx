@@ -1022,7 +1022,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
 
                     <!-- Academy Circular Logo -->
                     <div style="width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid #2563eb; overflow: hidden; margin: 1px auto; background: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(34,197,94,0.25);">
-                      <img src="https://www.trinetraonline.in/images/logo.jpg" style="width: 100%; height: 100%; object-fit: contain;" alt="Logo" />
+                      <img src="${logoUrl}" style="width: 100%; height: 100%; object-fit: contain;" alt="Logo" />
                     </div>
 
                     <div style="font-size: 5.8px; font-weight: 900; color: #2D493B; margin-top: 1px;">

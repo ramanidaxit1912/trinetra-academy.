@@ -667,16 +667,12 @@ export default function ExamPage() {
         <div style={{ minHeight: urlTestCode ? '100vh' : 'calc(100vh - 120px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 20px' }}>
           <div className="card animate-fade-in" style={{ maxWidth: 440, width: '100%', padding: '28px 20px', background: '#ffffff' }}>
             <div style={{ textAlign: 'center', marginBottom: 24 }}>
-              {testBrand?.logo ? (
-                <img
-                  src={testBrand.logo}
-                  alt={testBrand.name || 'Academy Logo'}
-                  style={{ width: 72, height: 72, borderRadius: 16, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', padding: 4, marginBottom: 10, boxShadow: '0 4px 12px rgba(15, 23, 42, 0.08)' }}
-                  onError={(e) => { e.target.style.display = 'none'; }}
-                />
-              ) : (
-                <div style={{ fontSize: '2.5rem', marginBottom: 10 }}>📝</div>
-              )}
+              <img
+                src={testBrand?.logo || '/images/master_no_masalo_logo.png'}
+                alt={testBrand?.name || 'માસ્તરનો મસાલો'}
+                style={{ width: 84, height: 84, borderRadius: 16, objectFit: 'contain', background: 'transparent', marginBottom: 10, filter: 'drop-shadow(0 4px 12px rgba(15, 23, 42, 0.14))' }}
+                onError={(e) => { e.target.src = '/images/master_no_masalo_logo.png'; }}
+              />
               {testBrand?.name && (
                 <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.12rem', marginBottom: 4 }}>
                   {testBrand.name}
@@ -783,16 +779,12 @@ export default function ExamPage() {
       {step === STEPS.OTP && (
         <div style={{ minHeight: urlTestCode ? '100vh' : 'calc(100vh - 120px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 20px' }}>
           <div className="card animate-fade-in" style={{ maxWidth: 420, width: '100%', padding: '28px 20px', textAlign: 'center', background: '#ffffff' }}>
-            {testBrand?.logo ? (
-              <img
-                src={testBrand.logo}
-                alt={testBrand.name || 'Academy Logo'}
-                style={{ width: 64, height: 64, borderRadius: 14, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', padding: 4, marginBottom: 10 }}
-                onError={(e) => { e.target.style.display = 'none'; }}
-              />
-            ) : (
-              <div style={{ fontSize: '2.5rem', marginBottom: 12 }}>📱</div>
-            )}
+            <img
+              src={testBrand?.logo || '/images/master_no_masalo_logo.png'}
+              alt={testBrand?.name || 'માસ્તરનો મસાલો'}
+              style={{ width: 76, height: 76, borderRadius: 14, objectFit: 'contain', background: 'transparent', marginBottom: 10, filter: 'drop-shadow(0 4px 12px rgba(15, 23, 42, 0.14))' }}
+              onError={(e) => { e.target.src = '/images/master_no_masalo_logo.png'; }}
+            />
             {testBrand?.name && (
               <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.05rem', marginBottom: 4 }}>
                 {testBrand.name}

@@ -552,7 +552,8 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
     if (!logoDataUrl) logoDataUrl = customBrandLogo;
   }
   if (!logoDataUrl) {
-    logoDataUrl = getImageBase64('../frontend/public/images/logo.jpg') || 
+    logoDataUrl = getImageBase64('../frontend/public/images/master_no_masalo_logo.png') ||
+                  getImageBase64('../frontend/public/images/logo.jpg') || 
                   getImageBase64('../frontend/public/logo.png') || 
                   getImageBase64('uploads/logo.jpg');
   }
@@ -1858,7 +1859,8 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
   } catch (e) {}
 
   // Resolve Logo Base64
-  let logoDataUrl = getImageBase64('../frontend/public/images/logo.jpg') || 
+  let logoDataUrl = getImageBase64('../frontend/public/images/master_no_masalo_logo.png') ||
+                    getImageBase64('../frontend/public/images/logo.jpg') || 
                     getImageBase64('../frontend/public/logo.png') || 
                     getImageBase64('uploads/logo.jpg');
 

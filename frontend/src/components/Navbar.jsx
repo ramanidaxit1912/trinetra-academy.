@@ -52,7 +52,7 @@ export default function Navbar() {
               border: '1.5px solid rgba(37, 99, 235, 0.45)',
               padding: 2
             }}>
-              <img src="/images/logo.jpg" alt="Trinetra Online Academy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+              <img src="/images/master_no_masalo_logo.png" alt="માસ્તરનો મસાલો" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
             <div>
               <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.2, textShadow: '0 2px 8px rgba(0,0,0,0.85)' }}>

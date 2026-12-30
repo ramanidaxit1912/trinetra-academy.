@@ -860,7 +860,7 @@ export default function TeacherDashboard() {
               <div className="teacher-shield-ring" />
               <div className="teacher-shield-ring-reverse" />
               <img
-                src="/trinetra-logo.png"
+                src="/images/master_no_masalo_logo.png"
                 alt="Trinetra Logo"
                 style={{
                   width: '100%',
@@ -889,7 +889,7 @@ export default function TeacherDashboard() {
         <div style={{ padding: '14px 14px 12px', borderBottom: '1px solid var(--cap-border)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 10 }}>
             <div style={{ width: 34, height: 34, borderRadius: 8, background: '#2563eb', border: '1px solid rgba(255,255,255,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', padding: 2, flexShrink: 0 }}>
-              <img src="/images/logo.jpg" alt="Trinetra Academy Logo" style={{ width: '100%', height: '100%', objectFit: 'contain', borderRadius: 6 }} />
+              <img src="/images/master_no_masalo_logo.png" alt="માસ્તરનો મસાલો" style={{ width: '100%', height: '100%', objectFit: 'contain', borderRadius: 6 }} />
             </div>
             <div>
               <div style={{ color: 'var(--cap-text)', fontWeight: 800, fontSize: '0.88rem', lineHeight: 1.2 }}>Trinetra Academy</div>
@@ -19957,7 +19957,7 @@ function MarketingManager({ showToast }) {
                       src={getImageSrc(item.imageUrl)}
                       alt={item.title}
                       style={{ width: '100%', height: '100%', objectFit: 'contain', background: 'var(--cap-subtle)' }}
-                      onError={e => { e.target.src = '/images/logo.jpg'; }}
+                      onError={e => { e.target.src = '/images/master_no_masalo_logo.png'; }}
                     />
                   ) : (
                     <div style={{ color: 'var(--cap-text)', fontSize: '0.82rem', textAlign: 'center', fontWeight: 700 }}>

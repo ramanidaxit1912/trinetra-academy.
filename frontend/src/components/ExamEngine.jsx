@@ -84,7 +84,7 @@ export default function ExamEngine({ onFinish }) {
   const brandName = (brandSource?.academyName || '').trim() || 'માસ્તરનો મસાલો';
   const brandLogo = (brandSource?.academyLogo || '').trim() || '/images/master_no_masalo_logo.png';
   const brandPhone = (brandSource?.academyPhone || '').trim();
-  const isCustomBrand = Boolean((brandSource?.academyName || '').trim() || (brandSource?.academyLogo || '').trim());
+  const isCustomBrand = true;
   const currentAns = answers[currentQ?.id] || {};
   const questionStartTimeRef = useRef(Date.now());
   const [saveStatus, setSaveStatus] = useState('saved'); // 'saving' | 'saved'
@@ -1093,7 +1093,7 @@ export default function ExamEngine({ onFinish }) {
             maxHeight: 'min(75vh, 360px)',
             objectFit: 'contain'
           }}
-          onError={(e) => { e.target.src = '/images/logo.jpg'; }}
+          onError={(e) => { e.target.src = '/images/master_no_masalo_logo.png'; }}
         />
       </div>
 
@@ -1117,7 +1117,7 @@ export default function ExamEngine({ onFinish }) {
                 src={brandLogo}
                 alt={brandName}
                 style={{ width: 32, height: 32, borderRadius: 8, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', flexShrink: 0 }}
-                onError={(e) => { e.target.src = '/images/logo.jpg'; }}
+                onError={(e) => { e.target.src = '/images/master_no_masalo_logo.png'; }}
               />
               <span style={{ fontWeight: 800, fontSize: '0.92rem', color: '#0f172a', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                 {brandName}
@@ -1637,7 +1637,7 @@ export default function ExamEngine({ onFinish }) {
                 maxHeight: 260,
                 objectFit: 'contain'
               }}
-              onError={(e) => { e.target.src = '/images/logo.jpg'; }}
+              onError={(e) => { e.target.src = '/images/master_no_masalo_logo.png'; }}
             />
           </div>
 
