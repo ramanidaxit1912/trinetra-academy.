@@ -62,7 +62,7 @@ function validateStudentName(rawName) {
 }
 
 import { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import ExamEngine from '../components/ExamEngine';
 import PhotoAnswerUpload from '../components/PhotoAnswerUpload';
@@ -105,6 +105,7 @@ export default function ExamPage() {
     canonicalPath: '/exam',
   });
 
+  const { testCode: urlTestCode } = useParams();
   const { user, loginStudent, questions, answers, startExam, resumeExam, finishExam, lastResult, resetExam } = useStore();
   const [step, setStep] = useState(STEPS.LOGIN);
   const [form, setForm] = useState({ name: '', mobile: '' });
@@ -230,6 +231,17 @@ export default function ExamPage() {
       });
 
       const distinctTests = Object.values(groups);
+      if (urlTestCode) {
+        const targetCode = decodeURIComponent(urlTestCode).trim().toLowerCase();
+        const matched = distinctTests.find(t => String(t.testCode || '').trim().toLowerCase() === targetCode);
+        if (matched) {
+          setSelectedTestQuestions(matched.questions);
+          checkAndSetResumable(matched.questions);
+          setStep(STEPS.RULES);
+          setLoading(false);
+          return;
+        }
+      }
       if (distinctTests.length > 1) {
         // Multiple tests are live: let student choose which one to give
         setAvailableLiveTests(distinctTests);
@@ -621,7 +633,7 @@ export default function ExamPage() {
 
   return (
     <div style={{ minHeight: '100vh', background: '#2563eb' }}>
-      {step !== STEPS.EXAM && <Navbar />}
+      {step !== STEPS.EXAM && !urlTestCode && <Navbar />}
 
       {/* LOGIN */}
       {step === STEPS.LOGIN && (
@@ -901,6 +913,10 @@ export default function ExamPage() {
         const totalMarks = selectedTestQuestions.reduce((a, q) => a + (q.marks || 1), 0);
         const mcqCount = selectedTestQuestions.filter(q => q.type === 'mcq').length;
         const descCount = selectedTestQuestions.filter(q => q.type === 'descriptive').length;
+        const brandSource = selectedTestQuestions.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || firstQ;
+        const brandName = (brandSource?.academyName || '').trim();
+        const brandLogo = (brandSource?.academyLogo || '').trim();
+        const brandPhone = (brandSource?.academyPhone || '').trim();
 
         return (
           <div style={{ maxWidth: 760, margin: '30px auto', padding: '0 16px 50px' }}>
@@ -908,15 +924,34 @@ export default function ExamPage() {
               
               {/* Header */}
               <div style={{ textAlign: 'center', borderBottom: '1px solid #2563eb', paddingBottom: 16, marginBottom: 20 }}>
-                <div style={{ width: 56, height: 56, borderRadius: 16, background: '#2563eb', color: 'white', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem', marginBottom: 10, boxShadow: '0 6px 16px rgba(37, 99, 235,0.3)' }}>
-                  📜
-                </div>
+                {brandLogo ? (
+                  <img
+                    src={brandLogo}
+                    alt={brandName || 'Academy Logo'}
+                    style={{ width: 68, height: 68, borderRadius: 16, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', padding: 4, marginBottom: 10 }}
+                    onError={(e) => { e.target.style.display = 'none'; }}
+                  />
+                ) : (
+                  <div style={{ width: 56, height: 56, borderRadius: 16, background: '#2563eb', color: 'white', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem', marginBottom: 10, boxShadow: '0 6px 16px rgba(37, 99, 235,0.3)' }}>
+                    📜
+                  </div>
+                )}
+                {brandName && (
+                  <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.05rem', marginBottom: 6 }}>
+                    {brandName}
+                  </div>
+                )}
                 <h2 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#171717', margin: '0 0 6px' }}>
                   કસોટીના નિયમો અને અગત્યની સૂચનાઓ (Exam Rules & Guidelines)
                 </h2>
                 <div style={{ color: '#171717', fontWeight: 800, fontSize: '0.92rem' }}>
                   {testName} • {subject}
                 </div>
+                {brandPhone && (
+                  <div style={{ color: '#475569', fontWeight: 700, fontSize: '0.8rem', marginTop: 4 }}>
+                    📞 હેલ્પલાઈન: {brandPhone}
+                  </div>
+                )}
               </div>
 
               {/* Test Info Cards Grid (3D Luxury Tiles) */}

@@ -64,6 +64,10 @@ model Question {
   optionE_img     String?  // Optional image for Option E
   negativeMarking Float?   @default(0) // Negative marks for wrong answer e.g. 0, 0.25, 0.33, 0.5, 1.0
   isEnrolledOnly  Boolean? @default(false) // Whether only enrolled/whitelisted students can take this test
+  // Optional per-test white-label academy branding (falls back to Trinetra Academy when null)
+  academyName     String?
+  academyLogo     String?
+  academyPhone    String?
   createdAt       DateTime @default(now())
 
   @@index([isActive, testCode])

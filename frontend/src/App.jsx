@@ -97,6 +97,7 @@ export default function App() {
           <Routes>
             <Route path="/"        element={<HomePage />} />
             <Route path="/exam"    element={<ExamPage />} />
+            <Route path="/exam/:testCode" element={<ExamPage />} />
             <Route path="/student" element={<StudentDashboard />} />
             <Route path="/result"  element={<ResultPage />} />
             <Route path="/scorecard/:id" element={<ScorecardPage />} />

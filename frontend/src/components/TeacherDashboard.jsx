@@ -4502,7 +4502,10 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
   const { teacherProfile } = useStore();
   const [testData, setTestData]     = useState({
     ...test,
-    isEnrolledOnly: test.isEnrolledOnly !== undefined ? Boolean(test.isEnrolledOnly) : Boolean(test.questions?.[0]?.isEnrolledOnly)
+    isEnrolledOnly: test.isEnrolledOnly !== undefined ? Boolean(test.isEnrolledOnly) : Boolean(test.questions?.[0]?.isEnrolledOnly),
+    academyName: test.academyName ?? test.questions?.[0]?.academyName ?? '',
+    academyLogo: test.academyLogo ?? test.questions?.[0]?.academyLogo ?? '',
+    academyPhone: test.academyPhone ?? test.questions?.[0]?.academyPhone ?? ''
   });
   const [editingQId, setEditingQId] = useState(null);
   const [editForm, setEditForm]     = useState({});
@@ -4972,9 +4975,12 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                     testName: testData.testName,
                     subject: testData.subject,
                     timeLimit: testData.timeLimit,
-                    isEnrolledOnly: Boolean(testData.isEnrolledOnly)
+                    isEnrolledOnly: Boolean(testData.isEnrolledOnly),
+                    academyName: testData.academyName || '',
+                    academyLogo: testData.academyLogo || '',
+                    academyPhone: testData.academyPhone || ''
                   });
-                  showToast('✅ કસોટી સેટિંગ્સ સેવ થઈ ગઈ!', 'success');
+                  showToast('✅ કસોટી સેટિંગ્સ & બ્રાન્ડિંગ સેવ થઈ ગયું!', 'success');
                   if (onSaved) onSaved();
                 } catch {
                   showToast('સેવ કરવામાં ભૂલ.', 'error');
@@ -4983,8 +4989,8 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
               style={{
                 width: '100%',
                 height: 38,
-                background: 'linear-gradient(135deg, var(--cap-subtle), var(--cap-subtle))',
-                color: 'var(--cap-text)',
+                background: '#2563eb',
+                color: '#ffffff',
                 border: 'none',
                 padding: '0 16px',
                 borderRadius: 8,
@@ -4996,10 +5002,92 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
                 justifyContent: 'center',
                 gap: 6,
                 fontFamily: 'Hind Vadodara, sans-serif',
-                boxShadow: '0 2px 8px rgba(45, 73, 59,0.3)',
+                boxShadow: '0 2px 8px rgba(37, 99, 235, 0.25)',
                 boxSizing: 'border-box'
               }}>
               💾 સેટિંગ્સ સેવ કરો
+            </button>
+          </div>
+        </div>
+
+        {/* ── Custom White-Label Academy Branding & Direct Exam Link ── */}
+        <div style={{
+          marginTop: 14,
+          paddingTop: 12,
+          borderTop: '1px dashed var(--cap-border)',
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
+          gap: 10,
+          alignItems: 'end'
+        }}>
+          <div>
+            <label style={{ ...darkLbl, fontSize: '0.72rem', marginBottom: 4, display: 'block', color: 'var(--cap-text)' }}>
+              🏛️ કસ્ટમ એકેડેમીનું નામ (ઓપ્શનલ)
+            </label>
+            <input
+              type="text"
+              className="input-dark"
+              placeholder="ખાલી રાખો = Trinetra Academy"
+              value={testData.academyName || ''}
+              onChange={e => setTestData(d => ({ ...d, academyName: e.target.value }))}
+              style={{ width: '100%', height: 36, padding: '0 10px', fontSize: '0.82rem', borderRadius: 8, boxSizing: 'border-box' }}
+            />
+          </div>
+          <div>
+            <label style={{ ...darkLbl, fontSize: '0.72rem', marginBottom: 4, display: 'block', color: 'var(--cap-text)' }}>
+              🖼️ એકેડેમી લોગો URL (ઓપ્શનલ)
+            </label>
+            <input
+              type="url"
+              className="input-dark"
+              placeholder="https://.../logo.png"
+              value={testData.academyLogo || ''}
+              onChange={e => setTestData(d => ({ ...d, academyLogo: e.target.value }))}
+              style={{ width: '100%', height: 36, padding: '0 10px', fontSize: '0.82rem', borderRadius: 8, boxSizing: 'border-box' }}
+            />
+          </div>
+          <div>
+            <label style={{ ...darkLbl, fontSize: '0.72rem', marginBottom: 4, display: 'block', color: 'var(--cap-text)' }}>
+              📞 વોટરમાર્ક / હેલ્પલાઈન નંબર
+            </label>
+            <input
+              type="text"
+              className="input-dark"
+              placeholder="દા.ત. 9876543210"
+              value={testData.academyPhone || ''}
+              onChange={e => setTestData(d => ({ ...d, academyPhone: e.target.value }))}
+              style={{ width: '100%', height: 36, padding: '0 10px', fontSize: '0.82rem', borderRadius: 8, boxSizing: 'border-box' }}
+            />
+          </div>
+          <div>
+            <button
+              type="button"
+              onClick={() => {
+                const url = `${window.location.origin}/exam/${encodeURIComponent(testData.testCode)}`;
+                if (navigator.clipboard?.writeText) {
+                  navigator.clipboard.writeText(url).then(() => showToast(`✅ ડાયરેક્ટ ટેસ્ટ લિંક કોપી થઈ: ${url}`, 'success'));
+                } else {
+                  showToast(`લિંક: ${url}`, 'info');
+                }
+              }}
+              style={{
+                width: '100%',
+                height: 36,
+                background: 'var(--cap-subtle)',
+                color: '#2563eb',
+                border: '1px solid #2563eb',
+                borderRadius: 8,
+                fontWeight: 800,
+                fontSize: '0.78rem',
+                cursor: 'pointer',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 6,
+                fontFamily: 'Hind Vadodara, sans-serif'
+              }}
+            >
+              🔗 ડાયરેક્ટ ટેસ્ટ લિંક કોપી કરો
             </button>
           </div>
         </div>

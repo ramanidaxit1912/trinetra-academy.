@@ -80,6 +80,11 @@ export default function ExamEngine({ onFinish }) {
 
   const currentQ = questions[currentIndex] || rawQuestions[currentIndex] || {};
   const totalQ = questions.length;
+  const brandSource = questions.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || rawQuestions.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || currentQ;
+  const brandName = (brandSource?.academyName || '').trim() || 'Trinetra Online Academy';
+  const brandLogo = (brandSource?.academyLogo || '').trim() || '/trinetra-logo.png';
+  const brandPhone = (brandSource?.academyPhone || '').trim();
+  const isCustomBrand = Boolean((brandSource?.academyName || '').trim() || (brandSource?.academyLogo || '').trim());
   const currentAns = answers[currentQ?.id] || {};
   const questionStartTimeRef = useRef(Date.now());
   const [saveStatus, setSaveStatus] = useState('saved'); // 'saving' | 'saved'
@@ -1081,8 +1086,8 @@ export default function ExamEngine({ onFinish }) {
         }}
       >
         <img
-          src="/trinetra-logo.png"
-          alt="Trinetra Logo Watermark"
+          src={brandLogo}
+          alt={`${brandName} Watermark`}
           style={{
             maxWidth: 'min(75vw, 360px)',
             maxHeight: 'min(75vh, 360px)',
@@ -1094,6 +1099,37 @@ export default function ExamEngine({ onFinish }) {
 
       {/* ── Main Question Area ── */}
       <div className="exam-main">
+        {isCustomBrand && (
+          <div style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 10,
+            background: '#ffffff',
+            border: '1px solid #e2e8f0',
+            borderRadius: 12,
+            padding: '8px 14px',
+            marginBottom: 10,
+            boxShadow: '0 2px 8px rgba(15, 23, 42, 0.04)'
+          }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
+              <img
+                src={brandLogo}
+                alt={brandName}
+                style={{ width: 32, height: 32, borderRadius: 8, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', flexShrink: 0 }}
+                onError={(e) => { e.target.src = '/images/logo.jpg'; }}
+              />
+              <span style={{ fontWeight: 800, fontSize: '0.92rem', color: '#0f172a', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                {brandName}
+              </span>
+            </div>
+            {brandPhone && (
+              <span style={{ fontSize: '0.74rem', fontWeight: 700, color: '#2563eb', whiteSpace: 'nowrap' }}>
+                📞 {brandPhone}
+              </span>
+            )}
+          </div>
+        )}
 
         {/* 📡 Live Offline Protection Banner */}
         {!isOnline && (
@@ -1594,8 +1630,8 @@ export default function ExamEngine({ onFinish }) {
             }}
           >
             <img
-              src="/trinetra-logo.png"
-              alt="Trinetra Watermark"
+              src={brandLogo}
+              alt={`${brandName} Watermark`}
               style={{
                 width: '100%',
                 maxHeight: 260,

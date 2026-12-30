@@ -480,7 +480,7 @@ router.post('/schedule-test', authMiddleware, teacherOnly, async (req, res) => {
 // Update test metadata (timeLimit, testName, subject, isEnrolledOnly) for all questions in test (teacher only)
 router.put('/test/:testCode/meta', authMiddleware, teacherOnly, async (req, res) => {
   const { testCode } = req.params;
-  const { testName, subject, timeLimit, isEnrolledOnly } = req.body;
+  const { testName, subject, timeLimit, isEnrolledOnly, academyName, academyLogo, academyPhone } = req.body;
   try {
     invalidateQuestionsCache();
     await prisma.question.updateMany({
@@ -489,7 +489,10 @@ router.put('/test/:testCode/meta', authMiddleware, teacherOnly, async (req, res)
         ...(testName !== undefined && { testName: testName.trim(), chapter: testName.trim() }),
         ...(subject !== undefined && { subject: subject.trim() }),
         ...(timeLimit !== undefined && { timeLimit: parseInt(timeLimit) }),
-        ...(isEnrolledOnly !== undefined && { isEnrolledOnly: Boolean(isEnrolledOnly) })
+        ...(isEnrolledOnly !== undefined && { isEnrolledOnly: Boolean(isEnrolledOnly) }),
+        ...(academyName !== undefined && { academyName: academyName ? String(academyName).trim() : null }),
+        ...(academyLogo !== undefined && { academyLogo: academyLogo ? String(academyLogo).trim() : null }),
+        ...(academyPhone !== undefined && { academyPhone: academyPhone ? String(academyPhone).trim() : null })
       }
     });
     res.json({ success: true, message: 'કસોટીની વિગતો સફળતાપૂર્વક અપડેટ થઈ.' });
