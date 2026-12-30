@@ -361,10 +361,77 @@ function getWhatsAppPortalHtml() {
     </div>
   </div>
 
+  <div id="wa-auth-gate" style="display:none; position:fixed; inset:0; z-index:9999; background:rgba(15,23,42,0.92); backdrop-filter:blur(8px); align-items:center; justify-content:center; padding:20px;">
+    <form onsubmit="waAdminLogin(event)" style="width:100%; max-width:380px; background:#1e293b; border:1px solid rgba(148,163,184,0.28); border-radius:16px; padding:24px; color:#f8fafc; box-shadow:0 20px 50px rgba(0,0,0,0.5);">
+      <h2 style="margin:0 0 6px 0; font-size:1.15rem; font-weight:800;">🔐 WhatsApp QR સુરક્ષિત લોગિન</h2>
+      <p style="margin:0 0 16px 0; font-size:0.84rem; color:#cbd5e1; line-height:1.5;">
+        QR સ્કેન અને WhatsApp સેટિંગ્સ જોવા માટે Teacher Username અને Master PIN દાખલ કરો.
+      </p>
+      <label style="display:block; font-size:0.8rem; font-weight:700; margin-bottom:4px; color:#e2e8f0;">Username</label>
+      <input id="wa-user" type="text" required autocomplete="username" placeholder="Teacher Username" style="width:100%; box-sizing:border-box; padding:10px 12px; border-radius:10px; border:1px solid #475569; background:#0f172a; color:#f8fafc; margin-bottom:12px; font-size:0.92rem;" />
+      <label style="display:block; font-size:0.8rem; font-weight:700; margin-bottom:4px; color:#e2e8f0;">6-અંકનો Master PIN</label>
+      <input id="wa-pin" type="password" required inputmode="numeric" placeholder="Master PIN" style="width:100%; box-sizing:border-box; padding:10px 12px; border-radius:10px; border:1px solid #475569; background:#0f172a; color:#f8fafc; margin-bottom:12px; font-size:0.92rem;" />
+      <div id="wa-auth-err" style="display:none; color:#fca5a5; font-size:0.82rem; font-weight:700; margin-bottom:10px;"></div>
+      <button id="wa-auth-btn" type="submit" style="width:100%; padding:11px 16px; border:none; border-radius:10px; background:#2563eb; color:#ffffff; font-weight:800; font-size:0.92rem; cursor:pointer;">
+        અનલોક કરો અને QR બતાવો
+      </button>
+    </form>
+  </div>
+
   <script>
     let pollInterval = null;
     let isPausedGlobal = false;
     let isToggling = false;
+
+    function getWaToken() {
+      try { return sessionStorage.getItem('wa_admin_token') || ''; } catch (e) { return ''; }
+    }
+    function setWaToken(tok) {
+      try { if (tok) sessionStorage.setItem('wa_admin_token', tok); else sessionStorage.removeItem('wa_admin_token'); } catch (e) {}
+    }
+    function getAuthHeaders(extra) {
+      const tok = getWaToken();
+      return Object.assign({}, extra || {}, tok ? { Authorization: 'Bearer ' + tok } : {});
+    }
+    function showAuthGate(msg) {
+      const gate = document.getElementById('wa-auth-gate');
+      const err = document.getElementById('wa-auth-err');
+      if (gate) gate.style.display = 'flex';
+      if (err) {
+        if (msg) { err.style.display = 'block'; err.innerText = msg; }
+        else { err.style.display = 'none'; err.innerText = ''; }
+      }
+    }
+    function hideAuthGate() {
+      const gate = document.getElementById('wa-auth-gate');
+      if (gate) gate.style.display = 'none';
+    }
+    async function waAdminLogin(e) {
+      e.preventDefault();
+      const username = (document.getElementById('wa-user')?.value || '').trim();
+      const otp = (document.getElementById('wa-pin')?.value || '').trim();
+      const btn = document.getElementById('wa-auth-btn');
+      if (btn) { btn.disabled = true; btn.innerText = 'ચકાસાઈ રહ્યું છે...'; }
+      try {
+        const res = await fetch('/api/auth/teacher-verify-otp', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username: username, otp: otp })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.token) {
+          showAuthGate(data.error || 'Username અથવા Master PIN ખોટો છે.');
+          return;
+        }
+        setWaToken(data.token);
+        hideAuthGate();
+        await fetchStatus();
+      } catch (err) {
+        showAuthGate('સર્વર સાથે કનેક્શન થઈ શક્યું નથી.');
+      } finally {
+        if (btn) { btn.disabled = false; btn.innerText = 'અનલોક કરો અને QR બતાવો'; }
+      }
+    }
 
     async function toggleBridge() {
       if (isToggling) return;
@@ -373,11 +440,16 @@ function getWhatsAppPortalHtml() {
       if (toggleVal) toggleVal.innerText = 'પ્રોસેસિંગ...';
       try {
         const nextState = isPausedGlobal ? true : false;
-        await fetch('/api/whatsapp/toggle', {
+        const res = await fetch('/api/whatsapp/toggle', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: getAuthHeaders({ 'Content-Type': 'application/json' }),
           body: JSON.stringify({ enable: nextState })
         });
+        if (res.status === 401 || res.status === 403) {
+          setWaToken('');
+          showAuthGate('સત્ર સમાપ્ત થયું છે. ફરી લોગિન કરો.');
+          return;
+        }
         setTimeout(fetchStatus, 700);
       } catch (e) {
         console.error('Toggle error:', e);
@@ -388,7 +460,13 @@ function getWhatsAppPortalHtml() {
 
     async function fetchStatus() {
       try {
-        const res = await fetch('/api/whatsapp/status');
+        const res = await fetch('/api/whatsapp/status', { headers: getAuthHeaders() });
+        if (res.status === 401 || res.status === 403) {
+          setWaToken('');
+          showAuthGate('');
+          return;
+        }
+        hideAuthGate();
         const data = await res.json();
         renderDashboard(data);
       } catch (err) {
@@ -501,11 +579,16 @@ function getWhatsAppPortalHtml() {
 
     async function connectSlot(slotId) {
       try {
-        await fetch('/api/whatsapp/init', {
+        const res = await fetch('/api/whatsapp/init', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: getAuthHeaders({ 'Content-Type': 'application/json' }),
           body: JSON.stringify({ slotId: slotId })
         });
+        if (res.status === 401 || res.status === 403) {
+          setWaToken('');
+          showAuthGate('સત્ર સમાપ્ત થયું છે. ફરી લોગિન કરો.');
+          return;
+        }
         setTimeout(fetchStatus, 800);
       } catch (e) {
         console.error('Connect slot error:', e);
@@ -515,11 +598,16 @@ function getWhatsAppPortalHtml() {
     async function disconnectSlot(slotId) {
       if (!confirm('શું તમે ખરેખર WhatsApp સ્લોટ #' + slotId + ' ડિસ્કનેક્ટ કરવા માંગો છો?')) return;
       try {
-        await fetch('/api/whatsapp/disconnect', {
+        const res = await fetch('/api/whatsapp/disconnect', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: getAuthHeaders({ 'Content-Type': 'application/json' }),
           body: JSON.stringify({ slotId: slotId })
         });
+        if (res.status === 401 || res.status === 403) {
+          setWaToken('');
+          showAuthGate('સત્ર સમાપ્ત થયું છે. ફરી લોગિન કરો.');
+          return;
+        }
         setTimeout(fetchStatus, 800);
       } catch (e) {
         console.error('Disconnect slot error:', e);
