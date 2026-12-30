@@ -47,36 +47,36 @@ class ErrorBoundary extends Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#2563eb', padding: 20, color: 'white', fontFamily: 'Hind Vadodara, system-ui, sans-serif' }}>
-          <div style={{ background: '#2563eb', border: '1.5px solid rgba(239,68,68,0.4)', borderRadius: 16, padding: '32px 24px', maxWidth: 520, width: '100%', textAlign: 'center', boxShadow: '0 25px 50px rgba(0,0,0,0.6)' }}>
+        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#0f172a', padding: 20, color: '#0f172a', fontFamily: 'Hind Vadodara, system-ui, sans-serif' }}>
+          <div style={{ background: '#ffffff', border: '1.5px solid #fecaca', borderRadius: 16, padding: '32px 24px', maxWidth: 520, width: '100%', textAlign: 'center', boxShadow: '0 25px 50px rgba(0,0,0,0.45)' }}>
             <div style={{ fontSize: 44, marginBottom: 10 }}>⚠️</div>
-            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, margin: '0 0 8px 0', color: '#2563eb' }}>
-              ત્રિનેત્ર એકેડેમી પોર્ટલ - પેજ લોડ ક્ષતિ
+            <h2 style={{ fontSize: '1.25rem', fontWeight: 800, margin: '0 0 8px 0', color: '#B42318' }}>
+              માસ્તરનો મસાલો પોર્ટલ - પેજ લોડ ક્ષતિ
             </h2>
-            <p style={{ color: '#171717', fontSize: '0.86rem', margin: '0 0 14px 0', lineHeight: 1.5 }}>
+            <p style={{ color: '#334155', fontSize: '0.86rem', margin: '0 0 14px 0', lineHeight: 1.5 }}>
               બ્રાઉઝર કેશ અથવા અગાઉના સેશનની ક્ષતિ. નીચે આપેલા બટન પર ક્લિક કરીને ફરી લોગિન કરો.
             </p>
             {this.state.error?.message && (
-              <div style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', padding: '8px 12px', borderRadius: 8, fontSize: '0.75rem', color: '#2563eb', fontFamily: 'monospace', marginBottom: 20, wordBreak: 'break-all' }}>
+              <div style={{ background: '#fef2f2', border: '1px solid #fecaca', padding: '8px 12px', borderRadius: 8, fontSize: '0.75rem', color: '#991b1b', fontFamily: 'monospace', marginBottom: 20, wordBreak: 'break-all' }}>
                 Error: {this.state.error.message}
               </div>
             )}
             <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
               <button
                 onClick={this.handleStudentLoginReset}
-                style={{ background: '#2563eb', color: 'white', border: 'none', padding: '10px 22px', borderRadius: 10, fontWeight: 800, cursor: 'pointer', fontSize: '0.88rem', boxShadow: '0 4px 14px rgba(37,99,235,0.4)' }}
+                style={{ background: '#2563eb', color: '#ffffff', border: 'none', padding: '10px 22px', borderRadius: 10, fontWeight: 800, cursor: 'pointer', fontSize: '0.88rem', boxShadow: '0 4px 14px rgba(37,99,235,0.35)' }}
               >
                 🎓 કેશ ક્લિયર કરી Student Login ખોલો
               </button>
               <button
                 onClick={() => window.location.reload()}
-                style={{ background: 'rgba(255,255,255,0.08)', color: '#171717', border: '1px solid rgba(255,255,255,0.15)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
+                style={{ background: '#f1f5f9', color: '#0f172a', border: '1px solid #cbd5e1', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
               >
                 🔄 રીલોડ (Reload)
               </button>
               <button
                 onClick={this.handleReset}
-                style={{ background: 'rgba(255,255,255,0.08)', color: '#171717', border: '1px solid rgba(255,255,255,0.15)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
+                style={{ background: '#f1f5f9', color: '#0f172a', border: '1px solid #cbd5e1', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontSize: '0.88rem' }}
               >
                 🏠 હોમ પેજ
               </button>

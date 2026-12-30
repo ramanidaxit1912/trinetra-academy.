@@ -34,9 +34,19 @@ const {
   whatsappLimiter,
   diagnosticLimiter
 } = require('./middleware/rateLimiter');
+const { authMiddleware, teacherOnly } = require('./middleware/authMiddleware');
 
 const app = express();
 const PORT = process.env.PORT || 8085;
+
+// Disable Express signature header and attach baseline security headers
+app.disable('x-powered-by');
+app.use((req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+  next();
+});
 
 // Trust first reverse proxy (Render/Cloudflare) so req.ip is accurate and not spoofable via X-Forwarded-For
 app.set('trust proxy', 1);
@@ -123,12 +133,12 @@ app.get('/whatsapp', whatsappLimiter, (req, res) => {
   res.send(getWhatsAppPortalHtml());
 });
 
-// ─── WhatsApp Pool API Endpoints ──────────────────────────────
-app.get('/api/whatsapp/status', whatsappLimiter, (req, res) => {
+// ─── WhatsApp Pool API Endpoints (Teacher/Admin Only) ──────────
+app.get('/api/whatsapp/status', whatsappLimiter, authMiddleware, teacherOnly, (req, res) => {
   res.json(getWhatsAppStatus());
 });
 
-app.post('/api/whatsapp/init', whatsappLimiter, async (req, res) => {
+app.post('/api/whatsapp/init', whatsappLimiter, authMiddleware, teacherOnly, async (req, res) => {
   const slotId = req.body?.slotId ? Number(req.body.slotId) : null;
   if (slotId) {
     await initWhatsAppSlot(slotId);
@@ -138,13 +148,13 @@ app.post('/api/whatsapp/init', whatsappLimiter, async (req, res) => {
   res.json({ success: true, slotId });
 });
 
-app.post('/api/whatsapp/disconnect', whatsappLimiter, async (req, res) => {
+app.post('/api/whatsapp/disconnect', whatsappLimiter, authMiddleware, teacherOnly, async (req, res) => {
   const slotId = req.body?.slotId ? Number(req.body.slotId) : 1;
   const result = await logoutWhatsApp(slotId);
   res.json(result);
 });
 
-app.post('/api/whatsapp/toggle', whatsappLimiter, async (req, res) => {
+app.post('/api/whatsapp/toggle', whatsappLimiter, authMiddleware, teacherOnly, async (req, res) => {
   try {
     const enable = req.body?.enable;
     const result = await toggleWhatsApp(enable);
@@ -166,8 +176,8 @@ app.get('/api/health', (req, res) => {
   });
 });
 
-// ─── Disk Usage Diagnostic ────────────────────────────────────
-app.get('/api/disk-usage', diagnosticLimiter, async (req, res) => {
+// ─── Disk Usage Diagnostic (Teacher/Admin Only) ───────────────
+app.get('/api/disk-usage', diagnosticLimiter, authMiddleware, teacherOnly, async (req, res) => {
   const { execSync } = require('child_process');
   const os = require('os');
   const path = require('path');
@@ -223,7 +233,7 @@ app.get('/api/disk-usage', diagnosticLimiter, async (req, res) => {
     if (fs.existsSync(waDir)) {
       const files = fs.readdirSync(waDir);
       const duOut = execSync(`du -sh "${waDir}" 2>/dev/null`, { encoding: 'utf8', timeout: 5000 });
-      result.whatsappSession = { size: duOut.trim().split('\t')[0], fileCount: files.length, files };
+      result.whatsappSession = { size: duOut.trim().split('\t')[0], fileCount: files.length };
     } else {
       result.whatsappSession = { size: '0', fileCount: 0, note: 'Directory does not exist (good! zero-disk mode)' };
     }
@@ -245,8 +255,8 @@ app.get('/api/disk-usage', diagnosticLimiter, async (req, res) => {
   res.json(result);
 });
 
-// ─── Test PDF Diagnostic Route ────────────────────────────────
-app.get('/api/test-pdf', diagnosticLimiter, async (req, res) => {
+// ─── Test PDF Diagnostic Route (Teacher/Admin Only) ───────────
+app.get('/api/test-pdf', diagnosticLimiter, authMiddleware, teacherOnly, async (req, res) => {
   const diag = {
     platform: process.platform,
     nodeVersion: process.version,
@@ -275,7 +285,7 @@ app.get('/api/test-pdf', diagnosticLimiter, async (req, res) => {
     await browser.close();
     res.json({ success: true, diag });
   } catch (err) {
-    res.status(500).json({ success: false, error: err.message, stack: err.stack, diag });
+    res.status(500).json({ success: false, error: 'PDF engine check failed.', diag });
   }
 });
 
@@ -286,8 +296,14 @@ app.use((req, res) => {
 
 // ─── Error Handler ────────────────────────────────────────────
 app.use((err, req, res, next) => {
-  console.error('Server Error:', err);
-  res.status(500).json({ error: err.message || 'Internal server error' });
+  console.error('🚨 [Express Error Shield]:', err?.message || err);
+  if (res.headersSent) {
+    return next(err);
+  }
+  res.status(err.status || 500).json({
+    success: false,
+    error: 'સર્વર આંતરિક ક્ષતિ (Internal Server Error). કૃપા કરીને ફરી પ્રયાસ કરો.'
+  });
 });
 
 // Note: Scheduled tests auto-activation/auto-end is handled by routes/questions.js (every 60s)
@@ -392,6 +408,7 @@ setInterval(async () => {
 
     if (hours === 3 && minutes === 1 && lastOtpCleanupKey !== todayKey) {
       lastOtpCleanupKey = todayKey;
+      const prisma = require('./prismaClient');
       const cutoff = new Date(Date.now() - 24 * 60 * 60 * 1000);
       const { count } = await prisma.oTPSession.deleteMany({
         where: {

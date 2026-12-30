@@ -1,4 +1,5 @@
 const express = require('express');
+const crypto = require('crypto');
 const multer = require('multer');
 const path = require('path');
 const fs = require('fs');
@@ -7,13 +8,19 @@ const { uploadToCloudinary, isCloudinaryConfigured } = require('../services/clou
 
 const router = express.Router();
 
+const ALLOWED_IMAGE_MIMES = new Map([
+  ['image/jpeg', '.jpg'],
+  ['image/png', '.png'],
+  ['image/webp', '.webp']
+]);
+
 // Use memory storage — file goes to Cloudinary or local fallback
 const upload = multer({
   storage: multer.memoryStorage(),
   limits: { fileSize: 10 * 1024 * 1024 }, // 10 MB max
   fileFilter: (req, file, cb) => {
-    if (file.mimetype.startsWith('image/')) cb(null, true);
-    else cb(new Error('ફક્ત image files upload થઈ શકે.'), false);
+    if (ALLOWED_IMAGE_MIMES.has(file.mimetype)) cb(null, true);
+    else cb(new Error('ફક્ત JPG, PNG અથવા WEBP image files upload થઈ શકે.'), false);
   }
 });
 
@@ -36,7 +43,8 @@ router.post('/photo', authMiddleware, upload.single('photo'), async (req, res) =
       // Fallback: local disk (for local dev only)
       const uploadDir = process.env.UPLOAD_DIR || './uploads';
       if (!fs.existsSync(uploadDir)) fs.mkdirSync(uploadDir, { recursive: true });
-      const uniqueName = `photo_${Date.now()}_${Math.random().toString(36).slice(2)}${path.extname(req.file.originalname)}`;
+      const safeExt = ALLOWED_IMAGE_MIMES.get(req.file.mimetype) || '.jpg';
+      const uniqueName = `photo_${crypto.randomUUID()}${safeExt}`;
       fs.writeFileSync(path.join(uploadDir, uniqueName), req.file.buffer);
       photoUrl = `/uploads/${uniqueName}`;
     }

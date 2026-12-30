@@ -3,6 +3,7 @@ const prisma = require('../prismaClient');
 const multer = require('multer');
 const path = require('path');
 const fs = require('fs');
+const { authMiddleware, teacherOnly } = require('../middleware/authMiddleware');
 const { uploadToCloudinary, deleteFromCloudinary, isCloudinaryConfigured } = require('../services/cloudinaryService');
 
 const router = express.Router();
@@ -201,7 +202,7 @@ router.get('/', async (req, res) => {
 
 // ─── POST /api/marketing ─────────────────────────────────────
 // Create new marketing poster or dhamaka offer
-router.post('/', upload.single('posterFile'), async (req, res) => {
+router.post('/', authMiddleware, teacherOnly, upload.single('posterFile'), async (req, res) => {
   try {
     const {
       category = 'CAROUSEL',
@@ -285,7 +286,7 @@ router.post('/', upload.single('posterFile'), async (req, res) => {
 
 // ─── PUT /api/marketing/:id ──────────────────────────────────
 // Update an existing marketing poster or offer
-router.put('/:id', upload.single('posterFile'), async (req, res) => {
+router.put('/:id', authMiddleware, teacherOnly, upload.single('posterFile'), async (req, res) => {
   try {
     const id = parseInt(req.params.id);
     const existing = await prisma.marketingItem.findUnique({ where: { id } });
@@ -376,7 +377,7 @@ router.put('/:id', upload.single('posterFile'), async (req, res) => {
   }
 });
 
-router.delete('/:id', async (req, res) => {
+router.delete('/:id', authMiddleware, teacherOnly, async (req, res) => {
   try {
     const id = parseInt(req.params.id);
     const existing = await prisma.marketingItem.findUnique({ where: { id } });

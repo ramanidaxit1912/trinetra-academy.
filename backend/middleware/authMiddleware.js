@@ -11,7 +11,8 @@ async function authMiddleware(req, res, next) {
   const token = authHeader.split(' ')[1];
 
   try {
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    res.setHeader('Cache-Control', 'private, no-store');
+    const decoded = jwt.verify(token, process.env.JWT_SECRET, { algorithms: ['HS256'] });
     req.user = decoded; // { id, mobile, name, sessionId, role: 'student'|'teacher' }
 
     // ── Single Device Login Validation for Students ──

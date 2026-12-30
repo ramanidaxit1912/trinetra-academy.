@@ -170,6 +170,41 @@ router.get('/', async (req, res) => {
       where: {
         isActive: true
       },
+      select: {
+        id: true,
+        text: true,
+        type: true,
+        subject: true,
+        chapter: true,
+        marks: true,
+        optionA: true,
+        optionB: true,
+        optionC: true,
+        optionD: true,
+        optionE: true,
+        isActive: true,
+        orderIndex: true,
+        testCode: true,
+        testName: true,
+        timeLimit: true,
+        scheduledAt: true,
+        scheduledEndAt: true,
+        resultsPublishAt: true,
+        imageUrl: true,
+        image: true,
+        optionA_img: true,
+        optionB_img: true,
+        optionC_img: true,
+        optionD_img: true,
+        optionE_img: true,
+        negativeMarking: true,
+        isEnrolledOnly: true,
+        academyName: true,
+        academyLogo: true,
+        academyPhone: true,
+        createdAt: true
+        // Explicitly omit correctOpt (answer key) from public student endpoint
+      },
       orderBy: { orderIndex: 'asc' }
     });
 

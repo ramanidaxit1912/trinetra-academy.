@@ -1,4 +1,5 @@
 const express = require('express');
+const crypto = require('crypto');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const prisma = require('../prismaClient');
@@ -11,9 +12,9 @@ const {
 
 const router = express.Router();
 
-// ─── Helper: Generate 6-digit OTP ────────────────────────────
+// ─── Helper: Generate 6-digit OTP (CSPRNG) ────────────────────
 function generateOTP() {
-  return Math.floor(100000 + Math.random() * 900000).toString();
+  return crypto.randomInt(100000, 1000000).toString();
 }
 
 function normalizeDigits(str) {
@@ -349,8 +350,8 @@ router.post('/verify-otp', otpVerifyIpLimiter, otpVerifyMobileLimiter, async (re
       }
     }
 
-    // Generate new unique Session ID for Single Device Login
-    const sessionId = `sess_${Date.now()}_${Math.random().toString(36).substring(2, 9)}`;
+    // Generate new unique Session ID for Single Device Login (CSPRNG)
+    const sessionId = `sess_${crypto.randomUUID()}`;
 
     // Upsert student (create if not exists) with new sessionId & login timestamp
     const student = await prisma.student.upsert({
@@ -371,6 +372,7 @@ router.post('/verify-otp', otpVerifyIpLimiter, otpVerifyMobileLimiter, async (re
       where: { mobile: cleanMobile.slice(-10), isActive: true }
     });
 
+    res.setHeader('Cache-Control', 'private, no-store');
     res.json({
       success: true,
       token,

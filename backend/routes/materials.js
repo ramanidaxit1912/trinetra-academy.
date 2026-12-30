@@ -3,6 +3,7 @@ const prisma = require('../prismaClient');
 const multer = require('multer');
 const path = require('path');
 const fs = require('fs');
+const { authMiddleware, teacherOnly } = require('../middleware/authMiddleware');
 
 const router = express.Router();
 
@@ -89,7 +90,7 @@ router.get('/', async (req, res) => {
 
 // ─── POST /api/materials ─────────────────────────────────────
 // Upload & Create Study Material
-router.post('/', upload.single('file'), async (req, res) => {
+router.post('/', authMiddleware, teacherOnly, upload.single('file'), async (req, res) => {
   try {
     const { title, subject, description, fileType, tag, linkUrl, customFileSize } = req.body;
 
@@ -139,7 +140,7 @@ router.post('/', upload.single('file'), async (req, res) => {
 
 // ─── PUT /api/materials/:id ──────────────────────────────────
 // Update Study Material
-router.put('/:id', upload.single('file'), async (req, res) => {
+router.put('/:id', authMiddleware, teacherOnly, upload.single('file'), async (req, res) => {
   try {
     const id = parseInt(req.params.id);
     const { title, subject, description, fileType, tag, linkUrl, customFileSize } = req.body;
@@ -199,7 +200,7 @@ router.put('/:id', upload.single('file'), async (req, res) => {
 
 // ─── DELETE /api/materials/:id ───────────────────────────────
 // Delete Study Material
-router.delete('/:id', async (req, res) => {
+router.delete('/:id', authMiddleware, teacherOnly, async (req, res) => {
   try {
     const id = parseInt(req.params.id);
     const existing = await prisma.material.findUnique({ where: { id } });

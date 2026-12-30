@@ -525,23 +525,23 @@ export function MathSymbolToolbar({ onInsert, targetRef, value, onChange }) {
 
 /* ─── 📱 Realistic Student Mobile Screen Live Preview ─────────────────── */
 export function LiveMathQuestionPreview({ qData, onEdit, existingQuestions }) {
-  if (!qData || (!qData.text?.trim() && !qData.optionA?.trim())) return null;
-
-  const hasImage = Boolean(qData.image || qData.imageUrl);
-  const options = ['A', 'B', 'C', 'D'];
-  if (qData.optionE || qData.optionE_img) options.push('E');
-
   const duplicateMatch = useMemo(() => {
     if (!qData?.text?.trim() || !existingQuestions || !Array.isArray(existingQuestions) || existingQuestions.length === 0) return null;
     const cleanCurrent = qData.text.trim().toLowerCase().replace(/[\s\p{P}]/gu, '');
     if (cleanCurrent.length < 8) return null;
-    const foundIdx = existingQuestions.findIndex((q, i) => {
+    const foundIdx = existingQuestions.findIndex((q) => {
       if (!q || q === qData || (qData.id && q.id === qData.id)) return false;
       const cleanQ = (q.text || '').trim().toLowerCase().replace(/[\s\p{P}]/gu, '');
       return cleanQ && (cleanQ === cleanCurrent || (cleanQ.length > 25 && cleanCurrent.includes(cleanQ)));
     });
     return foundIdx !== -1 ? foundIdx : null;
-  }, [qData?.text, existingQuestions]);
+  }, [qData, existingQuestions]);
+
+  if (!qData || (!qData.text?.trim() && !qData.optionA?.trim())) return null;
+
+  const hasImage = Boolean(qData.image || qData.imageUrl);
+  const options = ['A', 'B', 'C', 'D'];
+  if (qData.optionE || qData.optionE_img) options.push('E');
 
   return (
     <div style={{

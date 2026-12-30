@@ -30,15 +30,22 @@
   --primary-light: #2D493B;
   --accent: #F3EADB;
   --accent-dark: #2563eb;
-  --success: #2D493B;
-  --danger: #2563eb;
+  --success: #14643D;
+  --danger: #B42318;
+  --link: #174FAD;
+  --focus: #174FAD;
   --bg: #ffffff;
+  --canvas: #F7F9F8;
   --surface: #ffffff;
   --surface-soft: #F3EADB;
+  --surface-raised: #EDF4EF;
   --lavender: #F3EADB;
   --border: #F3EADB;
+  --input-border: #667D72;
   --text: #000000;
   --text-muted: #2D493B;
+  --text-secondary: #475C52;
+  color-scheme: light;
 }
 
 /* ─── Base ───────────────────────────────────────────────────── */
@@ -834,6 +841,7 @@ h1, h2, h3, .gu-display {
 }
 
 .dash-bg.dark {
+  color-scheme: dark;
   --cap-outer: #0c0c0e;
   --cap-bg: #151517;
   --cap-card: #151517;
@@ -898,8 +906,10 @@ h1, h2, h3, .gu-display {
   color: var(--cap-text) !important;
 }
 
-.dash-bg.dark [style*="rgba(255, 255, 255, 0."],
-.dash-bg.dark [style*="rgba(255,255,255,0."] {
+.dash-bg.dark [style*="background: rgba(255, 255, 255, 0."],
+.dash-bg.dark [style*="background: rgba(255,255,255,0."],
+.dash-bg.dark [style*="background-color: rgba(255, 255, 255, 0."],
+.dash-bg.dark [style*="background-color: rgba(255,255,255,0."] {
   background: var(--cap-subtle) !important;
   border-color: var(--cap-border) !important;
   color: var(--cap-text) !important;
