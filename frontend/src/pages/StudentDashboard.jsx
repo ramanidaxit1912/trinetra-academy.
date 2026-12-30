@@ -126,7 +126,7 @@ function buildMarketingBrochureHtml(marketingItems = []) {
             </div>
             <div>
               <div style="font-size: 18px; font-weight: 900; color: #2D493B; letter-spacing: 0.2px;">
-                🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)
+                🏛️ માસ્તરનો મસાલો (Master no Masalo)
               </div>
             </div>
           </div>
@@ -347,7 +347,7 @@ function buildMarketingBrochureHtml(marketingItems = []) {
               <!-- Top Row: Badge & Main Title -->
               <div class="vip-header-title-row" style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
                 <span style="background: linear-gradient(135deg, #2D493B, #2563eb); color: #ffffff; font-size: 8.5px; font-weight: 900; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 6px rgba(37, 99, 235,0.4);">⭐ OFFICIAL APP</span>
-                <span style="color: #2563eb; font-size: 13.5px; font-weight: 900; letter-spacing: 0.2px; text-shadow: 0 2px 8px rgba(74,222,128,0.3);">📲 ત્રિનેત્ર એકેડેમી Android App</span>
+                <span style="color: #2563eb; font-size: 13.5px; font-weight: 900; letter-spacing: 0.2px; text-shadow: 0 2px 8px rgba(74,222,128,0.3);">📲 માસ્તરનો મસાલો Android App</span>
                 <span style="color: #2D493B; font-size: 9.5px; font-weight: 800;">(⭐⭐⭐⭐⭐ 4.9★ • 10K+ Students)</span>
               </div>
 
@@ -370,7 +370,7 @@ function buildMarketingBrochureHtml(marketingItems = []) {
                       </div>
                     </div>
                     <div style="color: #ffffff; font-size: 10px; font-weight: 800;">
-                      Trinetra online <span style="color: #2D493B;">Download Our App</span>
+                      માસ્તરનો મસાલો <span style="color: #2D493B;">Download Our App</span>
                     </div>
                   </div>
                   <div style="font-size: 8.5px; color: #2563eb; font-weight: 800; text-decoration: underline;">
@@ -405,7 +405,7 @@ function buildMarketingBrochureHtml(marketingItems = []) {
                       <img src="${logoUrl}" style="width: 100%; height: 100%; object-fit: contain;" alt="Logo" />
                     </div>
                     <div style="font-size: 6px; font-weight: 900; color: #2D493B; margin-top: 1px;">
-                      Trinetra Online
+                      માસ્તરનો મસાલો
                     </div>
                   </div>
                   <div style="background: #2D493B; border: 1px solid #2563eb; color: #ffffff; font-size: 5.8px; font-weight: 900; padding: 2px 3px; border-radius: 8px; margin: 0 auto; width: 92%; display: flex; align-items: center; justify-content: center; gap: 2px; box-shadow: 0 1px 4px rgba(0,0,0,0.2);">
@@ -689,9 +689,9 @@ function getSubjectTheme(subject = '') {
 
 export default function StudentDashboard() {
   usePageSEO({
-    title: 'વિદ્યાર્થી પોર્ટલ (Student Login & Tests) | Trinetra Online Academy',
+    title: 'વિદ્યાર્થી પોર્ટલ (Student Login & Tests) | માસ્તરનો મસાલો',
     description:
-      'Trinetra Online Academy વિદ્યાર્થી પોર્ટલ - મોબાઈલ નંબરથી લોગિન કરો, TET-1, TET-2 & TAT મોક ટેસ્ટ આપો, સ્કોરકાર્ડ અને લાઈવ રેન્કિંગ જુઓ.',
+      'માસ્તરનો મસાલો વિદ્યાર્થી પોર્ટલ - મોબાઈલ નંબરથી લોગિન કરો, TET-1, TET-2 & TAT મોક ટેસ્ટ આપો, સ્કોરકાર્ડ અને લાઈવ રેન્કિંગ જુઓ.',
     canonicalPath: '/student',
   });
 
@@ -1417,7 +1417,7 @@ export default function StudentDashboard() {
           <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Trinetra Progress Report - PDF Loading...</title>
+            <title>માસ્તરનો મસાલો Progress Report - PDF Loading...</title>
             <style>
               body { font-family: system-ui, -apple-system, sans-serif; background: #F3EADB; color: #000000; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; text-align: center; padding: 20px; }
               .spinner { width: 44px; height: 44px; border: 4px solid rgba(255,255,255,0.2); border-top-color: #2D493B; border-radius: 50%; animation: spin 0.8s linear infinite; margin-bottom: 16px; }
@@ -1495,7 +1495,7 @@ export default function StudentDashboard() {
     <html lang="gu">
     <head>
       <meta charset="UTF-8">
-      <title>Trinetra Academy - Official Academic Certificate & Progress Report - ${user?.name}</title>
+      <title>માસ્તરનો મસાલો - Official Academic Certificate & Progress Report - ${user?.name}</title>
       <style>
         @import url('https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700;800;900&display=swap');
         @page { size: A4; margin: 8mm 10mm; }
@@ -1586,11 +1586,11 @@ export default function StudentDashboard() {
       </style>
     </head>
     <body>
-      <div class="watermark" style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-30deg); font-size: 50px; font-weight: 900; color: rgba(30, 58, 138, 0.035); white-space: nowrap; pointer-events: none; text-transform: uppercase;">🏛️ TRINETRA ACADEMY CERTIFIED</div>
+      <div class="watermark" style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-30deg); font-size: 50px; font-weight: 900; color: rgba(30, 58, 138, 0.035); white-space: nowrap; pointer-events: none; text-transform: uppercase;">🏛️ MASTER NO MASALO CERTIFIED</div>
       
       <!-- Top Action Bar for PDF & Print -->
       <div class="no-print-bar">
-        <div style="font-weight: 800; font-size: 13.5px;">🎖️ ત્રિનેત્ર ઓનલાઇન એકેડેમી - સત્તાવાર શૈક્ષણિક પ્રગતિ પ્રમાણપત્ર & માર્કશીટ</div>
+        <div style="font-weight: 800; font-size: 13.5px;">🎖️ માસ્તરનો મસાલો - સત્તાવાર શૈક્ષણિક પ્રગતિ પ્રમાણપત્ર & માર્કશીટ</div>
         <button class="print-btn" onclick="window.print()">🖨️ PDF ડાઉનલોડ / પ્રિન્ટ કરો</button>
       </div>
 
@@ -1612,7 +1612,7 @@ export default function StudentDashboard() {
           <div style="text-align: center; flex: 1; padding: 0 10px;">
             <div style="font-size: 11px; font-weight: 800; color: #2D493B; letter-spacing: 1px; text-transform: uppercase;">★ OFFICIAL ACADEMIC PROGRESS CERTIFICATE ★</div>
             <h1 style="margin: 2px 0 0; color: #2D493B; font-size: 21px; font-weight: 900; letter-spacing: 0.2px;">
-              🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી
+              🏛️ માસ્તરનો મસાલો
             </h1>
             <div style="font-size: 11px; font-weight: 800; color: #2D493B; margin-top: 1px;">
               ✨ મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી! 🏆
@@ -1626,7 +1626,7 @@ export default function StudentDashboard() {
           <div class="gold-seal-badge">
             <div style="font-size: 18px; line-height: 1;">🎖️</div>
             <div style="font-size: 8px; font-weight: 900; color: #2D493B; letter-spacing: 0.5px; margin-top: 2px;">VERIFIED</div>
-            <div style="font-size: 7.5px; font-weight: 800; color: #2D493B;">TRINETRA</div>
+            <div style="font-size: 7.5px; font-weight: 800; color: #2D493B;">માસ્તરનો મસાલો</div>
             <div style="font-size: 7px; color: #2D493B; font-weight: 900;">CERTIFIED</div>
           </div>
         </div>
@@ -1723,7 +1723,7 @@ export default function StudentDashboard() {
           <!-- Left: Academy Verification Text -->
           <div style="flex: 1; min-width: 180px;">
             <div style="font-weight: 900; color: #2D493B; font-size: 12px; display: flex; align-items: center; gap: 4px;">
-              <span>🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી</span>
+              <span>🏛️ માસ્તરનો મસાલો</span>
             </div>
             <div style="font-size: 10px; color: #2D493B; margin-top: 2px;">
               📞 હેલ્પલાઇન: <strong style="color: #2D493B;">8200405300</strong> &nbsp;|&nbsp; 🌐 <strong style="color: #2D493B;">www.trinetraonline.in</strong>
@@ -1737,7 +1737,7 @@ export default function StudentDashboard() {
           <div style="display: flex; align-items: center; justify-content: center; margin: 0 10px;">
             <div style="width: 76px; height: 76px; border-radius: 50%; border: 2px solid #2D493B; outline: 1.5px dashed #2D493B; outline-offset: 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: radial-gradient(circle, #F3EADB 0%, #ffffff 100%); transform: rotate(-5deg); box-shadow: 0 2px 8px rgba(30,58,138,0.12); padding: 2px;">
               <img src="${logoUrl}" style="width: 24px; height: 24px; border-radius: 50%; object-fit: cover; border: 1px solid #2D493B;" onerror="this.src='https://ui-avatars.com/api/?name=TA&background=1e3a8a&color=fff'" alt="Logo" />
-              <div style="font-size: 6.5px; font-weight: 900; color: #2D493B; letter-spacing: 0.2px; margin-top: 1px;">TRINETRA ACADEMY</div>
+              <div style="font-size: 6.5px; font-weight: 900; color: #2D493B; letter-spacing: 0.2px; margin-top: 1px;">MASTER NO MASALO</div>
               <div style="font-size: 6px; font-weight: 800; color: #2D493B;">★ OFFICIAL SEAL ★</div>
             </div>
           </div>
@@ -1750,7 +1750,7 @@ export default function StudentDashboard() {
             <div style="border-top: 1.5px solid #2D493B; margin-top: 4px; padding-top: 3px;">
               <div style="font-weight: 900; font-size: 11.5px; color: #2D493B;">સુનિલ સર (Sunil Sir)</div>
               <div style="font-size: 9.5px; color: #2D493B; font-weight: 800;">સંસ્થાપક & મુખ્ય ફેકલ્ટી (Founder & Director)</div>
-              <div style="font-size: 8.5px; color: #2D493B;">ત્રિનેત્ર ઓનલાઇન એકેડેમી</div>
+              <div style="font-size: 8.5px; color: #2D493B;">માસ્તરનો મસાલો</div>
             </div>
           </div>
 
@@ -1857,7 +1857,7 @@ export default function StudentDashboard() {
     <html lang="gu">
     <head>
       <meta charset="UTF-8">
-      <title>${m.title} - Trinetra Online Academy</title>
+      <title>${m.title} - માસ્તરનો મસાલો</title>
       <style>
         body { font-family: 'Hind Vadodara', sans-serif, system-ui; padding: 24px; color: #000000; max-width: 750px; margin: 0 auto; background: #ffffff; }
         .header { text-align: center; border-bottom: 2px solid #2D493B; padding-bottom: 14px; margin-bottom: 20px; }
@@ -1867,7 +1867,7 @@ export default function StudentDashboard() {
     </head>
     <body>
       <div class="header">
-        <h1 style="color: #2D493B; margin: 0;">🏛️ ત્રિનેત્ર ઓનલાઈન એકેડેમી</h1>
+        <h1 style="color: #2D493B; margin: 0;">🏛️ માસ્તરનો મસાલો</h1>
         <div style="font-size: 14px; color: #2D493B; margin-top: 4px;">સ્પર્ધાત્મક પરીક્ષા મટીરીયલ • Helpline: 8200405300</div>
       </div>
       <div class="box">
@@ -2022,7 +2022,7 @@ export default function StudentDashboard() {
                 </div>
 
                 <div style={{ marginTop: 24, fontSize: '1.4rem', fontWeight: 800, color: '#2D493B', textShadow: '0 0 20px rgba(251,191,36,0.8)', letterSpacing: '0.5px' }}>
-                  🎉 ત્રિનેત્ર એકેડેમીમાં આપનું સ્વાગત છે!
+                  🎉 માસ્તરનો મસાલોમાં આપનું સ્વાગત છે!
                 </div>
               </div>
             </>
@@ -2374,7 +2374,7 @@ export default function StudentDashboard() {
                   કોઈ મુશ્કેલી કે પ્રશ્ન છે? સીધો સંપર્ક કરો:
                 </div>
                 <a
-                  href="https://wa.me/918200405300?text=નમસ્તે%20Trinetra%20Academy,%20મને%20Student%20Login%20કરવામાં%20સહાય%20જોઈએ%20છે."
+                  href="https://wa.me/918200405300?text=નમસ્તે%20માસ્તરનો%20મસાલો,%20મને%20Student%20Login%20કરવામાં%20સહાય%20જોઈએ%20છે."
                   target="_blank"
                   rel="noreferrer"
                   style={{
@@ -2434,7 +2434,7 @@ export default function StudentDashboard() {
               <div className="teacher-shield-ring-reverse" />
               <img
                 src="/images/master_no_masalo_logo.png"
-                alt="Trinetra Logo"
+                alt="માસ્તરનો મસાલો Logo"
                 style={{
                   width: '100%',
                   height: '100%',
@@ -2479,7 +2479,7 @@ export default function StudentDashboard() {
                   </span>
                 </div>
                 <div style={{ color: 'var(--cap-muted)', fontSize: '0.8rem', marginTop: 3, fontWeight: 600 }}>
-                  📱 {user?.mobile} • ત્રિનેત્ર ઓનલાઈન એકેડેમી TET/TAT પોર્ટલ
+                  📱 {user?.mobile} • માસ્તરનો મસાલો TET/TAT પોર્ટલ
                 </div>
               </div>
             </div>
@@ -5410,7 +5410,7 @@ export default function StudentDashboard() {
                         સુનિલ સર (Sunil Sir)
                       </div>
                       <div style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--cap-text)' }}>
-                        Founder & Director • Trinetra Academy
+                        Founder & Director • માસ્તરનો મસાલો
                       </div>
                       <div style={{ fontSize: '0.72rem', color: 'var(--cap-text)', marginTop: 1 }}>
                         TET / TAT & શૈક્ષણિક ભરતી માર્ગદર્શક
@@ -6004,7 +6004,7 @@ export default function StudentDashboard() {
             </span>
 
             <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--cap-text)', margin: '0 0 10px' }}>
-              ત્રિનેત્ર એકેડેમી પ્રવેશ જરૂરી છે!
+              માસ્તરનો મસાલો પ્રવેશ જરૂરી છે!
             </h3>
 
             <div style={{ background: 'rgba(0, 0, 0, 0.06)', borderRadius: 12, padding: '12px 14px', marginBottom: 16, border: '1px solid rgba(0, 0, 0, 0.12)' }}>
@@ -6013,7 +6013,7 @@ export default function StudentDashboard() {
             </div>
 
             <p style={{ color: 'var(--cap-text)', fontSize: '0.88rem', lineHeight: 1.6, margin: '0 0 24px' }}>
-              આ કસોટી ફક્ત <strong>ત્રિનેત્ર ઓનલાઇન એકેડેમી</strong> ના નિયમિત એડમિશન લીધેલા (Enrolled) વિદ્યાર્થીઓ માટે જ માન્ય છે.<br />
+              આ કસોટી ફક્ત <strong>માસ્તરનો મસાલો</strong> ના નિયમિત એડમિશન લીધેલા (Enrolled) વિદ્યાર્થીઓ માટે જ માન્ય છે.<br />
               જો તમે એડમિશન લીધું હોય છતાં આ મેસેજ દેખાય છે, તો શિક્ષક દ્વારા તમારો મોબાઈલ નંબર એડમિશન લિસ્ટમાં ઉમેરાવવો પડશે.
             </p>
 
@@ -6124,7 +6124,7 @@ export default function StudentDashboard() {
             </div>
 
             <p style={{ color: 'var(--cap-text)', fontSize: '0.84rem', lineHeight: 1.5, margin: '0 0 22px' }}>
-              ત્રિનેત્ર ઓનલાઇન એકેડેમીના અધિકૃત નંબર પરથી તમારા WhatsApp પર રંગીન સ્કોરકાર્ડ, સુનિલ સરની સહી, ક્યુઆર કોડ અને તમામ પ્રશ્નોના સોલ્યુશન સાથેની PDF ફાઇલ મોકલી દેવામાં આવી છે. 💬
+              માસ્તરનો મસાલોના અધિકૃત નંબર પરથી તમારા WhatsApp પર રંગીન સ્કોરકાર્ડ, સુનિલ સરની સહી, ક્યુઆર કોડ અને તમામ પ્રશ્નોના સોલ્યુશન સાથેની PDF ફાઇલ મોકલી દેવામાં આવી છે. 💬
             </p>
 
             <div style={{ display: 'flex', gap: 10 }}>
