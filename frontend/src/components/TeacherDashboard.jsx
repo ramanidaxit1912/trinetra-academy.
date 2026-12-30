@@ -4504,7 +4504,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
     ...test,
     isEnrolledOnly: test.isEnrolledOnly !== undefined ? Boolean(test.isEnrolledOnly) : Boolean(test.questions?.[0]?.isEnrolledOnly),
     academyName: test.academyName ?? test.questions?.[0]?.academyName ?? '',
-    academyLogo: test.academyLogo ?? test.questions?.[0]?.academyLogo ?? '',
+    academyLogo: test.academyLogo ?? test.questions?.[0]?.academyLogo ?? '/images/master_no_masalo_logo.png',
     academyPhone: test.academyPhone ?? test.questions?.[0]?.academyPhone ?? ''
   });
   const [editingQId, setEditingQId] = useState(null);

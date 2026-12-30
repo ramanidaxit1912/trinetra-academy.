@@ -142,7 +142,7 @@ export default function ExamPage() {
         if (matched.length > 0) {
           const src = matched.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || matched[0];
           const bName = (src?.academyName || '').trim();
-          const bLogo = (src?.academyLogo || '').trim();
+          const bLogo = (src?.academyLogo || '').trim() || '/images/master_no_masalo_logo.png';
           const bPhone = (src?.academyPhone || '').trim();
           const tName = (matched[0]?.testName || matched[0]?.chapter || '').trim();
           setTestBrand({ name: bName, logo: bLogo, phone: bPhone, testName: tName });
@@ -977,7 +977,7 @@ export default function ExamPage() {
         const descCount = selectedTestQuestions.filter(q => q.type === 'descriptive').length;
         const brandSource = selectedTestQuestions.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || firstQ;
         const brandName = (brandSource?.academyName || '').trim();
-        const brandLogo = (brandSource?.academyLogo || '').trim();
+        const brandLogo = (brandSource?.academyLogo || '').trim() || '/images/master_no_masalo_logo.png';
         const brandPhone = (brandSource?.academyPhone || '').trim();
 
         return (

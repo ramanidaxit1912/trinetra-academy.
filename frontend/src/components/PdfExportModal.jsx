@@ -23,7 +23,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
   const slogan = options.slogan || (isCustomBrand ? 'ઓનલાઇન કસોટી અને મૂલ્યાંકન મંચ' : 'મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી!');
   const selectedPosters = options.selectedPosters || [];
   const includeSolutions = Boolean(options.includeSolutions);
-  const logoUrl = options.logoUrl || customBrandLogo || `${window.location.origin}/images/logo.jpg`;
+  const logoUrl = options.logoUrl || customBrandLogo || `${window.location.origin}/images/master_no_masalo_logo.png`;
   const watermarkText = isCustomBrand ? academy.toUpperCase() : 'TRINETRA ACADEMY';
 
   const testTypeLabel = test.mcqCount > 0 && test.descCount > 0

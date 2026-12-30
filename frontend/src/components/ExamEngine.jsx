@@ -81,8 +81,8 @@ export default function ExamEngine({ onFinish }) {
   const currentQ = questions[currentIndex] || rawQuestions[currentIndex] || {};
   const totalQ = questions.length;
   const brandSource = questions.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || rawQuestions.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || currentQ;
-  const brandName = (brandSource?.academyName || '').trim() || 'Trinetra Online Academy';
-  const brandLogo = (brandSource?.academyLogo || '').trim() || '/trinetra-logo.png';
+  const brandName = (brandSource?.academyName || '').trim() || 'માસ્તરનો મસાલો';
+  const brandLogo = (brandSource?.academyLogo || '').trim() || '/images/master_no_masalo_logo.png';
   const brandPhone = (brandSource?.academyPhone || '').trim();
   const isCustomBrand = Boolean((brandSource?.academyName || '').trim() || (brandSource?.academyLogo || '').trim());
   const currentAns = answers[currentQ?.id] || {};
