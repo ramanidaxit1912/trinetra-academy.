@@ -125,7 +125,34 @@ export default function ExamPage() {
   const [tabSwitchViolations, setTabSwitchViolations] = useState(0);
   const [screenshotViolationsData, setScreenshotViolationsData] = useState({ screenshotCount: 0, screenshotViolations: [] });
   const [enrolledLockModal, setEnrolledLockModal] = useState({ isOpen: false, testName: '' });
+  const [testBrand, setTestBrand] = useState(null);
   const navigate = useNavigate();
+
+  // Preload custom academy branding for direct /exam/:testCode link (shown on Login & OTP form)
+  useEffect(() => {
+    if (!urlTestCode) {
+      setTestBrand(null);
+      return;
+    }
+    const targetCode = decodeURIComponent(urlTestCode).trim().toLowerCase();
+    getQuestions()
+      .then(res => {
+        const rawQs = Array.isArray(res.data) ? res.data : [];
+        const matched = rawQs.filter(q => String(q.testCode || '').trim().toLowerCase() === targetCode);
+        if (matched.length > 0) {
+          const src = matched.find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || matched[0];
+          const bName = (src?.academyName || '').trim();
+          const bLogo = (src?.academyLogo || '').trim();
+          const bPhone = (src?.academyPhone || '').trim();
+          const tName = (matched[0]?.testName || matched[0]?.chapter || '').trim();
+          setTestBrand({ name: bName, logo: bLogo, phone: bPhone, testName: tName });
+          if (bName || tName) {
+            document.title = `${bName || 'ઓનલાઇન ટેસ્ટ'}${tName ? ` — ${tName}` : ''}`;
+          }
+        }
+      })
+      .catch(() => {});
+  }, [urlTestCode]);
 
   const checkAndSetResumable = async (testQuestions) => {
     if (!testQuestions || testQuestions.length === 0) return;
@@ -637,12 +664,28 @@ export default function ExamPage() {
 
       {/* LOGIN */}
       {step === STEPS.LOGIN && (
-        <div style={{ minHeight: 'calc(100vh - 120px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 20px' }}>
-          <div className="card animate-fade-in" style={{ maxWidth: 440, width: '100%', padding: '28px 20px' }}>
-            <div style={{ textAlign: 'center', marginBottom: 28 }}>
-              <div style={{ fontSize: '2.5rem', marginBottom: 10 }}>📝</div>
-              <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#171717' }}>ઓનલાઈન ટેસ્ટ Login</h2>
-              <p className="gu-text" style={{ color: '#171717', fontSize: '0.9rem', marginTop: 6 }}>
+        <div style={{ minHeight: urlTestCode ? '100vh' : 'calc(100vh - 120px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 20px' }}>
+          <div className="card animate-fade-in" style={{ maxWidth: 440, width: '100%', padding: '28px 20px', background: '#ffffff' }}>
+            <div style={{ textAlign: 'center', marginBottom: 24 }}>
+              {testBrand?.logo ? (
+                <img
+                  src={testBrand.logo}
+                  alt={testBrand.name || 'Academy Logo'}
+                  style={{ width: 72, height: 72, borderRadius: 16, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', padding: 4, marginBottom: 10, boxShadow: '0 4px 12px rgba(15, 23, 42, 0.08)' }}
+                  onError={(e) => { e.target.style.display = 'none'; }}
+                />
+              ) : (
+                <div style={{ fontSize: '2.5rem', marginBottom: 10 }}>📝</div>
+              )}
+              {testBrand?.name && (
+                <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.12rem', marginBottom: 4 }}>
+                  {testBrand.name}
+                </div>
+              )}
+              <h2 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#171717', margin: 0 }}>
+                {testBrand?.testName ? testBrand.testName : 'ઓનલાઈન ટેસ્ટ Login'}
+              </h2>
+              <p className="gu-text" style={{ color: '#475569', fontSize: '0.88rem', marginTop: 6, marginBottom: 0 }}>
                 OTP verify કર્યા પછી ટેસ્ટ શરૂ થશે
               </p>
             </div>
@@ -726,6 +769,11 @@ export default function ExamPage() {
               <button type="submit" className="btn-primary" style={{ width: '100%', justifyContent: 'center' }} disabled={loading}>
                 {loading ? '⏳ Sending OTP...' : '📱 OTP Send કરો'}
               </button>
+              {testBrand?.phone && (
+                <div style={{ textAlign: 'center', marginTop: 14, fontSize: '0.8rem', fontWeight: 700, color: '#475569' }}>
+                  📞 હેલ્પલાઈન: {testBrand.phone}
+                </div>
+              )}
             </form>
           </div>
         </div>
@@ -733,9 +781,23 @@ export default function ExamPage() {
 
       {/* OTP VERIFY */}
       {step === STEPS.OTP && (
-        <div style={{ minHeight: 'calc(100vh - 120px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 20px' }}>
-          <div className="card animate-fade-in" style={{ maxWidth: 420, width: '100%', padding: '28px 20px', textAlign: 'center' }}>
-            <div style={{ fontSize: '2.5rem', marginBottom: 12 }}>📱</div>
+        <div style={{ minHeight: urlTestCode ? '100vh' : 'calc(100vh - 120px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 20px' }}>
+          <div className="card animate-fade-in" style={{ maxWidth: 420, width: '100%', padding: '28px 20px', textAlign: 'center', background: '#ffffff' }}>
+            {testBrand?.logo ? (
+              <img
+                src={testBrand.logo}
+                alt={testBrand.name || 'Academy Logo'}
+                style={{ width: 64, height: 64, borderRadius: 14, objectFit: 'contain', background: '#f8fafc', border: '1px solid #e2e8f0', padding: 4, marginBottom: 10 }}
+                onError={(e) => { e.target.style.display = 'none'; }}
+              />
+            ) : (
+              <div style={{ fontSize: '2.5rem', marginBottom: 12 }}>📱</div>
+            )}
+            {testBrand?.name && (
+              <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.05rem', marginBottom: 4 }}>
+                {testBrand.name}
+              </div>
+            )}
             <h2 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#171717', marginBottom: 6 }}>OTP Verify કરો</h2>
             <p className="gu-text" style={{ color: '#171717', fontSize: '0.9rem', marginBottom: 24 }}>
               {form.mobile} પર OTP send થઈ ગઈ છે
