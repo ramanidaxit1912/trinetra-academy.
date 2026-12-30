@@ -419,9 +419,24 @@ app.use((err, req, res, next) => {
 });
 
 // ─── Start ────────────────────────────────────────────────────
-app.listen(PORT, '0.0.0.0', () => {
+app.listen(PORT, '0.0.0.0', async () => {
   console.log(`🚀 Trinetra Academy Backend started: http://localhost:${PORT}`);
   console.log(`📊 API Health: http://localhost:${PORT}/api/health`);
+
+  // Safe idempotent schema check for optional per-test custom branding columns
+  try {
+    const prisma = require('./prismaClient');
+    await prisma.$executeRawUnsafe(`
+      ALTER TABLE public.questions
+        ADD COLUMN IF NOT EXISTS "academyName"  TEXT,
+        ADD COLUMN IF NOT EXISTS "academyLogo"  TEXT,
+        ADD COLUMN IF NOT EXISTS "academyPhone" TEXT;
+    `);
+    console.log('✅ [Schema Check] Custom academy branding columns verified.');
+  } catch (e) {
+    console.warn('⚠️ [Schema Check] Branding columns check note:', e.message);
+  }
+
   // Pre-warm Chromium in background so 1st student click is instant
   setTimeout(prewarmPdfEngine, 5000);
 
