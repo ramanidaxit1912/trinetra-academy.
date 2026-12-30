@@ -533,10 +533,29 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
     });
   } catch (e) {}
 
-  // Resolve Logo Base64
-  let logoDataUrl = getImageBase64('../frontend/public/images/logo.jpg') || 
-                    getImageBase64('../frontend/public/logo.png') || 
-                    getImageBase64('uploads/logo.jpg');
+  // Resolve optional white-label custom academy branding from test questions / submission
+  const brandItem = (Array.isArray(review) ? review.find(r => r?.academyName || r?.academyLogo || r?.academyPhone) : null) || submission || {};
+  const customBrandName = String(brandItem?.academyName || '').trim();
+  const customBrandLogo = String(brandItem?.academyLogo || '').trim();
+  const customBrandPhone = String(brandItem?.academyPhone || '').trim();
+  const isCustomBrand = Boolean(customBrandName || customBrandLogo);
+  const displayAcademyName = customBrandName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
+  const displayWatermarkText = isCustomBrand ? displayAcademyName.toUpperCase() : 'TRINETRA ACADEMY';
+  const displayHelpline = customBrandPhone || '8200405300';
+
+  // Resolve Logo Base64 (custom academy logo URL if provided, else Trinetra default)
+  let logoDataUrl = null;
+  if (customBrandLogo) {
+    try {
+      logoDataUrl = await resolveImageSrcAsync(customBrandLogo);
+    } catch (e) {}
+    if (!logoDataUrl) logoDataUrl = customBrandLogo;
+  }
+  if (!logoDataUrl) {
+    logoDataUrl = getImageBase64('../frontend/public/images/logo.jpg') || 
+                  getImageBase64('../frontend/public/logo.png') || 
+                  getImageBase64('uploads/logo.jpg');
+  }
 
   // Process teacher marketing items / posters that are made live for PDF
   const renderedPosters = [];
@@ -1232,7 +1251,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
       <!-- ── Subtle 3D Royal Watermark (Feature #1) ── -->
       <div class="watermark-bg">
         ${logoDataUrl ? `<img src="${logoDataUrl}" alt="Watermark Logo" />` : ''}
-        <div class="watermark-text">TRINETRA ACADEMY</div>
+        <div class="watermark-text">${displayWatermarkText}</div>
       </div>
 
       <div>
@@ -1376,10 +1395,10 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
           <!-- Left Info Column -->
           <div style="text-align: left; padding-left: 18px;">
             <div style="font-size: 12.5px; font-weight: 900; color: #1e3a8a; display: flex; align-items: center; gap: 6px;">
-              🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી અધિકૃત મૂલ્યાંકન પત્રક
+              🏛️ ${displayAcademyName} અધિકૃત મૂલ્યાંકન પત્રક
             </div>
             <div style="font-size: 10px; color: #334155; margin-top: 4px; font-weight: 700;">
-              📞 હેલ્પલાઇન: <strong style="color:#0f172a;">8200405300</strong> • 🌐 <a href="https://www.trinetraonline.in" target="_blank" style="color:#0284c7; text-decoration:none;">www.trinetraonline.in</a>
+              📞 હેલ્પલાઇન: <strong style="color:#0f172a;">${displayHelpline}</strong>${isCustomBrand ? '' : ' • 🌐 <a href="https://www.trinetraonline.in" target="_blank" style="color:#0284c7; text-decoration:none;">www.trinetraonline.in</a>'}
             </div>
             <div style="font-size: 10px; font-weight: 800; color: #15803d; margin-top: 3px;">
               ✓ ડિજિટલ ચકાસાયેલ ઉત્તરવહી
@@ -1433,7 +1452,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
     <!-- ── Subtle 3D Royal Watermark (Feature #1) ── -->
     <div class="watermark-bg">
       ${logoDataUrl ? `<img src="${logoDataUrl}" alt="Watermark Logo" />` : ''}
-      <div class="watermark-text">TRINETRA ACADEMY</div>
+      <div class="watermark-text">${displayWatermarkText}</div>
     </div>
     
     <!-- ── TOP: Brand Header ── -->
@@ -1444,7 +1463,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
         </div>
         <div>
           <h2 style="margin: 0; font-size: 16px; font-weight: 900; color: #1e3a8a; line-height: 1.2;">
-            🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)
+            🏛️ ${displayAcademyName}
           </h2>
           <div style="font-size: 10px; font-weight: 800; color: #d97706; margin-top: 1px;">
             🌟 વિશેષ ટેસ્ટ સિરીઝ, લાઈવ બેચ & સ્પેશિયલ કોર્સ બ્રોશર 🌟

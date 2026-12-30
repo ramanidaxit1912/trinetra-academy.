@@ -11,13 +11,20 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     return;
   }
 
-  const academy = options.academy || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
+  const brandSource = (test?.questions || []).find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || test || {};
+  const customBrandName = (brandSource?.academyName || '').trim();
+  const customBrandLogo = (brandSource?.academyLogo || '').trim();
+  const customBrandPhone = (brandSource?.academyPhone || '').trim();
+  const isCustomBrand = Boolean(customBrandName || customBrandLogo);
+
+  const academy = options.academy || customBrandName || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
   const teacher = teacherProfile.name || 'શિક્ષક TET-2';
-  const helpline = options.helpline || teacherProfile.phone || '8200405300';
-  const slogan = options.slogan || 'મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી!';
+  const helpline = options.helpline || customBrandPhone || teacherProfile.phone || '8200405300';
+  const slogan = options.slogan || (isCustomBrand ? 'ઓનલાઇન કસોટી અને મૂલ્યાંકન મંચ' : 'મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી!');
   const selectedPosters = options.selectedPosters || [];
   const includeSolutions = Boolean(options.includeSolutions);
-  const logoUrl = `${window.location.origin}/images/logo.jpg`;
+  const logoUrl = options.logoUrl || customBrandLogo || `${window.location.origin}/images/logo.jpg`;
+  const watermarkText = isCustomBrand ? academy.toUpperCase() : 'TRINETRA ACADEMY';
 
   const testTypeLabel = test.mcqCount > 0 && test.descCount > 0
     ? 'સંયુક્ત કસોટી (MCQ + Descriptive)'
@@ -543,8 +550,8 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
 </head>
 <body>
   <div class="watermark">
-    <img src="${logoUrl}" class="watermark-logo" alt="Trinetra Watermark" onerror="this.style.display='none'" />
-    <div class="watermark-text">TRINETRA ACADEMY</div>
+    <img src="${logoUrl}" class="watermark-logo" alt="${academy} Watermark" onerror="this.style.display='none'" />
+    <div class="watermark-text">${watermarkText}</div>
   </div>
 
   <div class="no-print-bar">
@@ -571,7 +578,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
     </div>
     <div class="header-right">
       <div class="helpline-badge">📞 ${helpline}</div>
-      <div style="color: #2D493B; font-size: 10px;">🌐 www.trinetraonline.in</div>
+      ${isCustomBrand ? '' : '<div style="color: #2D493B; font-size: 10px;">🌐 www.trinetraonline.in</div>'}
     </div>
   </div>
 
@@ -1101,8 +1108,16 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
   const [marketingList, setMarketingList] = useState([]);
   const [selectedPosterIds, setSelectedPosterIds] = useState(new Set());
   const [includeSolutions, setIncludeSolutions] = useState(true);
-  const [customHelpline, setCustomHelpline] = useState(teacherProfile.phone || '8200405300');
-  const [customAcademy, setCustomAcademy] = useState(teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)');
+  const testBrandSrc = (testData?.questions || []).find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || testData || {};
+  const [customHelpline, setCustomHelpline] = useState(testBrandSrc.academyPhone || teacherProfile.phone || '8200405300');
+  const [customAcademy, setCustomAcademy] = useState(testBrandSrc.academyName || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)');
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const src = (testData?.questions || []).find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || testData || {};
+    setCustomHelpline(src.academyPhone || teacherProfile.phone || '8200405300');
+    setCustomAcademy(src.academyName || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)');
+  }, [isOpen, testData, teacherProfile]);
   const [loading, setLoading] = useState(false);
   const fileInputRef = useRef(null);
 
