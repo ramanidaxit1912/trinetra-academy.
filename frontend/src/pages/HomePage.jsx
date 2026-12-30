@@ -319,7 +319,7 @@ export default function HomePage() {
       <Navbar />
 
       {/* ── Hero Section with Dynamic Carousel ── */}
-      <section className="hero-section" style={{ position: 'relative', padding: 'clamp(30px, 5vw, 60px) 16px', background: 'transparent' }}>
+      <section id="main-content" className="hero-section" style={{ position: 'relative', padding: 'clamp(30px, 5vw, 60px) 16px', background: 'transparent' }}>
         <div style={{
           maxWidth: 1180, margin: '0 auto', width: '100%',
           display: 'flex', alignItems: 'center', gap: 32,
@@ -329,9 +329,9 @@ export default function HomePage() {
 
           {/* Left Text / CTA Content */}
           <motion.div
-            initial={{ opacity: 0, x: -24 }}
+            initial={{ opacity: 1, x: 0 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.25, ease: [0.2, 0.75, 0.2, 1] }}
             style={{ flex: '1 1 420px', minWidth: 0, zIndex: 1, textAlign: 'left', background: 'transparent', padding: '10px 4px', textShadow: '0 2px 12px rgba(0, 0, 0, 0.85)' }}
           >
             <motion.div

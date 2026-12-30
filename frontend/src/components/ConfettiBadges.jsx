@@ -174,24 +174,24 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
 
   return (
     <div style={{ margin: '14px 0 18px' }}>
-      <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#171717', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6, textTransform: 'uppercase' }}>
+      <div style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--cap-text, #171717)', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 6, textTransform: 'uppercase' }}>
         <span>🎖️</span> તમારા અચીવમેન્ટ બેજ (Earned Badges):
       </div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 10 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: 10 }}>
         {badges.map(b => (
           <div key={b.id} style={{
             display: 'flex', alignItems: 'center', gap: 12,
             padding: '12px 14px', borderRadius: 16,
-            background: 'linear-gradient(135deg, #ffffff 0%, ' + b.bg + ' 100%)',
+            background: 'var(--cap-outer, #ffffff)',
             border: `1.5px solid ${b.border}`,
             boxShadow: '0 4px 14px rgba(0,0,0,0.04)',
-            transition: 'all 0.2s ease',
+            minWidth: 0,
             position: 'relative',
             overflow: 'hidden'
           }}>
             <div style={{
               width: 42, height: 42, borderRadius: 12,
-              background: b.grad, color: '#171717',
+              background: b.grad, color: '#fff',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: '1.35rem', flexShrink: 0,
               boxShadow: '0 4px 12px rgba(0,0,0,0.18)'
@@ -199,10 +199,10 @@ export function AchievementBadges({ score = 0, totalMarks = 1, avgTimePerQ = 0, 
               {b.icon}
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: '0.88rem', fontWeight: 800, color: b.color, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+              <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--cap-text, #171717)', whiteSpace: 'normal', overflowWrap: 'anywhere', lineHeight: 1.55 }}>
                 {b.title}
               </div>
-              <div style={{ fontSize: '0.74rem', color: '#171717', lineHeight: 1.3, marginTop: 2, fontWeight: 600 }}>
+              <div style={{ fontSize: '0.9375rem', color: 'var(--cap-text-secondary, #334155)', overflowWrap: 'anywhere', lineHeight: 1.6, marginTop: 2, fontWeight: 600 }}>
                 {b.desc}
               </div>
             </div>

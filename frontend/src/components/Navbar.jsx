@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { GraduationCap, Menu, X } from 'lucide-react';
@@ -12,11 +12,26 @@ const NAV_LINKS = [
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const hamburgerRef = useRef(null);
 
   const isActive = (to) => location.pathname === to;
 
+  // V4: Close mobile menu on Escape and return focus to toggle button
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setMenuOpen(false);
+        hamburgerRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [menuOpen]);
+
   return (
     <div className="sticky-header-container" style={{ position: 'sticky', top: 0, zIndex: 1000, width: '100%' }}>
+      <a href="#main-content" className="skip-to-main">મુખ્ય વિભાગ પર જાઓ</a>
       {/* 🌟 CENTERED BOLD RGB RAINBOW NEON MOTIVATION BAR (NO PHONE NUMBER) 🌟 */}
       <div className="announcement-bar">
         <span className="rgb-rainbow-text" style={{ fontSize: 'clamp(0.84rem, 2.6vw, 1rem)', fontWeight: 800, letterSpacing: '0.4px' }}>
@@ -56,10 +71,10 @@ export default function Navbar() {
             </div>
             <div>
               <div style={{ fontSize: 'clamp(0.85rem,2.5vw,1.02rem)', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.2, textShadow: '0 2px 8px rgba(0,0,0,0.85)' }}>
-                Trinetra Online Academy
+                માસ્તરનો મસાલો
               </div>
               <div style={{ fontSize: '0.68rem', color: '#e2e8f0', fontWeight: 700, textShadow: '0 1px 6px rgba(0,0,0,0.85)' }}>
-                Learning Is Limitless
+                તૈયારીમાં તડકો, મેરિટમાં ભડકો!
               </div>
             </div>
           </Link>
@@ -110,17 +125,26 @@ export default function Navbar() {
 
               /* Regular nav link */
               return (
-                <Link key={nav.to} to={nav.to} style={{
-                  padding: '8px 14px', borderRadius: 8,
-                  fontWeight: 800,
-                  color: '#FFFFFF',
-                  textDecoration: 'none', fontSize: '0.88rem',
-                  background: active ? 'rgba(37, 99, 235, 0.28)' : 'transparent',
-                  border: active ? '1px solid #2563eb' : '1px solid transparent',
-                  textShadow: '0 2px 8px rgba(0,0,0,0.85)',
-                  whiteSpace: 'nowrap',
-                  transition: 'all 0.18s ease',
-                }}>
+                <Link
+                  key={nav.to}
+                  to={nav.to}
+                  className={active ? 'ta-mark ta-press' : 'ta-press'}
+                  aria-current={active ? 'page' : undefined}
+                  style={{
+                    padding: '8px 14px',
+                    borderRadius: 8,
+                    fontWeight: 800,
+                    color: '#FFFFFF',
+                    textDecoration: 'none',
+                    fontSize: '0.88rem',
+                    background: active ? 'rgba(37, 99, 235, 0.28)' : 'transparent',
+                    textShadow: '0 2px 8px rgba(0,0,0,0.85)',
+                    whiteSpace: 'nowrap',
+                    minHeight: 44,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                  }}
+                >
                   {nav.label}
                 </Link>
               );
@@ -131,16 +155,20 @@ export default function Navbar() {
 
           {/* ── Mobile Hamburger ── */}
           <button
+            ref={hamburgerRef}
             id="hamburger-btn"
             type="button"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={menuOpen}
+            className="ta-press"
             style={{
               background: '#F3EADB',
               border: '1.5px solid #2D493B',
               borderRadius: 10, cursor: 'pointer',
-              padding: '7px 9px',
+              padding: '9px 10px',
+              minWidth: 44,
+              minHeight: 44,
               display: 'flex', alignItems: 'center', justifyContent: 'center'
             }}
           >
@@ -152,7 +180,6 @@ export default function Navbar() {
         {menuOpen && (
           <div style={{
             background: '#F3EADB',
-            borderTop: '1px solid rgba(0, 0, 0, 0.06)',
             padding: '14px 16px 18px',
             display: 'flex',
             flexDirection: 'column',
@@ -161,7 +188,7 @@ export default function Navbar() {
             boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
             border: '1px solid rgba(0, 0, 0, 0.12)',
             borderTop: 'none',
-            animation: 'fade-in 0.2s ease-out'
+            animation: 'fade-in 0.16s ease-out'
           }}>
 
             {/* Row 1: Home & About Us side-by-side */}

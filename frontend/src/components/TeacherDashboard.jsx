@@ -7758,7 +7758,7 @@ function TestGenerate({ showToast, setActiveTab, setSelectedLiveTestCode }) {
                 <div style={{ color: 'var(--cap-text)', fontSize: '0.78rem' }}>તમારું JSON ફોર્મેટ (Options Array + Answer 1,2,3,4 અથવા A,B,C,D + Base64 Image) સપોર્ટેડ છે:</div>
               </div>
               <button onClick={downloadSample}
-                style={{ background: 'linear-gradient(135deg, #ffffff, var(--cap-subtle))', color: 'white', border: '1px solid rgba(0, 0, 0, 0.18)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontFamily: 'Hind Vadodara, sans-serif', fontSize: '0.85rem', whiteSpace: 'nowrap' }}>
+                style={{ background: 'var(--cap-subtle)', color: 'var(--cap-text)', border: '1px solid var(--cap-border)', padding: '10px 18px', borderRadius: 10, fontWeight: 700, cursor: 'pointer', fontFamily: 'Hind Vadodara, sans-serif', fontSize: '0.85rem', whiteSpace: 'nowrap' }}>
                 ⬇️ Sample JSON Download
               </button>
             </div>

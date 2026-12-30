@@ -345,6 +345,12 @@ export default function ScorecardPage() {
           animation: shimmerSlide 3s infinite linear;
           pointer-events: none;
         }
+        @media (prefers-reduced-motion: reduce), print {
+          .btn-download-glow, .btn-shimmer::after {
+            animation: none !important;
+            transition: none !important;
+          }
+        }
         .btn-touch {
           -webkit-tap-highlight-color: transparent;
           touch-action: manipulation;

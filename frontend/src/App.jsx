@@ -1,5 +1,6 @@
 import React, { Component } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { MotionConfig } from 'motion/react';
 import { StoreProvider } from './store/useStore';
 import HomePage from './pages/HomePage';
 import ExamPage from './pages/ExamPage';
@@ -89,26 +90,65 @@ class ErrorBoundary extends Component {
   }
 }
 
+function NotFoundPage() {
+  return (
+    <main
+      id="main-content"
+      style={{
+        minHeight: '100vh',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        background: 'var(--canvas, #F7F9F8)',
+        color: 'var(--text, #14271F)',
+        padding: 20,
+        fontFamily: 'Anek Gujarati, Hind Vadodara, sans-serif'
+      }}
+    >
+      <div className="ta-enter" style={{ maxWidth: 460, width: '100%', background: 'var(--surface, #FFFFFF)', border: '1px solid rgba(20, 39, 31, 0.14)', borderRadius: 16, padding: '32px 24px', textAlign: 'center', boxShadow: '0 8px 24px rgba(15, 23, 42, 0.08)' }}>
+        <div className="tabular-nums" style={{ fontSize: '2.4rem', fontWeight: 800, color: '#2D493B', lineHeight: 1.1, marginBottom: 8 }}>404</div>
+        <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#14271F', marginBottom: 8, lineHeight: 1.4 }}>આ પેજ મળ્યું નથી</h1>
+        <p style={{ fontSize: '0.96rem', color: '#475C52', marginBottom: 22, lineHeight: 1.65 }}>
+          તમે ખોલેલી લિંક ખોટી હોઈ શકે છે અથવા પેજ ખસેડવામાં આવ્યું છે. નીચેથી યોગ્ય વિભાગ પસંદ કરો.
+        </p>
+        <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
+          <Link to="/" className="ta-press" style={{ background: '#285340', color: '#FFFFFF', padding: '10px 18px', borderRadius: 10, fontWeight: 700, textDecoration: 'none', minHeight: 44, display: 'inline-flex', alignItems: 'center' }}>
+            હોમ પેજ
+          </Link>
+          <Link to="/student" className="ta-press" style={{ background: '#EDF4EF', color: '#14271F', border: '1px solid #667D72', padding: '10px 18px', borderRadius: 10, fontWeight: 700, textDecoration: 'none', minHeight: 44, display: 'inline-flex', alignItems: 'center' }}>
+            વિદ્યાર્થી પોર્ટલ
+          </Link>
+          <Link to="/teacher" className="ta-press" style={{ background: '#EDF4EF', color: '#14271F', border: '1px solid #667D72', padding: '10px 18px', borderRadius: 10, fontWeight: 700, textDecoration: 'none', minHeight: 44, display: 'inline-flex', alignItems: 'center' }}>
+            શિક્ષક લોગિન
+          </Link>
+        </div>
+      </div>
+    </main>
+  );
+}
+
 export default function App() {
   return (
     <ErrorBoundary>
-      <StoreProvider>
-        <BrowserRouter>
-          <Routes>
-            <Route path="/"        element={<HomePage />} />
-            <Route path="/exam"    element={<ExamPage />} />
-            <Route path="/exam/:testCode" element={<ExamPage />} />
-            <Route path="/student" element={<StudentDashboard />} />
-            <Route path="/result"  element={<ResultPage />} />
-            <Route path="/scorecard/:id" element={<ScorecardPage />} />
-            <Route path="/pragati/:mobile" element={<PragatiPage />} />
-            <Route path="/pragati" element={<PragatiPage />} />
-            <Route path="/teacher" element={<TeacherPage />} />
-            <Route path="/trinetra-secure-desk" element={<TeacherPage />} />
-            <Route path="*"        element={<HomePage />} />
-          </Routes>
-        </BrowserRouter>
-      </StoreProvider>
+      <MotionConfig reducedMotion="user">
+        <StoreProvider>
+          <BrowserRouter>
+            <Routes>
+              <Route path="/"        element={<HomePage />} />
+              <Route path="/exam"    element={<ExamPage />} />
+              <Route path="/exam/:testCode" element={<ExamPage />} />
+              <Route path="/student" element={<StudentDashboard />} />
+              <Route path="/result"  element={<ResultPage />} />
+              <Route path="/scorecard/:id" element={<ScorecardPage />} />
+              <Route path="/pragati/:mobile" element={<PragatiPage />} />
+              <Route path="/pragati" element={<PragatiPage />} />
+              <Route path="/teacher" element={<TeacherPage />} />
+              <Route path="/trinetra-secure-desk" element={<TeacherPage />} />
+              <Route path="*"        element={<NotFoundPage />} />
+            </Routes>
+          </BrowserRouter>
+        </StoreProvider>
+      </MotionConfig>
     </ErrorBoundary>
   );
 }
