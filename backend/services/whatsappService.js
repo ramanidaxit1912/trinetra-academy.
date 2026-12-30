@@ -709,7 +709,7 @@ function enqueueWAMessage(taskFn, isHighPriority = false) {
 async function sendWhatsAppOTP(mobile, otp, studentName = 'વિદ્યાર્થી') {
   const cleanMobile = cleanIndianMobile(mobile);
   const jid = `91${cleanMobile}@s.whatsapp.net`;
-  const textMessage = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી (TRINETRA ACADEMY)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n🔑 OTP: *${otp.split('').join(' ')}*\n\n⏱️ OTP 5 મિનિટ માટે માન્ય છે. 🔒 કોઈ સાથે શેર ન કરશો.\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://www.trinetraonline.in  📞 8200405300`;
+  const textMessage = `🏛️ *માસ્તરનો મસાલો (MASTER NO MASALO)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n🔑 OTP: *${otp.split('').join(' ')}*\n\n⏱️ OTP 5 મિનિટ માટે માન્ય છે. 🔒 કોઈ સાથે શેર ન કરશો.\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://www.trinetraonline.in  📞 8200405300`;
 
   // Wait guard if any slot is currently CONNECTING
   if (!hasAnyConnectedSlot()) {
@@ -796,9 +796,9 @@ async function sendWhatsAppScorecardSummary(mobile, studentName, testName, score
 
   let messageText = '';
   if (isScheduled) {
-    messageText = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી (TRINETRA ACADEMY)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📝 કસોટી: *${testName}*\n🎯 તમારા મેળવેલ ગુણ: *${score} / ${totalMarks}* (${pct}%)\n🏅 પરિણામ: *${resultStatus}*\n\n📄 *તમારું સ્કોરકાર્ડ જોવા અને PDF ડાઉનલોડ કરવા નીચે ક્લિક કરો:*\n👉 ${scorecardUrl}\n\n🔒 *નોંધ:* વિગતવાર સોલ્યુશન, આન્સર કી અને લીડરબોર્ડ *${publishTimeStr}* ના સમયે ખુલશે.\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://trinetraonline.in  📞 8200405300`;
+    messageText = `🏛️ *માસ્તરનો મસાલો (MASTER NO MASALO)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📝 કસોટી: *${testName}*\n🎯 તમારા મેળવેલ ગુણ: *${score} / ${totalMarks}* (${pct}%)\n🏅 પરિણામ: *${resultStatus}*\n\n📄 *તમારું સ્કોરકાર્ડ જોવા અને PDF ડાઉનલોડ કરવા નીચે ક્લિક કરો:*\n👉 ${scorecardUrl}\n\n🔒 *નોંધ:* વિગતવાર સોલ્યુશન, આન્સર કી અને લીડરબોર્ડ *${publishTimeStr}* ના સમયે ખુલશે.\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://trinetraonline.in  📞 8200405300`;
   } else {
-    messageText = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી (TRINETRA ACADEMY)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📝 કસોટી: *${testName}*\n🎯 તમારા મેળવેલ ગુણ: *${score} / ${totalMarks}* (${pct}%)\n🏅 પરિણામ: *${resultStatus}*\n\n📄 *તમારું સત્તાવાર સ્કોરકાર્ડ જોવા અને PDF ડાઉનલોડ કરવા નીચે ક્લિક કરો:*\n👉 ${scorecardUrl}\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://trinetraonline.in  📞 8200405300`;
+    messageText = `🏛️ *માસ્તરનો મસાલો (MASTER NO MASALO)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📝 કસોટી: *${testName}*\n🎯 તમારા મેળવેલ ગુણ: *${score} / ${totalMarks}* (${pct}%)\n🏅 પરિણામ: *${resultStatus}*\n\n📄 *તમારું સત્તાવાર સ્કોરકાર્ડ જોવા અને PDF ડાઉનલોડ કરવા નીચે ક્લિક કરો:*\n👉 ${scorecardUrl}\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://trinetraonline.in  📞 8200405300`;
   }
 
   if (!hasAnyConnectedSlot()) {
@@ -825,7 +825,7 @@ async function sendWhatsAppScorecardPDF(mobile, studentName, testName, score, to
   const jid = `91${cleanMobile}@s.whatsapp.net`;
   const pct = totalMarks > 0 ? Math.round((score / totalMarks) * 100) : 0;
   const resultStatus = pct >= 75 ? '👑 ઉત્કૃષ્ટ' : pct >= 60 ? '🟢 પાસ' : '🔴 સુધારો';
-  const caption = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📊 ${testName} — ${score}/${totalMarks} (${pct}%) — ${resultStatus}\n\n📄 તમારું સ્કોરકાર્ડ PDF ઉપર આપેલ છે. ✨\n🌐 https://www.trinetraonline.in`;
+  const caption = `🏛️ *માસ્તરનો મસાલો*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📊 ${testName} — ${score}/${totalMarks} (${pct}%) — ${resultStatus}\n\n📄 તમારું સ્કોરકાર્ડ PDF ઉપર આપેલ છે. ✨\n🌐 https://www.trinetraonline.in`;
 
   if (!hasAnyConnectedSlot()) {
     return { success: false, isOffline: true, error: 'WhatsApp ઑફલાઇન છે.' };
@@ -835,7 +835,7 @@ async function sendWhatsAppScorecardPDF(mobile, studentName, testName, score, to
     enqueueWAMessage(async (socket, slot) => {
       try {
         const safeName = String(testName || 'Test').replace(/[^a-zA-Z0-9\u0A80-\u0AFF]/g, '_');
-        await socket.sendMessage(jid, { document: pdfBuffer, mimetype: 'application/pdf', fileName: `Trinetra_${safeName}.pdf`, caption });
+        await socket.sendMessage(jid, { document: pdfBuffer, mimetype: 'application/pdf', fileName: `MasterNoMasalo_${safeName}.pdf`, caption });
         console.log(`✅ [WA Slot ${slot.id} PDF] Sent to +91${cleanMobile}`);
         resolve({ success: true, slotId: slot.id });
       } catch (err) {
@@ -851,7 +851,7 @@ async function sendWhatsAppPragatiSummary(mobile, studentName, totalTests, avgPc
   const jid = `91${cleanMobile}@s.whatsapp.net`;
   const pragatiUrl = `https://trinetraonline.in/pragati/${cleanMobile}`;
 
-  const messageText = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી (TRINETRA ACADEMY)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📊 *સર્વગ્રાહી પ્રગતિ અહેવાલ (PROGRESS REPORT)*\n📝 આપેલ કુલ કસોટીઓ: *${totalTests}*\n🎯 સરેરાશ સ્કોર: *${avgPct}%*\n🏅 ઓવરઓલ ગ્રેડ: *${overallGrade}*\n\n📄 *તમારો સત્તાવાર પ્રગતિ અહેવાલ જોવા અને PDF ડાઉનલોડ કરવા નીચે ક્લિક કરો:*\n👉 ${pragatiUrl}\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://trinetraonline.in  📞 8200405300`;
+  const messageText = `🏛️ *માસ્તરનો મસાલો (MASTER NO MASALO)*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n\n📊 *સર્વગ્રાહી પ્રગતિ અહેવાલ (PROGRESS REPORT)*\n📝 આપેલ કુલ કસોટીઓ: *${totalTests}*\n🎯 સરેરાશ સ્કોર: *${avgPct}%*\n🏅 ઓવરઓલ ગ્રેડ: *${overallGrade}*\n\n📄 *તમારો સત્તાવાર પ્રગતિ અહેવાલ જોવા અને PDF ડાઉનલોડ કરવા નીચે ક્લિક કરો:*\n👉 ${pragatiUrl}\n━━━━━━━━━━━━━━━━━━━━━━\n🌐 https://trinetraonline.in  📞 8200405300`;
 
   if (!hasAnyConnectedSlot()) {
     return { success: false, isOffline: true, error: 'WhatsApp ઑફલાઇન છે.' };
@@ -874,7 +874,7 @@ async function sendWhatsAppPragatiSummary(mobile, studentName, totalTests, avgPc
 async function sendWhatsAppPragatiPDF(mobile, studentName, pdfBuffer) {
   const cleanMobile = cleanIndianMobile(mobile);
   const jid = `91${cleanMobile}@s.whatsapp.net`;
-  const caption = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n📊 તમારો સર્વગ્રાહી પ્રગતિ અહેવાલ (Progress Certificate) PDF ઉપર આપેલ છે. ✨\n🌐 https://www.trinetraonline.in`;
+  const caption = `🏛️ *માસ્તરનો મસાલો*\n━━━━━━━━━━━━━━━━━━━━━━\nનમસ્તે *${studentName}*,\n📊 તમારો સર્વગ્રાહી પ્રગતિ અહેવાલ (Progress Certificate) PDF ઉપર આપેલ છે. ✨\n🌐 https://www.trinetraonline.in`;
 
   if (!hasAnyConnectedSlot()) {
     return { success: false, isOffline: true, error: 'WhatsApp ઑફલાઇન.' };
@@ -884,7 +884,7 @@ async function sendWhatsAppPragatiPDF(mobile, studentName, pdfBuffer) {
     enqueueWAMessage(async (socket, slot) => {
       try {
         const safeName = String(studentName || 'Student').replace(/[^a-zA-Z0-9\u0A80-\u0AFF]/g, '_');
-        await socket.sendMessage(jid, { document: pdfBuffer, mimetype: 'application/pdf', fileName: `Trinetra_Pragati_${safeName}.pdf`, caption });
+        await socket.sendMessage(jid, { document: pdfBuffer, mimetype: 'application/pdf', fileName: `MasterNoMasalo_Pragati_${safeName}.pdf`, caption });
         resolve({ success: true, slotId: slot.id, message: `📊 PDF (+91${cleanMobile}) WhatsApp #${slot.id} પરથી મોકલાઈ ગઈ!` });
       } catch (err) {
         resolve({ success: false, error: err.message });
@@ -920,7 +920,7 @@ async function sendWhatsAppDailyReport(targetMobile = '8200405300') {
     const istTime = istNow.toLocaleTimeString('gu-IN', { hour: '2-digit', minute: '2-digit', hour12: true });
 
     const activeCount = getConnectedSlots().length;
-    const message = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી - દૈનિક અહેવાલ* 📊\n━━━━━━━━━━━━━━━━━━━━━━\n📅 *તારીખ:* ${istDate} (${istTime})\n👨‍🏫 *ડિરેક્ટર:* સુનિલ સર\n📱 *WhatsApp પુલ:* ${activeCount}/${NUM_SLOTS} નંબર્સ સક્રિય\n\n📈 *છેલ્લા ૨૪ કલાક:*\n👥 *વિદ્યાર્થીઓ:* ${uniqueStudents}\n📝 *કસોટીઓ:* ${totalSubs}\n🎯 *સરેરાશ:* ${avgScore} ગુણ\n${cheatingCount > 0 ? `⚠️ *ઉલ્લંઘન:* ${cheatingCount}\n` : ''}${topScorers ? `🏆 *ટોપ:*\n${topScorers}\n` : 'ℹ️ આજે કોઈ કસોટી નથી.\n'}\n━━━━━━━━━━━━━━━━━━━━━━\n✅ Render & DB Active\n🌐 https://www.trinetraonline.in/teacher`;
+    const message = `🏛️ *માસ્તરનો મસાલો - દૈનિક અહેવાલ* 📊\n━━━━━━━━━━━━━━━━━━━━━━\n📅 *તારીખ:* ${istDate} (${istTime})\n👨‍🏫 *ડિરેક્ટર:* સુનિલ સર\n📱 *WhatsApp પુલ:* ${activeCount}/${NUM_SLOTS} નંબર્સ સક્રિય\n\n📈 *છેલ્લા ૨૪ કલાક:*\n👥 *વિદ્યાર્થીઓ:* ${uniqueStudents}\n📝 *કસોટીઓ:* ${totalSubs}\n🎯 *સરેરાશ:* ${avgScore} ગુણ\n${cheatingCount > 0 ? `⚠️ *ઉલ્લંઘન:* ${cheatingCount}\n` : ''}${topScorers ? `🏆 *ટોપ:*\n${topScorers}\n` : 'ℹ️ આજે કોઈ કસોટી નથી.\n'}\n━━━━━━━━━━━━━━━━━━━━━━\n✅ Render & DB Active\n🌐 https://www.trinetraonline.in/teacher`;
 
     await slot.socket.sendMessage(jid, { text: message });
     recordMessageSent(slot.id);
@@ -965,7 +965,7 @@ async function sendWhatsAppTestCompletionSummary(testCode, targetMobile = '82004
     const istNow = new Date(Date.now() + (5.5 * 60 * 60 * 1000));
     const timeStr = istNow.toLocaleTimeString('gu-IN', { hour: '2-digit', minute: '2-digit', hour12: true });
 
-    const summaryMsg = `🏛️ *ત્રિનેત્ર ઓનલાઇન એકેડેમી — ટેસ્ટ પરિણામ સમરી* 📝\n━━━━━━━━━━━━━━━━━━━━━━\n📋 *ટેસ્ટ:* ${testName}\n⏰ *પૂર્ણ સમય:* ${timeStr}\n\n👥 *કુલ સબમિશન:* ${totalStudents} વિદ્યાર્થીઓ\n🎯 *સરેરાશ સ્કોર:* ${avgScore} / ${totalMarks}\n\n🏆 *ટોપ ૩ વિદ્યાર્થીઓ:*\n${top3}\n━━━━━━━━━━━━━━━━━━━━━━\nસંપૂર્ણ પરિણામ ટીચર પોર્ટલ પર ઉપલબ્ધ છે.\n🌐 https://www.trinetraonline.in/teacher`;
+    const summaryMsg = `🏛️ *માસ્તરનો મસાલો — ટેસ્ટ પરિણામ સમરી* 📝\n━━━━━━━━━━━━━━━━━━━━━━\n📋 *ટેસ્ટ:* ${testName}\n⏰ *પૂર્ણ સમય:* ${timeStr}\n\n👥 *કુલ સબમિશન:* ${totalStudents} વિદ્યાર્થીઓ\n🎯 *સરેરાશ સ્કોર:* ${avgScore} / ${totalMarks}\n\n🏆 *ટોપ ૩ વિદ્યાર્થીઓ:*\n${top3}\n━━━━━━━━━━━━━━━━━━━━━━\nસંપૂર્ણ પરિણામ ટીચર પોર્ટલ પર ઉપલબ્ધ છે.\n🌐 https://www.trinetraonline.in/teacher`;
 
     await slot.socket.sendMessage(jid, { text: summaryMsg });
     recordMessageSent(slot.id);

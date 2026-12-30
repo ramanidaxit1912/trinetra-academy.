@@ -17,14 +17,14 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
   const customBrandPhone = (brandSource?.academyPhone || '').trim();
   const isCustomBrand = Boolean(customBrandName || customBrandLogo);
 
-  const academy = options.academy || customBrandName || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
+  const academy = options.academy || customBrandName || teacherProfile.academyName || 'માસ્તરનો મસાલો (Master no Masalo)';
   const teacher = teacherProfile.name || 'શિક્ષક TET-2';
   const helpline = options.helpline || customBrandPhone || teacherProfile.phone || '8200405300';
   const slogan = options.slogan || (isCustomBrand ? 'ઓનલાઇન કસોટી અને મૂલ્યાંકન મંચ' : 'મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી!');
   const selectedPosters = options.selectedPosters || [];
   const includeSolutions = Boolean(options.includeSolutions);
   const logoUrl = options.logoUrl || customBrandLogo || `${window.location.origin}/images/master_no_masalo_logo.png`;
-  const watermarkText = isCustomBrand ? academy.toUpperCase() : 'TRINETRA ACADEMY';
+  const watermarkText = isCustomBrand ? academy.toUpperCase() : 'MASTER NO MASALO';
 
   const testTypeLabel = test.mcqCount > 0 && test.descCount > 0
     ? 'સંયુક્ત કસોટી (MCQ + Descriptive)'
@@ -569,7 +569,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
   <!-- Branded Header Box with Logo -->
   <div class="header-box">
     <div class="logo-container">
-      <img src="${logoUrl}" class="logo-img" alt="Trinetra Logo" onerror="this.src='https://ui-avatars.com/api/?name=TA&background=1e3a8a&color=fff&size=128'" />
+      <img src="${logoUrl}" class="logo-img" alt="Master no Masalo Logo" onerror="this.src='https://ui-avatars.com/api/?name=MM&background=1e3a8a&color=fff&size=128'" />
     </div>
     <div class="header-center">
       <h1 class="academy-title">${academy}</h1>
@@ -960,7 +960,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
               <!-- Top Row: Badge & Main Title -->
               <div class="vip-header-title-row" style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
                 <span style="background: linear-gradient(135deg, #2D493B, #2563eb); color: #ffffff; font-size: 8.5px; font-weight: 900; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 6px rgba(34,197,94,0.4);">⭐ OFFICIAL APP</span>
-                <span style="color: #2563eb; font-size: 13.5px; font-weight: 900; letter-spacing: 0.2px; text-shadow: 0 2px 8px rgba(74,222,128,0.3);">📲 ત્રિનેત્ર એકેડેમી Android App</span>
+                <span style="color: #2563eb; font-size: 13.5px; font-weight: 900; letter-spacing: 0.2px; text-shadow: 0 2px 8px rgba(74,222,128,0.3);">📲 માસ્તરનો મસાલો Android App</span>
                 <span style="color: #2563eb; font-size: 9.5px; font-weight: 800;">(⭐⭐⭐⭐⭐ 4.9★ • 10K+ Students)</span>
               </div>
 
@@ -985,7 +985,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
                     </div>
 
                     <div style="color: #ffffff; font-size: 10px; font-weight: 800;">
-                      Trinetra online <span style="color: #2563eb;">Download Our App</span>
+                      Master no Masalo <span style="color: #2563eb;">Download Our App</span>
                     </div>
                   </div>
 
@@ -1026,7 +1026,7 @@ export function exportTestPDF(test, teacherProfile = {}, options = {}) {
                     </div>
 
                     <div style="font-size: 5.8px; font-weight: 900; color: #2D493B; margin-top: 1px;">
-                      Trinetra Online
+                      માસ્તરનો મસાલો
                     </div>
                   </div>
 
@@ -1110,13 +1110,13 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
   const [includeSolutions, setIncludeSolutions] = useState(true);
   const testBrandSrc = (testData?.questions || []).find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || testData || {};
   const [customHelpline, setCustomHelpline] = useState(testBrandSrc.academyPhone || teacherProfile.phone || '8200405300');
-  const [customAcademy, setCustomAcademy] = useState(testBrandSrc.academyName || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)');
+  const [customAcademy, setCustomAcademy] = useState(testBrandSrc.academyName || teacherProfile.academyName || 'માસ્તરનો મસાલો (Master no Masalo)');
 
   useEffect(() => {
     if (!isOpen) return;
     const src = (testData?.questions || []).find(q => q?.academyName || q?.academyLogo || q?.academyPhone) || testData || {};
     setCustomHelpline(src.academyPhone || teacherProfile.phone || '8200405300');
-    setCustomAcademy(src.academyName || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)');
+    setCustomAcademy(src.academyName || teacherProfile.academyName || 'માસ્તરનો મસાલો (Master no Masalo)');
   }, [isOpen, testData, teacherProfile]);
   const [loading, setLoading] = useState(false);
   const fileInputRef = useRef(null);
@@ -1323,7 +1323,7 @@ export default function PdfExportModal({ isOpen, onClose, testData, teacherProfi
           }}>
             <Sparkles size={24} color="#2563eb" style={{ flexShrink: 0 }} />
             <div style={{ fontSize: '0.82rem', color: '#F3EADB', lineHeight: 1.4 }}>
-              <strong>HD લોગો & સ્માર્ટ ૨x૨ બ્રોશર:</strong> ત્રિનેત્ર એકેડેમીનો HD લોગો, વોટરમાર્ક અને પસંદ કરેલા પોસ્ટર્સ કૂપન કોડ સાથે PDF માં ઓટોમેટિક જોડાશે!
+              <strong>HD લોગો & સ્માર્ટ ૨x૨ બ્રોશર:</strong> માસ્તરનો મસાલોનો HD લોગો, વોટરમાર્ક અને પસંદ કરેલા પોસ્ટર્સ કૂપન કોડ સાથે PDF માં ઓટોમેટિક જોડાશે!
             </div>
           </div>
 

@@ -539,8 +539,8 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
   const customBrandLogo = String(brandItem?.academyLogo || '').trim();
   const customBrandPhone = String(brandItem?.academyPhone || '').trim();
   const isCustomBrand = Boolean(customBrandName || customBrandLogo);
-  const displayAcademyName = customBrandName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
-  const displayWatermarkText = isCustomBrand ? displayAcademyName.toUpperCase() : 'TRINETRA ACADEMY';
+  const displayAcademyName = customBrandName || 'માસ્તરનો મસાલો (Master no Masalo)';
+  const displayWatermarkText = isCustomBrand ? displayAcademyName.toUpperCase() : 'MASTER NO MASALO';
   const displayHelpline = customBrandPhone || '8200405300';
 
   // Resolve Logo Base64 (custom academy logo URL if provided, else Trinetra default)
@@ -792,7 +792,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
 <html lang="gu">
 <head>
   <meta charset="UTF-8">
-  <title>Trinetra Scorecard - ${testName} - ${studentName}</title>
+  <title>Master no Masalo Scorecard - ${testName} - ${studentName}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
@@ -1266,7 +1266,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
             <div style="text-align: center; flex: 1; padding: 0 10px;">
               <div style="font-size: 9.5px; font-weight: 900; color: #d97706; letter-spacing: 1.5px; text-transform: uppercase;">★ OFFICIAL EVALUATION SCORECARD & ANSWER SHEET ★</div>
               <h1 style="margin: 2px 0 0; color: #1e3a8a; font-size: 21px; font-weight: 900; letter-spacing: 0.3px;">
-                🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી
+                🏛️ માસ્તરનો મસાલો
               </h1>
               <div style="font-size: 10.5px; font-weight: 800; color: #15803d; margin-top: 2px;">
                 ✨ મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી! 🏆
@@ -1279,7 +1279,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
             <div class="gold-seal-badge">
               <div style="font-size: 16px; line-height: 1;">🎖️</div>
               <div style="font-size: 7px; font-weight: 900; color: #92400e; letter-spacing: 0.5px; margin-top: 1px;">VERIFIED</div>
-              <div style="font-size: 6.5px; font-weight: 800; color: #1e3a8a;">TRINETRA</div>
+              <div style="font-size: 6.5px; font-weight: 800; color: #1e3a8a;">MASTER NO MASALO</div>
               <div style="font-size: 6px; color: #b45309; font-weight: 900;">CERTIFIED</div>
             </div>
           </div>
@@ -1357,7 +1357,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
           <!-- Page Header Strip for Subsequent Pages -->
           <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 10px;">
             <div style="font-size: 10px; font-weight: 800; color: #1e3a8a; display: flex; align-items: center; gap: 4px;">
-              🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી | <span style="color:#d97706;">${testName}</span>
+              🏛️ માસ્તરનો મસાલો | <span style="color:#d97706;">${testName}</span>
             </div>
             <div style="font-size: 9.5px; color: #64748b; font-weight: 700;">
               વિદ્યાર્થી: <strong>${studentName}</strong> | પેજ ${pageIdx + 1}
@@ -1413,7 +1413,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
                 <div style="width: 30px; height: 30px; border-radius: 50%; overflow: hidden; margin-bottom: 2px;">
                   ${logoDataUrl ? `<img src="${logoDataUrl}" style="width:100%; height:100%; object-fit:cover;" />` : `<span style="font-size:16px;">🏛️</span>`}
                 </div>
-                <div style="font-size: 8px; font-weight: 900; color: #1e3a8a; letter-spacing: 0.4px; line-height: 1.1;">TRINETRA ACADEMY</div>
+                <div style="font-size: 8px; font-weight: 900; color: #1e3a8a; letter-spacing: 0.4px; line-height: 1.1;">MASTER NO MASALO</div>
                 <div style="font-size: 7px; font-weight: 900; color: #d97706; letter-spacing: 0.3px; margin-top: 1px;">★ OFFICIAL SEAL ★</div>
               </div>
             </div>
@@ -1441,7 +1441,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
         </div>
       ` : `
         <div style="text-align: right; font-size: 8.5px; color: #94a3b8; padding-top: 4px;">
-          Trinetra Online Academy • Evaluation Sheet
+          માસ્તરનો મસાલો • Evaluation Sheet
         </div>
       `}
     </div>
@@ -1497,7 +1497,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
         </div>
       ` : `
         <div style="width: 100%; padding: 24px; background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 2px dashed #16a34a; border-radius: 12px; text-align: center;">
-          <div style="font-size: 15px; font-weight: 900; color: #15803d;">🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી - શિક્ષણ સેવા તૈયારી મંચ</div>
+          <div style="font-size: 15px; font-weight: 900; color: #15803d;">🏛️ માસ્તરનો મસાલો - શિક્ષણ સેવા તૈયારી મંચ</div>
           <div style="font-size: 11px; font-weight: 700; color: #1e3a8a; margin-top: 4px;">TET-1, TET-2, TAT (Sec/Higher Sec) & શૈક્ષણિક ભરતી સ્પેશિયલ ઓનલાઈન મોક ટેસ્ટ સિરીઝ</div>
         </div>
       `}
@@ -1514,7 +1514,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
           <div class="vip-left-info" style="gap: 3px;">
             <div style="display: flex; align-items: center; gap: 5px; flex-wrap: wrap;">
               <span style="background: linear-gradient(135deg, #15803d, #22c55e); color: #ffffff; font-size: 7px; font-weight: 900; padding: 1.5px 5px; border-radius: 4px; text-transform: uppercase;">⭐ OFFICIAL APP</span>
-              <span style="color: #4ade80; font-size: 11.5px; font-weight: 900;">📲 ત્રિનેત્ર એકેડેમી Android App</span>
+              <span style="color: #4ade80; font-size: 11.5px; font-weight: 900;">📲 માસ્તરનો મસાલો Android App</span>
               <span style="color: #fbbf24; font-size: 8px; font-weight: 800;">(⭐⭐⭐⭐⭐ 4.9★ • 10K+ Students)</span>
             </div>
 
@@ -1535,7 +1535,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
                     </div>
                   </div>
                   <div style="color: #ffffff; font-size: 8.5px; font-weight: 800;">
-                    Trinetra online <span style="color: #38bdf8;">Download Our App</span>
+                    Master no Masalo <span style="color: #38bdf8;">Download Our App</span>
                   </div>
                 </div>
                 <div style="font-size: 7.5px; color: #4ade80; font-weight: 800; text-decoration: underline;">
@@ -1570,7 +1570,7 @@ async function buildScorecardHTML({ submission = {}, review = [], student = {}, 
                 <div style="width: 17px; height: 17px; border-radius: 50%; border: 1px solid #d97706; margin: 0 auto; overflow: hidden;">
                   ${logoDataUrl ? `<img src="${logoDataUrl}" style="width:100%; height:100%; object-fit:cover;" />` : `<span style="font-size:9px;">🏛️</span>`}
                 </div>
-                <div style="font-size: 4.5px; font-weight: 900; color: #0f172a;">Trinetra Online</div>
+                <div style="font-size: 4.5px; font-weight: 900; color: #0f172a;">માસ્તરનો મસાલો</div>
                 <div style="background: #15803d; color: #ffffff; font-size: 4px; font-weight: 900; padding: 1px; border-radius: 2px;">⬇ GET APP</div>
               </div>
             </a>
@@ -1977,7 +1977,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
 <html lang="gu">
 <head>
   <meta charset="UTF-8">
-  <title>Trinetra Progress Report - ${student.name}</title>
+  <title>Master no Masalo Progress Report - ${student.name}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;700;900&display=swap" rel="stylesheet">
@@ -2175,7 +2175,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
     <!-- Watermark -->
     <div class="watermark-bg">
       ${logoDataUrl ? `<img src="${logoDataUrl}" alt="Watermark Logo" />` : ''}
-      <div class="watermark-text">TRINETRA ACADEMY</div>
+      <div class="watermark-text">MASTER NO MASALO</div>
     </div>
 
     <div class="corner-ornament corner-tl">❖</div>
@@ -2190,14 +2190,14 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
       </div>
       <div style="text-align:center; flex:1; padding:0 10px;">
         <div style="font-size:10.5px; font-weight:800; color:#d97706; letter-spacing:1px; text-transform:uppercase;">★ OFFICIAL ACADEMIC PROGRESS CERTIFICATE ★</div>
-        <h1 style="margin:2px 0 0; color:#1e3a8a; font-size:20px; font-weight:900;">🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી</h1>
+        <h1 style="margin:2px 0 0; color:#1e3a8a; font-size:20px; font-weight:900;">🏛️ માસ્તરનો મસાલો</h1>
         <div style="font-size:10.5px; font-weight:800; color:#15803d; margin-top:1px;">✨ મહેનત તમારી, માર્ગદર્શન અમારું — સફળતા તમારી! 🏆</div>
         <div style="font-size:10px; color:#64748b; margin-top:2px;">TET-1 • TET-2 • TAT-S • TAT-HS • GPSC સ્પેશિયલ મોક ટેસ્ટ સિરીઝ મૂલ્યાંકન અહેવાલ</div>
       </div>
       <div class="gold-seal-badge">
         <div style="font-size:18px; line-height:1;">🎖️</div>
         <div style="font-size:8px; font-weight:900; color:#92400e; letter-spacing:0.5px; margin-top:2px;">VERIFIED</div>
-        <div style="font-size:7.5px; font-weight:800; color:#1e3a8a;">TRINETRA</div>
+        <div style="font-size:7.5px; font-weight:800; color:#1e3a8a;">MASTER NO MASALO</div>
         <div style="font-size:7px; color:#b45309; font-weight:900;">CERTIFIED</div>
       </div>
     </div>
@@ -2278,14 +2278,14 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
     <!-- Signature Footer -->
     <div style="margin-top:14px; border-top:1.5px dashed #cbd5e1; padding-top:10px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
       <div style="flex:1; min-width:160px;">
-        <div style="font-weight:900; color:#1e3a8a; font-size:12px;">🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી</div>
+        <div style="font-weight:900; color:#1e3a8a; font-size:12px;">🏛️ માસ્તરનો મસાલો</div>
         <div style="font-size:10px; color:#64748b; margin-top:1px;">📞 <strong style="color:#1e40af;">8200405300</strong> | 🌐 <strong style="color:#2563eb;">www.trinetraonline.in</strong></div>
         <div style="font-size:9.5px; color:#059669; font-weight:800; margin-top:1px;">✓ ડિજિટલ રીતે પ્રમાણિત મૂલ્યાંકન અહેવાલ</div>
       </div>
       <div style="display:flex; align-items:center; justify-content:center; margin:0 10px;">
         <div style="width:70px; height:70px; border-radius:50%; border:2px solid #1e3a8a; outline:1.5px dashed #d97706; outline-offset:2px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:radial-gradient(circle, #eff6ff 0%, #ffffff 100%); transform:rotate(-5deg);">
           ${logoDataUrl ? `<img src="${logoDataUrl}" style="width:22px; height:22px; border-radius:50%; object-fit:cover; border:1px solid #1e3a8a;" />` : '<span>🏛️</span>'}
-          <div style="font-size:6px; font-weight:900; color:#1e3a8a; margin-top:1px;">TRINETRA</div>
+          <div style="font-size:6px; font-weight:900; color:#1e3a8a; margin-top:1px;">MASTER NO MASALO</div>
           <div style="font-size:5.5px; font-weight:800; color:#d97706;">★ SEAL ★</div>
         </div>
       </div>
@@ -2304,7 +2304,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
     <!-- Watermark -->
     <div class="watermark-bg">
       ${logoDataUrl ? `<img src="${logoDataUrl}" alt="Watermark Logo" />` : ''}
-      <div class="watermark-text">TRINETRA ACADEMY</div>
+      <div class="watermark-text">MASTER NO MASALO</div>
     </div>
     
     <!-- TOP: Brand Header -->
@@ -2315,7 +2315,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
         </div>
         <div>
           <h2 style="margin: 0; font-size: 16px; font-weight: 900; color: #1e3a8a; line-height: 1.2;">
-            🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)
+            🏛️ માસ્તરનો મસાલો (Master no Masalo)
           </h2>
           <div style="font-size: 10px; font-weight: 800; color: #d97706; margin-top: 1px;">
             🌟 વિશેષ ટેસ્ટ સિરીઝ, લાઈવ બેચ & સ્પેશિયલ કોર્સ બ્રોશર 🌟
@@ -2348,7 +2348,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
         </div>
       ` : `
         <div style="width: 100%; padding: 24px; background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 2px dashed #16a34a; border-radius: 12px; text-align: center;">
-          <div style="font-size: 15px; font-weight: 900; color: #15803d;">🏛️ ત્રિનેત્ર ઓનલાઇન એકેડેમી - શિક્ષણ સેવા તૈયારી મંચ</div>
+          <div style="font-size: 15px; font-weight: 900; color: #15803d;">🏛️ માસ્તરનો મસાલો - શિક્ષણ સેવા તૈયારી મંચ</div>
           <div style="font-size: 11px; font-weight: 700; color: #1e3a8a; margin-top: 4px;">TET-1, TET-2, TAT (Sec/Higher Sec) & શૈક્ષણિક ભરતી સ્પેશિયલ ઓનલાઈન મોક ટેસ્ટ સિરીઝ</div>
         </div>
       `}
@@ -2365,7 +2365,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
           <div class="vip-left-info" style="gap: 3px;">
             <div style="display: flex; align-items: center; gap: 5px; flex-wrap: wrap;">
               <span style="background: linear-gradient(135deg, #15803d, #22c55e); color: #ffffff; font-size: 7px; font-weight: 900; padding: 1.5px 5px; border-radius: 4px; text-transform: uppercase;">⭐ OFFICIAL APP</span>
-              <span style="color: #4ade80; font-size: 11.5px; font-weight: 900;">📲 ત્રિનેત્ર એકેડેમી Android App</span>
+              <span style="color: #4ade80; font-size: 11.5px; font-weight: 900;">📲 માસ્તરનો મસાલો Android App</span>
               <span style="color: #fbbf24; font-size: 8px; font-weight: 800;">(⭐⭐⭐⭐⭐ 4.9★ • 10K+ Students)</span>
             </div>
 
@@ -2386,7 +2386,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
                     </div>
                   </div>
                   <div style="color: #ffffff; font-size: 8.5px; font-weight: 800;">
-                    Trinetra online <span style="color: #38bdf8;">Download Our App</span>
+                    Master no Masalo <span style="color: #38bdf8;">Download Our App</span>
                   </div>
                 </div>
                 <div style="font-size: 7.5px; color: #4ade80; font-weight: 800; text-decoration: underline;">
@@ -2419,7 +2419,7 @@ async function buildPragatiReportHTML({ student, submissions, marketingItems = [
                 <div style="width: 17px; height: 17px; border-radius: 50%; border: 1px solid #d97706; margin: 0 auto; overflow: hidden;">
                   ${logoDataUrl ? `<img src="${logoDataUrl}" style="width:100%; height:100%; object-fit:cover;" />` : `<span style="font-size:9px;">🏛️</span>`}
                 </div>
-                <div style="font-size: 4.5px; font-weight: 900; color: #0f172a;">Trinetra Online</div>
+                <div style="font-size: 4.5px; font-weight: 900; color: #0f172a;">માસ્તરનો મસાલો</div>
                 <div style="background: #15803d; color: #ffffff; font-size: 4px; font-weight: 900; padding: 1px; border-radius: 2px;">⬇ GET APP</div>
               </div>
             </a>

@@ -94,7 +94,7 @@ export const getSvgQrCode = (size = 64) => `
 export const getOfficialSealStampHtml = (size = 80) => `
 <div style="width: ${size}px; height: ${size}px; border: 2px dashed #2563eb; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 8px; font-weight: 900; color: #2563eb; text-align: center; text-transform: uppercase; margin: 0 auto 5px; padding: 4px; background: rgba(2,132,199,0.04); position: relative;">
   <span style="font-size: 13px; margin-bottom: 1px;">⭐</span>
-  <span style="letter-spacing: 0.5px; line-height: 1.15; font-size: 8px;">TRINETRA<br/>ACADEMY<br/>VERIFIED</span>
+  <span style="letter-spacing: 0.5px; line-height: 1.15; font-size: 8px;">MASTER<br/>NO MASALO<br/>VERIFIED</span>
   <span style="font-size: 7px; color: #2D493B; font-weight: 800; margin-top: 2px;">★ 2026 ★</span>
 </div>
 `;
@@ -199,7 +199,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
   const origin = window.location.origin;
   const logoUrl = origin + '/images/master_no_masalo_logo.png';
   const approvedStampUrl = origin + '/approved-stamp.png';
-  const academy = customSettings.academy || teacherProfile.academy || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
+  const academy = customSettings.academy || teacherProfile.academy || teacherProfile.academyName || 'માસ્તરનો મસાલો (Master no Masalo)';
   const convenerName = customSettings.convenerName || 'Dixit Ramani';
   const principalName = customSettings.principalName || 'Sunil Sir';
   const helpline = teacherProfile.phone || '8200405300';
@@ -339,7 +339,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
           <div style="position: absolute; top: 8px; left: 20px; width: 200px; display: flex; justify-content: center; z-index: 10;">
             <!-- Big Trinetra Logo Image (100px x 100px) -->
             <div style="width: 100px; height: 100px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 22px rgba(0,0,0,0.5); border: 3.5px solid #2563eb; overflow: hidden; padding: 5px;">
-              <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/images/master_no_masalo_logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
+              <img src="${logoUrl}" alt="Master no Masalo Logo" onerror="this.onerror=null; this.src='/images/master_no_masalo_logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
             </div>
           </div>
 
@@ -590,7 +590,7 @@ export function exportTop10BookletPDF(topList = [], teacherProfile = {}, testMet
       <div>
         <div style="display: flex; align-items: center; justify-content: center; gap: 12px; border-bottom: 1.5px solid #2D493B; padding-bottom: 5px; margin-bottom: 5px;">
           <div style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 8px rgba(0,0,0,0.2); border: 2px solid #2563eb; overflow: hidden; padding: 2px; flex-shrink: 0;">
-            <img src="${logoUrl}" alt="Trinetra Logo" onerror="this.onerror=null; this.src='/images/master_no_masalo_logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
+            <img src="${logoUrl}" alt="Master no Masalo Logo" onerror="this.onerror=null; this.src='/images/master_no_masalo_logo.png';" style="width: 100%; height: 100%; object-fit: contain;" />
           </div>
           <div style="text-align: left;">
             <div style="color: #2D493B; font-size: 20px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.15;">
@@ -715,7 +715,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
     return;
   }
 
-  const academy = teacherProfile.academy || teacherProfile.academyName || 'ત્રિનેત્ર ઓનલાઇન એકેડેમી (Trinetra Online Academy)';
+  const academy = teacherProfile.academy || teacherProfile.academyName || 'માસ્તરનો મસાલો (Master no Masalo)';
   const teacher = teacherProfile.name || 'શિક્ષક TET-2';
   const helpline = teacherProfile.phone || '8200405300';
   const dateStr = new Date().toLocaleDateString('gu-IN', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -946,7 +946,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
     <!-- Top Header -->
     <div style="text-align: center; border-bottom: 1.5px solid rgba(245,158,11,0.3); padding-bottom: 12px;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-        <span style="color: #2563eb; font-size: 12px; font-weight: 800;">⚜️ ત્રિનેત્ર સ્પેશિયલ મેરિટ ⚜️</span>
+        <span style="color: #2563eb; font-size: 12px; font-weight: 800;">⚜️ માસ્તરનો મસાલો સ્પેશિયલ મેરિટ ⚜️</span>
         <span style="color: #2563eb; font-weight: 900; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px;">OFFICIAL MERIT POSTER</span>
         <span style="color: #2563eb; font-size: 12px; font-weight: 800;">⚜️ TET-2 સ્પેશિયલ ⚜️</span>
       </div>
@@ -1002,7 +1002,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
         <div style="font-size: 10.5px; font-weight: 900; color: #2563eb; letter-spacing: 1px;">
           ★ VERIFIED MERIT ★
         </div>
-        <div style="font-size: 9px; color: #F3EADB;">ત્રિનેત્ર સત્તાવાર પરિણામ</div>
+        <div style="font-size: 9px; color: #F3EADB;">માસ્તરનો મસાલો સત્તાવાર પરિણામ</div>
       </div>
 
       <div style="text-align: right;">
@@ -1029,7 +1029,7 @@ export function exportTop10PosterPDF(topList = [], teacherProfile = {}, testMeta
    3. EXPORT TOP 10 EXCEL SPREADSHEET (.xlsx)
 ═══════════════════════════════════════════════════════════════ */
 export function exportTop10Excel(topList = [], teacherProfile = {}, testMeta = {}) {
-  const academy = teacherProfile.academy || teacherProfile.academyName || 'Trinetra Online Academy';
+  const academy = teacherProfile.academy || teacherProfile.academyName || 'Master no Masalo';
   const testTitle = testMeta.testName || 'Mock Test';
   const metaTotal = Number(testMeta.totalMarks || 0);
 
@@ -1060,7 +1060,7 @@ export function exportTop10Excel(topList = [], teacherProfile = {}, testMeta = {
 
   // Sanitize filename
   const cleanTitle = (testTitle || 'Test').replace(/[^a-zA-Z0-9\u0A80-\u0AFF]/g, '_').slice(0, 30);
-  XLSX.writeFile(workbook, `Trinetra_Top_10_${cleanTitle}_${Date.now()}.xlsx`);
+  XLSX.writeFile(workbook, `MasterNoMasalo_Top_10_${cleanTitle}_${Date.now()}.xlsx`);
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -2524,7 +2524,7 @@ export default function Top10ScorecardExportModal({
 
           {/* Footer info note */}
           <div style={{ marginTop: 18, textAlign: 'center', color: '#9e9e9e', fontSize: '0.7rem' }}>
-            🔒 સુરક્ષિત એક્સપોર્ટ • ત્રિનેત્ર ઓનલાઇન એકેડેમી પોર્ટલ • સહાયતા: {teacherProfile.phone || '8200405300'}
+            🔒 સુરક્ષિત એક્સપોર્ટ • માસ્તરનો મસાલો પોર્ટલ • સહાયતા: {teacherProfile.phone || '8200405300'}
           </div>
         </div>
       )}
