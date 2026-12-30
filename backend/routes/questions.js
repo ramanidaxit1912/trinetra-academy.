@@ -514,23 +514,29 @@ router.post('/schedule-test', authMiddleware, teacherOnly, async (req, res) => {
 // ─── PUT /api/questions/test/:testCode/meta ──────────────────
 // Update test metadata (timeLimit, testName, subject, isEnrolledOnly) for all questions in test (teacher only)
 router.put('/test/:testCode/meta', authMiddleware, teacherOnly, async (req, res) => {
-  const { testCode } = req.params;
+  const testCode = decodeURIComponent(req.params.testCode || '').trim();
   const { testName, subject, timeLimit, isEnrolledOnly, academyName, academyLogo, academyPhone } = req.body;
+  const parsedTimeLimit = timeLimit !== undefined && timeLimit !== null && timeLimit !== ''
+    ? Number(timeLimit)
+    : undefined;
+  if (parsedTimeLimit !== undefined && (!Number.isFinite(parsedTimeLimit) || parsedTimeLimit < 0)) {
+    return res.status(400).json({ error: 'અમાન્ય સમય મર્યાદા (Invalid time limit).' });
+  }
   try {
     invalidateQuestionsCache();
-    await prisma.question.updateMany({
+    const updated = await prisma.question.updateMany({
       where: { testCode },
       data: {
         ...(testName !== undefined && { testName: testName.trim(), chapter: testName.trim() }),
         ...(subject !== undefined && { subject: subject.trim() }),
-        ...(timeLimit !== undefined && { timeLimit: parseInt(timeLimit) }),
+        ...(parsedTimeLimit !== undefined && { timeLimit: Math.round(parsedTimeLimit) }),
         ...(isEnrolledOnly !== undefined && { isEnrolledOnly: Boolean(isEnrolledOnly) }),
         ...(academyName !== undefined && { academyName: academyName ? String(academyName).trim() : null }),
         ...(academyLogo !== undefined && { academyLogo: academyLogo ? String(academyLogo).trim() : null }),
         ...(academyPhone !== undefined && { academyPhone: academyPhone ? String(academyPhone).trim() : null })
       }
     });
-    res.json({ success: true, message: 'કસોટીની વિગતો સફળતાપૂર્વક અપડેટ થઈ.' });
+    res.json({ success: true, count: updated.count, timeLimit: parsedTimeLimit !== undefined ? Math.round(parsedTimeLimit) : undefined, message: 'કસોટીની વિગતો સફળતાપૂર્વક અપડેટ થઈ.' });
   } catch (err) {
     console.error('Update Test Meta Error:', err);
     res.status(500).json({ error: 'કસોટી અપડેટ કરવામાં ભૂલ.' });

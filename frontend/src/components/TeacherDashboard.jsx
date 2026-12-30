@@ -4502,6 +4502,7 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
   const { teacherProfile } = useStore();
   const [testData, setTestData]     = useState({
     ...test,
+    timeLimit: Number(test.timeLimit ?? test.questions?.[0]?.timeLimit ?? 0) || 0,
     isEnrolledOnly: test.isEnrolledOnly !== undefined ? Boolean(test.isEnrolledOnly) : Boolean(test.questions?.[0]?.isEnrolledOnly),
     academyName: test.academyName ?? test.questions?.[0]?.academyName ?? '',
     academyLogo: test.academyLogo ?? test.questions?.[0]?.academyLogo ?? '/images/master_no_masalo_logo.png',
@@ -4932,19 +4933,42 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
             <label style={{ ...darkLbl, fontSize: '0.74rem', marginBottom: 5, display: 'block' }}>સમય મર્યાદા (Timer)</label>
             <select
               className="input-dark"
-              value={testData.timeLimit === 0 ? 0 : testData.timeLimit <= 300 ? testData.timeLimit : testData.timeLimit}
+              value={Number(testData.timeLimit) || 0}
               onChange={e => setTestData(d => ({ ...d, timeLimit: Number(e.target.value) }))}
-              style={{ height: 38, padding: '0 10px', fontSize: '0.84rem', borderRadius: 8, boxSizing: 'border-box' }}>
+              style={{ height: 38, padding: '0 10px', fontSize: '0.84rem', borderRadius: 8, boxSizing: 'border-box', width: '100%' }}>
               <option value={0}>♾️ સમય મર્યાદા નથી (No Limit)</option>
-              <option value={30}>⏱️ 30 સેકન્ડ / પ્રશ્ન</option>
-              <option value={45}>⏱️ 45 સેકન્ડ / પ્રશ્ન</option>
-              <option value={60}>⏱️ 60 સેકન્ડ / પ્રશ્ન</option>
-              <option value={90}>⏱️ 90 સેકન્ડ / પ્રશ્ન</option>
-              <option value={120}>⏱️ 120 સેકન્ડ / પ્રશ્ન</option>
-              <option value={900}>⏳ 15 મિનિટ (આખી કસોટી)</option>
-              <option value={1800}>⏳ 30 મિનિટ (આખી કસોટી)</option>
-              <option value={2700}>⏳ 45 મિનિટ (આખી કસોટી)</option>
-              <option value={3600}>⏳ 60 મિનિટ (આખી કસોટી)</option>
+              <optgroup label="પ્રશ્ન દીઠ સમય (Per Question)">
+                <option value={30}>⏱️ 30 સેકન્ડ / પ્રશ્ન</option>
+                <option value={45}>⏱️ 45 સેકન્ડ / પ્રશ્ન</option>
+                <option value={60}>⏱️ 60 સેકન્ડ / પ્રશ્ન</option>
+                <option value={90}>⏱️ 90 સેકન્ડ / પ્રશ્ન</option>
+                <option value={120}>⏱️ 120 સેકન્ડ / પ્રશ્ન</option>
+                <option value={180}>⏱️ 180 સેકન્ડ / પ્રશ્ન</option>
+              </optgroup>
+              <optgroup label="આખી કસોટીનો સમય (Total Test)">
+                <option value={600}>⏳ 10 મિનિટ (આખી કસોટી)</option>
+                <option value={900}>⏳ 15 મિનિટ (આખી કસોટી)</option>
+                <option value={1200}>⏳ 20 મિનિટ (આખી કસોટી)</option>
+                <option value={1500}>⏳ 25 મિનિટ (આખી કસોટી)</option>
+                <option value={1800}>⏳ 30 મિનિટ (આખી કસોટી)</option>
+                <option value={2400}>⏳ 40 મિનિટ (આખી કસોટી)</option>
+                <option value={2700}>⏳ 45 મિનિટ (આખી કસોટી)</option>
+                <option value={3000}>⏳ 50 મિનિટ (આખી કસોટી)</option>
+                <option value={3600}>⏳ 60 મિનિટ (આખી કસોટી)</option>
+                <option value={4500}>⏳ 75 મિનિટ (આખી કસોટી)</option>
+                <option value={5400}>⏳ 90 મિનિટ (આખી કસોટી)</option>
+                <option value={7200}>⏳ 120 મિનિટ (આખી કસોટી)</option>
+                <option value={9000}>⏳ 150 મિનિટ (આખી કસોટી)</option>
+                <option value={10800}>⏳ 180 મિનિટ (આખી કસોટી)</option>
+              </optgroup>
+              {(() => {
+                const cur = Number(testData.timeLimit) || 0;
+                const presets = [0, 30, 45, 60, 90, 120, 180, 600, 900, 1200, 1500, 1800, 2400, 2700, 3000, 3600, 4500, 5400, 7200, 9000, 10800];
+                if (!presets.includes(cur)) {
+                  return <option value={cur}>⚙️ કસ્ટમ ({cur <= 300 ? `${cur}s / પ્રશ્ન` : `${Math.round(cur / 60)} મિનિટ`})</option>;
+                }
+                return null;
+              })()}
             </select>
           </div>
           <div>
@@ -4971,15 +4995,23 @@ function ExistingTestEditor({ test, showToast, onBack, onSaved, onGoLive }) {
             <button
               onClick={async () => {
                 try {
+                  const nextTime = Number(testData.timeLimit) || 0;
                   await updateTestMeta(testData.testCode, {
                     testName: testData.testName,
                     subject: testData.subject,
-                    timeLimit: testData.timeLimit,
+                    timeLimit: nextTime,
                     isEnrolledOnly: Boolean(testData.isEnrolledOnly),
                     academyName: testData.academyName || '',
                     academyLogo: testData.academyLogo || '',
                     academyPhone: testData.academyPhone || ''
                   });
+                  setTestData(d => ({
+                    ...d,
+                    timeLimit: nextTime,
+                    questions: Array.isArray(d.questions)
+                      ? d.questions.map(q => ({ ...q, timeLimit: nextTime, testName: d.testName, subject: d.subject }))
+                      : d.questions
+                  }));
                   showToast('✅ કસોટી સેટિંગ્સ & બ્રાન્ડિંગ સેવ થઈ ગયું!', 'success');
                   if (onSaved) onSaved();
                 } catch {
